@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - packages/*
+  - tools/mock-idp
+
+onlyBuiltDependencies:
+  - esbuild
+  - oidc-provider

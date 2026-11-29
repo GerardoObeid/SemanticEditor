@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: semproj-postgres
+    command: postgres -c fsync=off -c synchronous_commit=off -c full_page_writes=off
+    environment:
+      POSTGRES_USER: semproj_migrator
+      POSTGRES_PASSWORD: migrator
+      POSTGRES_DB: semproj
+    ports:
+      - "15477:5432"
+    volumes:
+      - semproj-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U semproj_migrator -d semproj"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  semproj-pgdata:

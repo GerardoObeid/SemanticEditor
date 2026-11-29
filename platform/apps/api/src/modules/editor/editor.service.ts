@@ -1,0 +1,247 @@
+import { Inject, Injectable } from "@nestjs/common";
+import { HttpException } from "@nestjs/common";
+import {
+  documentDetailSchema,
+  documentSummarySchema,
+  promptRecordSchema,
+  type DocumentDetail,
+  type DocumentSummary,
+  type ParseTrace,
+  type PromptRecord,
+  type SentenceGraph,
+  type TraceStep,
+} from "@semproj/contracts";
+import { wordCount, splitSentences } from "./domain/split-sentences";
+import { isBalancedParens, validateGraph } from "./domain/validate-graph";
+import { ParserUnavailableError, type GraphParser, type ParserInput } from "./ports/graph-parser.port";
+import { EditorRepository } from "./editor.repository";
+
+// The use case layer. Authorization (ownership in every query), the business
+// change, and the debug record happen together; the trace is written even when
+// debug mode is off, the permission gates the read.
+@Injectable()
+export class EditorService {
+  constructor(
+    private readonly repository: EditorRepository,
+    @Inject("GRAPH_PARSER") private readonly parser: GraphParser,
+  ) {}
+
+  async createDocument(userId: string, input: { title: string; text: string; source: string }): Promise<DocumentSummary> {
+    const { document } = await this.repository.createDocument({
+      userId,
+      title: input.title,
+      source: input.source,
+      text: input.text,
+      sentences: splitSentences(input.text),
+    });
+    return this.toSummary(document, input.text ? splitSentences(input.text).length : 0, input.text);
+  }
+
+  async listDocuments(userId: string): Promise<DocumentSummary[]> {
+    const rows = await this.repository.listDocuments(userId);
+    return rows.map((r) => this.toSummary(r, r.sentenceCount, r.text));
+  }
+
+  async getDocument(documentId: string, userId: string): Promise<DocumentDetail> {
+    const found = await this.repository.getDocument(documentId, userId);
+    if (!found) throw notFound();
+    const graphs = await this.repository.getGraphs(documentId);
+    return documentDetailSchema.parse({
+      ...this.toSummary(found.document, found.sentences.length, found.document.text),
+      text: found.document.text,
+      sentences: found.sentences.map((s) => graphs.get(s.idx) ?? pendingGraph(s.id, s.idx, s.text)),
+    });
+  }
+
+  async updateDocument(
+    documentId: string,
+    userId: string,
+    input: { title?: string; text?: string },
+  ): Promise<DocumentDetail> {
+    const sentences = input.text !== undefined ? splitSentences(input.text) : undefined;
+    const updated = await this.repository.updateDocument(documentId, userId, {
+      title: input.title,
+      text: input.text,
+      sentences,
+    });
+    if (!updated) throw notFound();
+    const graphs = await this.repository.getGraphs(documentId);
+    return documentDetailSchema.parse({
+      ...this.toSummary(updated.document, updated.sentences.length, updated.document.text),
+      text: updated.document.text,
+      sentences: updated.sentences.map((s) => graphs.get(s.idx) ?? pendingGraph(s.id, s.idx, s.text)),
+    });
+  }
+
+  async deleteDocument(documentId: string, userId: string): Promise<void> {
+    const deleted = await this.repository.deleteDocument(documentId, userId);
+    if (!deleted) throw notFound();
+  }
+
+  async parseDocument(
+    documentId: string,
+    userId: string,
+    input: { sentenceIndexes?: number[] },
+  ): Promise<{ runId: string; detail: DocumentDetail }> {
+    const found = await this.repository.getDocument(documentId, userId);
+    if (!found) throw notFound();
+    if (found.sentences.length === 0) {
+      throw new HttpException({ code: "NO_SENTENCES", message: "Write or paste some text first" }, 400);
+    }
+
+    const indexes = input.sentenceIndexes?.length
+      ? input.sentenceIndexes.filter((i) => i >= 0 && i < found.sentences.length)
+      : found.sentences.map((s) => s.idx);
+    const targets = found.sentences.filter((s) => indexes.includes(s.idx));
+    if (targets.length === 0) {
+      throw new HttpException({ code: "NO_SENTENCES", message: "No such sentences in this document" }, 400);
+    }
+
+    const steps: TraceStep[] = [];
+    const push = (stage: string, decision: string, detail: Record<string, unknown> = {}) => {
+      steps.push({ step: steps.length, stage, decision, detail });
+    };
+
+    push("LOCATE", `Document has ${found.sentences.length} sentences; ${targets.length} targeted`, {
+      sentenceIndexes: targets.map((s) => s.idx),
+    });
+    push("PLAN", `Parser adapter: ${this.parser.name}`);
+
+    const parserInput: ParserInput = { text: found.document.text, sentences: targets.map((s) => s.text) };
+    const startedAt = new Date();
+    const failures = new Map<number, { status: string; error: string }>();
+    let output: import("./ports/graph-parser.port").ParserOutput | null = null;
+
+    try {
+      output = await this.parser.parse(parserInput);
+      push("EXECUTE", `Parsed ${output.results.length} sentence(s)`, {
+        adapter: this.parser.name,
+        indexes: output.results.map((r) => r.index),
+      });
+    } catch (error) {
+      if (error instanceof ParserUnavailableError) {
+        for (const s of targets) failures.set(s.idx, { status: "unavailable", error: error.message });
+        push("EXECUTE", "Parser unavailable", { error: error.message });
+      } else {
+        for (const s of targets) failures.set(s.idx, { status: "failed", error: (error as Error).message });
+        push("EXECUTE", "Parsing failed", { error: (error as Error).message });
+      }
+    }
+
+    if (output) {
+      for (const result of output.results) {
+        if (result.valid === false || result.penman === "") {
+          failures.set(result.index, { status: "failed", error: "parser found no valid graph for this sentence" });
+          push("VERIFY", `Sentence ${result.index + 1}: no valid graph from the parser`, {});
+          continue;
+        }
+        const issues = [...validateGraph(result.nodes, result.edges)];
+        if (!isBalancedParens(result.penman)) {
+          issues.push({ code: "PENMAN", message: "unbalanced parentheses" });
+        }
+        if (issues.length > 0) {
+          failures.set(result.index, { status: "failed", error: issues.map((i) => `${i.code}: ${i.message}`).join("; ") });
+          push("VERIFY", `Graph for sentence ${result.index + 1} rejected`, { issues });
+        } else {
+          push("VERIFY", `Graph for sentence ${result.index + 1} passed invariants`, {
+            nodes: result.nodes.length,
+            edges: result.edges.length,
+          });
+        }
+      }
+    }
+
+    const adapterName = this.parser.name;
+    const sentenceIds = new Map<number, string>();
+    for (const s of targets) sentenceIds.set(s.idx, s.id);
+    // Only successful graphs are stored; failures get their status row so the UI
+    // shows why a sentence has no graph.
+    const successes = output
+      ? { results: output.results.filter((r) => !failures.has(r.index)) }
+      : { results: [] };
+    if (successes.results.length > 0 || failures.size > 0) {
+      await this.repository.upsertGraphs(sentenceIds, successes as import("./ports/graph-parser.port").ParserOutput, adapterName, failures);
+    }
+
+    const runId = await this.repository.recordRun({ documentId, adapter: adapterName, steps });
+    push("COMMIT", "Graphs stored, run recorded", { runId });
+
+    const detail = await this.getDocument(documentId, userId);
+    return { runId, detail };
+  }
+
+  async getTrace(documentId: string, runId: string, userId: string): Promise<ParseTrace> {
+    const found = await this.repository.getDocument(documentId, userId);
+    if (!found) throw notFound();
+    const run = await this.repository.getRun(documentId, runId);
+    if (!run) throw notFound();
+    return {
+      documentId,
+      runId,
+      adapter: run.adapter,
+      startedAt: run.startedAt.toISOString(),
+      steps: run.steps as TraceStep[],
+    };
+  }
+
+  async listRuns(documentId: string, userId: string): Promise<Array<{ id: string; adapter: string; startedAt: string }>> {
+    const found = await this.repository.getDocument(documentId, userId);
+    if (!found) throw notFound();
+    const runs = await this.repository.listRuns(documentId);
+    return runs.map((r) => ({ id: r.id, adapter: r.adapter, startedAt: r.startedAt.toISOString() }));
+  }
+
+  // The prompt bar: the request is registered and nothing more, for now. The
+  // model pipeline will consume these; status stays "received" until then.
+  async createPrompt(documentId: string, userId: string, text: string): Promise<PromptRecord> {
+    const found = await this.repository.getDocument(documentId, userId);
+    if (!found) throw notFound();
+    const row = await this.repository.createPrompt({ documentId, userId, text });
+    return promptRecordSchema.parse({
+      id: row.id,
+      documentId: row.documentId,
+      text: row.text,
+      status: "received",
+      createdAt: row.createdAt.toISOString(),
+    });
+  }
+
+  async listPrompts(documentId: string, userId: string): Promise<PromptRecord[]> {
+    const found = await this.repository.getDocument(documentId, userId);
+    if (!found) throw notFound();
+    const rows = await this.repository.listPrompts(documentId, userId);
+    return rows.map((row) =>
+      promptRecordSchema.parse({
+        id: row.id,
+        documentId: row.documentId,
+        text: row.text,
+        status: "received",
+        createdAt: row.createdAt.toISOString(),
+      }),
+    );
+  }
+
+  private toSummary(
+    document: { id: string; title: string; source: string; text: string; createdAt: Date; updatedAt: Date },
+    sentenceCount: number,
+    textForCount?: string,
+  ): DocumentSummary {
+    return documentSummarySchema.parse({
+      id: document.id,
+      title: document.title,
+      source: document.source === "pasted" ? "pasted" : "written",
+      sentenceCount,
+      wordCount: wordCount(textForCount ?? document.text),
+      createdAt: document.createdAt.toISOString(),
+      updatedAt: document.updatedAt.toISOString(),
+    });
+  }
+}
+
+function pendingGraph(sentenceId: string, sentenceIndex: number, sentenceText: string): SentenceGraph {
+  return { sentenceId, sentenceIndex, sentenceText, status: "pending", nodes: [], edges: [] };
+}
+
+function notFound(): HttpException {
+  return new HttpException({ code: "NOT_FOUND", message: "No such document" }, 404);
+}

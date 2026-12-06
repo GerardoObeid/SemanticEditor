@@ -111,6 +111,29 @@ export const sentenceGraphs = pgTable("sentence_graphs", {
   parsedAt: timestamp("parsed_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
+// An account asks an administrator for a permission it lacks. One pending request
+// per (account, permission); the decision keeps who decided and when.
+export const accessRequests = pgTable(
+  "access_requests",
+  {
+    id: uuid("id").primaryKey().default(sql`gen_random_uuid()`),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    permission: text("permission").notNull(),
+    reason: text("reason").notNull().default(""),
+    status: text("status").notNull().default("pending"), // pending | approved | denied
+    decisionNote: text("decision_note"),
+    decidedById: uuid("decided_by_id").references(() => users.id, { onDelete: "set null" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    decidedAt: timestamp("decided_at", { withTimezone: true }),
+  },
+  (t) => [
+    index("access_requests_user_idx").on(t.userId),
+    uniqueIndex("access_requests_one_pending_uq").on(t.userId, t.permission).where(sql`status = 'pending'`),
+  ],
+);
+
 // Prompt bar: what the user asks the editing agent to do with the document.
 // Structure only for now — the model pipeline will pick these up; nothing yet
 // acts on a prompt.

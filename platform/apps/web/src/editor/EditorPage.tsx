@@ -16,14 +16,12 @@ import {
 } from "../lib/hooks";
 import { DEFAULT_ZOOM, GraphView, ZoomControls } from "../graph/GraphView";
 import { buildDocumentGraph, documentPenman } from "../graph/document-graph";
-import { formatPenman } from "../graph/format-penman";
 import type { SentenceGraph } from "@semproj/contracts";
 
 // Autosave delay after the last keystroke, in milliseconds.
 const AUTOSAVE_MS = 1000;
 
 // Graph pane: one sentence or the whole document; drawn as a graph or as PENMAN.
-type GraphScope = "sentence" | "document";
 type GraphFormat = "graph" | "penman";
 import { DebugPanel } from "./DebugPanel";
 
@@ -38,13 +36,19 @@ export function EditorPage() {
 
   const [text, setText] = useState("");
   const [title, setTitle] = useState("");
-  const [selectedSentence, setSelectedSentence] = useState<number>(0);
   const [dirty, setDirty] = useState(false);
   // Debug panel starts collapsed so the graph gets the vertical space; open it from its header.
   const [showDebug, setShowDebug] = useState(false);
-  const [graphScope, setGraphScope] = useState<GraphScope>("sentence");
   const [graphFormat, setGraphFormat] = useState<GraphFormat>("graph");
   const [graphZoom, setGraphZoom] = useState<number>(DEFAULT_ZOOM);
+  const [graphExpanded, setGraphExpanded] = useState(false);
+  // Escape leaves the full-size graph.
+  useEffect(() => {
+    if (!graphExpanded) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setGraphExpanded(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [graphExpanded]);
   const [view, setView] = useState<ViewMode>("split");
   const [promptText, setPromptText] = useState("");
   const [docMenuOpen, setDocMenuOpen] = useState(false);
@@ -55,7 +59,6 @@ export function EditorPage() {
       setText(document.data.text);
       setTitle(document.data.title);
       setDirty(false);
-      setSelectedSentence(0);
     }
   }, [document.data?.id]);
 
@@ -66,13 +69,14 @@ export function EditorPage() {
   const sendPrompt = useCreatePrompt(documentId);
 
   const sentences = document.data?.sentences ?? [];
-  const selected = useMemo(
-    () => sentences.find((s) => s.sentenceIndex === selectedSentence) ?? sentences[0],
-    [sentences, selectedSentence],
-  );
   const canDebug = documentId !== null && getLastRunId(documentId) !== null;
 
+  const leave = () => {
+    if (dirty && documentId !== null) update.mutate({ title: title || "Untitled", text });
+  };
+
   const newDocument = (source: "pasted" | "written") => {
+    leave();
     create.mutate(
       { title: source === "pasted" ? "Pasted document" : "Untitled", text: "", source },
       { onSuccess: (doc) => navigate(`/editor/${doc.id}`) },
@@ -88,11 +92,15 @@ export function EditorPage() {
     const timer = window.setTimeout(() => {
       const sent = { title: title || "Untitled", text };
       update.mutate(sent, {
-        onSuccess: () => {
+        onSuccess: (detail) => {
           // Only clear the flag if nothing changed while the save was in flight.
           const now = latest.current;
           if (now.text === sent.text && (now.title || "Untitled") === sent.title) setDirty(false);
-          parse.mutate({}, { onSuccess: ({ runId }) => setLastRunId(documentId, runId) });
+          // Only sentences saved without a graph (new or edited) are parsed again.
+          const pending = detail.sentences.filter((s) => s.status === "pending").map((s) => s.sentenceIndex);
+          if (pending.length > 0) {
+            parse.mutate({ sentenceIndexes: pending }, { onSuccess: ({ runId }) => setLastRunId(documentId, runId) });
+          }
         },
       });
     }, AUTOSAVE_MS);
@@ -117,26 +125,8 @@ export function EditorPage() {
     sendPrompt.mutate(value);
   };
 
-  // Sentence chips: shown right above the graph they select (and under the text in text view).
-  const sentenceStrip = (
-    <div className="sentence-strip">
-      {sentences.map((s) => (
-        <button
-          key={s.sentenceId}
-          className={`sentence-chip status-${s.status} ${s.sentenceIndex === (selected?.sentenceIndex ?? -1) ? "active" : ""}`}
-          onClick={() => setSelectedSentence(s.sentenceIndex)}
-          title={s.sentenceText}
-        >
-          {s.sentenceIndex + 1}
-          <span className={`status-dot ${s.status}`} />
-        </button>
-      ))}
-      {sentences.length === 0 && <span className="doc-meta">No sentences yet.</span>}
-    </div>
-  );
-
   return (
-    <div className="editor editor-v2">
+    <div className={graphExpanded ? "editor editor-v2 editor-full" : "editor editor-v2"}>
       <div className="editor-main">
         {documentId === null ? (
           <div className="editor-empty">
@@ -179,7 +169,10 @@ export function EditorPage() {
                               className={doc.id === documentId ? "doc-item active" : "doc-item"}
                               onClick={() => {
                                 setDocMenuOpen(false);
-                                if (doc.id !== documentId) navigate(`/editor/${doc.id}`);
+                                if (doc.id !== documentId) {
+                                  leave();
+                                  navigate(`/editor/${doc.id}`);
+                                }
                               }}
                             >
                               {doc.title}
@@ -209,6 +202,36 @@ export function EditorPage() {
               >
                 {saveStatus}
               </span>
+              {view !== "text" && (
+                <>
+                  <Segmented<GraphFormat>
+                    label="Graph format"
+                    value={graphFormat}
+                    onChange={setGraphFormat}
+                    options={[
+                      { value: "graph", label: "Graph" },
+                      { value: "penman", label: "PENMAN" },
+                    ]}
+                  />
+                  {graphFormat === "graph" && <ZoomControls zoom={graphZoom} onChange={setGraphZoom} />}
+                  <button
+                    type="button"
+                    className="expand-graph"
+                    aria-pressed={graphExpanded}
+                    onClick={() => setGraphExpanded((v) => !v)}
+                    title={graphExpanded ? "Back to the editor (Esc)" : "Show the graph at full size"}
+                    aria-label={graphExpanded ? "Exit full size" : "Show the graph at full size"}
+                  >
+                    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+                      {graphExpanded ? (
+                        <path d="M6 2v4H2M10 2v4h4M10 14v-4h4M6 14v-4H2" />
+                      ) : (
+                        <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" />
+                      )}
+                    </svg>
+                  </button>
+                </>
+              )}
               <div className="view-toggle" role="tablist" aria-label="View mode">
                 {(["text", "split", "graph"] as const).map((mode) => (
                   <button
@@ -244,35 +267,9 @@ export function EditorPage() {
               />
               {view !== "text" && (
                 <div className="pane-graph">
-                  <div className="pane-bar">
-                    {sentenceStrip}
-                    <div className="pane-toggles">
-                      <Segmented<GraphScope>
-                        label="Graph scope"
-                        value={graphScope}
-                        onChange={setGraphScope}
-                        options={[
-                          { value: "sentence", label: "Sentence" },
-                          { value: "document", label: "Document" },
-                        ]}
-                      />
-                      <Segmented<GraphFormat>
-                        label="Graph format"
-                        value={graphFormat}
-                        onChange={setGraphFormat}
-                        options={[
-                          { value: "graph", label: "Graph" },
-                          { value: "penman", label: "PENMAN" },
-                        ]}
-                      />
-                    </div>
-                    {graphFormat === "graph" && <ZoomControls zoom={graphZoom} onChange={setGraphZoom} />}
-                  </div>
                   <GraphPane
                     title={title}
                     sentences={sentences}
-                    selected={selected}
-                    scope={graphScope}
                     format={graphFormat}
                     zoom={graphZoom}
                     parseError={parse.isError ? (parse.error as Error).message : null}
@@ -289,7 +286,6 @@ export function EditorPage() {
               )}
             </div>
 
-            {view === "text" && sentenceStrip}
 
             <PromptBar
               value={promptText}
@@ -306,71 +302,32 @@ export function EditorPage() {
   );
 }
 
+// The graph of the whole document: every parsed sentence, connected in reading order.
 function GraphPane({
   title,
   sentences,
-  selected,
-  scope,
   format,
   zoom,
   parseError,
 }: {
   title: string;
   sentences: SentenceGraph[];
-  selected?: SentenceGraph;
-  scope: GraphScope;
   format: GraphFormat;
   zoom: number;
   parseError: string | null;
 }) {
-  if (scope === "document") {
-    const doc = buildDocumentGraph(title, sentences);
-    const parsed = sentences.filter((s) => s.status === "parsed").length;
-    return (
-      <>
-        <div className="graph-header">
-          <span className="graph-sentence">
-            Whole document · {sentences.length} sentences connected in reading order
-          </span>
-          <span className="status-badge">{parsed}/{sentences.length} parsed</span>
-        </div>
-        {parseError && <p className="error-text">{parseError}</p>}
-        {format === "graph" ? (
-          sentences.length === 0 ? (
-            <p className="graph-empty">No sentences yet.</p>
-          ) : (
-            <GraphView nodes={doc.nodes} edges={doc.edges} zoom={zoom} />
-          )
-        ) : (
-          <pre className="penman-block">{sentences.length ? documentPenman(sentences) : "No sentences yet."}</pre>
-        )}
-      </>
-    );
-  }
-
-  if (!selected) {
-    return (
-      <>
-        <div className="editor-placeholder">
-          <p>The graph appears here as you write and analyze.</p>
-        </div>
-      </>
-    );
-  }
+  const doc = useMemo(() => buildDocumentGraph(title, sentences), [title, sentences]);
   return (
     <>
-      <div className="graph-header">
-        <span className="graph-sentence">{selected.sentenceText}</span>
-        <span className={`status-badge ${selected.status}`}>
-          {selected.status}
-          {selected.parser ? ` · ${selected.parser}` : ""}
-        </span>
-      </div>
-      {(parseError || selected.error) && <p className="error-text">{parseError ?? selected.error}</p>}
+      {parseError && <p className="error-text">{parseError}</p>}
       {format === "graph" ? (
-        <GraphView nodes={selected.nodes} edges={selected.edges} zoom={zoom} />
+        sentences.length === 0 ? (
+          <p className="graph-empty">No sentences yet. Write a sentence and it appears here.</p>
+        ) : (
+          <GraphView nodes={doc.nodes} edges={doc.edges} zoom={zoom} />
+        )
       ) : (
-        <pre className="penman-block">{selected.penman ? formatPenman(selected.penman) : "No PENMAN yet — press Analyze."}</pre>
+        <pre className="penman-block">{sentences.length ? documentPenman(sentences) : "No sentences yet."}</pre>
       )}
     </>
   );

@@ -1,14 +1,15 @@
-import { Body, Controller, Get, HttpCode, HttpException, Inject, Post, Req, Res, UseGuards } from "@nestjs/common";
+import { Body, Controller, Get, HttpCode, HttpException, Inject, Post, Put, Req, Res, UseGuards } from "@nestjs/common";
 import { eq, and } from "drizzle-orm";
 import type { Request, Response } from "express";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
-import { profileSchema, registerSchema, type Profile, type RegisterInput } from "@semproj/contracts";
+import { PERMISSIONS, profileSchema, registerSchema, updateMeSchema, type Profile, type RegisterInput, type UpdateMeInput } from "@semproj/contracts";
 import type { Config } from "../../config";
 import { AuthGuard, RequestUser } from "../../http/auth.guard";
 import { Public } from "../../http/public.decorator";
 import { OAUTH_TX_COOKIE, OAUTH_TX_MINUTES, SESSION_COOKIE, sessionCookieOptions } from "../../http/cookies";
 import { CsrfGuard, assertSameOrigin } from "../../http/csrf.guard";
 import { ZodValidationPipe } from "../../http/zod-validation.pipe";
+import { CurrentUser } from "../../http/current-user.decorator";
 import { OidcService, OAuthTransaction } from "./oidc.service";
 import { SessionService } from "./session.service";
 import * as schema from "../../database/schema";
@@ -137,6 +138,21 @@ export class AuthController {
     response.json({ endSessionUrl });
   }
 
+  // The account's own display name. Email and identity are not editable here.
+  @Put("me")
+  @UseGuards(AuthGuard, CsrfGuard)
+  async updateMe(
+    @CurrentUser() user: RequestUser,
+    @Body(new ZodValidationPipe(updateMeSchema)) body: UpdateMeInput,
+  ) {
+    const rows = await this.db
+      .update(schema.users)
+      .set({ displayName: body.displayName })
+      .where(eq(schema.users.id, user.id))
+      .returning({ displayName: schema.users.displayName });
+    return { displayName: rows[0]!.displayName };
+  }
+
   @Get("me")
   @UseGuards(AuthGuard)
   me(@Req() request: Request) {
@@ -146,7 +162,7 @@ export class AuthController {
       email: user.email,
       displayName: user.displayName,
       permissions: user.permissions.filter((p): p is Profile["permissions"][number] =>
-        ["editor", "editor.debug", "users.manage"].includes(p),
+        (PERMISSIONS as readonly string[]).includes(p),
       ),
       csrfToken: user.csrfToken,
     };

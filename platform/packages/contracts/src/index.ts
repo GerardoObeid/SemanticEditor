@@ -5,7 +5,7 @@ import { z } from "zod";
 // --- permissions ---
 
 // Deny-by-default: a user reaches a capability only through an explicit row.
-export const PERMISSIONS = ["editor", "editor.debug", "users.manage"] as const;
+export const PERMISSIONS = ["editor", "editor.debug", "users.manage", "developer"] as const;
 export type Permission = (typeof PERMISSIONS)[number];
 
 export const permissionSchema = z.enum(PERMISSIONS);
@@ -179,4 +179,158 @@ export const endpoints = {
   prompts: "/api/editor/documents/:id/prompts",
   users: "/api/users",
   user: "/api/users/:userId",
+  datasetDocuments: "/api/dataset/documents",
+  datasetDocument: "/api/dataset/documents/:id",
+  datasetGuidelines: "/api/dataset/guidelines",
+  accessRequests: "/api/access-requests",
+  accessRequestsMine: "/api/access-requests/mine",
+  accessRequestDecision: "/api/access-requests/:id/decision",
 } as const;
+
+// --- dataset construction (read-only bundle of our documents; see platform/tools) ---
+
+export const datasetAlignmentSchema = z.object({
+  node: z.string(),
+  start: z.number().int(), // 1-based word position; 0 = the node has no word
+  end: z.number().int(),
+  words: z.string(),
+});
+export type DatasetAlignment = z.infer<typeof datasetAlignmentSchema>;
+
+export const datasetSentenceSchema = z.object({
+  index: z.number().int(),
+  uid: z.string(),
+  text: z.string(),
+  tier: z.enum(["gold", "silver"]).nullable(), // training sentences carry a tier; new ones do not
+  valid: z.boolean().optional(),
+  penman: z.string().nullable(),
+  nodes: z.array(graphNodeSchema),
+  edges: z.array(graphEdgeSchema),
+  alignments: z.array(datasetAlignmentSchema).nullable(), // null: not computed for this set
+});
+export type DatasetSentence = z.infer<typeof datasetSentenceSchema>;
+
+export const datasetDocLevelSchema = z.object({
+  silver: z.boolean(),
+  model: z.string().nullable(),
+  annotation: z.record(z.string(), z.unknown()),
+});
+export type DatasetDocLevel = z.infer<typeof datasetDocLevelSchema>;
+
+export const datasetDocumentSummarySchema = z.object({
+  id: z.string(),
+  stage: z.enum(["training", "new"]),
+  split: z.enum(["train", "dev", "test"]).nullable(),
+  domain: z.string().nullable(),
+  source: z.string().nullable(),
+  sentenceCount: z.number().int(),
+  hasDocLevel: z.boolean(),
+});
+export type DatasetDocumentSummary = z.infer<typeof datasetDocumentSummarySchema>;
+
+export const datasetDocumentSchema = datasetDocumentSummarySchema.extend({
+  sentences: z.array(datasetSentenceSchema),
+  docLevel: datasetDocLevelSchema.nullable(),
+});
+export type DatasetDocument = z.infer<typeof datasetDocumentSchema>;
+
+export const datasetStageSchema = z.object({
+  id: z.enum(["training", "new"]),
+  label: z.string(),
+  documents: z.number().int(),
+  note: z.string(),
+});
+export type DatasetStage = z.infer<typeof datasetStageSchema>;
+
+export const datasetCatalogSchema = z.object({
+  generatedAt: z.string(),
+  stages: z.array(datasetStageSchema),
+  documents: z.array(datasetDocumentSummarySchema),
+});
+export type DatasetCatalog = z.infer<typeof datasetCatalogSchema>;
+
+// --- guidelines (our annotation guidelines, with the UMR 0.9 sections they cite; see platform/tools) ---
+
+const guidelineSpanSchema = z.discriminatedUnion("t", [
+  z.object({ t: z.literal("text"), v: z.string() }),
+  z.object({ t: z.literal("b"), v: z.string() }),
+  z.object({ t: z.literal("code"), v: z.string() }),
+  z.object({
+    t: z.literal("ref"),
+    k: z.enum(["umr", "dep", "plus"]), // UMR 0.9 section, our departure id, or "UMR plus a clarification"
+    id: z.string().nullable(),
+    label: z.string(),
+    note: z.string().nullable(),
+  }),
+]);
+export type GuidelineSpan = z.infer<typeof guidelineSpanSchema>;
+
+const guidelineBlockSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("p"), spans: z.array(guidelineSpanSchema) }),
+  z.object({ type: z.literal("h3"), title: z.string() }),
+  z.object({
+    type: z.literal("list"),
+    items: z.array(
+      z.object({
+        id: z.string().nullable(), // rule id (N1, C4, DL2...) when the item is a rule
+        checks: z.array(z.string()), // V, T, E, J
+        spans: z.array(guidelineSpanSchema),
+      }),
+    ),
+  }),
+  z.object({
+    type: z.literal("table"),
+    head: z.array(z.array(guidelineSpanSchema)),
+    rows: z.array(z.object({ anchor: z.string().nullable(), cells: z.array(z.array(guidelineSpanSchema)) })),
+  }),
+]);
+export type GuidelineBlock = z.infer<typeof guidelineBlockSchema>;
+
+export const guidelinesSchema = z.object({
+  title: z.string(),
+  sections: z.array(z.object({ id: z.string(), title: z.string(), blocks: z.array(guidelineBlockSchema) })),
+  originals: z.record(
+    z.string(),
+    z.object({ title: z.string(), text: z.string() }), // UMR 0.9 section number -> title and excerpt
+  ),
+});
+export type Guidelines = z.infer<typeof guidelinesSchema>;
+
+// --- access requests: an account asks an administrator for a permission it lacks ---
+
+// users.manage is never requested: administrators grant it directly.
+export const REQUESTABLE_PERMISSIONS = ["editor", "editor.debug", "developer"] as const;
+export const requestablePermissionSchema = z.enum(REQUESTABLE_PERMISSIONS);
+export type RequestablePermission = z.infer<typeof requestablePermissionSchema>;
+
+export const accessRequestCreateSchema = z.object({
+  permission: requestablePermissionSchema,
+  reason: z.string().trim().max(500),
+});
+export type AccessRequestCreate = z.infer<typeof accessRequestCreateSchema>;
+
+export const accessRequestDecisionSchema = z.object({
+  decision: z.enum(["approve", "deny"]),
+  note: z.string().trim().max(500).optional(),
+});
+export type AccessRequestDecision = z.infer<typeof accessRequestDecisionSchema>;
+
+export const accessRequestSchema = z.object({
+  id: z.string(),
+  userId: z.string(),
+  email: z.string(),
+  displayName: z.string(),
+  permission: z.string(),
+  reason: z.string(),
+  status: z.enum(["pending", "approved", "denied"]),
+  decisionNote: z.string().nullable(),
+  createdAt: z.string(),
+  decidedAt: z.string().nullable(),
+});
+export type AccessRequest = z.infer<typeof accessRequestSchema>;
+
+// An account edits its own display name; identity and email stay with the provider.
+export const updateMeSchema = z.object({
+  displayName: z.string().trim().min(1).max(80),
+});
+export type UpdateMeInput = z.infer<typeof updateMeSchema>;

@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { authApi, editorApi, queryKeys, usersApi } from "../lib/editor-api";
+import { accessApi, authApi, datasetApi, editorApi, queryKeys, usersApi } from "../lib/editor-api";
 import { ApiError, setCsrfToken } from "../lib/api";
 
 export function useProfile() {
@@ -102,6 +102,43 @@ export function useUsers() {
   return useQuery({ queryKey: queryKeys.users, queryFn: usersApi.list });
 }
 
+export function useUpdateMyName() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: authApi.updateMe,
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.me }),
+    retry: false,
+  });
+}
+
+export function useMyAccessRequests() {
+  return useQuery({ queryKey: queryKeys.accessMine, queryFn: accessApi.mine });
+}
+
+// Only administrators (users.manage) may read every request; pass enabled=false otherwise.
+export function useAccessRequests(enabled: boolean) {
+  return useQuery({ queryKey: queryKeys.accessAll, queryFn: accessApi.list, enabled });
+}
+
+export function useCreateAccessRequest() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: accessApi.create,
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.accessMine }),
+    retry: false,
+  });
+}
+
+export function useDecideAccessRequest() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: ({ id, input }: { id: string; input: Parameters<typeof accessApi.decide>[1] }) =>
+      accessApi.decide(id, input),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.accessAll }),
+    retry: false,
+  });
+}
+
 export function useCreateUser() {
   const queryClient = useQueryClient();
   return useMutation({
@@ -153,4 +190,21 @@ export function getLastRunId(documentId: string): string | null {
   } catch {
     return null;
   }
+}
+
+export function useDatasetCatalog() {
+  return useQuery({ queryKey: queryKeys.dataset, queryFn: datasetApi.catalog, staleTime: 5 * 60_000 });
+}
+
+export function useDatasetGuidelines() {
+  return useQuery({ queryKey: queryKeys.guidelines, queryFn: datasetApi.guidelines, staleTime: 60 * 60_000 });
+}
+
+export function useDatasetDocument(id: string | null) {
+  return useQuery({
+    queryKey: queryKeys.datasetDocument(id ?? ""),
+    queryFn: () => datasetApi.document(id!),
+    enabled: id !== null,
+    staleTime: 5 * 60_000,
+  });
 }

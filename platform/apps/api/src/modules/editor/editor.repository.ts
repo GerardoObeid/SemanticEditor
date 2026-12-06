@@ -4,6 +4,7 @@ import { drizzle } from "drizzle-orm/node-postgres";
 import * as schema from "../../database/schema";
 import type { GraphEdge, GraphNode, SentenceGraph } from "@semproj/contracts";
 import type { ParserOutput } from "./ports/graph-parser.port";
+import { matchSentences } from "./domain/match-sentences";
 
 type Db = ReturnType<typeof drizzle>;
 
@@ -73,15 +74,40 @@ export class EditorRepository {
 
       let sentences: SentenceRow[];
       if (input.sentences !== undefined) {
-        // Text changed: replace the sentence rows and drop their graphs; a graph
-        // that no longer matches its sentence must never be served.
-        await tx.delete(schema.sentences).where(eq(schema.sentences.documentId, documentId));
-        sentences = input.sentences.length
-          ? ((await tx
-              .insert(schema.sentences)
-              .values(input.sentences.map((text, idx) => ({ documentId, idx, text })))
-              .returning()) as SentenceRow[])
-          : [];
+        // Text changed: sentences whose text is unchanged keep their row (and graph);
+        // removed or edited sentences lose theirs, so only those need a new parse.
+        const old = (await tx
+          .select()
+          .from(schema.sentences)
+          .where(eq(schema.sentences.documentId, documentId))
+          .orderBy(asc(schema.sentences.idx))) as SentenceRow[];
+        const match = matchSentences(old, input.sentences);
+        if (match.removedIds.length > 0) {
+          await tx.delete(schema.sentences).where(inArray(schema.sentences.id, match.removedIds));
+        }
+        // Move every surviving row out of the way first: (documentId, idx) is unique.
+        const survivors = old.filter((s) => !match.removedIds.includes(s.id));
+        if (survivors.length > 0) {
+          await tx
+            .update(schema.sentences)
+            .set({ idx: sql`-1 - ${schema.sentences.idx}` })
+            .where(inArray(schema.sentences.id, survivors.map((s) => s.id)));
+        }
+        for (let newIdx = 0; newIdx < input.sentences.length; newIdx++) {
+          const keptId = match.keptIds[newIdx];
+          if (keptId) {
+            await tx.update(schema.sentences).set({ idx: newIdx }).where(eq(schema.sentences.id, keptId));
+          }
+        }
+        const fresh = input.sentences
+          .map((text, idx) => ({ documentId, idx, text }))
+          .filter((_, idx) => !match.keptIds[idx]);
+        if (fresh.length > 0) await tx.insert(schema.sentences).values(fresh);
+        sentences = (await tx
+          .select()
+          .from(schema.sentences)
+          .where(eq(schema.sentences.documentId, documentId))
+          .orderBy(asc(schema.sentences.idx))) as SentenceRow[];
       } else {
         sentences = (await tx
           .select()
@@ -137,9 +163,17 @@ export class EditorRepository {
     adapterName: string,
     failures: Map<number, { status: string; error: string }>,
   ): Promise<void> {
+    // A sentence edited while its parse was running has a new row (or none): its
+    // result must be dropped, not written against a deleted id.
+    const candidateIds = [...sentenceIdsByIndex.values()];
+    const existing = new Set(
+      candidateIds.length
+        ? (await this.db.select({ id: schema.sentences.id }).from(schema.sentences).where(inArray(schema.sentences.id, candidateIds))).map((r) => r.id)
+        : [],
+    );
     for (const result of output.results) {
       const sentenceId = sentenceIdsByIndex.get(result.index);
-      if (!sentenceId) continue;
+      if (!sentenceId || !existing.has(sentenceId)) continue;
       await this.db
         .insert(schema.sentenceGraphs)
         .values({
@@ -166,7 +200,7 @@ export class EditorRepository {
     }
     for (const [index, failure] of failures) {
       const sentenceId = sentenceIdsByIndex.get(index);
-      if (!sentenceId) continue;
+      if (!sentenceId || !existing.has(sentenceId)) continue;
       await this.db
         .insert(schema.sentenceGraphs)
         .values({

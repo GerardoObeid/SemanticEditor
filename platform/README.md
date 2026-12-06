@@ -45,7 +45,7 @@ the terminal with `pnpm --filter api user:grant <email> <editor|editor.debug|use
   30 min idle expiry). Logout revokes the session and ends the provider session via
   RP-initiated logout (`id_token_hint`); a later sign-in asks for credentials again.
 - **Editor**: create a document (write or paste), title + text, save (sentences are split
-  and stored; saving changed text drops the stale graphs), Analyze runs the parser adapter
+  and stored; saving changed text keeps the graphs of unchanged sentences and parses again only the new or edited ones (`domain/match-sentences.ts`), Analyze runs the parser adapter
   over every sentence and stores one graph per sentence (status, PENMAN source, nodes/edges).
 - **Graph visualization**: per-sentence SVG view next to the text, with node kinds
   (root/event/entity/concept), roles on the edges, and the raw PENMAN in a collapsible panel.

@@ -5,6 +5,7 @@ import { BrowserRouter } from "react-router-dom";
 import { App } from "./app/App";
 import { ApiError } from "./lib/api";
 import "./styles.css";
+import "./app/app.css";
 
 const queryClient = new QueryClient({
   defaultOptions: {

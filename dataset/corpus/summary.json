@@ -1,0 +1,54 @@
+{
+ "documents": 490,
+ "sentences": 20843,
+ "removed": 36,
+ "by_origin": {
+  "first_set": 322,
+  "first_set_refetched_whole": 62,
+  "long_set": 106
+ },
+ "by_domain": {
+  "encyclopedia": {
+   "documents": 98,
+   "sentences": 6127
+  },
+  "howto_synthetic": {
+   "documents": 55,
+   "sentences": 2341
+  },
+  "news": {
+   "documents": 183,
+   "sentences": 9646
+  },
+  "science": {
+   "documents": 34,
+   "sentences": 188
+  },
+  "stories_synthetic": {
+   "documents": 120,
+   "sentences": 2541
+  }
+ },
+ "by_length": {
+  "under 10": 105,
+  "10-29": 185,
+  "30-79": 88,
+  "80 and more": 112
+ },
+ "kept_with_notes": {
+  "list_heavy": 21,
+  "number_heavy": 16,
+  "urls": 1
+ },
+ "removed_by_reason": {
+  "latex_or_maths": 24,
+  "formula_like": 11,
+  "markup_or_table": 12
+ },
+ "removed_by_domain": {
+  "science": 26,
+  "howto_synthetic": 5,
+  "news": 3,
+  "encyclopedia": 2
+ }
+}

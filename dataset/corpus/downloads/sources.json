@@ -1,0 +1,129 @@
+{
+ "first_set": {
+  "seed": 0,
+  "total_docs": 420,
+  "sources": {
+   "roneneldan/TinyStories:default": {
+    "domain": "stories_synthetic",
+    "licence_card": "cdla-sharing-1.0",
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 2119719
+   },
+   "HuggingFaceTB/cosmopedia:stories": {
+    "domain": "stories_synthetic",
+    "licence_card": "apache-2.0",
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 4992964
+   },
+   "HuggingFaceTB/cosmopedia:wikihow": {
+    "domain": "howto_synthetic",
+    "licence_card": "apache-2.0",
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 179191
+   },
+   "Fumika/Wikinews-multilingual:default": {
+    "domain": "news",
+    "licence_card": "cc-by-2.5",
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 15200
+   },
+   "kernelmachine/open-license-corpus:ccby_wikinews": {
+    "domain": "news",
+    "licence_card": "apache-2.0",
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 21430
+   },
+   "UniverseTBD/arxiv-abstracts-large:default": {
+    "domain": "science",
+    "licence_card": "afl-3.0",
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 2292057
+   },
+   "wikimedia/wikipedia:20231101.en": {
+    "domain": "encyclopedia",
+    "licence_card": [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ],
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 6407814
+   }
+  }
+ },
+ "long_set": {
+  "seed": 0,
+  "total_docs": 106,
+  "sources": {
+   "Fumika/Wikinews-multilingual:default": {
+    "domain": "news",
+    "licence_card": "cc-by-2.5",
+    "requested": 40,
+    "kept": 26,
+    "error": null,
+    "mode": "local file wikinews_fumika.parquet",
+    "rows_total": 15200,
+    "rejected": {
+     "too_short": 5178,
+     "too_long": 12,
+     "latex_or_maths": 1,
+     "urls": 3,
+     "duplicate": 1,
+     "markup_or_table": 1
+    }
+   },
+   "kernelmachine/open-license-corpus:ccby_wikinews": {
+    "domain": "news",
+    "licence_card": "apache-2.0",
+    "requested": 40,
+    "kept": 40,
+    "error": null,
+    "mode": "local file wikinews_olc.parquet",
+    "rows_total": 21430,
+    "rejected": {
+     "too_short": 13809,
+     "markup_or_table": 9,
+     "too_long": 15,
+     "formula_like": 1,
+     "latex_or_maths": 6,
+     "duplicate": 6,
+     "urls": 2,
+     "non_latin_script": 1
+    }
+   },
+   "wikimedia/wikipedia:20231101.en": {
+    "domain": "encyclopedia",
+    "licence_card": [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ],
+    "requested": 40,
+    "kept": 40,
+    "error": null,
+    "mode": "local file wikipedia_0000.parquet",
+    "rows_total": 156289,
+    "rejected": {
+     "too_short": 761,
+     "latex_or_maths": 6,
+     "too_long": 14,
+     "list_heavy": 3,
+     "number_heavy": 4,
+     "markup_or_table": 2
+    }
+   }
+  }
+ }
+}

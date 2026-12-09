@@ -150,7 +150,7 @@ See [`evaluation/README.md`](evaluation/README.md).
 | layer | model / method | result | where |
 |---|---|---|---|
 | sentence graphs | Qwen3-1.7B + LoRA r32, adapter of 2026-12-05 (89 documents) | Smatch 0.740 on our 170 frozen test sentences, 170 of 170 graphs valid; measured on 2026-12-09 on the Mac with greedy decoding and the full output vocabulary; dev not scored; one seed | `models/README.md` |
-| sentence graphs | first adapter (2026-11-28, 628 training sentences) | Smatch 0.717 on the same test, dev 0.691; this adapter is archived | `models/sentence_parser/previous_run_2026-11-28/` |
+| sentence graphs | first adapter (2026-11-28, 628 training sentences) | Smatch 0.717 on the same test, dev 0.691; this adapter is archived | `models/sentence_parser/2026-11-28/` |
 | sentence graphs | BART-large baseline on the release data | dev 0.506, test 0.467 (another test set and convention: not comparable) | `docs/BASELINE_ANALYSIS.md` |
 | alignments | rule-based aligner | node-level F1 0.79 against the release's human alignments; aligns about 80% of our nodes | `pipeline/aligner.py` |
 | document level | Qwen3-1.7B + LoRA | test 122 samples of 6 documents: F1 0.659 against 0.547 for a baseline with no model (modal 0.778 vs 0.753, temporal 0.619 vs 0.394, coref 0.410 vs 0, same_event 0.087, relation 0 on 4 links) | `models/doclevel/metrics.json`, `evaluation/` |

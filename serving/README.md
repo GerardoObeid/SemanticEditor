@@ -1,6 +1,6 @@
 # serving: the models the platform runs (local, this Mac)
 
-Production side, separate from `training/` (which only trains). Models are named in `models.json` (paths relative to the project root): to use a better parser, change `parser.adapter` / `parser.label` there, nothing else.
+This is the production side, separate from `training/` (which only trains). We name the models in `models.json` (paths relative to the project root): to use a better parser, we change `parser.adapter` / `parser.label` there, nothing else.
 
 | piece | what |
 |---|---|
@@ -12,25 +12,25 @@ Production side, separate from `training/` (which only trains). Models are named
 | `run_editor.sh` | starts it on 127.0.0.1:8102 (`EDITOR_PORT`) |
 | `run_parser.sh` | starts it on 127.0.0.1:8101 (`PARSER_PORT` to change) |
 
-Run: `serving/run_parser.sh`, then `curl -s localhost:8101/health`. Platform: `GRAPH_PARSER_MODE=http GRAPH_PARSER_URL=http://127.0.0.1:8101`.
+To run it, start `serving/run_parser.sh`, then `curl -s localhost:8101/health`. For the platform, use `GRAPH_PARSER_MODE=http GRAPH_PARSER_URL=http://127.0.0.1:8101`.
 
-`POST /parse_document {text | sentences[], doc_id, doclevel}` -> `{sentences: [{n, text, penman, nodes, edges, valid, gate_issues, words, alignment}], annotation: {temporal, modal, coref, same_event, relations}, problems, left_out, umr_txt, seconds}`: the three UMR layers of a whole document (max 60 sentences; the document-level links are a prediction from a model trained on silver labels). It calls `pipeline.Pipeline().parse_document` (see `pipeline/README.md`); `doclevel: false` returns only graphs and alignments. Checked 2026-12-09 on the Mac (MPS): the service started, `/health` answered ready, and a 3-sentence text returned 3 valid graphs with 6-7 alignments each, 3 temporal, 4 modal and 1 coref link, 0 validator problems, in 48 s including the first load of the document-level model (not a benchmark).
+`POST /parse_document {text | sentences[], doc_id, doclevel}` -> `{sentences: [{n, text, penman, nodes, edges, valid, gate_issues, words, alignment}], annotation: {temporal, modal, coref, same_event, relations}, problems, left_out, umr_txt, seconds}`: the three UMR layers of a whole document (max 60 sentences; the document-level links are a prediction from a model trained on silver labels). It calls `pipeline.Pipeline().parse_document` (see `pipeline/README.md`); `doclevel: false` returns only graphs and alignments. We checked on 2026-12-09 on the Mac (MPS): the service started, `/health` answered ready, and a 3-sentence text returned 3 valid graphs with 6-7 alignments each, 3 temporal, 4 modal and 1 coref link, 0 validator problems, in 48 s including the first load of the document-level model (not a benchmark).
 
 `POST /parse {text, sentences[]}` -> `{results: [{index, penman, nodes, edges, valid, gate_issues, tokens, align, parser, seconds_per_sentence}]}`. If `sentences` is empty the text is split in sentences. An invalid sentence comes back with `valid=false`, `penman=""`, no nodes: do not show it as parsed.
 
-Checked 2026-11-29 (2 sentences): the first sentence is identical to the batch parse; about 6 s per sentence on MPS after a 13 s first call (not a benchmark).
+We checked on 2026-11-29 (2 sentences): the first sentence is identical to the batch parse; about 6 s per sentence on MPS after a 13 s first call (not a benchmark).
 
 ## Limits (not hidden)
-- `gate_issues` is `check.py` on the RAW model output (structure only; not the say-01 rule, not the meaning). The dataset pipeline also applies `conform.py` rules (for example an unknown sense becomes `lemma-00`), which the service does NOT apply yet, so it can report `frame_unknown`. Decide whether the service applies them.
+- `gate_issues` is `check.py` on the RAW model output (structure only; not the say-01 rule, not the meaning). The dataset pipeline also applies `conform.py` rules (for example an unknown sense becomes `lemma-00`), which the service does NOT apply yet, so it can report `frame_unknown`. We still have to decide whether the service applies them.
 - Ids in nodes/edges are PENMAN variables of ONE sentence: they restart at `a` in every sentence.
 - One request at a time (lock), no batching across clients, no auth: local use only (bound to 127.0.0.1).
 - The service imports code from `pipeline/`, which imports `training/sentence_parser`, `training/umr_training`, `dataset/code/gate` and `dataset/code/doclevel`; changing those can break it.
 - A new adapter only needs an edit in `models.json`.
 
 ## Editor locator (2026-11-29): what it does and does not do
-- Checked on the parsed document d0011 (26 sentences): "Change Baltimore to Chicago everywhere" -> `change_name`, sentences 0 and 15; "Remove the sentence about the Orioles game" -> `delete_sentence`, sentence 0 with nodes `m`, `l`; about 1-4 s per request (the first one loads the embeddings).
+- We checked it on the parsed document d0011 (26 sentences): "Change Baltimore to Chicago everywhere" -> `change_name`, sentences 0 and 15; "Remove the sentence about the Orioles game" -> `delete_sentence`, sentence 0 with nodes `m`, `l`; about 1-4 s per request (the first one loads the embeddings).
 - Node variables (`targets[].nodes`) are filled only when the prompt grounds in an entity or concept of the graph. A name found only as text (Baltimore above) gives the sentence with an empty `nodes` list.
 - It is a locator, not an editor: no text or graph is changed, no text is regenerated.
 - The locator does not use document-level links yet, so no sentence is added as `linked`; only `direct` and `anchor` targets appear (the document-level model now exists: `/parse_document`).
-- Paragraphs are not modelled: "the second paragraph" was answered with sentence index 1. Confidence is a score, not a probability.
-- The router was measured by `graph_editing/` on its own held-out prompts (see its README), not on the new parser's graphs, so its accuracy on those is not known.
+- We do not model paragraphs: "the second paragraph" was answered with sentence index 1. Confidence is a score, not a probability.
+- `graph_editing/` measured the router on its own held-out prompts (see its README), not on the new parser's graphs, so we do not know its accuracy on those.

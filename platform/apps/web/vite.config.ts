@@ -13,11 +13,11 @@ export default defineConfig({
   },
   server: {
     host: "127.0.0.1",
-    port: 4318,
+    port: 4420,
     proxy: {
       // The web origin is the API origin from the CSRF point of view: same
       // browser origin, proxied to the API process.
-      "/api": { target: "http://127.0.0.1:4317", changeOrigin: false },
+      "/api": { target: "http://127.0.0.1:4421", changeOrigin: false },
     },
   },
 });

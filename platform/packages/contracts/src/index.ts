@@ -191,6 +191,7 @@ export const endpoints = {
   datasetDocument: "/api/dataset/documents/:id",
   datasetGuidelines: "/api/dataset/guidelines",
   documentAnalysis: "/api/editor/documents/:id/analysis",
+  documentPreview: "/api/editor/documents/:id/preview",
   accessRequests: "/api/access-requests",
   accessRequestsMine: "/api/access-requests/mine",
   accessRequestDecision: "/api/access-requests/:id/decision",
@@ -410,3 +411,34 @@ export const analyzeDocumentSchema = z.object({
   confirm: z.boolean().optional(),
 });
 export type AnalyzeDocumentInput = z.infer<typeof analyzeDocumentSchema>;
+
+// --- read-only edit preview (POST /preview of the editor service; nothing is applied or stored) ---
+
+export const previewEditSchema = z.object({
+  prompt: z.string().trim().min(1).max(2000),
+  // Optional explicit arguments for a tool: the editor service previews them directly.
+  operations: z
+    .array(
+      z.object({
+        tool: z.string(),
+        index: z.number().int().min(0),
+        node: z.string().optional(),
+        args: z.record(z.string(), z.unknown()).optional(),
+      }),
+    )
+    .optional(),
+});
+export type PreviewEditInput = z.infer<typeof previewEditSchema>;
+
+// The answer as the editor service gives it (snake_case kept, as the editor documents it).
+// applied is always false: a preview never changes the document.
+export const editPreviewSchema = z.object({
+  prompt: z.string(),
+  doc_id: z.string().nullable().optional(),
+  applied: z.literal(false),
+  has_links: z.boolean(),
+  notes: z.array(z.string()),
+  edits: z.array(z.record(z.string(), z.unknown())),
+  operation_previews: z.array(z.record(z.string(), z.unknown())),
+});
+export type EditPreview = z.infer<typeof editPreviewSchema>;

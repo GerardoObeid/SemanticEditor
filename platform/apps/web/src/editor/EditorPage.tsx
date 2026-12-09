@@ -7,6 +7,7 @@ import {
   useDocuments,
   useDocument,
   useAnalyzeDocument,
+  usePreviewEdit,
   usePrompts,
   useUpdateDocument,
   useRuns,
@@ -14,9 +15,17 @@ import {
   getLastRunId,
   setLastRunId,
 } from "../lib/hooks";
+import { ApiError } from "../lib/api";
 import { DEFAULT_ZOOM, GraphView, ZoomControls } from "../graph/GraphView";
-import { buildDocumentGraph, documentPenman } from "../graph/document-graph";
-import type { SentenceGraph, StoredAnalysis } from "@semproj/contracts";
+import {
+  LINK_TYPES,
+  buildDocumentGraph,
+  documentLinks,
+  documentPenman,
+  type DocLink,
+  type LinkType,
+} from "../graph/document-graph";
+import type { EditPreview, SentenceGraph, StoredAnalysis } from "@semproj/contracts";
 
 // Autosave delay after the last keystroke, in milliseconds.
 const AUTOSAVE_MS = 1000;
@@ -65,11 +74,31 @@ export function EditorPage() {
   const create = useCreateDocument();
   const update = useUpdateDocument(documentId);
   const analyze = useAnalyzeDocument(documentId);
+  const preview = usePreviewEdit(documentId);
+  const [previewOpen, setPreviewOpen] = useState(false);
   const prompts = usePrompts(documentId);
   const sendPrompt = useCreatePrompt(documentId);
 
   const sentences = document.data?.sentences ?? [];
   const canDebug = documentId !== null && getLastRunId(documentId) !== null;
+
+  // Document-level links drawn on the graph, one switch per type.
+  const [shownLinks, setShownLinks] = useState<Record<LinkType, boolean>>({
+    temporal: true,
+    modal: true,
+    coref: true,
+    sameEvent: true,
+    relations: true,
+  });
+  const allLinks = useMemo(
+    () =>
+      document.data?.analysis ? documentLinks(document.data.analysis.annotation, sentences) : [],
+    [document.data?.analysis, sentences],
+  );
+  const drawnLinks = useMemo(
+    () => allLinks.filter((l) => shownLinks[l.type]),
+    [allLinks, shownLinks],
+  );
 
   // Seconds since the analysis started, shown while it runs (it can take minutes).
   const [elapsed, setElapsed] = useState(0);
@@ -343,11 +372,21 @@ export function EditorPage() {
               />
               {view !== "text" && (
                 <div className="pane-graph">
-                  {document.data?.analysis && <DocumentLinks analysis={document.data.analysis} />}
+                  {document.data?.analysis && (
+                    <DocumentLinks
+                      analysis={document.data.analysis}
+                      counts={countByType(allLinks)}
+                      shown={shownLinks}
+                      onToggle={(type) =>
+                        setShownLinks((prev) => ({ ...prev, [type]: !prev[type] }))
+                      }
+                    />
+                  )}
                   <GraphPane
                     title={title}
                     sentences={sentences}
                     format={graphFormat}
+                    links={drawnLinks}
                     zoom={graphZoom}
                     parseError={analyze.isError ? (analyze.error as Error).message : null}
                   />
@@ -367,6 +406,20 @@ export function EditorPage() {
               value={promptText}
               onChange={setPromptText}
               onSubmit={submitPrompt}
+              onPreview={() => {
+                setPreviewOpen(true);
+                preview.mutate({ prompt: promptText.trim() });
+              }}
+              previewOpen={previewOpen}
+              onClosePreview={() => setPreviewOpen(false)}
+              previewing={preview.isPending}
+              previewResult={preview.data ?? null}
+              previewError={preview.isError ? (preview.error as Error).message : null}
+              previewNeedsAnalysis={
+                preview.error instanceof ApiError && preview.error.code === "NOT_ANALYZED"
+              }
+              onAnalyze={() => runAnalysis()}
+              analyzing={analyze.isPending}
               prompts={prompts.data ?? []}
               pending={sendPrompt.isPending}
               error={sendPrompt.isError ? (sendPrompt.error as Error).message : null}
@@ -379,12 +432,34 @@ export function EditorPage() {
 }
 
 // The document-level links of the last analysis. A prediction from models trained on silver labels.
-function DocumentLinks({ analysis }: { analysis: StoredAnalysis }) {
+function countByType(links: DocLink[]): Record<LinkType, number> {
+  const counts: Record<LinkType, number> = {
+    temporal: 0,
+    modal: 0,
+    coref: 0,
+    sameEvent: 0,
+    relations: 0,
+  };
+  for (const l of links) counts[l.type] += 1;
+  return counts;
+}
+
+function DocumentLinks({
+  analysis,
+  counts,
+  shown,
+  onToggle,
+}: {
+  analysis: StoredAnalysis;
+  counts: Record<LinkType, number>;
+  shown: Record<LinkType, boolean>;
+  onToggle: (type: LinkType) => void;
+}) {
   const a = analysis.annotation;
   const count =
     a.temporal.length + a.modal.length + a.coref.length + a.sameEvent.length + a.relations.length;
   return (
-    <details className="doc-links">
+    <details className="doc-links" open>
       <summary>
         Document-level links: {count}
         <span className="doc-meta">
@@ -393,6 +468,14 @@ function DocumentLinks({ analysis }: { analysis: StoredAnalysis }) {
           {new Date(analysis.analyzedAt).toLocaleString()} in {Math.round(analysis.seconds)} s
         </span>
       </summary>
+      <div className="doc-links-switches" role="group" aria-label="Links drawn on the graph">
+        {LINK_TYPES.map(({ type, label }) => (
+          <label key={type} className={`link-switch link-switch-${type}`}>
+            <input type="checkbox" checked={shown[type]} onChange={() => onToggle(type)} />
+            {label} <span className="doc-meta">{counts[type]}</span>
+          </label>
+        ))}
+      </div>
       {count === 0 ? (
         <p className="doc-meta">The model found no links in this document.</p>
       ) : (
@@ -477,12 +560,14 @@ function GraphPane({
   format,
   zoom,
   parseError,
+  links,
 }: {
   title: string;
   sentences: SentenceGraph[];
   format: GraphFormat;
   zoom: number;
   parseError: string | null;
+  links: DocLink[];
 }) {
   const doc = useMemo(() => buildDocumentGraph(title, sentences), [title, sentences]);
   return (
@@ -492,7 +577,7 @@ function GraphPane({
         sentences.length === 0 ? (
           <p className="graph-empty">No sentences yet. Write a sentence and it appears here.</p>
         ) : (
-          <GraphView nodes={doc.nodes} edges={doc.edges} zoom={zoom} />
+          <GraphView nodes={doc.nodes} edges={doc.edges} zoom={zoom} links={links} />
         )
       ) : (
         <pre className="penman-block">
@@ -535,10 +620,188 @@ function Segmented<T extends string>({
 // The prompt bar as a mini chat: prompts you send stay as a thread, each with
 // the assistant's receipt. Prompts are registered by the API; the model pipeline
 // is not connected yet, so they show as "received".
+// A read-only suggestion from the editor service: what the prompt would change, and how each
+// sentence would read after it. Nothing here is applied or stored.
+type PreviewTarget = { index: number; role: string; nodes?: string[]; reasons?: string[] };
+type PreviewItem = {
+  index: number;
+  var: string;
+  before: { text: string };
+  after: { text: string | null };
+  report: { ok: boolean; notes: string[] };
+};
+type PreviewSite = { index: number; var: string; concept: string };
+type PreviewEdit = {
+  tool: string;
+  confidence: number;
+  request: string;
+  preview_status: string;
+  preview_note?: string | null;
+  notes: string[];
+  alternatives?: Array<{ tool: string; score: number }>;
+  targets: PreviewTarget[];
+  sites?: PreviewSite[];
+  preserve?: number[];
+  previews: PreviewItem[];
+};
+
+// What the editor is about to do, in plain words.
+const ACTION_LABELS: Record<string, string> = {
+  change_name: "Change a name",
+  change_concept: "Change a concept",
+  change_frame: "Change the action",
+  set_quantity: "Change a quantity",
+  set_polarity: "Change negation",
+  set_aspect: "Change aspect",
+  set_person_number: "Change person or number",
+  change_role: "Change a role",
+  add_subgraph: "Add content",
+  remove_subgraph: "Remove content",
+  replace_subgraph: "Replace content",
+  clarify: "Ask for clarification",
+};
+type OperationPreview = {
+  operation: { tool: string; index: number; node?: string };
+  index: number;
+  report: { ok: boolean; notes: string[] };
+};
+
+function EditPreviewPanel({ result, onClose }: { result: EditPreview; onClose: () => void }) {
+  const edits = result.edits as unknown as PreviewEdit[];
+  const operations = result.operation_previews as unknown as OperationPreview[];
+  return (
+    <section className="edit-preview" aria-label="Suggested edit (read-only)">
+      <div className="edit-preview-head">
+        <span className="prompt-title">Suggested edit</span>
+        <span className="prompt-sub">read-only: nothing is changed or stored</span>
+        <button type="button" className="button small" onClick={onClose}>
+          Close
+        </button>
+      </div>
+      {result.notes.map((n, i) => (
+        <p key={i} className="note">
+          {n}
+        </p>
+      ))}
+      {edits.length === 0 && <p className="note">No edit was found for this prompt.</p>}
+      {edits.map((edit, i) => (
+        <article key={i} className="edit-item">
+          <h4>
+            {ACTION_LABELS[edit.tool] ?? edit.tool}{" "}
+            <span className="doc-meta">
+              {edit.tool} · confidence {Math.round(edit.confidence * 100)}%
+            </span>
+          </h4>
+          <p className="note">“{edit.request}”</p>
+          {edit.targets.length > 0 && (
+            <div className="edit-affected">
+              <div className="edit-change-label">Affected sentences</div>
+              {edit.targets.map((t) => {
+                const sites = (edit.sites ?? []).filter((site) => site.index === t.index);
+                return (
+                  <div key={t.index} className="edit-target">
+                    <strong>Sentence {t.index + 1}</strong>{" "}
+                    <span className="doc-meta">
+                      {t.role === "direct"
+                        ? "named by the request"
+                        : t.role === "linked"
+                          ? "linked by a document-level link"
+                          : t.role}
+                    </span>
+                    {t.nodes && t.nodes.length > 0 && (
+                      <div className="note">
+                        Nodes:{" "}
+                        {t.nodes
+                          .map((v) => {
+                            const site = sites.find((x) => x.var === v);
+                            return site ? `${v} (${site.concept})` : v;
+                          })
+                          .join(", ")}
+                      </div>
+                    )}
+                    {t.reasons && t.reasons.length > 0 && (
+                      <div className="doc-meta">why: {t.reasons.join(" · ")}</div>
+                    )}
+                  </div>
+                );
+              })}
+              {edit.preserve && edit.preserve.length > 0 && (
+                <p className="note">
+                  Kept as is: sentence{edit.preserve.length > 1 ? "s" : ""}{" "}
+                  {edit.preserve.map((i) => i + 1).join(", ")}
+                </p>
+              )}
+            </div>
+          )}
+          {edit.alternatives && edit.alternatives.length > 0 && (
+            <p className="doc-meta">
+              Other options:{" "}
+              {edit.alternatives
+                .map((a) => `${ACTION_LABELS[a.tool] ?? a.tool} (${Math.round(a.score * 100)}%)`)
+                .join(", ")}
+            </p>
+          )}
+          {edit.preview_status !== "ready" && (
+            <p className="note">
+              The sentences are found, but the exact change is not chosen yet, so there is no text
+              preview for this edit.
+            </p>
+          )}
+          {edit.previews.map((pv, j) => (
+            <div key={j} className="edit-change">
+              <div className="edit-change-label">Sentence {pv.index + 1}</div>
+              <div className="edit-before">{pv.before.text}</div>
+              <div className="edit-after">
+                {pv.after.text ?? (
+                  <span className="note">
+                    text not regenerated for this edit; the graph changes only
+                  </span>
+                )}
+              </div>
+              {pv.report.notes.map((n, k) => (
+                <p key={k} className="note">
+                  {n}
+                </p>
+              ))}
+            </div>
+          ))}
+          {edit.preview_status === "ready" &&
+            edit.notes.map((n, k) => (
+              <p key={k} className="note">
+                {n}
+              </p>
+            ))}
+        </article>
+      ))}
+      {operations.length > 0 && (
+        <div className="edit-item">
+          <h4>Graph changes</h4>
+          {operations.map((op, i) => (
+            <p key={i} className="note">
+              {op.operation.tool} on sentence {op.index + 1}
+              {op.operation.node ? ` (node ${op.operation.node})` : ""}:{" "}
+              {op.report.notes.join(" ") || (op.report.ok ? "ok" : "rejected")}
+            </p>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function PromptBar({
   value,
   onChange,
   onSubmit,
+  onPreview,
+  previewing,
+  previewResult,
+  previewOpen,
+  onClosePreview,
+  previewError,
+  previewNeedsAnalysis,
+  onAnalyze,
+  analyzing,
   prompts,
   pending,
   error,
@@ -546,6 +809,15 @@ function PromptBar({
   value: string;
   onChange: (v: string) => void;
   onSubmit: () => void;
+  onPreview: () => void;
+  previewing: boolean;
+  previewResult: EditPreview | null;
+  previewOpen: boolean;
+  onClosePreview: () => void;
+  previewError: string | null;
+  previewNeedsAnalysis: boolean;
+  onAnalyze: () => void;
+  analyzing: boolean;
   prompts: Array<{ id: string; text: string; status: string; createdAt: string }>;
   pending: boolean;
   error: string | null;
@@ -556,9 +828,29 @@ function PromptBar({
       <div className="prompt-header">
         <span className="prompt-title">Assistant</span>
         <span className="prompt-sub">
-          prompts are registered — the editing pipeline is not connected yet
+          Preview shows the editor's suggestion; nothing is applied or stored yet
         </span>
       </div>
+
+      {previewError && (
+        <p className="error-text">
+          {previewError}
+          {previewNeedsAnalysis && (
+            <button
+              type="button"
+              className="button small"
+              onClick={onAnalyze}
+              disabled={analyzing}
+              style={{ marginLeft: 10 }}
+            >
+              {analyzing ? "Analyzing…" : "Analyze document"}
+            </button>
+          )}
+        </p>
+      )}
+      {previewResult && previewOpen && (
+        <EditPreviewPanel result={previewResult} onClose={onClosePreview} />
+      )}
 
       {thread.length > 0 && (
         <ul className="prompt-thread">
@@ -619,6 +911,14 @@ function PromptBar({
           }}
           placeholder='Ask the editor… e.g. "make paragraph 2 more concise"'
         />
+        <button
+          className="button small"
+          onClick={onPreview}
+          disabled={previewing || !value.trim()}
+          title="Show what the editor would change. Nothing is applied."
+        >
+          {previewing ? "Previewing…" : "Preview"}
+        </button>
         <button
           className="button primary send-btn"
           onClick={onSubmit}

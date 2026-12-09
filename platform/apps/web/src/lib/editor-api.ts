@@ -6,6 +6,8 @@ import {
   type AccessRequestDecision,
   type DatasetCatalog,
   type StoredAnalysis,
+  type EditPreview,
+  type PreviewEditInput,
   type DatasetDocument,
   type Guidelines,
   type CreateUserInput,
@@ -51,6 +53,9 @@ export const editorApi = {
   update: (id: string, input: { title?: string; text?: string }) =>
     api.put<DocumentDetail>(endpoints.document.replace(":id", id), input),
   remove: (id: string) => api.delete<void>(endpoints.document.replace(":id", id)),
+  // Read-only preview of a prompt: nothing is applied or stored.
+  preview: (id: string, input: PreviewEditInput) =>
+    api.post<EditPreview>(endpoints.documentPreview.replace(":id", id), input),
   // Whole-document analysis: stores graphs, word alignments and document-level links (a prediction).
   analyze: (id: string, input: { confirm?: boolean }) =>
     api.post<StoredAnalysis>(endpoints.documentAnalysis.replace(":id", id), input),

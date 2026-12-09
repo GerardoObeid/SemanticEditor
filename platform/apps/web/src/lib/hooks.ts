@@ -1,3 +1,4 @@
+import type { PreviewEditInput } from "@semproj/contracts";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { accessApi, authApi, datasetApi, editorApi, queryKeys, usersApi } from "../lib/editor-api";
 import { ApiError, setCsrfToken } from "../lib/api";
@@ -64,6 +65,13 @@ export function useUpdateDocument(id: string | null) {
       queryClient.setQueryData(queryKeys.document(id ?? ""), detail);
       queryClient.invalidateQueries({ queryKey: queryKeys.documents });
     },
+  });
+}
+
+export function usePreviewEdit(id: string | null) {
+  return useMutation({
+    mutationFn: (input: PreviewEditInput) => editorApi.preview(id!, input),
+    retry: false,
   });
 }
 

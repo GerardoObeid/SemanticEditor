@@ -12,10 +12,10 @@ separate service.
 
 ```bash
 bash tools/local-up.sh     # .env, dependencies, PostgreSQL (15477), migrations, seed
-pnpm dev                   # mock OIDC (15478), parser (8101), API (4317), web (4318)
+pnpm dev                   # mock OIDC (15478), parser (8101), API (4421), web (4420)
 ```
 
-Open http://127.0.0.1:4318. Visitors who are not signed in get the landing page. The mock
+Open http://127.0.0.1:4420. Visitors who are not signed in get the landing page. The mock
 identity provider accepts any password; the subject is the email. Seeded accounts:
 
 | account              | permissions                                               |

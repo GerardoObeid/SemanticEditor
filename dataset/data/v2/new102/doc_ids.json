@@ -1,0 +1,572 @@
+[
+ {
+  "doc_id": "d0007",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0010",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0020",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0028",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0030",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0034",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0043",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0046",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0058",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0059",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0061",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0064",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0067",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0077",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0082",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0085",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0088",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0089",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0090",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0105",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0107",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0113",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0115",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0117",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0122",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0128",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0135",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0140",
+  "source": "cosmopedia:wikihow",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0142",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0143",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0144",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0154",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0155",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0158",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0159",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0165",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0171",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0176",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0177",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0184",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0186",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0187",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0191",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0198",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0199",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0208",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0213",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0219",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0223",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0231",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0232",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0235",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0238",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0242",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0243",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0244",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0246",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0247",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0248",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0249",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0262",
+  "source": "cosmopedia:wikihow",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0266",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0270",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0273",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0275",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0277",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0281",
+  "source": "arxiv-abstracts-large:default",
+  "licence": "afl-3.0"
+ },
+ {
+  "doc_id": "d0282",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0290",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0293",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0295",
+  "source": "cosmopedia:wikihow",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0296",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0301",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0305",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0306",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0307",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0311",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0317",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0320",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0321",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0322",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0325",
+  "source": "cosmopedia:wikihow",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0329",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0332",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0336",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0340",
+  "source": "cosmopedia:wikihow",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0342",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0348",
+  "source": "TinyStories:default",
+  "licence": "cdla-sharing-1.0"
+ },
+ {
+  "doc_id": "d0350",
+  "source": "cosmopedia:wikihow",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0351",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0355",
+  "source": "cosmopedia:stories",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0357",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0361",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0368",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0369",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0371",
+  "source": "open-license-corpus:ccby_wikinews",
+  "licence": "apache-2.0"
+ },
+ {
+  "doc_id": "d0377",
+  "source": "Wikinews-multilingual:default",
+  "licence": "cc-by-2.5"
+ },
+ {
+  "doc_id": "d0390",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0435",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0455",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0459",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ },
+ {
+  "doc_id": "d0467",
+  "source": "wikipedia:20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ]
+ }
+]

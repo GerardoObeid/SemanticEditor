@@ -2,6 +2,8 @@
 
 We built an English **UMR (Uniform Meaning Representation) parser**, the dataset we built it with, and the tools around it: raw text -> sentence graphs -> word alignments -> document-level links (modal, temporal, coreference), then graph-based editing and a web editor. This is the state on 2026-12-09. Every number comes from a file in this repository (named next to it), and where we did not measure something, we say so.
 
+The question behind the project is whether an explicit semantic graph can help an LLM change exactly what a user asks for and keep everything else. The parser and the dataset are the first half of the answer; the editing experiment that answers it has not been run yet (section 9).
+
 What makes the project different is **how we built the dataset**. We did not annotate from scratch. We ran a loop in which a model proposes graphs, rules and checks repair them, and the repaired data trains a better model that proposes the next batch. Section 2 explains it.
 
 ## 1. The whole project in one picture
@@ -26,19 +28,14 @@ flowchart LR
 We did not annotate 99 documents by hand. Each generation of the parser proposed graphs for new texts, a fixed set of rules and checks repaired them, and we trained the next generation on the repaired data.
 
 ```mermaid
-flowchart TD
-    A["1. texts<br/>fetch open-licence documents, clean them<br/>490 kept, 36 removed"] --> B["2. a model proposes a graph per sentence"]
-    B --> C["3. deterministic rules<br/>spellings, aspect, forbidden wrappers"]
-    C --> D["4. structure gate<br/>a program with no model: invalid roles,<br/>missing aspect, unknown senses, umr-unknown"]
-    D --> E["5. judge and repair on flagged sentences<br/>accepted only if the gate passes and nothing is lost"]
-    E --> F["6. long-context audit<br/>a model reads a whole document, a second one confirms,<br/>only confirmed findings are repaired"]
-    F --> G["7. second opinions and hand fixes"]
-    G --> H["v1: 99 documents, 2,271 sentences<br/>all pass the gate"]
-    H --> I["8. train the next parser on all of it"]
-    I --> B
-    H --> J["9. document level: a model annotates each<br/>whole document, a second repairs, a validator checks"]
-    J --> K["99 annotations, 95 usable for training"]
-    K --> N["10. train the document-level model"]
+flowchart LR
+    A["1 · texts<br/>490 open-licence<br/>documents"] --> B["2 · the parser<br/>proposes a graph<br/>per sentence"]
+    B --> R["3–7 · repair<br/>rules, structure gate,<br/>judge and repair,<br/>long-context audit,<br/>hand fixes"]
+    R --> H["v1<br/>99 documents<br/>2,271 sentences"]
+    H --> I["8 · retrain<br/>the parser"]
+    I -. "parses the next batch" .-> B
+    H --> J["9 · document-level<br/>annotation and repair"]
+    J --> K["10 · train the<br/>document-level model"]
 ```
 
 We ran the loop three times:
@@ -49,7 +46,7 @@ We ran the loop three times:
 | 1 | Qwen3-1.7B + LoRA trained on those 40 documents (628 training sentences) | 59 new documents (`new20`, `new40`) | repaired with steps 3 to 7 | Smatch **0.717** (dev 0.691) |
 | 2 | Qwen3-1.7B + LoRA retrained on 89 documents (2,035 training sentences) | the same documents again, to measure | `v1`: 99 documents, all passing the gate | Smatch **0.740**, 170 of 170 graphs valid |
 
-[`dataset/data/README.md`](dataset/data/README.md) describes each step in detail, with the tool and the counts from the files (12 steps). In short, 274 of the 2,271 sentences carry a tagged correction from steps 6 and 7, and the 40 old documents changed 58 graphs after we froze them. The user reviewed the 20 `new20` documents and part of the old 40, but nobody checked every sentence of the 99 documents. The gate checks structure, not meaning.
+[`dataset/data/README.md`](dataset/data/README.md) describes each step in detail, with the tool and the counts from the files (12 steps). In short, 274 of the 2,271 sentences carry a tagged correction from steps 6 and 7, and the 40 old documents changed 58 graphs after we froze them. We reviewed the 20 `new20` documents and part of the old 40 by hand, but nobody checked every sentence of the 99 documents. The gate checks structure, not meaning.
 
 ```mermaid
 flowchart LR
@@ -95,7 +92,7 @@ Two things have to come before the extension. First, the reference-free metrics 
 ## 3. The modules
 
 ### `dataset/`: texts, rules and the quality-control code
-`corpus/` (download and clean), `guidelines/` (our annotation rules, 38 departures from UMR 0.9), `code/` (the gate `code/gate/check.py`, the judge and repair tools, the document-level tools; `code/README.md` says which scripts still run), `data/` (the three folders above). Start at [`dataset/README.md`](dataset/README.md).
+`corpus/` (download and clean), `guidelines/` (our annotation rules, 37 departures from UMR 0.9, numbered up to DEP-38), `code/` (the gate `code/gate/check.py`, the judge and repair tools, the document-level tools; `code/README.md` says which scripts still run), `data/` (the three folders above). Start at [`dataset/README.md`](dataset/README.md).
 
 ### `training/`: fine-tuning with LoRA, locally and on Kaggle
 ```mermaid
@@ -106,7 +103,7 @@ flowchart LR
     DL --> KG
     KG --> AD["adapters and metrics<br/>copied to models/"]
 ```
-Both models are small Qwen3 models that we adapt with LoRA, so we train only a few million parameters. The two trainers share one library of helpers (graphs, scores, devices, checkpoints), and the Kaggle notebooks run exactly the same code: `kaggle/build_package.py` packs it into a zip and the notebook only unpacks and runs it, with nothing copied into the notebook. We can resume a run after a stop. See [`training/README.md`](training/README.md). We have not verified a full run on Kaggle here.
+Both models are small Qwen3 models that we adapt with LoRA, so we train only a few million parameters. The two trainers share one library of helpers (graphs, scores, devices, checkpoints), and the Kaggle notebooks run exactly the same code: `kaggle/build_package.py` packs it into a zip and the notebook only unpacks and runs it, with nothing copied into the notebook. We can resume a run after a stop. See [`training/README.md`](training/README.md). We have not yet verified a full Kaggle run with this packaging.
 
 ### `models/`: the two adapters and their numbers
 `sentence_parser/` (adapter of 2026-12-05, plus the metrics of the first adapter) and `doclevel/` (adapter, `keep_tokens.json`, metrics, predictions, training log). The weights are git-ignored (133 and 145 MB; GitHub refuses files over 100 MB). See [`models/README.md`](models/README.md).
@@ -229,22 +226,27 @@ The English UMR release (`umr4nlp/umr-data`, CC BY-SA 4.0) is **not uploaded**; 
 7. Decide how we publish the adapters (GitHub refuses files over 100 MB).
 8. Review the `-00` senses (after the repository is stable). `dataset/data/v1/clean_docs.jsonl` has 362 `X-00` nodes; for 166 of them (107 distinct, e.g. `leave-00` x11, `found-00` x8, `lie-00` x7) the lemma does have frames in `umr_curated/data/inventory.jsonl`. Some are adjectives that should take no sense (rule C13), some need a real frame, some may stay. The cause is that `dataset/code/gate/check.py` accepts any `X-00` without checking the lemma, and the parser learned to write `-00` even when a frame exists (the pipeline demo wrote `found-00` for "founded"). Our plan is to make the gate flag `X-00` whose lemma has frames, review them, and retrain. We also still have to decide on one leftover `umr-unknown-00` in d0343-s025 and two `unit-unknown` (d0252-s014, d0358-s028). Counts from 2026-12-09.
 9. Small consistency findings in the final data, which we found when `graph_editing` loaded all 99 documents (we checked them in the files and have changed nothing yet): two document-level chains name a node that the final graphs no longer have (`d0053`: same-event chain with `s12v`; `d0070`: coreference chain with `s8r`); and `:polarity` is written as a relation to a node (not as `-`) in `d0011-s010` (`:polarity (h / help-01 ...)`) and `d0343-s021` (`:polarity (m / maybe)`). A third case reported for `d0298-s029` we could not confirm in a quick check.
-10. **On hold:** compare our graphs with the release gold (`evaluation/compare_with_release.py` already prints them side by side). The release gold is human annotation, while ours is mostly model-proposed and then repaired, so a comparison needs a person to judge the differences, and a wider run (all 195 shared-task sentences) only measures distance, not who is right. We will resume after the reference-free metrics and the human-checked sample.
+10. Run the editing experiment: the same edit requests through the graph and as a plain rewrite, counting the changes nobody asked for.
+11. **On hold:** compare our graphs with the release gold (`evaluation/compare_with_release.py` already prints them side by side). The release gold is human annotation, while ours is mostly model-proposed and then repaired, so a comparison needs a person to judge the differences, and a wider run (all 195 shared-task sentences) only measures distance, not who is right. We will resume after the reference-free metrics and the human-checked sample.
 
 ## 10. Licences
 The source texts come from open datasets on the Hugging Face hub, each under the licence its dataset card states; `dataset/corpus/downloads/sources.json` records the licence of every source. Two of them are share-alike: English Wikipedia (CC BY-SA 3.0 and GFDL) and TinyStories (CDLA-Sharing-1.0), so anything that redistributes their text, including our graphs with their sentences, has to keep compatible terms. The UMR release (CC BY-SA 4.0) and the shared task's tools (`umrtools`) are not in this repository; follow their own licences when you download them. We have not chosen a licence for our own code yet.
 
 ---
 
-## Overview
+## 11. The original proposal (start of the semester)
+
+This is the plan we started from, kept for reference. The main change since: we use one UMR graph instead of a hybrid of AMR, UMR and external knowledge graphs. The constrained rewrite and the verification step are not built yet.
+
+### Overview
 
 Large Language Models excel at rewriting text but often fail to change _only_ what is requested, unintentionally altering facts, entities, or arguments. This project investigates whether maintaining an explicit structured semantic representation can serve as a "contract" specifying what an LLM is allowed to change and what it must preserve.
 
-## Core Research Question
+### Core research question
 
 Can an explicit semantic representation help an LLM change exactly what the user requests while preserving everything else?
 
-## Proposed Methodology & Plan
+### Proposed methodology and plan
 
 - **Semantic Representation:** We will utilize a hybrid graph combining **Abstract Meaning Representation (AMR)**, **Uniform Meaning Representation (UMR)**, external knowledge graphs, and PropBank complements.
 - **Pipeline Structure:**
@@ -258,7 +260,7 @@ Can an explicit semantic representation help an LLM change exactly what the user
   - Develop an interactive writing interface for visualizing and editing semantic structures.
   - Conduct user studies comparing conventional prompting vs. semantic editing.
 
-## Evaluation Tasks
+### Evaluation tasks
 
 - Shortening or rephrasing passages while preserving meaning.
 - Removing evidence while maintaining corresponding claims.

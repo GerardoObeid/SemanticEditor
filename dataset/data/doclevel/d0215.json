@@ -1,0 +1,276 @@
+{
+ "doc_id": "d0215",
+ "mode": "whole",
+ "model": "gemini-3.5-flash-lite",
+ "annotation": {
+  "temporal": [
+   {
+    "event": "s1l",
+    "rel": "overlap",
+    "other": "s1e"
+   },
+   {
+    "event": "s2p",
+    "rel": "after",
+    "other": "s1l"
+   },
+   {
+    "event": "s4f",
+    "rel": "after",
+    "other": "s2p"
+   },
+   {
+    "event": "s4c",
+    "rel": "overlap",
+    "other": "s4f"
+   },
+   {
+    "event": "s5s",
+    "rel": "after",
+    "other": "s4c"
+   },
+   {
+    "event": "s5h",
+    "rel": "overlap",
+    "other": "s5s"
+   },
+   {
+    "event": "s5c",
+    "rel": "after",
+    "other": "s5s"
+   },
+   {
+    "event": "s5s2",
+    "rel": "overlap",
+    "other": "s5c"
+   },
+   {
+    "event": "s5h2",
+    "rel": "overlap",
+    "other": "s5s2"
+   },
+   {
+    "event": "s6s",
+    "rel": "after",
+    "other": "s5c"
+   },
+   {
+    "event": "s6w",
+    "rel": "overlap",
+    "other": "s6s"
+   },
+   {
+    "event": "s7m",
+    "rel": "after",
+    "other": "s6s"
+   },
+   {
+    "event": "s9t",
+    "rel": "after",
+    "other": "s7m"
+   },
+   {
+    "event": "s9s",
+    "rel": "overlap",
+    "other": "s9t"
+   },
+   {
+    "event": "s9s2",
+    "rel": "overlap",
+    "other": "s9s"
+   },
+   {
+    "event": "s9u",
+    "rel": "overlap",
+    "other": "s9s2"
+   },
+   {
+    "event": "s9p4",
+    "rel": "after",
+    "other": "s9u"
+   },
+   {
+    "event": "s10g",
+    "rel": "after",
+    "other": "s9p4"
+   },
+   {
+    "event": "s10h",
+    "rel": "overlap",
+    "other": "s10g"
+   },
+   {
+    "event": "s11g",
+    "rel": "after",
+    "other": "s10g"
+   },
+   {
+    "event": "s13s",
+    "rel": "after",
+    "other": "s11g"
+   },
+   {
+    "event": "s13p2",
+    "rel": "overlap",
+    "other": "s13s"
+   }
+  ],
+  "modal": [
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1e"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1l"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2p"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4f"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s5s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s5h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s5c"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s5s2"
+   },
+   {
+    "source": "author",
+    "strength": "neutral-affirmative",
+    "event": "s5h2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s6s"
+   },
+   {
+    "source": "s6s",
+    "strength": "full-negative",
+    "event": "s6w"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s7m"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s9t"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s9s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s9s2"
+   },
+   {
+    "source": "s9s2",
+    "strength": "full-affirmative",
+    "event": "s9u"
+   },
+   {
+    "source": "s9s2",
+    "strength": "full-affirmative",
+    "event": "s9p4"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s10g"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s10h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11g"
+   },
+   {
+    "source": "author",
+    "strength": "full-negative",
+    "event": "s13s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s13p2"
+   }
+  ],
+  "coref": [
+   [
+    "s1g",
+    "s1g2",
+    "s4p",
+    "s5p2",
+    "s9p",
+    "s10p",
+    "s11p",
+    "s13p"
+   ],
+   [
+    "s1w",
+    "s7w",
+    "s10w",
+    "s13w"
+   ],
+   [
+    "s2p2",
+    "s5p",
+    "s5k",
+    "s9p2"
+   ],
+   [
+    "s6p",
+    "s9p3",
+    "s7p"
+   ],
+   [
+    "s6p2",
+    "s7p2",
+    "s6l"
+   ]
+  ],
+  "same_event": [],
+  "relations": [],
+  "notes": []
+ },
+ "problems": [],
+ "silver": true,
+ "repaired": true
+}

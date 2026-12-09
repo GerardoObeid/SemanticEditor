@@ -1,0 +1,329 @@
+{
+ "doc_id": "d0316",
+ "mode": "whole",
+ "model": "glm-5.3-flash",
+ "annotation": {
+  "temporal": [
+   {
+    "event": "s1w",
+    "rel": "overlap",
+    "other": "s1t"
+   },
+   {
+    "event": "s1h",
+    "rel": "overlap",
+    "other": "s1t"
+   },
+   {
+    "event": "s2c",
+    "rel": "after",
+    "other": "s1t"
+   },
+   {
+    "event": "s2h",
+    "rel": "overlap",
+    "other": "s2c"
+   },
+   {
+    "event": "s2s2",
+    "rel": "overlap",
+    "other": "s2c"
+   },
+   {
+    "event": "s2b",
+    "rel": "after",
+    "other": "s2s2"
+   },
+   {
+    "event": "s2h3",
+    "rel": "overlap",
+    "other": "s2b"
+   },
+   {
+    "event": "s2r",
+    "rel": "overlap",
+    "other": "s2b"
+   },
+   {
+    "event": "s3a2",
+    "rel": "after",
+    "other": "s2c"
+   },
+   {
+    "event": "s3a",
+    "rel": "after",
+    "other": "s3a2"
+   },
+   {
+    "event": "s4l",
+    "rel": "after",
+    "other": "s3a"
+   },
+   {
+    "event": "s5l",
+    "rel": "overlap",
+    "other": "s4l"
+   },
+   {
+    "event": "s5c",
+    "rel": "overlap",
+    "other": "s5l"
+   },
+   {
+    "event": "s8s",
+    "rel": "after",
+    "other": "s5l"
+   },
+   {
+    "event": "s8l",
+    "rel": "overlap",
+    "other": "s8s"
+   },
+   {
+    "event": "s9o",
+    "rel": "after",
+    "other": "s8s"
+   },
+   {
+    "event": "s10a",
+    "rel": "overlap",
+    "other": "s9o"
+   },
+   {
+    "event": "s10c",
+    "rel": "after",
+    "other": "s10a"
+   },
+   {
+    "event": "s11s",
+    "rel": "before",
+    "other": "s1t"
+   },
+   {
+    "event": "s11f",
+    "rel": "overlap",
+    "other": "s11s"
+   },
+   {
+    "event": "s11c",
+    "rel": "overlap",
+    "other": "s11s"
+   },
+   {
+    "event": "s11c2",
+    "rel": "before",
+    "other": "s11s"
+   },
+   {
+    "event": "s11s2",
+    "rel": "overlap",
+    "other": "s11c2"
+   },
+   {
+    "event": "s11r",
+    "rel": "overlap",
+    "other": "s11s2"
+   },
+   {
+    "event": "s11h",
+    "rel": "overlap",
+    "other": "s11r"
+   },
+   {
+    "event": "s12s",
+    "rel": "overlap",
+    "other": "s1t"
+   }
+  ],
+  "modal": [
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1t"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1w"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2s2"
+   },
+   {
+    "source": "s2s2",
+    "strength": "full-affirmative",
+    "event": "s2b"
+   },
+   {
+    "source": "s2s2",
+    "strength": "full-affirmative",
+    "event": "s2h3"
+   },
+   {
+    "source": "s2s2",
+    "strength": "full-affirmative",
+    "event": "s2r"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s3a2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s3a"
+   },
+   {
+    "source": "s10a",
+    "strength": "full-affirmative",
+    "event": "s4l"
+   },
+   {
+    "source": "s10a",
+    "strength": "full-affirmative",
+    "event": "s5l"
+   },
+   {
+    "source": "s10a",
+    "strength": "full-affirmative",
+    "event": "s5c"
+   },
+   {
+    "source": "author",
+    "strength": "neutral-affirmative",
+    "event": "s8s"
+   },
+   {
+    "source": "s8s",
+    "strength": "full-negative",
+    "event": "s8l"
+   },
+   {
+    "source": "s10a",
+    "strength": "full-affirmative",
+    "event": "s9o"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s10a"
+   },
+   {
+    "source": "s10a",
+    "strength": "full-negative",
+    "event": "s10c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11f"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11c2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11s2"
+   },
+   {
+    "source": "author",
+    "strength": "full-negative",
+    "event": "s11r"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s12s"
+   }
+  ],
+  "coref": [
+   [
+    "s1p",
+    "s2p2",
+    "s3p",
+    "s10p",
+    "s12p",
+    "s4p",
+    "s5p",
+    "s10p2",
+    "s8p3"
+   ],
+   [
+    "s1p3",
+    "s11p"
+   ],
+   [
+    "s1v",
+    "s2s",
+    "s3s2",
+    "s4s",
+    "s11p3"
+   ]
+  ],
+  "same_event": [
+   [
+    "s1t",
+    "s2h3"
+   ],
+   [
+    "s2c",
+    "s3a2"
+   ]
+  ],
+  "relations": [
+   {
+    "rel": "cause",
+    "from": "s11s",
+    "to": "s11c2",
+    "cue": "after O'Donnell called Trump a \" pimp \""
+   }
+  ],
+  "notes": [
+   "s8p3 'her' assumed to refer to Goldberg",
+   "s10p3 'your home' left unchained (addressee generic)",
+   "s5t 'it' left unchained since s4s already in The View chain"
+  ]
+ },
+ "problems": [
+  "DL7: s11s and s11c2 are in the same sentence",
+  "DL7: cue 'after o\\'donnell called trump a \" pimp \"' not found in either sentence"
+ ],
+ "silver": true,
+ "repaired": true
+}

@@ -1,0 +1,1221 @@
+{
+ "doc_id": "d0202",
+ "mode": "whole",
+ "model": "glm-5.3-flash",
+ "annotation": {
+  "temporal": [
+   {
+    "event": "s1l",
+    "rel": "overlap",
+    "other": "s1s"
+   },
+   {
+    "event": "s1r",
+    "rel": "after",
+    "other": "s1l"
+   },
+   {
+    "event": "s1e",
+    "rel": "contained",
+    "other": "s1r"
+   },
+   {
+    "event": "s1l3",
+    "rel": "overlap",
+    "other": "s1e"
+   },
+   {
+    "event": "s1h",
+    "rel": "overlap",
+    "other": "s1l3"
+   },
+   {
+    "event": "s2f",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s2h",
+    "rel": "overlap",
+    "other": "s2f"
+   },
+   {
+    "event": "s2g",
+    "rel": "after",
+    "other": "s2f"
+   },
+   {
+    "event": "s2c",
+    "rel": "after",
+    "other": "s2g"
+   },
+   {
+    "event": "s2l",
+    "rel": "overlap",
+    "other": "s2c"
+   },
+   {
+    "event": "s3f",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s3d",
+    "rel": "overlap",
+    "other": "s3f"
+   },
+   {
+    "event": "s4h",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s4l",
+    "rel": "overlap",
+    "other": "s4h"
+   },
+   {
+    "event": "s4m",
+    "rel": "before",
+    "other": "s4l"
+   },
+   {
+    "event": "s4t",
+    "rel": "overlap",
+    "other": "s4m"
+   },
+   {
+    "event": "s4o",
+    "rel": "before",
+    "other": "s4m"
+   },
+   {
+    "event": "s4s",
+    "rel": "overlap",
+    "other": "s4o"
+   },
+   {
+    "event": "s4c",
+    "rel": "after",
+    "other": "s4m"
+   },
+   {
+    "event": "s4d",
+    "rel": "after",
+    "other": "s4c"
+   },
+   {
+    "event": "s4t2",
+    "rel": "after",
+    "other": "s4d"
+   },
+   {
+    "event": "s4o2",
+    "rel": "after",
+    "other": "s4t2"
+   },
+   {
+    "event": "s4s4",
+    "rel": "overlap",
+    "other": "s4o2"
+   },
+   {
+    "event": "s5a",
+    "rel": "after",
+    "other": "s4h"
+   },
+   {
+    "event": "s6s",
+    "rel": "overlap",
+    "other": "s5a"
+   },
+   {
+    "event": "s6s2",
+    "rel": "overlap",
+    "other": "s6s"
+   },
+   {
+    "event": "s6h",
+    "rel": "overlap",
+    "other": "s6s"
+   },
+   {
+    "event": "s6e",
+    "rel": "overlap",
+    "other": "s6s2"
+   },
+   {
+    "event": "s6c",
+    "rel": "overlap",
+    "other": "s6e"
+   },
+   {
+    "event": "s6o2",
+    "rel": "overlap",
+    "other": "s6c"
+   },
+   {
+    "event": "s6c2",
+    "rel": "overlap",
+    "other": "s6o2"
+   },
+   {
+    "event": "s6w",
+    "rel": "after",
+    "other": "s6s2"
+   },
+   {
+    "event": "s6o3",
+    "rel": "overlap",
+    "other": "s6w"
+   },
+   {
+    "event": "s6b2",
+    "rel": "overlap",
+    "other": "s6o3"
+   },
+   {
+    "event": "s6a2",
+    "rel": "after",
+    "other": "s6w"
+   },
+   {
+    "event": "s6c3",
+    "rel": "after",
+    "other": "s6a2"
+   },
+   {
+    "event": "s6f",
+    "rel": "overlap",
+    "other": "s6c3"
+   },
+   {
+    "event": "s7f",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s7s2",
+    "rel": "overlap",
+    "other": "s7f"
+   },
+   {
+    "event": "s7c2",
+    "rel": "after",
+    "other": "s7f"
+   },
+   {
+    "event": "s8s",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s8i",
+    "rel": "overlap",
+    "other": "s8s"
+   },
+   {
+    "event": "s8h",
+    "rel": "overlap",
+    "other": "s8i"
+   },
+   {
+    "event": "s8t",
+    "rel": "overlap",
+    "other": "s8h"
+   },
+   {
+    "event": "s9s",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s9h",
+    "rel": "overlap",
+    "other": "s9s"
+   },
+   {
+    "event": "s9k",
+    "rel": "overlap",
+    "other": "s9s"
+   },
+   {
+    "event": "s9c2",
+    "rel": "overlap",
+    "other": "s9k"
+   },
+   {
+    "event": "s10k",
+    "rel": "after",
+    "other": "s9s"
+   },
+   {
+    "event": "s10i",
+    "rel": "overlap",
+    "other": "s10k"
+   },
+   {
+    "event": "s10t2",
+    "rel": "overlap",
+    "other": "s10i"
+   },
+   {
+    "event": "s10i2",
+    "rel": "overlap",
+    "other": "s10k"
+   },
+   {
+    "event": "s11r",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s11c",
+    "rel": "overlap",
+    "other": "s11r"
+   },
+   {
+    "event": "s11l2",
+    "rel": "overlap",
+    "other": "s11c"
+   },
+   {
+    "event": "s12s",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s12c",
+    "rel": "overlap",
+    "other": "s12s"
+   },
+   {
+    "event": "s12s5",
+    "rel": "overlap",
+    "other": "s12s"
+   },
+   {
+    "event": "s12p",
+    "rel": "after",
+    "other": "s12s5"
+   },
+   {
+    "event": "s12r",
+    "rel": "after",
+    "other": "s12p"
+   },
+   {
+    "event": "s12c5",
+    "rel": "overlap",
+    "other": "s12r"
+   },
+   {
+    "event": "s13d",
+    "rel": "overlap",
+    "other": "s1s"
+   },
+   {
+    "event": "s13r",
+    "rel": "before",
+    "other": "s13d"
+   },
+   {
+    "event": "s14d",
+    "rel": "overlap",
+    "other": "s13d"
+   },
+   {
+    "event": "s15s",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s15h",
+    "rel": "overlap",
+    "other": "s15s"
+   },
+   {
+    "event": "s15a",
+    "rel": "overlap",
+    "other": "s15s"
+   },
+   {
+    "event": "s15p2",
+    "rel": "overlap",
+    "other": "s15a"
+   },
+   {
+    "event": "s15g",
+    "rel": "overlap",
+    "other": "s15p2"
+   },
+   {
+    "event": "s15t",
+    "rel": "overlap",
+    "other": "s15g"
+   },
+   {
+    "event": "s15c2",
+    "rel": "overlap",
+    "other": "s15p2"
+   },
+   {
+    "event": "s16r",
+    "rel": "after",
+    "other": "s15s"
+   },
+   {
+    "event": "s16b",
+    "rel": "overlap",
+    "other": "s16r"
+   },
+   {
+    "event": "s16u",
+    "rel": "overlap",
+    "other": "s16b"
+   },
+   {
+    "event": "s16t",
+    "rel": "overlap",
+    "other": "s16b"
+   },
+   {
+    "event": "s16p",
+    "rel": "overlap",
+    "other": "s16r"
+   },
+   {
+    "event": "s16r2",
+    "rel": "overlap",
+    "other": "s16p"
+   },
+   {
+    "event": "s17c",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s17h",
+    "rel": "overlap",
+    "other": "s17c"
+   },
+   {
+    "event": "s17i",
+    "rel": "overlap",
+    "other": "s17c"
+   },
+   {
+    "event": "s17c2",
+    "rel": "after",
+    "other": "s17i"
+   },
+   {
+    "event": "s17s3",
+    "rel": "overlap",
+    "other": "s17c2"
+   },
+   {
+    "event": "s18s",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s18c",
+    "rel": "after",
+    "other": "s18s"
+   },
+   {
+    "event": "s18t",
+    "rel": "overlap",
+    "other": "s18c"
+   },
+   {
+    "event": "s18h",
+    "rel": "overlap",
+    "other": "s18t"
+   },
+   {
+    "event": "s18p4",
+    "rel": "before",
+    "other": "s18t"
+   },
+   {
+    "event": "s18n2",
+    "rel": "overlap",
+    "other": "s18s"
+   },
+   {
+    "event": "s18c2",
+    "rel": "overlap",
+    "other": "s18n2"
+   },
+   {
+    "event": "s18m2",
+    "rel": "overlap",
+    "other": "s18c2"
+   },
+   {
+    "event": "s19s",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s19h",
+    "rel": "overlap",
+    "other": "s19s"
+   },
+   {
+    "event": "s19t",
+    "rel": "overlap",
+    "other": "s19s"
+   },
+   {
+    "event": "s19t2",
+    "rel": "after",
+    "other": "s19t"
+   },
+   {
+    "event": "s20e",
+    "rel": "overlap",
+    "other": "s19t2"
+   },
+   {
+    "event": "s20i",
+    "rel": "overlap",
+    "other": "s20e"
+   },
+   {
+    "event": "s21k",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s21r",
+    "rel": "before",
+    "other": "s21k"
+   },
+   {
+    "event": "s21t",
+    "rel": "overlap",
+    "other": "s21r"
+   },
+   {
+    "event": "s21a2",
+    "rel": "overlap",
+    "other": "s21t"
+   },
+   {
+    "event": "s21t2",
+    "rel": "overlap",
+    "other": "s21k"
+   },
+   {
+    "event": "s21s",
+    "rel": "overlap",
+    "other": "s21t2"
+   },
+   {
+    "event": "s22l",
+    "rel": "overlap",
+    "other": "s1s"
+   },
+   {
+    "event": "s22c2",
+    "rel": "overlap",
+    "other": "s22l"
+   },
+   {
+    "event": "s22a",
+    "rel": "overlap",
+    "other": "s22c2"
+   },
+   {
+    "event": "s22b",
+    "rel": "overlap",
+    "other": "s22a"
+   },
+   {
+    "event": "s23c",
+    "rel": "after",
+    "other": "s1s"
+   },
+   {
+    "event": "s23h",
+    "rel": "overlap",
+    "other": "s23c"
+   },
+   {
+    "event": "s23r",
+    "rel": "overlap",
+    "other": "s23c"
+   },
+   {
+    "event": "s23e2",
+    "rel": "after",
+    "other": "s23r"
+   },
+   {
+    "event": "s24h",
+    "rel": "overlap",
+    "other": "s1s"
+   },
+   {
+    "event": "s24t",
+    "rel": "overlap",
+    "other": "s24h"
+   },
+   {
+    "event": "s24t2",
+    "rel": "overlap",
+    "other": "s24h"
+   },
+   {
+    "event": "s24g",
+    "rel": "overlap",
+    "other": "s24t2"
+   }
+  ],
+  "modal": [
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1l"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1r"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s1e"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1l3"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s1h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2f"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2g"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s2l"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s3f"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s3d"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4l"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4m"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4t"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4o"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s4s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4d"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s4t2"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s4o2"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s4s4"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s5a"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s6s"
+   },
+   {
+    "source": "s6s",
+    "strength": "neutral-affirmative",
+    "event": "s6s2"
+   },
+   {
+    "source": "s6s",
+    "strength": "neutral-affirmative",
+    "event": "s6h"
+   },
+   {
+    "source": "s6s",
+    "strength": "neutral-affirmative",
+    "event": "s6e"
+   },
+   {
+    "source": "s6s",
+    "strength": "neutral-affirmative",
+    "event": "s6c"
+   },
+   {
+    "source": "s6s",
+    "strength": "neutral-affirmative",
+    "event": "s6o2"
+   },
+   {
+    "source": "s6s",
+    "strength": "neutral-affirmative",
+    "event": "s6c2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s6w"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s6o3"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s6b2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s6a2"
+   },
+   {
+    "source": "author",
+    "strength": "neutral-affirmative",
+    "event": "s6c3"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s6f"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s7f"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s7s2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s7c2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s8s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s8i"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s8h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s8t"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s9s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s9h"
+   },
+   {
+    "source": "s9s",
+    "strength": "full-negative",
+    "event": "s9k"
+   },
+   {
+    "source": "s9s",
+    "strength": "full-affirmative",
+    "event": "s9c2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s10k"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s10i"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s10t2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s10i2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s11r"
+   },
+   {
+    "source": "s11r",
+    "strength": "neutral-affirmative",
+    "event": "s11c"
+   },
+   {
+    "source": "s11r",
+    "strength": "neutral-affirmative",
+    "event": "s11l2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s12s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s12c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s12s5"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s12p"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s12r"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s12c5"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s13d"
+   },
+   {
+    "source": "author",
+    "strength": "full-negative",
+    "event": "s13r"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s14d"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s15s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s15h"
+   },
+   {
+    "source": "s15s",
+    "strength": "neutral-affirmative",
+    "event": "s15a"
+   },
+   {
+    "source": "s15s",
+    "strength": "neutral-affirmative",
+    "event": "s15p2"
+   },
+   {
+    "source": "s15s",
+    "strength": "neutral-affirmative",
+    "event": "s15g"
+   },
+   {
+    "source": "s15s",
+    "strength": "neutral-affirmative",
+    "event": "s15t"
+   },
+   {
+    "source": "s15s",
+    "strength": "neutral-affirmative",
+    "event": "s15c2"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s16r"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s16b"
+   },
+   {
+    "source": "author",
+    "strength": "full-negative",
+    "event": "s16u"
+   },
+   {
+    "source": "author",
+    "strength": "full-negative",
+    "event": "s16t"
+   },
+   {
+    "source": "author",
+    "strength": "partial-affirmative",
+    "event": "s16p"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s16r2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s17c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s17h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s17i"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s17c2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s17s3"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s18s"
+   },
+   {
+    "source": "s18s",
+    "strength": "neutral-affirmative",
+    "event": "s18c"
+   },
+   {
+    "source": "s18s",
+    "strength": "neutral-affirmative",
+    "event": "s18t"
+   },
+   {
+    "source": "s18s",
+    "strength": "neutral-affirmative",
+    "event": "s18h"
+   },
+   {
+    "source": "s18s",
+    "strength": "neutral-affirmative",
+    "event": "s18p4"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s18n2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s18c2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s18m2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s19s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s19h"
+   },
+   {
+    "source": "s19s",
+    "strength": "neutral-affirmative",
+    "event": "s19t"
+   },
+   {
+    "source": "s19s",
+    "strength": "neutral-affirmative",
+    "event": "s19t2"
+   },
+   {
+    "source": "author",
+    "strength": "full-negative",
+    "event": "s20e"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s20i"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s21k"
+   },
+   {
+    "source": "author",
+    "strength": "neutral-affirmative",
+    "event": "s21r"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s21t"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s21a2"
+   },
+   {
+    "source": "s21t2",
+    "strength": "full-affirmative",
+    "event": "s21s"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s21t2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s22l"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s22c2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s22a"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s22b"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s23c"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s23h"
+   },
+   {
+    "source": "s23c",
+    "strength": "neutral-affirmative",
+    "event": "s23r"
+   },
+   {
+    "source": "s23c",
+    "strength": "neutral-affirmative",
+    "event": "s23e2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s24h"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s24t"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s24t2"
+   },
+   {
+    "source": "author",
+    "strength": "full-affirmative",
+    "event": "s24g"
+   }
+  ],
+  "coref": [
+   [
+    "s1t2",
+    "s2t",
+    "s22t"
+   ],
+   [
+    "s9c",
+    "s7c"
+   ],
+   [
+    "s9p",
+    "s10p"
+   ],
+   [
+    "s10o",
+    "s18o"
+   ],
+   [
+    "s15p",
+    "s17p"
+   ]
+  ],
+  "same_event": [
+   [
+    "s1l",
+    "s2f"
+   ],
+   [
+    "s1r",
+    "s2g"
+   ],
+   [
+    "s1e",
+    "s2c"
+   ],
+   [
+    "s1l3",
+    "s2l"
+   ],
+   [
+    "s4m",
+    "s8t"
+   ],
+   [
+    "s4s",
+    "s6b2"
+   ],
+   [
+    "s7s2",
+    "s17s3"
+   ],
+   [
+    "s10i2",
+    "s8i"
+   ]
+  ],
+  "relations": [],
+  "notes": [
+   "Removed within-sentence coref and same_event chains and within-sentence relation links to satisfy cross-sentence constraints.",
+   "s6m and s6e2 are ENTITY nodes, so no modal links were written for them."
+  ]
+ },
+ "problems": [],
+ "silver": true,
+ "repaired": true
+}

@@ -1,0 +1,17 @@
+{
+ "data/train.jsonl": {
+  "records": 628,
+  "docs": 30,
+  "sha256": "b47d25997ac9c6983fffc0250eec458f030260c4c0b8ea17c47ebff132dbe450"
+ },
+ "data/dev.jsonl": {
+  "records": 66,
+  "docs": 2,
+  "sha256": "3d6e9a02fbbda276e3e89553159aa6e99ee5564cb0fcd987f1615d6ae3e8d6bf"
+ },
+ "data/test.jsonl": {
+  "records": 170,
+  "docs": 8,
+  "sha256": "645d233f401bf2f75f7fb1ff2df5cc3491045a1735680f9310c01f981e471251"
+ }
+}

@@ -1,6 +1,6 @@
 # propbank/: PropBank frame inventory and FAISS index
 
-The concept/role inventory of the project (PropBank rolesets) and a similarity index over it.
+This is the concept/role inventory of our project (PropBank rolesets) and a similarity index we built over it.
 Run everything from anywhere: default paths are relative to this folder.
 
 | path | what |
@@ -25,8 +25,8 @@ macOS: faiss and torch in one process segfault unless faiss is imported first (s
 ## Who uses it
 - `frames.jsonl`: read directly by the gate and the improvement scripts in `dataset/code/` (`gate/check.py`, `gate/validate.py`, `gate/standardize.py`, `improve/rules_check.py`, `improve/judge.py`); also named as the frame inventory in `dataset/guidelines/spec.json` and the guidelines.
 - `frames.faiss`, `lemma_map.jsonl`, `retriever.py`: only `dataset/code/improve/frame_hints.py` (frame hints for the review files; senses are listed, not ranked).
-- Not used by the trainers: `training/` reads `umr_curated/data/inventory.jsonl`, which is a separate file.
+- Our trainers do not use it: `training/` reads `umr_curated/data/inventory.jsonl`, which is a separate file.
 
 ## Notes
-- The first design (retrieval loss and hybrid retrieval inside the old BiLAD trainer) is not in the current parser; the index is only a review aid now.
-- Changing the file names in `data/` breaks the consumers above; keep them.
+- Our first design (retrieval loss and hybrid retrieval inside the old BiLAD trainer) is not in the current parser; we now use the index only as a review aid.
+- If we change the file names in `data/`, the consumers above break, so we keep them.

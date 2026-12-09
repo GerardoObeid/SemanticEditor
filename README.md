@@ -1,69 +1,235 @@
 # Editing Meaning, Not Just Text: Semantic Control for Reliable LLM Writing
 
-## Project status (updated 2026-11-29)
+An English **UMR (Uniform Meaning Representation) parser**, the dataset it was built with, and the tools around it: raw text -> sentence graphs -> word alignments -> document-level links (modal, temporal, coreference), then graph-based editing and a web editor. State on 2026-12-09. Every number comes from a file in this repository (named next to it); what was not measured is said so.
 
-**Goal.** Let a small LLM edit a document by editing a semantic graph of it, so that only what was asked changes. That needs (1) a parser that turns English text into accurate sentence-level UMR graphs, (2) a document layer that tracks entities and dependencies between sentences, and (3) a set of graph-editing tools with a verifier.
+The distinctive part is **how the dataset was built**: not by annotating from scratch, but by a loop in which a model proposes, rules and checks repair, and the repaired data trains a better model that proposes the next batch. Section 2 explains it.
 
-**How we are doing it.**
+## 1. The whole project in one picture
 
+```mermaid
+flowchart LR
+    T["texts<br/>490 open-licence documents<br/>dataset/corpus"] --> L["iterative loop<br/>model proposes, checks repair<br/>dataset/"]
+    R["UMR release<br/>first model and first graphs<br/>not uploaded"] --> L
+    L --> D["our dataset<br/>99 documents, 2,271 sentence graphs<br/>99 document-level annotations"]
+    D --> TR["training<br/>training/ (Kaggle T4 x2)"]
+    TR --> M["models<br/>sentence parser + document-level model<br/>models/"]
+    M --> P["pipeline<br/>text to graphs, alignments, links<br/>pipeline/"]
+    M -. "parses the next batch" .-> L
+    P --> S["serving<br/>POST /parse_document<br/>serving/"]
+    S --> W["web editor<br/>platform/"]
+    P --> G["graph editing<br/>router and tools<br/>graph_editing/"]
+    E["evaluation<br/>baselines, validator, metrics<br/>evaluation/"] -. "measures" .-> M
 ```
-gold UMR release --curate--> umr_curated --> baseline parser (BART-large, release data)
-                                                        |
-our documents (datasetGeneration/documents/) --> parser graphs --> rules, corrector, judge, review, gate --> our graphs
-                                                                                            |
-our graphs --> train --> chosen parser (Qwen3-1.7B + LoRA) --> new documents --> graph-editing tools --> editing experiments
+
+## 2. How the dataset was built: texts, model, annotate, repair, retrain
+
+We did not annotate 99 documents by hand. Each generation of the parser proposed graphs for new texts, a fixed set of rules and checks repaired them, and the repaired data trained the next generation.
+
+```mermaid
+flowchart TD
+    A["1. texts<br/>fetch open-licence documents, clean them<br/>490 kept, 36 removed"] --> B["2. a model proposes a graph per sentence"]
+    B --> C["3. deterministic rules<br/>spellings, aspect, forbidden wrappers"]
+    C --> D["4. structure gate<br/>a program with no model: invalid roles,<br/>missing aspect, unknown senses, umr-unknown"]
+    D --> E["5. judge and repair on flagged sentences<br/>accepted only if the gate passes and nothing is lost"]
+    E --> F["6. long-context audit<br/>a model reads a whole document, a second one confirms,<br/>only confirmed findings are repaired"]
+    F --> G["7. second opinions and hand fixes"]
+    G --> H["v1: 99 documents, 2,271 sentences<br/>all pass the gate"]
+    H --> I["8. train the next parser on all of it"]
+    I --> B
+    H --> J["9. document level: a model annotates each<br/>whole document, a second repairs, a validator checks"]
+    J --> K["99 annotations, 95 usable for training"]
+    K --> N["10. train the document-level model"]
 ```
 
-Documents to read: [`docs/brief.tex`](docs/brief.tex) (the current status, for a reader outside the project), [`datasetGeneration/documents/README.md`](datasetGeneration/documents/README.md) (our documents by stage and what is gold), [`datasetGeneration/README.md`](datasetGeneration/README.md) (how our graphs are made), [`docs/README_MODEL.md`](docs/README_MODEL.md) (what the baseline parser gets right and wrong), [`docs/PLAN.md`](docs/PLAN.md) (the assessment of 2026-11-16, partly superseded), [`docs/schema.md`](docs/schema.md) (the prompt and output contract of the document annotator), [`CLAUDE.md`](CLAUDE.md) (working rules). The `docs/` folder also holds [`REPO_MAP.md`](docs/REPO_MAP.md) (a layout survey).
+The loop ran three times:
 
-### 1. Parser: chosen model and baseline
+| generation | parser that proposed the graphs | what it parsed | what the data became | score on our 170 frozen test sentences |
+|---|---|---|---|---|
+| 0 | BART-large trained on the UMR release | the first 40 documents | `frozen_40_v0`: 864 sentences, kept read-only | not measured on this test (its release-test score is 0.467, another test set) |
+| 1 | Qwen3-1.7B + LoRA trained on those 40 documents (628 training sentences) | 59 new documents (`new20`, `new40`) | repaired with steps 3 to 7 | Smatch **0.717** (dev 0.691) |
+| 2 | Qwen3-1.7B + LoRA retrained on 89 documents (2,035 training sentences) | the same documents again, to measure | `v1`: 99 documents, all passing the gate | Smatch **0.740**, 170 of 170 graphs valid |
 
-- **Chosen: Qwen3-1.7B + LoRA** (`training/qwen/`, adapter in `results/qwen17_modal_final/adapter_1p7b/`). Trained on modal data from our 40 documents (train 628, dev 66, test 170 sentences), chosen from a 17-run matrix with one change per run. Test Smatch 0.717 on our 170 test sentences, dev 0.691 (`results/qwen17_modal_final/results/1.7B_modal/final_metrics.json`). Part of that test set is not fully reviewed (see `datasetGeneration/documents/README.md`).
-- **Baseline: BART-large** (`training/kaggle/train_umr.py`, run in `results/umr_a8_large_fp32/`). Trained on the release data plus silver graphs. Dev Smatch 0.506 (62 sentences), test 0.467 (61 sentences), beam 5, one seed. Its weaknesses: missing content (recall below precision), extra `say-01` roots and extra `person` nodes.
-- These numbers are on different test sets and conventions. They must not be put on one scale (see the appendix of `docs/brief.tex`).
+What each step did, with the tool and the counts from the files, is in [`dataset/data/README.md`](dataset/data/README.md) (12 steps). In short: 274 of the 2,271 sentences carry a tagged correction of steps 6 and 7, and the 40 old documents changed 58 graphs after they were frozen. The 20 `new20` documents and part of the old 40 were reviewed by the user; nobody checked every sentence of the 99 documents. The gate checks structure, not meaning.
 
-### 2. Our documents and graphs
+```mermaid
+flowchart LR
+    subgraph corpus["dataset/corpus"]
+        C1["downloads/raw.jsonl<br/>526 downloaded"] --> C2["raw.jsonl<br/>490 cleaned"]
+    end
+    subgraph data["dataset/data"]
+        D0["frozen_40_v0<br/>first 40 documents, read-only"]
+        D1["v1<br/>final sentence graphs"]
+        D2["doclevel<br/>99 annotations"]
+    end
+    C2 --> D0
+    C2 --> D1
+    D0 -. "same graphs, then repaired" .-> D1
+    D1 --> D2
+    D1 --> TS["trainsets/sentence"]
+    D2 --> TD["trainsets/doclevel"]
+```
 
-- **Training documents** (`datasetGeneration/documents/current/`): 40 documents, 864 sentences. Not all are reviewed: 20 come from the first growth batch (`datasetGeneration/documents/revision/`), which is judged but not gold.
-- **New documents** (`datasetGeneration/documents/new_docs/`): 60 documents, 1,418 sentences, parsed on 2026-11-29 with the Qwen parser (reduced vocabulary, with alignments): 1,418 of 1,418 valid, 1,416 aligned (`datasetGeneration/documents/new_docs/parsed/summary.json`). 1,406 were valid on the first pass; a 5-beam retry recovered 11 of the 12 failures and d0360-s017 was annotated by hand. Not judged or reviewed yet.
-- **In use, in total**: 100 distinct documents (union by id: the 40 and the 60 do not overlap; the batch-1 documents are inside the 40), with 2,282 sentences (864 + 1,418). Of the 490 documents in the pool, the other 390 are not used.
-- **Corpus and flow** (`datasetGeneration/`): 490 open-licence documents (20,843 sentences, the raw pool count before our filters) are parsed by the baseline. Our graphs come from deterministic rules, a corrector model, a judge and repair loop, and a gate that checks the structure. A person reviewed 123 sentences from 5 documents; that set is reviewed with a model's help, not a purely human gold.
-- **Guidelines**: `datasetGeneration/guidelines/OUR_GUIDELINES.md` (draft v1.0, 38 departures from UMR 0.9). Not signed off by annotators.
-- **Gold versus silver**: only what a person has reviewed counts as gold. Judged or parsed graphs are silver and are never used for evaluation.
+### Where we want to go: from 99 to almost 500 documents
 
-### 3. Editing and alignments
+The corpus already holds **391 documents we have not annotated yet** (18,446 sentences, mostly news, stories, encyclopedia, science and how-tos). We want to run the same loop on them, with the current parser as generation 3, to reach about **490 documents**. The English UMR release is much larger in total, but almost all of it is a conversion from AMR with no document-level layer, so our dataset is already comparable in its fully annotated part:
 
-- **Graph tools** (`graph_editing/`): a router and a registry of 22 edit tools are built. 11,565 tool applications on our 480 sentences gave valid graphs. That checks well-formedness only, not correctness. The planner, the rewrite of changed sentences and the re-parse check are not built, so no end-to-end edit has run yet.
-- **Alignments**: a rule-based aligner (`training/lora/aligner.py`) reaches F1 0.79 against the release's human alignments and aligns about 80% of our nodes. Learned alignments did not work (F1 0.09).
-- **Editing experiment** (archived in `datasetGeneration/_archive/`): on one 106-sentence document with 10 edits in a row, splitting an edit into planned tool calls kept more original sentences verbatim than a full rewrite (for `gpt-4.1-mini`: 77 of 106, against 36). Whether the graph itself is what helps has not been tested.
+| | documents | sentences | document-level relations |
+|---|---|---|---|
+| English UMR release (our copy of `umr4nlp/umr-data`, `umr_data/umr_statistics.txt`) | 584 | 31,534 | 2,287, all in the 176 documents with a full annotation (1,476 sentences); the other 569 documents are conversions with no document-level layer |
+| 2026 shared task, English training data (paper, Table 1) | 4 clean files + 570 converted files | 180 clean + 29,872 converted | not given |
+| **Ours today** | **99** | **2,271** | **18,931** links (made by a model, not by people) |
+| **Target** | **about 490** (99 + 391) | **about 20,800** | same method |
 
-### What is next
+```mermaid
+flowchart LR
+    A["corpus<br/>490 documents<br/>20,843 sentences"] --> B["done<br/>99 documents<br/>2,271 sentences"]
+    A --> C["to do<br/>391 documents<br/>18,446 sentences"]
+    C --> D["the loop of this section:<br/>propose, check, repair, review a sample"]
+    D --> E["about 490 documents<br/>with document-level links"]
+    B --> D
+    D -. "retrain, parse the next batch" .-> C
+```
 
-1. Review the 28 open sentences of the first batch and the 60 new documents, starting with the sentences the judge flagged.
-2. Decide whether `parse_docs.py` should quote bare x/y values (such as 3/4) automatically; bare values were among the causes of the 12 first-pass failures. Open, awaiting a decision.
-3. Judge the 60 documents. This costs money, so a dollar cap is needed before any Azure call.
-4. Add reviewed long examples to training, and report Smatch on long sentences next to the full test.
-5. Run Qwen3-4B on the same setting; keep 1.7B unless it gains more than 2 points.
-6. Build the planner and the re-parse check, then test whether graph-conditioned editing beats a plain rewrite.
+Two things must come before the extension: the reference-free metrics of section 5 (to see whether adding documents keeps the dataset consistent), and a person-checked sample (so the growth is measured against something real). The document counts above come from the files named in the table; the sentence counts of the corpus use the project's own sentence splitter, so they differ slightly from the 2,271 graphs of the final data.
 
-### Where things are
+## 3. The modules
+
+### `dataset/`: texts, rules and the quality-control code
+`corpus/` (download and clean), `guidelines/` (our annotation rules, 38 departures from UMR 0.9), `code/` (the gate `code/gate/check.py`, the judge and repair tools, the document-level tools; which scripts still run is in `code/README.md`), `data/` (the three folders above). Start at [`dataset/README.md`](dataset/README.md).
+
+### `training/`: fine-tuning with LoRA, locally and on Kaggle
+```mermaid
+flowchart LR
+    LIB["umr_training/<br/>shared helpers"] --> SP["sentence_parser/<br/>train and predict"]
+    LIB --> DL["doclevel/<br/>train"]
+    SP --> KG["kaggle/<br/>code zip + short notebooks"]
+    DL --> KG
+    KG --> AD["adapters and metrics<br/>copied to models/"]
+```
+Both models are small Qwen3 models adapted with LoRA, so only a few million parameters are trained. The two trainers share one library of helpers (graphs, scores, devices, checkpoints), and the Kaggle notebooks run exactly the same code: `kaggle/build_package.py` packs it into a zip and the notebook only unpacks and runs it, with nothing copied into the notebook. A run can be resumed after a stop. See [`training/README.md`](training/README.md). Not verified here: a full run on Kaggle.
+
+### `models/`: the two adapters and their numbers
+`sentence_parser/` (adapter of 2026-12-05, plus the metrics of the first adapter) and `doclevel/` (adapter, `keep_tokens.json`, metrics, predictions, training log). The weights are git-ignored (133 and 145 MB; GitHub refuses files over 100 MB). See [`models/README.md`](models/README.md).
+
+### `pipeline/`: text in, three layers out
+```mermaid
+flowchart LR
+    X["raw text"] --> S1["split sentences"]
+    S1 --> S2["sentence parser<br/>Qwen3-1.7B + LoRA"]
+    S2 --> S3["unique variables<br/>s1a, s1b, s2a ..."]
+    S3 --> S4["rule-based aligner<br/>node to words"]
+    S3 --> S5["document-level model<br/>window 6 + 8 entity-only sentences"]
+    S5 --> S6["clean and validate the links"]
+    S4 --> S7["UMR text<br/>graphs, alignments, links"]
+    S6 --> S7
+```
+`Pipeline().parse_document(text)` or `python -m pipeline.run`. One request at a time; the output is a prediction. See [`pipeline/README.md`](pipeline/README.md).
+
+### `serving/` and `platform/`: the page
+```mermaid
+flowchart LR
+    U["web editor<br/>platform/apps/web"] --> API["API<br/>platform/apps/api"]
+    API -->|"Analyze document"| SV["serving/parser<br/>POST /parse_document"]
+    SV --> PL["pipeline/"]
+    API --> DB[("sentence graphs, words, alignments,<br/>document links marked as prediction")]
+    U -. "locate an edit" .-> ED["serving/editor<br/>POST /locate"]
+```
+Saving a document never calls the model; analysis is an explicit action. Not verified live: the browser UI against the real parser.
+
+### `graph_editing/`: edit by editing the graph
+A router decides which tool an edit request needs and where it acts, and a registry of tools changes the graph; tests in `graph_editing/tests`. See [`graph_editing/README.md`](graph_editing/README.md).
+
+### `evaluation/`: checks that do not need our own labels
+```mermaid
+flowchart LR
+    PR["model predictions"] --> B["eval_baselines.py<br/>against a baseline with no model"]
+    PR --> V["UFAL validator and ju:mætf<br/>shared-task tools"]
+    PR --> N["GLiNER name coverage<br/>reference-free pilot"]
+```
+See [`evaluation/README.md`](evaluation/README.md).
+
+## 4. Results (read the limits)
+
+| layer | model / method | result | where |
+|---|---|---|---|
+| sentence graphs | Qwen3-1.7B + LoRA r32, adapter of 2026-12-05 (89 documents) | Smatch 0.740 on our 170 frozen test sentences, 170 of 170 graphs valid; measured on 2026-12-09 on the Mac with greedy decoding and the full output vocabulary; dev not scored; one seed | `models/README.md` |
+| sentence graphs | first adapter (2026-11-28, 628 training sentences) | Smatch 0.717 on the same test, dev 0.691; this adapter is archived | `models/sentence_parser/previous_run_2026-11-28/` |
+| sentence graphs | BART-large baseline on the release data | dev 0.506, test 0.467 (another test set and convention: not comparable) | `docs/BASELINE_ANALYSIS.md` |
+| alignments | rule-based aligner | node-level F1 0.79 against the release's human alignments; aligns about 80% of our nodes | `pipeline/aligner.py` |
+| document level | Qwen3-1.7B + LoRA | test 122 samples of 6 documents: F1 0.659 against 0.547 for a baseline with no model (modal 0.778 vs 0.753, temporal 0.619 vs 0.394, coref 0.410 vs 0, same_event 0.087, relation 0 on 4 links) | `models/doclevel/metrics.json`, `evaluation/` |
+
+### The basic metrics, generation by generation
+The same metrics are recomputed for every generation from saved predictions, with the same code, on the same 170 frozen test sentences (`evaluation/metrics_history.py` writes [`evaluation/METRICS.md`](evaluation/METRICS.md)):
+
+| generation | trained on | Smatch P | R | F1 | valid graphs | concept F1 | role violations | unknown predicates |
+|---|---|---|---|---|---|---|---|---|
+| 0: BART on the UMR release | release sentences | not measured on this test | | | | | | |
+| 1: Qwen3-1.7B + LoRA, 2026-11-28 | 628 sentences, 30 documents | 0.715 | 0.719 | **0.717** | 99.4% | 0.757 | 2.6% | 6.6% |
+| 2: Qwen3-1.7B + LoRA, 2026-12-05 | 2,035 sentences, 89 documents | 0.743 | 0.737 | **0.740** | 100% | 0.768 | 2.4% | 6.5% |
+
+Going from 628 to 2,035 training sentences improved every metric a little, and Smatch by 2.3 points (one seed, 170 sentences: more than the 1 to 2 point noise, not confirmed on dev). The two weak spots did not move: about 2.4% of numbered roles are not allowed by PropBank, and 6.5% of predicates get a sense that is not in the inventory. The document-level model has a table of the same kind (precision, recall and F1 per link type, against a baseline with no model) in `evaluation/METRICS.md`.
+
+**Limits.** The document-level labels were made by a model (Gemini, partly repaired by GLM) and checked by a validator, not by a person, so these numbers are agreement with the labels, not correctness. The test is 6 documents: 1 or 2 points are noise, and the modal result is inside the noise of the baseline. The training loss reached 0.019 (likely overfitting). Our conventions depart from UMR 0.9 in documented places (`dataset/guidelines/OUR_GUIDELINES.md`), so the scores are not on the scale of the 2026 shared task.
+
+## 5. Measuring graph quality: the metrics we want to build
+
+Today there is no good way to say **how good a UMR graph is**. The usual score, Smatch (and `ju:mætf` in the 2026 shared task), compares a graph with a reference graph, so it needs a gold annotation that is expensive, often incomplete, and depends on the annotation conventions of whoever made it. In the shared task, systems ranked differently under different metrics, and the organisers say that the scores depend on word alignment and on what each gold file happens to annotate. Without a measure that works on any graph, it is hard to compare conventions, hard to say whether a dataset is consistent, and therefore hard to **standardise UMR**. To our knowledge (one literature search, not exhaustive) no reference-free metric for UMR exists.
+
+We want to develop such metrics, ones that look at the graph and its text and need no reference graph:
+
+```mermaid
+flowchart LR
+    G["a graph and its text"] --> A["structure<br/>valid, allowed roles, aspect, senses<br/>BUILT: the gate, dataset/code/gate"]
+    G --> B["coverage<br/>are the names in the text in the graph?<br/>PILOT: evaluation/ne_coverage.py"]
+    G --> C["modality behaviour<br/>does a negation or a may change the value as it should?<br/>PLANNED"]
+    G --> D["consistency<br/>across sentences, and sentence graph versus document links<br/>PLANNED"]
+    G --> E["a small human sample<br/>to check that the metrics track correctness<br/>PLANNED"]
+```
+
+What exists, with its limits:
+- **Structure**: our gate (`dataset/code/gate/check.py`) rejects invalid graphs without any reference; all 2,271 final graphs pass. It checks form, not meaning.
+- **Name coverage (pilot)**: an entity extractor (GLiNER) finds proper names in the text and the metric asks whether the graph has them. On the 2026 shared-task English test it scored the gold graphs 0.91, one system 0.74 and the other 0.64, and it caught misspelled names that `ju:mætf` did not. The filter was tuned on that same test set, so the 0.91 is optimistic and needs a second, untouched set.
+- **Consistency (a first number)**: in an earlier check over 40 documents, the document-level modal links disagreed with the sentence graphs' `:modal-strength` in 19% of cases. That is a measurable inconsistency; it was not re-measured on the final data.
+- **Planned, not built**: tests of modality (the same sentence with and without a negation or a modal verb, where the right change is known), cross-sentence consistency, and a small sample checked by two people to see whether the metrics follow correctness.
+
+## 6. Quick start
+- Whole document, Mac, models in `models/` (weights are not in git): `venv/bin/python -B -m pipeline.run --text article.txt --out OUT` writes `OUT/document.umr.txt` and `OUT/result.json`.
+- Service for the page: `serving/run_parser.sh`, then `POST /parse_document {"text": "..."}` on `127.0.0.1:8101`.
+- Train on Kaggle: `venv/bin/python training/kaggle/build_package.py`, create datasets from the zips, run a notebook (see `training/kaggle/README.md`).
+- Rebuild a training set: `venv/bin/python -B dataset/code/doclevel/build_doc_training.py` (defaults reproduce `trainsets/doclevel` byte for byte).
+
+## 7. Where things are
 
 | path | what |
 |---|---|
-| `datasetGeneration/documents/` | OUR documents by stage: `current/` (the 40 the parser trains on), `revision/` (batch 1, judged, not gold), `new_docs/` (60 to parse). Read `datasetGeneration/documents/README.md` |
-| `training/qwen/` | the chosen parser (Qwen3-1.7B + LoRA): the trainer and `parse_docs.py` to parse new documents |
-| `docs/` | `brief.tex` (the status brief), `PLAN.md`, `README_MODEL.md`, `schema.md` (moved here from the root), `REPO_MAP.md` (layout survey, 2026-11-28) |
-| `datasetGeneration/` | our corpus, the parse of it, the guidelines, the current flow (`pipeline/6_improve`), and the archive of the first run (`_archive/`). Start at its README |
-| `umr_curated/` | the clean release dataset (gold and silver), used as the baseline's training input. Its build code (`umr_curation/`) is not in the project any more: the folder `legacy/` no longer exists |
-| `training/kaggle/` | the baseline trainer, its notebooks and tests |
-| `training/lora/` | LoRA fine-tuning of the baseline on our data, and the rule-based aligner (not trained yet) |
-| `graph_editing/` | the router, tools and evaluation of graph-based editing (see its README) |
-| `platform/` | the graph editor web app (TypeScript monorepo; see its README) |
-| `results/` | outputs of the runs in use (the chosen parser's adapter and the baseline) |
-| `annotation/` | parse whole documents with the OLD BART parser (the Qwen parser is `training/qwen/parse_docs.py`) |
-| `legacy/` | does not exist any more (checked 2026-11-29). It held old pipelines and old runs; the user approved its removal, and none of it is used by active code |
-| `propbank/`, `umr_data/` | frame inventory; raw UMR release (read-only source) |
-| `training/bilad/` | older code still imported by the dataset builders and tests; `training/README.md` is the record of the old phase-based results |
+| `dataset/` | corpus, guidelines, quality-control code, the data (`frozen_40_v0`, `v1`, `doclevel`) |
+| `trainsets/` | the data the trainers read |
+| `training/` | `umr_training/` (library), `sentence_parser/`, `doclevel/`, `kaggle/`, `tests/` |
+| `models/` | the two adapters, their metrics and README |
+| `pipeline/` | text to the three layers (and the rule-based aligner) |
+| `serving/` | local services; `models.json` says which model each slot uses |
+| `platform/` | the graph editor web app (TypeScript monorepo) |
+| `graph_editing/` | router and tools of graph-based editing |
+| `evaluation/` | validator, baselines, reference-free pilot, shared-task reference data |
+| `propbank/`, `umr_data/`, `umr_curated/` | PropBank frames and retriever; the UMR release scripts (data not uploaded); the PropBank concept and role inventory (`inventory.jsonl`) |
+| `docs/` | `RUN_PIPELINES.md`, `PATH_MAP.md`, `BASELINE_ANALYSIS.md`, `EXAMPLE_DOC_d0185.txt` |
+
+Things not used by the final pipeline (the BART baseline code and checkpoint, old runs, intermediate files of the dataset iterations) were moved out of the repository; `docs/PATH_MAP.md` lists them.
+
+## 8. What the UMR release was used for (and why it is not in the repository)
+The English UMR release (`umr4nlp/umr-data`, CC BY-SA 4.0) is **not uploaded**; `umr_data/README.md` says how to download it again. It was used for: (1) the first model, the BART-large baseline trained on the clean release data; (2) generation 0 of the loop above: that baseline proposed the first graphs of our own documents, which rules, judge models and a structure gate then repaired; (3) calibrating and scoring the rule-based aligner against the release's human alignments; (4) evidence for our guidelines. Without it the pipeline still runs (it needs only `umr_curated/data/inventory.jsonl`, the PropBank concept and role inventory, which stays); the BART baseline checks, the aligner's own evaluation and `graph_editing`'s `load_gold` need it.
+
+## 9. What is next
+1. Read concrete document-level predictions against the labels: which "errors" are the model's and which are gaps in the labels.
+2. Extend the dataset from 99 to about 490 documents with the same loop (section 2), after the metrics and the human-checked sample.
+3. Modal links: use the sentence graphs' `:modal-strength` as the default and the model for exceptions; the model only reaches the baseline there.
+4. Review a sample of the labels by a person (two readers), so the numbers mean correctness.
+5. Early stopping and a lower learning rate for the document-level model.
+6. Build the reference-free metrics of section 5 (modality tests and consistency first) and validate them against a small human-checked sample.
+7. Decide how the adapters are published (GitHub refuses files over 100 MB).
+8. Review the `-00` senses (after the repository is stable). `dataset/data/v1/clean_docs.jsonl` has 362 `X-00` nodes; for 166 of them (107 distinct, e.g. `leave-00` x11, `found-00` x8, `lie-00` x7) the lemma does have frames in `umr_curated/data/inventory.jsonl`. Some are adjectives that should take no sense (rule C13), some need a real frame, some may stay. Cause: `dataset/code/gate/check.py` accepts any `X-00` without checking the lemma, and the parser learned to write `-00` even when a frame exists (the pipeline demo wrote `found-00` for "founded"). Plan: make the gate flag `X-00` whose lemma has frames, review them, retrain. Also one leftover `umr-unknown-00` in d0343-s025 and two `unit-unknown` (d0252-s014, d0358-s028) to decide. Counts from 2026-12-09.
+9. Small consistency findings in the final data, found when `graph_editing` loaded all 99 documents (checked in the files, nothing changed yet): two document-level chains name a node that the final graphs no longer have (`d0053`: same-event chain with `s12v`; `d0070`: coreference chain with `s8r`); and `:polarity` is written as a relation to a node (not as `-`) in `d0011-s010` (`:polarity (h / help-01 ...)`) and `d0343-s021` (`:polarity (m / maybe)`); a third case reported for `d0298-s029` was not confirmed in a quick check.
+10. **On hold:** compare our graphs with the release gold (`evaluation/compare_with_release.py` already prints them side by side). The release gold is human annotation, ours is mostly model-proposed and then repaired, so a comparison needs a person to judge the differences, and a wider run (all 195 shared-task sentences) only measures distance, not who is right. To resume after the reference-free metrics and the human-checked sample.
 
 ---
 

@@ -65,3 +65,6 @@ dataset/guidelines/sources/umr_guidelines_0.9.md
 # training logs and third-party code that is cloned, not redistributed
 *.log
 evaluation/umrtools/
+
+# search indexes are rebuilt (propbank/build_index.py), not uploaded
+*.faiss

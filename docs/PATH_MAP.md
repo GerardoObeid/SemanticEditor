@@ -22,4 +22,4 @@
 | `training/kaggle/`, `training/lora/`, `training/bilad/` (BART baseline) | archived; `training/kaggle/` is now the Kaggle package builder |
 | `dataset/code/doclevel/predict_document.py` | `pipeline/` (archived) |
 
-Archived items are outside the repository (kept in a separate archive folder next to it, not in the push).
+We keep archived items outside the repository, in a separate archive folder next to it, not in the push.

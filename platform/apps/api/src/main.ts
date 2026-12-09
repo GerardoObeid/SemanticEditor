@@ -19,17 +19,25 @@ async function bootstrap() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
   app.use(cookieParser());
   // Origin binding happens before any guard, on the raw request.
-  app.use((req: Request, res: { status: (n: number) => { json: (b: unknown) => void } }, next: () => void) => {
-    try {
-      assertSameOrigin(req, config.API_PUBLIC_ORIGIN);
-      next();
-    } catch {
-      res.status(403).json({ code: "CSRF_ORIGIN", message: "Cross-site request refused" });
-    }
-  });
+  app.use(
+    (
+      req: Request,
+      res: { status: (n: number) => { json: (b: unknown) => void } },
+      next: () => void,
+    ) => {
+      try {
+        assertSameOrigin(req, config.API_PUBLIC_ORIGIN);
+        next();
+      } catch {
+        res.status(403).json({ code: "CSRF_ORIGIN", message: "Cross-site request refused" });
+      }
+    },
+  );
 
   await app.listen(config.API_PORT, "127.0.0.1");
-  console.log(`api listening on http://127.0.0.1:${config.API_PORT} (origin ${config.API_PUBLIC_ORIGIN})`);
+  console.log(
+    `api listening on http://127.0.0.1:${config.API_PORT} (origin ${config.API_PUBLIC_ORIGIN})`,
+  );
 }
 
 void bootstrap();

@@ -1,4 +1,11 @@
-import { ArgumentsHost, Catch, ExceptionFilter, HttpException, HttpStatus, Logger } from "@nestjs/common";
+import {
+  ArgumentsHost,
+  Catch,
+  ExceptionFilter,
+  HttpException,
+  HttpStatus,
+  Logger,
+} from "@nestjs/common";
 import type { Response } from "express";
 
 // Every error leaves the API as a problem: { code, message }. Unhandled errors
@@ -29,7 +36,10 @@ export class ProblemFilter implements ExceptionFilter {
     }
 
     if (status >= 500) {
-      this.logger.error(`unhandled error: ${message}`, exception instanceof Error ? exception.stack : undefined);
+      this.logger.error(
+        `unhandled error: ${message}`,
+        exception instanceof Error ? exception.stack : undefined,
+      );
     }
 
     response.status(status).json({ code, message });

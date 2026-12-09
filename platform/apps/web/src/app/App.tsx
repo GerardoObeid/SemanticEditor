@@ -7,6 +7,9 @@ import { NoAccessPage } from "./NoAccessPage";
 import { Shell } from "./Shell";
 import { EditorPage } from "../editor/EditorPage";
 import { AdminPage } from "./AdminPage";
+import { HomePage } from "./HomePage";
+import { DatasetPage } from "../dataset/DatasetPage";
+import { GuidelinesPage } from "../dataset/GuidelinesPage";
 
 export function App() {
   const profile = useProfile();
@@ -17,7 +20,8 @@ export function App() {
   }, [profile.data]);
 
   if (profile.isLoading) return <div className="page-loading">Loading…</div>;
-  if (profile.isError) return <div className="page-error">The API is not reachable. Is it running on port 4317?</div>;
+  if (profile.isError)
+    return <div className="page-error">The API is not reachable. Is it running on port 4317?</div>;
 
   const user = profile.data ?? null;
 
@@ -34,16 +38,20 @@ export function App() {
   // Affordances come from effective permissions; the API stays authoritative.
   const canEditor = user.permissions.includes("editor");
   const canPeople = user.permissions.includes("users.manage");
-  if (!canEditor && !canPeople) return <NoAccessPage user={user} />;
+  const canDataset = user.permissions.includes("developer");
+  if (!canEditor && !canPeople && !canDataset) return <NoAccessPage user={user} />;
 
   return (
     <Shell user={user}>
       <Routes>
-        {canEditor && <Route path="/" element={<Navigate to="/editor" replace />} />}
+        <Route path="/" element={<HomePage />} />
         {canEditor && <Route path="/editor" element={<EditorPage />} />}
         {canEditor && <Route path="/editor/:documentId" element={<EditorPage />} />}
-        {canPeople && <Route path="/people" element={<AdminPage currentUserId={user.id} />} />}
-        <Route path="*" element={<Navigate to={canEditor ? "/editor" : "/people"} replace />} />
+        {canDataset && <Route path="/dataset" element={<DatasetPage />} />}
+        {canDataset && <Route path="/dataset/guidelines" element={<GuidelinesPage />} />}
+        {canDataset && <Route path="/dataset/:documentId" element={<DatasetPage />} />}
+        {canPeople && <Route path="/people" element={<AdminPage />} />}
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Shell>
   );

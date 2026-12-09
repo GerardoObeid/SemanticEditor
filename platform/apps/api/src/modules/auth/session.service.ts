@@ -13,12 +13,17 @@ const TOUCH_INTERVAL_MS = 60 * 1000; // last-seen updates at most once a minute
 export class SessionService {
   constructor(@Inject("DB") private readonly db: ReturnType<typeof drizzle>) {}
 
-  async create(userId: string, idToken: string | null): Promise<{ token: string; csrfToken: string }> {
+  async create(
+    userId: string,
+    idToken: string | null,
+  ): Promise<{ token: string; csrfToken: string }> {
     const token = randomBytes(32).toString("base64url");
     const csrfToken = randomBytes(24).toString("base64url");
     const tokenHash = sha256(token);
     const absoluteExpiresAt = new Date(Date.now() + SESSION_ABSOLUTE_HOURS * 3600 * 1000);
-    await this.db.insert(schema.sessions).values({ userId, tokenHash, csrfToken, idToken, absoluteExpiresAt });
+    await this.db
+      .insert(schema.sessions)
+      .values({ userId, tokenHash, csrfToken, idToken, absoluteExpiresAt });
     return { token, csrfToken };
   }
 

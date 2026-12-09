@@ -31,10 +31,17 @@ async function request<T>(path: string, init: RequestInit & { json?: unknown } =
 
   if (response.status === 204) return undefined as T;
 
-  const body = (await response.json().catch(() => null)) as { code?: string; message?: string } | null;
+  const body = (await response.json().catch(() => null)) as {
+    code?: string;
+    message?: string;
+  } | null;
   if (!response.ok) {
     // 401 means the session is gone: the caller clears state and shows sign-in.
-    throw new ApiError(response.status, body?.code ?? "ERROR", body?.message ?? response.statusText);
+    throw new ApiError(
+      response.status,
+      body?.code ?? "ERROR",
+      body?.message ?? response.statusText,
+    );
   }
   return body as T;
 }

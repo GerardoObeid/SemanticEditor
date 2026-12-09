@@ -6,13 +6,20 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "pnpm --filter @semproj/mock-idp start & pnpm --filter @semproj/api dev & pnpm --filter @semproj/web dev & wait",
+    "dev": "pnpm --filter @semproj/mock-idp start & pnpm parser & pnpm --filter @semproj/api dev & pnpm --filter @semproj/web dev & wait",
+    "parser": "cd .. && exec venv/bin/python -m uvicorn app:app --app-dir serving/parser --host 127.0.0.1 --port 8101 --workers 1",
+    "parser:stop": "lsof -ti tcp:8101 | xargs -r kill",
     "dev:api": "pnpm --filter @semproj/api dev",
     "dev:web": "pnpm --filter @semproj/web dev",
     "build": "pnpm -r build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "check": "pnpm -r typecheck && pnpm -r build",
     "db:generate": "pnpm --filter @semproj/api db:generate",
     "db:migrate": "pnpm --filter @semproj/api exec node --env-file=../../.env ../../tools/local-migrate.mjs",
     "db:seed": "pnpm --filter @semproj/api db:seed"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
   }
 }

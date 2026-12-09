@@ -34,10 +34,18 @@ async function main() {
     if (flag === "--revoke") {
       await db
         .delete(schema.userPermissions)
-        .where(and(eq(schema.userPermissions.userId, user.id), eq(schema.userPermissions.permission, permission)));
+        .where(
+          and(
+            eq(schema.userPermissions.userId, user.id),
+            eq(schema.userPermissions.permission, permission),
+          ),
+        );
       console.log(`revoked ${permission} from ${email}`);
     } else {
-      await db.insert(schema.userPermissions).values({ userId: user.id, permission }).onConflictDoNothing();
+      await db
+        .insert(schema.userPermissions)
+        .values({ userId: user.id, permission })
+        .onConflictDoNothing();
       console.log(`granted ${permission} to ${email}`);
     }
   } finally {

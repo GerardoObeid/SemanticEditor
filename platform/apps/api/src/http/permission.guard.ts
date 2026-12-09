@@ -1,10 +1,17 @@
-import { CanActivate, ExecutionContext, ForbiddenException, Injectable, SetMetadata } from "@nestjs/common";
+import {
+  CanActivate,
+  ExecutionContext,
+  ForbiddenException,
+  Injectable,
+  SetMetadata,
+} from "@nestjs/common";
 import { Reflector } from "@nestjs/core";
 import { PERMISSIONS, type Permission } from "@semproj/contracts";
 
 export const PERMISSIONS_KEY = "requiredPermissions";
 
-export const RequirePermission = (...permissions: Permission[]) => SetMetadata(PERMISSIONS_KEY, permissions);
+export const RequirePermission = (...permissions: Permission[]) =>
+  SetMetadata(PERMISSIONS_KEY, permissions);
 
 // Deny by default: the permission must be an explicit row for this user. There
 // are no user levels — permissions are the only access concept. Frontend

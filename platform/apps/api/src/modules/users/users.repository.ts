@@ -14,7 +14,10 @@ export class UsersRepository {
   constructor(@Inject("DB") private readonly db: Db) {}
 
   async listAll(): Promise<Array<{ user: UserRow; permissions: Permission[] }>> {
-    const users = (await this.db.select().from(schema.users).orderBy(asc(schema.users.createdAt))) as UserRow[];
+    const users = (await this.db
+      .select()
+      .from(schema.users)
+      .orderBy(asc(schema.users.createdAt))) as UserRow[];
     const permissions = await this.permissionsFor(users.map((u) => u.id));
     return users.map((user) => ({ user, permissions: permissions.get(user.id) ?? [] }));
   }
@@ -64,10 +67,18 @@ export class UsersRepository {
       if (input.isDisabled !== undefined) patch.isDisabled = input.isDisabled;
       let updated: UserRow | undefined;
       if (Object.keys(patch).length > 0) {
-        const rows = await tx.update(schema.users).set(patch).where(eq(schema.users.id, userId)).returning();
+        const rows = await tx
+          .update(schema.users)
+          .set(patch)
+          .where(eq(schema.users.id, userId))
+          .returning();
         updated = rows[0];
       } else {
-        const rows = await tx.select().from(schema.users).where(eq(schema.users.id, userId)).limit(1);
+        const rows = await tx
+          .select()
+          .from(schema.users)
+          .where(eq(schema.users.id, userId))
+          .limit(1);
         updated = rows[0];
       }
       if (!updated) return null;
@@ -80,7 +91,9 @@ export class UsersRepository {
       let permissions: Permission[];
       if (input.permissions !== undefined) {
         await tx.delete(schema.userPermissions).where(eq(schema.userPermissions.userId, userId));
-        permissions = input.permissions.filter((p) => (PERMISSIONS as readonly string[]).includes(p));
+        permissions = input.permissions.filter((p) =>
+          (PERMISSIONS as readonly string[]).includes(p),
+        );
         if (permissions.length > 0) {
           const rows = await tx
             .insert(schema.userPermissions)
@@ -103,12 +116,16 @@ export class UsersRepository {
     const map = new Map<string, Permission[]>();
     if (userIds.length === 0) return map;
     const rows = await this.db
-      .select({ userId: schema.userPermissions.userId, permission: schema.userPermissions.permission })
+      .select({
+        userId: schema.userPermissions.userId,
+        permission: schema.userPermissions.permission,
+      })
       .from(schema.userPermissions)
       .where(inArray(schema.userPermissions.userId, userIds));
     for (const row of rows) {
       const list = map.get(row.userId) ?? [];
-      if ((PERMISSIONS as readonly string[]).includes(row.permission)) list.push(row.permission as Permission);
+      if ((PERMISSIONS as readonly string[]).includes(row.permission))
+        list.push(row.permission as Permission);
       map.set(row.userId, list);
     }
     return map;

@@ -21,16 +21,23 @@ if (files.length === 0) throw new Error("no migrations found in apps/api/drizzle
 const journal = JSON.parse(await readFile(new URL("meta/_journal.json", migrationsDir), "utf8"));
 const expected = journal.entries.map((e) => `${e.tag}.sql`);
 const same = expected.length === files.length && expected.every((f, i) => f === files[i]);
-if (!same) throw new Error(`migration files do not match the journal:\n  journal: ${expected.join(", ")}\n  files:   ${files.join(", ")}`);
+if (!same)
+  throw new Error(
+    `migration files do not match the journal:\n  journal: ${expected.join(", ")}\n  files:   ${files.join(", ")}`,
+  );
 
 const client = new pg.Client({ connectionString: url });
 await client.connect();
 try {
   await client.query("BEGIN");
   await client.query("SELECT pg_advisory_xact_lock(72401)"); // platform migrations lock
-  await client.query(`CREATE TABLE IF NOT EXISTS migrations (tag text PRIMARY KEY, hash text NOT NULL, applied_at timestamptz NOT NULL DEFAULT now())`);
+  await client.query(
+    `CREATE TABLE IF NOT EXISTS migrations (tag text PRIMARY KEY, hash text NOT NULL, applied_at timestamptz NOT NULL DEFAULT now())`,
+  );
 
-  const applied = new Set((await client.query("SELECT tag, hash FROM migrations")).rows.map((r) => `${r.tag}:${r.hash}`));
+  const applied = new Set(
+    (await client.query("SELECT tag, hash FROM migrations")).rows.map((r) => `${r.tag}:${r.hash}`),
+  );
   for (const file of files) {
     const tag = file.replace(/\.sql$/, "");
     const sql = await readFile(new URL(file, migrationsDir), "utf8");

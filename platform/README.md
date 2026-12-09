@@ -1,116 +1,117 @@
 # Semantic Graph Editor
 
-The graph-based text editing tool (SEMPROJ `platform/`): write or paste text and watch every
-sentence become a semantic graph while you write. A TypeScript monorepo: a NestJS modular
-monolith API and an independent React build, PostgreSQL through Drizzle. This is the
-**structure and the basics**: a public landing page, sign-in, document editor, graph
-visualization, debug mode, a People & access dashboard, and the adapter seams where the UMR
-models will plug in when they are ready.
+The platform of the SEMPROJ semester project: write or paste a text, and each sentence is
+shown as its semantic graph (UMR, PENMAN) while you write. The editor works on the whole
+document; the graph is the document's graph, sentences connected in reading order.
 
-Architecture decisions inherited from the reference design: presentation → application →
-domain; infrastructure implements application ports; `app.module.ts` / `infrastructure.module.ts`
-is the composition root; HTTP validation (Zod, from `packages/contracts`) happens before use
-cases; opaque backend-managed sessions; deny-by-default permissions attached to **users**
-(no organizations, no audit log for now).
+A TypeScript monorepo: a NestJS modular monolith API, a React web app, Zod contracts shared by
+both, PostgreSQL through Drizzle. The model (the Qwen3-1.7B LoRA sentence parser) runs as a
+separate service.
 
 ## Quick start
 
 ```bash
-bash tools/local-up.sh     # .env, deps, PostgreSQL (15477), migrations, seed
-pnpm dev                   # mock OIDC (15478) + API (4317) + web (4318)
+bash tools/local-up.sh     # .env, dependencies, PostgreSQL (15477), migrations, seed
+pnpm dev                   # mock OIDC (15478), parser (8101), API (4317), web (4318)
 ```
 
-Open http://127.0.0.1:4318. Unauthenticated visitors see the **landing page** explaining the
-project, with one **Sign in** button and a **create account** form (a new account can use the editor
-and create documents right away). The mock provider accepts any email as username, any password;
-the subject is the email. Seeded users (access is per person, there are no user levels):
+Open http://127.0.0.1:4318. Visitors who are not signed in see the landing page. The mock
+identity provider accepts any password; the subject is the email. Seeded accounts:
 
-| user | permissions |
-|---|---|
-| `admin@semproj.dev` | editor, editor.debug, users.manage |
-| `writer@semproj.dev` | editor |
-| `reader@semproj.dev` | none (account-not-set-up screen) |
+| account              | permissions                                               |
+| -------------------- | --------------------------------------------------------- |
+| `admin@semproj.dev`  | editor, editor.debug, users.manage                        |
+| `writer@semproj.dev` | editor                                                    |
+| `reader@semproj.dev` | none (the "Account not set up" page, with a request form) |
 
-Accounts reach the platform two ways: **self-registered on the landing page** (they get the
-editor permission immediately) or **created by a manager in People & access** (with the
-permissions chosen there). Grant from
-the terminal with `pnpm --filter api user:grant <email> <editor|editor.debug|users.manage> [--revoke]`.
+Permissions are per user (rows in `user_permissions`), deny by default. There are no
+organizations and no user levels.
+
+Operator command, from the terminal:
+
+```bash
+pnpm --filter @semproj/api user:grant <email> <editor|editor.debug|developer|users.manage> [--revoke]
+```
 
 ## What works today
 
-- **Sign-in**: OIDC authorization-code flow with PKCE (`openid-client`), the transaction
-  (verifier/state/nonce) bound to the browser by a short-lived signed HttpOnly cookie; the
-  callback consumes it, matches or creates the user by `(issuer, subject)`, and issues an
-  opaque session cookie (server stores the SHA-256 hash, CSRF token, 8 h absolute /
-  30 min idle expiry). Logout revokes the session and ends the provider session via
-  RP-initiated logout (`id_token_hint`); a later sign-in asks for credentials again.
-- **Editor**: create a document (write or paste), title + text, save (sentences are split
-  and stored; saving changed text drops the stale graphs), Analyze runs the parser adapter
-  over every sentence and stores one graph per sentence (status, PENMAN source, nodes/edges).
-- **Graph visualization**: per-sentence SVG view next to the text, with node kinds
-  (root/event/entity/concept), roles on the edges, and the raw PENMAN in a collapsible panel.
-- **Debug mode**: every parse run records its decision trace (LOCATE → PLAN → EXECUTE →
-  VERIFY → COMMIT); the debug panel in the web lets a user with `editor.debug` pick a run and
-  read the steps. Users without the permission get 403; documents of other users answer 404.
-- **People & access**: a `users.manage` dashboard (web route `/people`, API under `/api/users`)
-  that lists users, creates accounts (provisioning: the row is keyed on `(issuer, subject)`,
-  so the first sign-in lands with the granted access), grants/revokes permissions, and
-  disables accounts (which revokes their live sessions). A manager cannot disable their own
-  account. Accounts created for the mock provider key on the email, which is its subject
-  convention — a real IdP must provision by its real subject.
-- **Model seam**: the editor depends on the `GraphParser` port only. `GRAPH_PARSER_MODE`
-  chooses the adapter: `fixture` (deterministic placeholder graphs, development default),
-  `http` (POST `/parse` to `GRAPH_PARSER_URL`; the contract for the future model server is in
-  `apps/api/src/modules/editor/ports/graph-parser.port.ts`), `unavailable` (503).
-  Fixtures are refused in production.
+- **Sign-in** (OIDC, authorization code with PKCE): the transaction is bound to the browser by a
+  short-lived signed cookie. The session is opaque, stored as a SHA-256 hash with a CSRF token,
+  8 h absolute and 30 min idle expiry. Logout also ends the provider session.
+- **Editor**: write or paste a text; saving keeps the graphs of unchanged sentences and parses
+  again only the new or edited ones (`domain/match-sentences.ts`). The graph view has zoom, drag
+  to pan, a PENMAN view, and a full-size mode (Esc leaves it). Parse decisions are recorded per
+  run; users with `editor.debug` can read them in the debug panel.
+- **Access requests**: any account can ask for `editor`, `editor.debug` or `developer`. Only
+  `users.manage` approves or denies, in People & access, where pending requests show a counter.
+  `users.manage` is never requested.
+- **Display name**: each account edits its own name from the header (pencil).
+- **Home**: the project paragraph, the account's access, and its documents.
+- **Dataset construction** (`developer`): our documents by stage, with each sentence's graph,
+  alignments and document-level links, read-only.
+- **Guidelines** (`developer`): our annotation rules, with each citation of the official UMR 0.9
+  sections opening its original text.
 
 ## Project structure
 
 ```text
 apps/api/src/
-  config.ts                environment parsing (fixture refused in production)
-  app.module.ts            composition root: providers + global guards + problem filter
-  infrastructure.module.ts CONFIG / DB / GRAPH_PARSER adapters (the composition seam)
-  database/                Drizzle schema, client, seed
-  http/                    AuthGuard, PermissionGuard, CsrfGuard, ZodValidationPipe, ProblemFilter
-  modules/auth/            OIDC (openid-client), opaque sessions, sign-in/callback/logout/me
-  modules/users/           People & access: list, create (provisioning), role/permissions/disable
-  modules/editor/
-    controller/service     use cases; ownership is a predicate of every query
-    domain/                pure logic: sentence splitting, placeholder graphs, graph invariants
-    ports/graph-parser.port.ts   the model seam (fixture adapter implements it today)
-    adapters/              fixture | http | unavailable parser adapters
-    editor.repository.ts   all Drizzle access, transactions for document+sentences
+  config.ts                  environment parsing (fixture parser refused in production)
+  app.module.ts              composition root
+  database/                  Drizzle schema, client, seed
+  http/                      guards (auth, permission, CSRF), validation, problem filter
+  modules/auth/              OIDC, sessions, sign-in / callback / logout / me, display name
+  modules/users/             user administration (operator tools)
+  modules/access/            access requests
+  modules/dataset/           read-only dataset and guidelines bundles
+  modules/editor/            documents, sentences, graphs, parser port and adapters
+apps/api/data/               generated bundles (git-ignored; see below)
 apps/web/src/
-  app/                     landing page, shell, People & access, account-not-set-up, routes
-  editor/                  editor page (text, sentence strip, graph, debug panel)
-  graph/GraphView.tsx      dependency-free SVG graph rendering
-  lib/                     typed HTTP client (CSRF header, no 4xx retries), query keys
-packages/contracts/        Zod schemas shared by API validation and web types; endpoint list
-tools/                     local-up.sh, local-migrate.mjs, mock-idp (oidc-provider)
-apps/api/drizzle/          generated migrations (checked in)
+  app/                       landing, shell, home, People & access, access requests, app.css
+  editor/                    editor page, debug panel
+  dataset/                   Dataset construction and Guidelines pages
+  graph/                     SVG graph view, PENMAN formatting
+  lib/                       typed HTTP client, hooks, query keys
+packages/contracts/          Zod schemas and endpoint names shared by API and web
+tools/                       build_dataset_bundle.py, build_guidelines_bundle.py, local-up.sh, mock-idp
+apps/api/drizzle/            generated migrations (checked in)
 ```
+
+## Data bundles
+
+`apps/api/data/` holds two files that the API serves read-only. They are generated, not versioned:
+
+```bash
+venv/bin/python platform/tools/build_dataset_bundle.py     # reads dataset/data
+venv/bin/python platform/tools/build_guidelines_bundle.py  # reads dataset/guidelines
+```
+
+The dataset bundle reads the final data: sentence graphs from `dataset/data/v1/clean_docs.jsonl` (the 40 training documents are the `old40` rows, for their split and original text), silver document-level annotation from `dataset/data/doclevel/*.json`, and domain and source from `dataset/corpus/raw.jsonl`. Word alignments are computed by the rule-based aligner (`pipeline/aligner.py`).
 
 ## Commands
 
 ```bash
-pnpm check                       # typecheck + build all packages
-pnpm db:generate                 # generate a migration after changing the Drizzle schema
-pnpm db:migrate                  # apply migrations as the migration role (advisory lock)
-pnpm db:seed                     # (re)seed the three users and their permissions
-docker compose stop              # stop PostgreSQL, keep the volume
+pnpm check        # typecheck and build of contracts, api and web
+pnpm db:generate  # migration after a Drizzle schema change
+pnpm db:migrate   # apply migrations as the migration role
+pnpm db:seed      # (re)seed the three accounts
 ```
 
-## Deliberate simplifications (change with a reason)
+## Known gaps
 
-- No organizations, no user levels, no audit log: access is a list of permissions as rows on
-  the user (`user_permissions`), read for each request. The reference design's org/owner/staff
-  and role layers were dropped on purpose; if a permission set needs grouping later, that is a
-  deliberate new decision.
-- No tickets module yet; the Help/ticket pattern can be added following the same module shape.
-- The session cookie is `SameSite=Lax`, not `Secure`, and CSRF demands an exact `Origin`
-  match — correct for the loopback dev origins; revisit with deployment.
-- Migrations run as `semproj_migrator`; the runtime role `semproj_app` has only
-  SELECT/INSERT/UPDATE/DELETE (enforced by `local-up.sh`, which also grants table privileges).
-- The fixture parser is a placeholder, clearly labeled in the graph nodes (`placeholder: true`)
-  and in the debug trace; never a source of truth about the text.
+- No automated tests yet. Permissions, access requests and migrations are checked by hand.
+- The session cookie is `SameSite=Lax` and not `Secure`; the origin check is exact. Both must
+  change before deployment (see `DEPLOY_AZURE.md`).
+- Editing actions (developer annotation, graph edits, export for training) are not built.
+- The graph-versus-text question is not measured yet: the platform must make an ablation
+  (rewrite with and without the graph) a first-class experiment before claiming a benefit.
+- Dataset documents are shared; concurrent edits of one sentence need a rule, not decided yet.
+- Before outside collaborators get access to the dataset, its licence and annotators must be
+  recorded (the release licence is CC BY-SA 4.0, see `umr_curated/README.md`).
+
+## Decisions still open (for the user)
+
+1. Writers: parse on every save, or only when the graph is opened? (Recommendation: every save.)
+2. Writers' texts are never used for training unless the writer opts in per document.
+3. Developer edits: free PENMAN validated on save first, or structured tools?
+4. Do developer annotations need a second developer's acceptance before export?

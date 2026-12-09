@@ -7,11 +7,20 @@ import { PermissionGuard } from "./http/permission.guard";
 import { ProblemFilter } from "./http/problem.filter";
 import { AuthModule } from "./modules/auth/auth.module";
 import { EditorModule } from "./modules/editor/editor.module";
+import { DatasetModule } from "./modules/dataset/dataset.module";
 import { UsersModule } from "./modules/users/users.module";
+import { AccessModule } from "./modules/access/access.module";
 
 // Composition root: the only place that knows all implementations.
 @Module({
-  imports: [InfrastructureModule, AuthModule, EditorModule, UsersModule],
+  imports: [
+    InfrastructureModule,
+    AuthModule,
+    EditorModule,
+    UsersModule,
+    DatasetModule,
+    AccessModule,
+  ],
   providers: [
     { provide: APP_FILTER, useClass: ProblemFilter },
     { provide: APP_GUARD, useClass: AuthGuard },

@@ -6,6 +6,8 @@ export class UnavailableParser implements GraphParser {
   readonly name = "unavailable";
 
   async parse(_input: ParserInput): Promise<ParserOutput> {
-    throw new ParserUnavailableError("no graph parser is configured (GRAPH_PARSER_MODE=unavailable)");
+    throw new ParserUnavailableError(
+      "no graph parser is configured (GRAPH_PARSER_MODE=unavailable)",
+    );
   }
 }

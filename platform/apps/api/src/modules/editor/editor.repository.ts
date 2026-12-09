@@ -2,8 +2,15 @@ import { and, asc, desc, eq, inArray } from "drizzle-orm";
 import { Inject, Injectable } from "@nestjs/common";
 import { drizzle } from "drizzle-orm/node-postgres";
 import * as schema from "../../database/schema";
-import type { GraphEdge, GraphNode, SentenceGraph } from "@semproj/contracts";
+import type {
+  DocumentAnalysis,
+  GraphEdge,
+  GraphNode,
+  SentenceGraph,
+  StoredAnalysis,
+} from "@semproj/contracts";
 import type { ParserOutput } from "./ports/graph-parser.port";
+import { matchSentences } from "./domain/match-sentences";
 
 type Db = ReturnType<typeof drizzle>;
 
@@ -40,7 +47,12 @@ export class EditorRepository {
     return this.db.transaction(async (tx) => {
       const inserted = await tx
         .insert(schema.documents)
-        .values({ userId: input.userId, title: input.title, source: input.source, text: input.text })
+        .values({
+          userId: input.userId,
+          title: input.title,
+          source: input.source,
+          text: input.text,
+        })
         .returning();
       const document = inserted[0]!;
       // An empty document has no sentences; values([]) is not a valid insert.
@@ -73,15 +85,48 @@ export class EditorRepository {
 
       let sentences: SentenceRow[];
       if (input.sentences !== undefined) {
-        // Text changed: replace the sentence rows and drop their graphs; a graph
-        // that no longer matches its sentence must never be served.
-        await tx.delete(schema.sentences).where(eq(schema.sentences.documentId, documentId));
-        sentences = input.sentences.length
-          ? ((await tx
-              .insert(schema.sentences)
-              .values(input.sentences.map((text, idx) => ({ documentId, idx, text })))
-              .returning()) as SentenceRow[])
-          : [];
+        // Text changed: sentences whose text is unchanged keep their row (and graph);
+        // removed or edited sentences lose theirs, so only those need a new parse.
+        const old = (await tx
+          .select()
+          .from(schema.sentences)
+          .where(eq(schema.sentences.documentId, documentId))
+          .orderBy(asc(schema.sentences.idx))) as SentenceRow[];
+        const match = matchSentences(old, input.sentences);
+        if (match.removedIds.length > 0) {
+          await tx.delete(schema.sentences).where(inArray(schema.sentences.id, match.removedIds));
+        }
+        // Move every surviving row out of the way first: (documentId, idx) is unique.
+        const survivors = old.filter((s) => !match.removedIds.includes(s.id));
+        if (survivors.length > 0) {
+          await tx
+            .update(schema.sentences)
+            .set({ idx: sql`-1 - ${schema.sentences.idx}` })
+            .where(
+              inArray(
+                schema.sentences.id,
+                survivors.map((s) => s.id),
+              ),
+            );
+        }
+        for (let newIdx = 0; newIdx < input.sentences.length; newIdx++) {
+          const keptId = match.keptIds[newIdx];
+          if (keptId) {
+            await tx
+              .update(schema.sentences)
+              .set({ idx: newIdx })
+              .where(eq(schema.sentences.id, keptId));
+          }
+        }
+        const fresh = input.sentences
+          .map((text, idx) => ({ documentId, idx, text }))
+          .filter((_, idx) => !match.keptIds[idx]);
+        if (fresh.length > 0) await tx.insert(schema.sentences).values(fresh);
+        sentences = (await tx
+          .select()
+          .from(schema.sentences)
+          .where(eq(schema.sentences.documentId, documentId))
+          .orderBy(asc(schema.sentences.idx))) as SentenceRow[];
       } else {
         sentences = (await tx
           .select()
@@ -104,10 +149,16 @@ export class EditorRepository {
       .where(eq(schema.documents.userId, userId))
       .groupBy(schema.documents.id)
       .orderBy(desc(schema.documents.updatedAt));
-    return rows.map((r) => ({ ...(r.document as DocumentRow), sentenceCount: Number(r.sentenceCount) }));
+    return rows.map((r) => ({
+      ...(r.document as DocumentRow),
+      sentenceCount: Number(r.sentenceCount),
+    }));
   }
 
-  async getDocument(documentId: string, userId: string): Promise<{ document: DocumentRow; sentences: SentenceRow[] } | null> {
+  async getDocument(
+    documentId: string,
+    userId: string,
+  ): Promise<{ document: DocumentRow; sentences: SentenceRow[] } | null> {
     const found = await this.db
       .select()
       .from(schema.documents)
@@ -137,9 +188,22 @@ export class EditorRepository {
     adapterName: string,
     failures: Map<number, { status: string; error: string }>,
   ): Promise<void> {
+    // A sentence edited while its parse was running has a new row (or none): its
+    // result must be dropped, not written against a deleted id.
+    const candidateIds = [...sentenceIdsByIndex.values()];
+    const existing = new Set(
+      candidateIds.length
+        ? (
+            await this.db
+              .select({ id: schema.sentences.id })
+              .from(schema.sentences)
+              .where(inArray(schema.sentences.id, candidateIds))
+          ).map((r) => r.id)
+        : [],
+    );
     for (const result of output.results) {
       const sentenceId = sentenceIdsByIndex.get(result.index);
-      if (!sentenceId) continue;
+      if (!sentenceId || !existing.has(sentenceId)) continue;
       await this.db
         .insert(schema.sentenceGraphs)
         .values({
@@ -149,6 +213,8 @@ export class EditorRepository {
           penman: result.penman,
           nodes: result.nodes,
           edges: result.edges,
+          words: [],
+          alignment: {},
           parsedAt: new Date(),
         })
         .onConflictDoUpdate({
@@ -159,6 +225,8 @@ export class EditorRepository {
             penman: result.penman,
             nodes: result.nodes,
             edges: result.edges,
+            words: [],
+            alignment: {},
             error: null,
             parsedAt: new Date(),
           },
@@ -166,7 +234,7 @@ export class EditorRepository {
     }
     for (const [index, failure] of failures) {
       const sentenceId = sentenceIdsByIndex.get(index);
-      if (!sentenceId) continue;
+      if (!sentenceId || !existing.has(sentenceId)) continue;
       await this.db
         .insert(schema.sentenceGraphs)
         .values({
@@ -209,6 +277,8 @@ export class EditorRepository {
         penman: row.graph.penman ?? undefined,
         nodes: (row.graph.nodes as GraphNode[]) ?? [],
         edges: (row.graph.edges as GraphEdge[]) ?? [],
+        words: (row.graph.words as string[]) ?? [],
+        alignment: (row.graph.alignment as Record<string, number[]>) ?? {},
         error: row.graph.error ?? undefined,
         parsedAt: row.graph.parsedAt.toISOString(),
       });
@@ -216,7 +286,11 @@ export class EditorRepository {
     return byIndex;
   }
 
-  async recordRun(input: { documentId: string; adapter: string; steps: unknown[] }): Promise<string> {
+  async recordRun(input: {
+    documentId: string;
+    adapter: string;
+    steps: unknown[];
+  }): Promise<string> {
     const inserted = await this.db
       .insert(schema.parseRuns)
       .values({ documentId: input.documentId, adapter: input.adapter, steps: input.steps })
@@ -224,7 +298,10 @@ export class EditorRepository {
     return inserted[0]!.id;
   }
 
-  async getRun(documentId: string, runId: string): Promise<{ adapter: string; startedAt: Date; steps: unknown[] } | null> {
+  async getRun(
+    documentId: string,
+    runId: string,
+  ): Promise<{ adapter: string; startedAt: Date; steps: unknown[] } | null> {
     const rows = await this.db
       .select()
       .from(schema.parseRuns)
@@ -235,9 +312,16 @@ export class EditorRepository {
     return { adapter: run.adapter, startedAt: run.startedAt, steps: run.steps as unknown[] };
   }
 
-  async listRuns(documentId: string, limit = 10): Promise<Array<{ id: string; adapter: string; startedAt: Date }>> {
+  async listRuns(
+    documentId: string,
+    limit = 10,
+  ): Promise<Array<{ id: string; adapter: string; startedAt: Date }>> {
     const rows = await this.db
-      .select({ id: schema.parseRuns.id, adapter: schema.parseRuns.adapter, startedAt: schema.parseRuns.startedAt })
+      .select({
+        id: schema.parseRuns.id,
+        adapter: schema.parseRuns.adapter,
+        startedAt: schema.parseRuns.startedAt,
+      })
       .from(schema.parseRuns)
       .where(eq(schema.parseRuns.documentId, documentId))
       .orderBy(desc(schema.parseRuns.startedAt))
@@ -245,17 +329,79 @@ export class EditorRepository {
     return rows;
   }
 
+  // Stores a whole-document analysis: every sentence graph (with its words and alignment) and the
+  // document-level links, replacing what was there. Returns what the API answers.
+  async storeAnalysis(
+    documentId: string,
+    analysis: DocumentAnalysis,
+    sentenceIds: Map<number, string>,
+    parserName: string,
+  ): Promise<StoredAnalysis> {
+    const analyzedAt = new Date();
+    await this.db.transaction(async (tx) => {
+      for (const s of analysis.sentences) {
+        const sentenceId = sentenceIds.get(s.n - 1);
+        if (!sentenceId) continue;
+        const values = {
+          status: s.valid ? "parsed" : "failed",
+          parser: parserName,
+          penman: s.valid ? s.penman : null,
+          nodes: s.valid ? s.nodes : [],
+          edges: s.valid ? s.edges : [],
+          words: s.words,
+          alignment: s.alignment,
+          error: s.valid ? null : "no valid graph from the parser",
+          parsedAt: analyzedAt,
+        };
+        await tx
+          .insert(schema.sentenceGraphs)
+          .values({ sentenceId, ...values })
+          .onConflictDoUpdate({ target: schema.sentenceGraphs.sentenceId, set: values });
+      }
+      const links = {
+        analyzedAt,
+        annotation: analysis.annotation,
+        problems: analysis.problems,
+        leftOut: analysis.leftOut,
+        umrText: analysis.umrTxt,
+        seconds: String(analysis.seconds),
+      };
+      await tx
+        .insert(schema.documentAnalyses)
+        .values({ documentId, ...links })
+        .onConflictDoUpdate({ target: schema.documentAnalyses.documentId, set: links });
+    });
+    return storedFrom((await this.getAnalysis(documentId))!);
+  }
+
+  async getAnalysis(
+    documentId: string,
+  ): Promise<typeof schema.documentAnalyses.$inferSelect | null> {
+    const rows = await this.db
+      .select()
+      .from(schema.documentAnalyses)
+      .where(eq(schema.documentAnalyses.documentId, documentId))
+      .limit(1);
+    return rows[0] ?? null;
+  }
+
   async sentenceIdsForIndexes(documentId: string, indexes: number[]): Promise<Map<number, string>> {
     if (indexes.length === 0) return new Map();
     const rows = await this.db
       .select({ id: schema.sentences.id, idx: schema.sentences.idx })
       .from(schema.sentences)
-      .where(and(eq(schema.sentences.documentId, documentId), inArray(schema.sentences.idx, indexes)));
+      .where(
+        and(eq(schema.sentences.documentId, documentId), inArray(schema.sentences.idx, indexes)),
+      );
     return new Map(rows.map((r) => [r.idx, r.id]));
   }
 
   // Prompts belong to the document's owner; ownership is a predicate of the query.
-  async createPrompt(input: { documentId: string; userId: string; text: string }): Promise<PromptRow> {
+  async createPrompt(input: {
+    documentId: string;
+    userId: string;
+    text: string;
+  }): Promise<PromptRow> {
     const inserted = await this.db
       .insert(schema.documentPrompts)
       .values({ documentId: input.documentId, userId: input.userId, text: input.text })
@@ -268,7 +414,9 @@ export class EditorRepository {
       .select({ prompt: schema.documentPrompts })
       .from(schema.documentPrompts)
       .innerJoin(schema.documents, eq(schema.documentPrompts.documentId, schema.documents.id))
-      .where(and(eq(schema.documentPrompts.documentId, documentId), eq(schema.documents.userId, userId)))
+      .where(
+        and(eq(schema.documentPrompts.documentId, documentId), eq(schema.documents.userId, userId)),
+      )
       .orderBy(desc(schema.documentPrompts.createdAt))
       .limit(limit);
     return rows.map((r) => r.prompt as PromptRow);
@@ -281,3 +429,16 @@ function sqlCount() {
 }
 
 type PromptRow = typeof schema.documentPrompts.$inferSelect;
+
+// The stored links, as the API answers them.
+export function storedFrom(row: typeof schema.documentAnalyses.$inferSelect): StoredAnalysis {
+  return {
+    prediction: true,
+    analyzedAt: row.analyzedAt.toISOString(),
+    annotation: row.annotation as StoredAnalysis["annotation"],
+    problems: row.problems as string[],
+    leftOut: row.leftOut as number[],
+    umrText: row.umrText,
+    seconds: Number(row.seconds),
+  };
+}

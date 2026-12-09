@@ -59,7 +59,10 @@ export class UsersService {
   ): Promise<UserAdmin | null> {
     if (userId === actor.id && input.isDisabled) {
       // A manager cannot lock themselves out of account administration.
-      throw new HttpException({ code: "SELF_DISABLE", message: "You cannot disable your own account" }, 409);
+      throw new HttpException(
+        { code: "SELF_DISABLE", message: "You cannot disable your own account" },
+        409,
+      );
     }
     const updated = await this.repository.update(userId, input);
     if (!updated) return null;

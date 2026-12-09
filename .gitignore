@@ -68,3 +68,6 @@ evaluation/umrtools/
 
 # search indexes are rebuilt (propbank/build_index.py), not uploaded
 *.faiss
+
+# deployment notes stay local (account and infrastructure details)
+platform/DEPLOY_AZURE.md

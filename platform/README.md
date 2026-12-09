@@ -101,7 +101,7 @@ pnpm db:seed      # (re)seed the three accounts
 
 - We have no automated tests yet. We check permissions, access requests and migrations by hand.
 - The session cookie is `SameSite=Lax` and not `Secure`; the origin check is exact. We must change both
-  before deployment (see `DEPLOY_AZURE.md`).
+  before deployment.
 - We have not built the editing actions (developer annotation, graph edits, export for training).
 - We have not measured the graph-versus-text question yet: before we claim a benefit, the platform must make an ablation
   (rewrite with and without the graph) a first-class experiment.

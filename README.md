@@ -231,6 +231,9 @@ The English UMR release (`umr4nlp/umr-data`, CC BY-SA 4.0) is **not uploaded**; 
 9. Small consistency findings in the final data, which we found when `graph_editing` loaded all 99 documents (we checked them in the files and have changed nothing yet): two document-level chains name a node that the final graphs no longer have (`d0053`: same-event chain with `s12v`; `d0070`: coreference chain with `s8r`); and `:polarity` is written as a relation to a node (not as `-`) in `d0011-s010` (`:polarity (h / help-01 ...)`) and `d0343-s021` (`:polarity (m / maybe)`). A third case reported for `d0298-s029` we could not confirm in a quick check.
 10. **On hold:** compare our graphs with the release gold (`evaluation/compare_with_release.py` already prints them side by side). The release gold is human annotation, while ours is mostly model-proposed and then repaired, so a comparison needs a person to judge the differences, and a wider run (all 195 shared-task sentences) only measures distance, not who is right. We will resume after the reference-free metrics and the human-checked sample.
 
+## 10. Licences
+The source texts come from open datasets on the Hugging Face hub, each under the licence its dataset card states; `dataset/corpus/downloads/sources.json` records the licence of every source. Two of them are share-alike: English Wikipedia (CC BY-SA 3.0 and GFDL) and TinyStories (CDLA-Sharing-1.0), so anything that redistributes their text, including our graphs with their sentences, has to keep compatible terms. The UMR release (CC BY-SA 4.0) and the shared task's tools (`umrtools`) are not in this repository; follow their own licences when you download them. We have not chosen a licence for our own code yet.
+
 ---
 
 ## Overview

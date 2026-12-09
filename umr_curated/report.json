@@ -1,0 +1,129 @@
+{
+ "build": {
+  "raw_blocks": {
+   "blocks": 31534,
+   "gold": 627,
+   "partial": 30058,
+   "not_in_release": 849
+  },
+  "usable_after_validity": 30458,
+  "quarantined": {
+   "invalid_graph": 4,
+   "no_alphanumeric_text": 1
+  },
+  "duplicate_gold_documents_removed": {
+   "english_umr-0006": "english_umr-0001",
+   "english_umr-0231": "english_umr-0002",
+   "english_umr-0008": "english_umr-0003",
+   "english_umr-0580": "english_umr-0004",
+   "english_umr-0007": "english_umr-0005",
+   "english_umr-0057": "english_umr-0020"
+  },
+  "gold_blocks_removed_as_duplicate_document": 208,
+  "gold_documents_kept": 88,
+  "unique_gold_texts": 410,
+  "gold_clusters": 88,
+  "eval_target_each": 62,
+  "cluster_cap_sentences": 13,
+  "eval_clusters": 65,
+  "unique_silver_texts": 13291,
+  "silver_notes": {
+   "silver_dropped_text_also_gold": 1,
+   "silver_texts_with_several_graphs": 1872,
+   "silver_texts_no_majority_kept_largest_graph": 1135,
+   "  of which minecraft (largest)": 1101
+  },
+  "silver_dropped": {
+   "silver_in_eval_article": 2218,
+   "silver_short_fragment": 965,
+   "silver_minecraft_cap": 0
+  },
+  "minecraft_docs": 348,
+  "minecraft_kept": 8490,
+  "minecraft_frac": 1000000000.0,
+  "nonminecraft_silver_kept": 1618,
+  "splits": {
+   "train": {
+    "gold": 287,
+    "partial": 10108
+   },
+   "dev": {
+    "gold": 62
+   },
+   "test": {
+    "gold": 61
+   }
+  },
+  "gold_clusters_per_split": {
+   "dev": 35,
+   "test": 30
+  },
+  "dev_test_with_alternates": {
+   "dev": 0,
+   "test": 0
+  }
+ },
+ "minecraft_gate": {
+  "gate": {
+   "min_docs": 2,
+   "min_agreement": 0.9,
+   "min_words": 6,
+   "min_triples": 8,
+   "template_cap": 3,
+   "min_pool": 300
+  },
+  "candidates": 8490,
+  "annotated_in_2_documents_and_agreeing": 1474,
+  "non_trivial": 1428,
+  "distinct_templates_among_those": 38,
+  "after_template_cap": 42,
+  "single_annotation_candidates": 6700,
+  "attributes_per_graph": {
+   "gold": 6.0,
+   "minecraft_silver": 1.62
+  },
+  "decision": "DROP ALL Minecraft silver: only 42 sentences pass the quality gates (< min_pool 300); the agreeing, multiply-annotated ones are 38 distinct templates and the rest are annotated once"
+ },
+ "export": {
+  "train": {
+   "records": 1789,
+   "gold": 287,
+   "silver": 1502,
+   "gold_flagged": 28,
+   "silver_dropped_concept_or_role_issue": 116,
+   "minecraft_silver_failed_quality_gate": 8490
+  },
+  "dev": {
+   "records": 62,
+   "gold": 62,
+   "silver": 0,
+   "gold_flagged": 28
+  },
+  "test": {
+   "records": 61,
+   "gold": 61,
+   "silver": 0,
+   "gold_flagged": 21
+  }
+ },
+ "inventory": {
+  "min_gold": 2,
+  "min_role_count": 2,
+  "n_concepts": 11267,
+  "by_source": {
+   "propbank": 11197,
+   "guidelines": 17,
+   "gold_singleton": 30,
+   "gold_attested": 23
+  },
+  "propbank_duplicates_merged": [
+   "overhang-01"
+  ],
+  "quarantined_types": 149,
+  "quarantined_silver_occurrences": 4834
+ },
+ "documents": {
+  "primary_gold_documents": 88,
+  "with_document_annotation": 7
+ }
+}

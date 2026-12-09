@@ -1,5 +1,7 @@
 # umr_curated: clean English UMR sentence-graph dataset
 
+**Only `data/inventory.jsonl` (the PropBank concept and role inventory the parsers use) is in the repository.** The release-derived files `train/dev/test/documents_gold.jsonl` are git-ignored; see `umr_data/README.md` for how the release was used and how to get it again. The statements below describe the full folder.
+
 Built from the English UMR release (`umr4nlp/umr-data`, licence **CC BY-SA 4.0**: derived data keeps this licence and the attribution). The raw release is untouched in `umr_data/`. The build code (`umr_curation/`) was in `legacy/umr_curation/`; that folder no longer exists (checked 2026-11-29), so this dataset cannot be rebuilt from the repo. The files here are the shipped result.
 Check the data at any time: `python umr_curated/validate.py` (needs only `penman`; exit code 1 on any failure).
 

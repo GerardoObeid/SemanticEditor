@@ -1,0 +1,32 @@
+{
+  "_note": "Which models the pipeline and the platform use (pipeline/ reads this file too). Change a path here (never in code) when a better model exists. Paths are relative to the project root. Last set 2026-12-08: parser = the 2026-12-05 adapter (trained on 100 documents), doclevel = the 5-epoch run of 2026-12-08.",
+  "parser": {
+    "label": "qwen3-1.7b-lora-modal-v2",
+    "base": "Qwen/Qwen3-1.7B",
+    "adapter": "models/sentence_parser/adapter",
+    "inventory": "umr_curated/data/inventory.jsonl",
+    "device": "auto",
+    "max_new_tokens": 1100,
+    "retry_beams": 5,
+    "retry_max_new_tokens": 600,
+    "align": true
+  },
+  "editor": {
+    "label": "graph_editing-router-hybrid",
+    "stage": "locate only (which sentences and nodes an edit touches); no editing model yet",
+    "code": "graph_editing/routing/router.py",
+    "retrieval": "hybrid",
+    "embedding": "BAAI/bge-base-en-v1.5 (CPU)",
+    "llm": null
+  },
+  "doclevel": {
+    "label": "qwen3-1.7b-lora-doclevel-v1",
+    "base": "Qwen/Qwen3-1.7B",
+    "adapter": "models/doclevel/adapter",
+    "keep_tokens": "models/doclevel/keep_tokens.json",
+    "window": 6,
+    "entity_window": 8,
+    "max_len": 4096,
+    "max_new_tokens": 400
+  }
+}

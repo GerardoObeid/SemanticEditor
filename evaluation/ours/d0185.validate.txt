@@ -1,0 +1,121 @@
+[Line 24 Sent snt1]: [L2 Warning unaligned-token] Non-punctuation token 1 ('Once') is not aligned to any node in the sentence level graph.
+[Line 24 Sent snt1]: [L2 Warning unaligned-token] Non-punctuation token 2 ('upon') is not aligned to any node in the sentence level graph.
+[Line 24 Sent snt1]: [L2 Warning unaligned-token] Non-punctuation token 3 ('a') is not aligned to any node in the sentence level graph.
+[Line 24 Sent snt1]: [L2 Warning unaligned-token] Non-punctuation token 5 ('there') is not aligned to any node in the sentence level graph.
+[Line 24 Sent snt1]: [L2 Warning unaligned-token] Non-punctuation token 6 ('was') is not aligned to any node in the sentence level graph.
+[Line 24 Sent snt1]: [L2 Warning unaligned-token] Non-punctuation token 7 ('a') is not aligned to any node in the sentence level graph.
+[Line 15 Sent snt1]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 25 Sent snt1]: [L3 Document missing-temporal] Missing temporal relation (at least with document-creation-time) for event s1e / exist-91.
+[Line 60 Sent snt2]: [L2 Warning unaligned-token] Non-punctuation token 1 ('He') is not aligned to any node in the sentence level graph.
+[Line 60 Sent snt2]: [L2 Warning unaligned-token] Non-punctuation token 2 ('was') is not aligned to any node in the sentence level graph.
+[Line 60 Sent snt2]: [L2 Warning unaligned-token] Non-punctuation token 3 ('very') is not aligned to any node in the sentence level graph.
+[Line 60 Sent snt2]: [L2 Warning unaligned-token] Non-punctuation token 6 ('in') is not aligned to any node in the sentence level graph.
+[Line 51 Sent snt2]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 48 Sent snt2]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 96 Sent snt3]: [L2 Warning unaligned-token] Non-punctuation token 3 ('he') is not aligned to any node in the sentence level graph.
+[Line 96 Sent snt3]: [L2 Warning unaligned-token] Non-punctuation token 4 ('would') is not aligned to any node in the sentence level graph.
+[Line 96 Sent snt3]: [L2 Warning unaligned-token] Non-punctuation token 8 ('for') is not aligned to any node in the sentence level graph.
+[Line 87 Sent snt3]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 137 Sent snt4]: [L2 Warning unaligned-token] Non-punctuation token 3 ('to') is not aligned to any node in the sentence level graph.
+[Line 137 Sent snt4]: [L2 Warning unaligned-token] Non-punctuation token 9 ('leaves.') is not aligned to any node in the sentence level graph.
+[Line 126 Sent snt4]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 124 Sent snt4]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 189 Sent snt5]: [L2 Warning unaligned-token] Non-punctuation token 1 ('He') is not aligned to any node in the sentence level graph.
+[Line 189 Sent snt5]: [L2 Warning unaligned-token] Non-punctuation token 3 ('to') is not aligned to any node in the sentence level graph.
+[Line 189 Sent snt5]: [L2 Warning unaligned-token] Non-punctuation token 6 ('on') is not aligned to any node in the sentence level graph.
+[Line 189 Sent snt5]: [L2 Warning unaligned-token] Non-punctuation token 12 ('have') is not aligned to any node in the sentence level graph.
+[Line 189 Sent snt5]: [L2 Warning unaligned-token] Non-punctuation token 13 ('a') is not aligned to any node in the sentence level graph.
+[Line 189 Sent snt5]: [L2 Warning unaligned-token] Non-punctuation token 16 ('at') is not aligned to any node in the sentence level graph.
+[Line 175 Sent snt5]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 166 Sent snt5]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 173 Sent snt5]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 235 Sent snt6]: [L2 Warning unaligned-token] Non-punctuation token 3 ('the') is not aligned to any node in the sentence level graph.
+[Line 235 Sent snt6]: [L2 Warning unaligned-token] Non-punctuation token 6 ('he') is not aligned to any node in the sentence level graph.
+[Line 235 Sent snt6]: [L2 Warning unaligned-token] Non-punctuation token 8 ('to') is not aligned to any node in the sentence level graph.
+[Line 235 Sent snt6]: [L2 Warning unaligned-token] Non-punctuation token 11 ('his') is not aligned to any node in the sentence level graph.
+[Line 224 Sent snt6]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 221 Sent snt6]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 219 Sent snt6]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 1 ('He') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 4 ('of') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 8 ('was') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 10 ('by') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 11 ('all') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 12 ('the') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 14 ('things') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 15 ('he') is not aligned to any node in the sentence level graph.
+[Line 283 Sent snt7]: [L2 Warning unaligned-token] Non-punctuation token 16 ('saw!') is not aligned to any node in the sentence level graph.
+[Line 264 Sent snt7]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 272 Sent snt7]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 336 Sent snt8]: [L2 Warning unaligned-token] Non-punctuation token 5 ('in') is not aligned to any node in the sentence level graph.
+[Line 336 Sent snt8]: [L2 Warning unaligned-token] Non-punctuation token 6 ('the') is not aligned to any node in the sentence level graph.
+[Line 336 Sent snt8]: [L2 Warning unaligned-token] Non-punctuation token 11 ('in') is not aligned to any node in the sentence level graph.
+[Line 336 Sent snt8]: [L2 Warning unaligned-token] Non-punctuation token 12 ('the') is not aligned to any node in the sentence level graph.
+[Line 313 Sent snt8]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 311 Sent snt8]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 323 Sent snt8]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 321 Sent snt8]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 391 Sent snt9]: [L2 Warning unaligned-token] Non-punctuation token 1 ('As') is not aligned to any node in the sentence level graph.
+[Line 391 Sent snt9]: [L2 Warning unaligned-token] Non-punctuation token 3 ('was') is not aligned to any node in the sentence level graph.
+[Line 391 Sent snt9]: [L2 Warning unaligned-token] Non-punctuation token 6 ('he') is not aligned to any node in the sentence level graph.
+[Line 391 Sent snt9]: [L2 Warning unaligned-token] Non-punctuation token 8 ('to') is not aligned to any node in the sentence level graph.
+[Line 391 Sent snt9]: [L2 Warning unaligned-token] Non-punctuation token 9 ('a') is not aligned to any node in the sentence level graph.
+[Line 391 Sent snt9]: [L2 Warning unaligned-token] Non-punctuation token 11 ('of') is not aligned to any node in the sentence level graph.
+[Line 391 Sent snt9]: [L2 Warning unaligned-token] Non-punctuation token 14 ('with') is not aligned to any node in the sentence level graph.
+[Line 376 Sent snt9]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 362 Sent snt9]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 1 ('He') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 3 ('so') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 7 ('that') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 10 ('it') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 11 ('was') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 12 ('the') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 15 ('for') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 16 ('him') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 17 ('to') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 18 ('take') is not aligned to any node in the sentence level graph.
+[Line 449 Sent snt10]: [L2 Warning unaligned-token] Non-punctuation token 19 ('a') is not aligned to any node in the sentence level graph.
+[Line 436 Sent snt10]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 417 Sent snt10]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 421 Sent snt10]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 434 Sent snt10]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 432 Sent snt10]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 428 Sent snt10]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 498 Sent snt11]: [L2 Warning unaligned-token] Non-punctuation token 1 ('While') is not aligned to any node in the sentence level graph.
+[Line 498 Sent snt11]: [L2 Warning unaligned-token] Non-punctuation token 2 ('the') is not aligned to any node in the sentence level graph.
+[Line 498 Sent snt11]: [L2 Warning unaligned-token] Non-punctuation token 4 ('was') is not aligned to any node in the sentence level graph.
+[Line 498 Sent snt11]: [L2 Warning unaligned-token] Non-punctuation token 8 ('a') is not aligned to any node in the sentence level graph.
+[Line 488 Sent snt11]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 482 Sent snt11]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 486 Sent snt11]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 537 Sent snt12]: [L2 Warning unaligned-token] Non-punctuation token 2 ('was') is not aligned to any node in the sentence level graph.
+[Line 537 Sent snt12]: [L2 Warning unaligned-token] Non-punctuation token 3 ('the') is not aligned to any node in the sentence level graph.
+[Line 537 Sent snt12]: [L2 Warning unaligned-token] Non-punctuation token 5 ('from') is not aligned to any node in the sentence level graph.
+[Line 537 Sent snt12]: [L2 Warning unaligned-token] Non-punctuation token 6 ('his') is not aligned to any node in the sentence level graph.
+[Line 529 Sent snt12]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 593 Sent snt13]: [L2 Warning unaligned-token] Non-punctuation token 1 ('His') is not aligned to any node in the sentence level graph.
+[Line 593 Sent snt13]: [L2 Warning unaligned-token] Non-punctuation token 4 ('the') is not aligned to any node in the sentence level graph.
+[Line 593 Sent snt13]: [L2 Warning unaligned-token] Non-punctuation token 6 ('was') is not aligned to any node in the sentence level graph.
+[Line 593 Sent snt13]: [L2 Warning unaligned-token] Non-punctuation token 9 ('to') is not aligned to any node in the sentence level graph.
+[Line 593 Sent snt13]: [L2 Warning unaligned-token] Non-punctuation token 11 ('if') is not aligned to any node in the sentence level graph.
+[Line 593 Sent snt13]: [L2 Warning unaligned-token] Non-punctuation token 13 ('was') is not aligned to any node in the sentence level graph.
+[Line 579 Sent snt13]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 561 Sent snt13]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 577 Sent snt13]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 575 Sent snt13]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 1 ('The') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 5 ('with') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 6 ('a') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 10 ('back') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 11 ('home,') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 13 ('to') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 14 ('be') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 15 ('back') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 16 ('in') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 17 ('his') is not aligned to any node in the sentence level graph.
+[Line 637 Sent snt14]: [L2 Warning unaligned-token] Non-punctuation token 18 ('comfortable') is not aligned to any node in the sentence level graph.
+[Line 621 Sent snt14]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+[Line 627 Sent snt14]: [L3 Warning sentence-level-modal-strength] The attribute :modal-strength is deprecated. Modal annotation should go to the document level.
+Document errors: 1
+Warnings: 117
+*** FAILED *** with 1 errors

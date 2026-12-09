@@ -1,0 +1,646 @@
+################################################################################
+# meta-info :: sent_id = d0185-s001 :: doc_id = d0185
+# :: snt1
+Index: 1 2 3 4 5 6 7 8 9 10
+Words: Once upon a time there was a big green caterpillar.
+
+# sentence level graph:
+(s1e / exist-91
+    :ARG2 (s1c / caterpillar
+        :mod (s1b / big)
+        :mod (s1g / green))
+    :temporal (s1t / time
+        :mod (s1p / past))
+    :aspect state
+    :modal-strength full-affirmative)
+
+# alignment:
+s1e: 0-0
+s1c: 10-10
+s1b: 8-8
+s1g: 9-9
+s1t: 4-4
+s1p: 0-0
+
+# document level annotation:
+(s1s0 / sentence
+    :modal ((root :modal author)
+            (author :full-affirmative s1e)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s002 :: doc_id = d0185
+# :: snt2
+Index: 1 2 3 4 5 6 7 8 9 10
+Words: He was very comfortable living in his big green house.
+
+# sentence level graph:
+(s2c / comfortable-02
+    :ARG1 (s2l / live-01
+        :ARG1 (s2p / person
+            :refer-person 3rd
+            :refer-number singular)
+        :place (s2h / house
+            :possessor s2p
+            :mod (s2b / big)
+            :mod (s2g / green))
+        :aspect state
+        :modal-strength full-affirmative)
+    :degree intensifier
+    :aspect state
+    :modal-strength full-affirmative)
+
+# alignment:
+s2c: 4-4
+s2l: 5-5
+s2p: 7-7
+s2h: 10-10
+s2b: 8-8
+s2g: 9-9
+
+# document level annotation:
+(s2s0 / sentence
+    :temporal ((s2c :after s1e)
+            (s2l :overlap s2c))
+    :modal ((author :full-affirmative s2c)
+            (author :full-affirmative s2l))
+    :coref ((s2p :same-entity s1c)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s003 :: doc_id = d0185
+# :: snt3
+Index: 1 2 3 4 5 6 7 8 9
+Words: Every morning he would ring his bell for breakfast.
+
+# sentence level graph:
+(s3r / ring-01
+    :ARG0 (s3p / person
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG1 (s3b / bell
+        :possessor s3p)
+    :temporal (s3m / morning
+        :quant (s3e / every))
+    :purpose (s3b2 / breakfast)
+    :aspect habitual
+    :modal-strength full-affirmative)
+
+# alignment:
+s3r: 5-5
+s3p: 6-6
+s3b: 7-7
+s3m: 2-2
+s3e: 1-1
+s3b2: 9-9
+
+# document level annotation:
+(s3s0 / sentence
+    :temporal ((s3r :after s2c))
+    :modal ((author :full-affirmative s3r))
+    :coref ((s3p :same-entity s2p)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s004 :: doc_id = d0185
+# :: snt4
+Index: 1 2 3 4 5 6 7 8 9
+Words: He liked to eat juicy fruit and crunchy leaves.
+
+# sentence level graph:
+(s4l / like-01
+    :ARG0 (s4p / person
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG1 (s4e / eat-01
+        :ARG0 s4p
+        :ARG1 (s4a / and
+            :op1 (s4f / fruit
+                :mod (s4j / juicy))
+            :op2 (s4l2 / leaf
+                :mod (s4c / crunchy)
+                :refer-number plural))
+        :aspect performance
+        :modal-strength full-affirmative)
+    :aspect state
+    :modal-strength full-affirmative)
+
+# alignment:
+s4l: 2-2
+s4p: 1-1
+s4e: 4-4
+s4a: 7-7
+s4f: 6-6
+s4j: 5-5
+s4l2: 0-0
+s4c: 8-8
+
+# document level annotation:
+(s4s0 / sentence
+    :temporal ((s4e :overlap s4l)
+            (s4l :after s3r))
+    :modal ((author :full-affirmative s4e)
+            (author :full-affirmative s4l))
+    :coref ((s4p :same-entity s3p)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s005 :: doc_id = d0185
+# :: snt5
+Index: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+Words: He loved to curl up on his warm, soft bed and have a long nap at night.
+
+# sentence level graph:
+(s5l / love-01
+    :ARG0 (s5p / person
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG1 (s5a / and
+        :op1 (s5c / curl_up-02
+            :ARG1 s5p
+            :place (s5b / bed
+                :possessor s5p
+                :mod (s5w / warm)
+                :mod (s5s / soft))
+            :aspect performance
+            :modal-strength full-affirmative)
+        :op2 (s5n / nap-01
+            :ARG0 s5p
+            :mod (s5l2 / long)
+            :temporal (s5d / date-entity
+                :dayperiod (s5n2 / night))
+            :aspect process
+            :modal-strength full-affirmative))
+    :aspect state
+    :modal-strength full-affirmative)
+
+# alignment:
+s5l: 2-2
+s5p: 7-7
+s5a: 11-11
+s5c: 4-5
+s5b: 10-10
+s5w: 8-8
+s5s: 9-9
+s5n: 15-15
+s5l2: 14-14
+s5d: 0-0
+s5n2: 17-17
+
+# document level annotation:
+(s5s0 / sentence
+    :temporal ((s5c :overlap s5l)
+            (s5l :after s4l)
+            (s5n :overlap s5l))
+    :modal ((author :full-affirmative s5c)
+            (author :full-affirmative s5l)
+            (author :full-affirmative s5n))
+    :coref ((s5p :same-entity s4p)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s006 :: doc_id = d0185
+# :: snt6
+Index: 1 2 3 4 5 6 7 8 9 10 11 12
+Words: One day, the caterpillar decided he wanted to explore outside his house.
+
+# sentence level graph:
+(s6d / decide-01
+    :ARG0 (s6c / caterpillar
+        :mod (s6o / one))
+    :ARG1 (s6w / want-01
+        :ARG0 s6c
+        :ARG1 (s6e / explore-01
+            :ARG0 s6c
+            :place (s6o2 / outside
+                :mod (s6h / house
+                    :possessor s6c))
+            :aspect performance
+            :modal-strength neutral-affirmative)
+        :aspect state
+        :modal-strength full-affirmative)
+    :temporal (s6d2 / day)
+    :aspect performance
+    :modal-strength full-affirmative)
+
+# alignment:
+s6d: 5-5
+s6c: 4-4
+s6o: 1-1
+s6w: 7-7
+s6e: 9-9
+s6o2: 10-10
+s6h: 12-12
+s6d2: 2-2
+
+# document level annotation:
+(s6s0 / sentence
+    :temporal ((s6d :after s5l)
+            (s6e :overlap s6w)
+            (s6w :overlap s6d))
+    :modal ((author :full-affirmative s6d)
+            (s6d :full-affirmative s6w)
+            (s6w :neutral-affirmative s6e))
+    :coref ((s6c :same-entity s5p)
+            (s6h :same-entity s2h)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s007 :: doc_id = d0185
+# :: snt7
+Index: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+Words: He crept out of his door and was amazed by all the wonderful things he saw!
+
+# sentence level graph:
+(s7a / and
+    :op1 (s7c / creep-01
+        :ARG0 (s7p / person
+            :refer-person 3rd
+            :refer-number singular)
+        :source (s7d / door
+            :possessor s7p)
+        :direction (s7o / out)
+        :aspect performance
+        :modal-strength full-affirmative)
+    :op2 (s7a2 / amaze-01
+        :ARG0 (s7t / thing
+            :mod (s7w / wonderful)
+            :refer-number plural
+            :quant all)
+        :ARG1 s7p
+        :aspect state
+        :modal-strength full-affirmative))
+
+# alignment:
+s7a: 7-7
+s7c: 2-2
+s7p: 5-5
+s7d: 6-6
+s7o: 3-3
+s7a2: 9-9
+s7t: 0-0
+s7w: 13-13
+
+# document level annotation:
+(s7s0 / sentence
+    :temporal ((s7a2 :overlap s7c)
+            (s7c :after s6d))
+    :modal ((author :full-affirmative s7a2)
+            (author :full-affirmative s7c))
+    :coref ((s7p :same-entity s6c)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s008 :: doc_id = d0185
+# :: snt8
+Index: 1 2 3 4 5 6 7 8 9 10 11 12 13
+Words: He saw birds singing in the trees and fish swimming in the river.
+
+# sentence level graph:
+(s8a / and
+    :op1 (s8s / see-01
+        :ARG0 (s8p / person
+            :refer-person 3rd
+            :refer-number singular)
+        :ARG1 (s8s2 / sing-01
+            :ARG0 (s8b / bird
+                :refer-number plural)
+            :place (s8t / tree
+                :refer-number plural)
+            :aspect activity
+            :modal-strength full-affirmative)
+        :aspect performance
+        :modal-strength full-affirmative)
+    :op2 (s8s3 / see-01
+        :ARG0 s8p
+        :ARG1 (s8s4 / swim-01
+            :ARG0 (s8f / fish
+                :refer-number plural)
+            :place (s8r / river)
+            :aspect activity
+            :modal-strength full-affirmative)
+        :aspect performance
+        :modal-strength full-affirmative))
+
+# alignment:
+s8a: 8-8
+s8s: 2-2
+s8p: 1-1
+s8s2: 4-4
+s8b: 3-3
+s8t: 7-7
+s8s3: 0-0
+s8s4: 10-10
+s8f: 9-9
+s8r: 13-13
+
+# document level annotation:
+(s8s0 / sentence
+    :temporal ((s8s :overlap s7a2)
+            (s8s2 :overlap s8s)
+            (s8s3 :overlap s8s)
+            (s8s4 :overlap s8s3))
+    :modal ((author :full-affirmative s8s)
+            (author :full-affirmative s8s2)
+            (author :full-affirmative s8s3)
+            (author :full-affirmative s8s4))
+    :coref ((s8p :same-entity s7p)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s009 :: doc_id = d0185
+# :: snt9
+Index: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+Words: As he was wondering around, he came to a patch of soft grass with purple and yellow flowers.
+
+# sentence level graph:
+(s9c / come-01
+    :ARG1 (s9p / person
+        :ARG0-of (s9w / wonder-01
+            :place (s9a / around)
+            :aspect activity
+            :modal-strength full-affirmative)
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG4 (s9p2 / patch
+        :mod (s9g / grass
+            :mod (s9s / soft))
+        :companion (s9a2 / and
+            :op1 (s9f / flower
+                :mod (s9p3 / purple)
+                :refer-number plural)
+            :op2 (s9f2 / flower
+                :mod (s9y / yellow)
+                :refer-number plural)))
+    :aspect performance
+    :modal-strength full-affirmative)
+
+# alignment:
+s9c: 7-7
+s9p: 2-2
+s9w: 4-4
+s9a: 5-5
+s9p2: 10-10
+s9g: 13-13
+s9s: 12-12
+s9a2: 16-16
+s9f: 18-18
+s9p3: 15-15
+s9f2: 0-0
+s9y: 17-17
+
+# document level annotation:
+(s9s0 / sentence
+    :temporal ((s9c :after s9w)
+            (s9w :overlap s8s))
+    :modal ((author :full-affirmative s9c)
+            (author :full-affirmative s9w))
+    :coref ((s9p :same-entity s8p)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s010 :: doc_id = d0185
+# :: snt10
+Index: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+Words: He felt so comfortable and happy, that he knew it was the perfect spot for him to take a nap.
+
+# sentence level graph:
+(s10f / feel-01
+    :ARG0 (s10p / person
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG1 (s10a / and
+        :op1 (s10c / comfortable-02
+            :ARG1 s10p
+            :degree intensifier
+            :aspect state
+            :modal-strength full-affirmative)
+        :op2 (s10h / happy-01
+            :ARG1 s10p
+            :aspect state
+            :modal-strength full-affirmative))
+    :cause (s10k / know-01
+        :ARG0 s10p
+        :ARG1 (s10h2 / have-place-91
+            :ARG1 (s10n / nap-01
+                :ARG0 s10p
+                :aspect process
+                :modal-strength full-affirmative)
+            :ARG2 (s10s / spot
+                :mod (s10p2 / perfect))
+            :aspect state
+            :modal-strength full-affirmative)
+        :aspect state
+        :modal-strength full-affirmative)
+    :aspect state
+    :modal-strength full-affirmative)
+
+# alignment:
+s10f: 2-2
+s10p: 8-8
+s10a: 5-5
+s10c: 4-4
+s10h: 6-6
+s10k: 9-9
+s10h2: 0-0
+s10n: 20-20
+s10s: 14-14
+s10p2: 13-13
+
+# document level annotation:
+(s10s0 / sentence
+    :temporal ((s10c :overlap s10f)
+            (s10f :after s9c)
+            (s10h :overlap s10f)
+            (s10h2 :overlap s10k)
+            (s10k :overlap s10f)
+            (s10n :overlap s10h2))
+    :modal ((author :full-affirmative s10c)
+            (author :full-affirmative s10f)
+            (author :full-affirmative s10h)
+            (author :full-affirmative s10h2)
+            (author :full-affirmative s10k)
+            (author :full-affirmative s10n))
+    :coref ((s10p :same-entity s9p)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s011 :: doc_id = d0185
+# :: snt11
+Index: 1 2 3 4 5 6 7 8 9 10 11
+Words: While the caterpillar was snoozing, he heard a loud ringing noise.
+
+# sentence level graph:
+(s11h / hear-01
+    :ARG0 (s11p / person
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG1 (s11n / noise
+        :ARG0-of (s11r / ring-01
+            :mod (s11l / loud)
+            :aspect activity
+            :modal-strength full-affirmative))
+    :temporal (s11s / snooze-01
+        :ARG0 (s11c / caterpillar)
+        :aspect activity
+        :modal-strength full-affirmative)
+    :aspect performance
+    :modal-strength full-affirmative)
+
+# alignment:
+s11h: 7-7
+s11p: 6-6
+s11n: 11-11
+s11r: 10-10
+s11l: 9-9
+s11s: 5-5
+s11c: 3-3
+
+# document level annotation:
+(s11s0 / sentence
+    :temporal ((s11h :overlap s11s)
+            (s11r :overlap s11h)
+            (s11s :overlap s10n))
+    :modal ((author :full-affirmative s11h)
+            (author :full-affirmative s11r)
+            (author :full-affirmative s11s))
+    :coref ((s11c :same-entity s10p)
+            (s11p :same-entity s11c)
+            (s11r :same-event s3r)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s012 :: doc_id = d0185
+# :: snt12
+Index: 1 2 3 4 5 6 7
+Words: It was the bell from his house!
+
+# sentence level graph:
+(s12h / have-mod-91
+    :ARG1 (s12t / thing
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG2 (s12b / bell
+        :source (s12h2 / house
+            :possessor (s12p / person
+                :refer-person 3rd
+                :refer-number singular)))
+    :aspect state
+    :modal-strength full-affirmative)
+
+# alignment:
+s12h: 0-0
+s12t: 0-0
+s12b: 4-4
+s12h2: 7-7
+s12p: 1-1
+
+# document level annotation:
+(s12s0 / sentence
+    :temporal ((s12h :after s11h))
+    :modal ((author :full-affirmative s12h))
+    :coref ((s12b :same-entity s3b)
+            (s12h2 :same-entity s6h)
+            (s12p :same-entity s11p)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s013 :: doc_id = d0185
+# :: snt13
+Index: 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+Words: His friendly neighbour, the ladybird, was ringing it to check if he was ok.
+
+# sentence level graph:
+(s13r / ring-01
+    :ARG0 (s13p / person
+        :ARG1-of (s13h / have-role-91
+            :ARG3 (s13n / neighbor
+                :mod (s13f / friendly)
+                :mod (s13l / ladybird))
+            :aspect state
+            :modal-strength full-affirmative)
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG1 (s13t / thing
+        :refer-person 3rd
+        :refer-number singular)
+    :ARG2 (s13c / check-00
+        :ARG0 s13p
+        :ARG1 (s13h2 / have-mod-91
+            :ARG1 (s13p2 / person
+                :refer-person 3rd
+                :refer-number singular)
+            :ARG2 (s13o / ok)
+            :aspect state
+            :modal-strength neutral-affirmative)
+        :aspect performance
+        :modal-strength full-affirmative)
+    :aspect activity
+    :modal-strength full-affirmative)
+
+# alignment:
+s13r: 7-7
+s13p: 8-8
+s13h: 0-0
+s13n: 3-3
+s13f: 2-2
+s13l: 5-5
+s13t: 0-0
+s13c: 10-10
+s13h2: 0-0
+s13p2: 12-12
+s13o: 14-14
+
+# document level annotation:
+(s13s0 / sentence
+    :temporal ((s13c :overlap s13r)
+            (s13h :overlap s12h)
+            (s13h2 :overlap s13c)
+            (s13r :overlap s13h))
+    :modal ((author :full-affirmative s13c)
+            (author :full-affirmative s13h)
+            (author :full-affirmative s13r)
+            (s13c :neutral-affirmative s13h2))
+    :coref ((s13p :same-entity s12p)
+            (s13p2 :same-entity s13p)
+            (s13t :same-entity s11n)))
+
+
+################################################################################
+# meta-info :: sent_id = d0185-s014 :: doc_id = d0185
+# :: snt14
+Index: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+Words: The caterpillar woke up with a start and rushed back home, happy to be back in his comfortable home.
+
+# sentence level graph:
+(s14a / and
+    :op1 (s14w / wake_up-00
+        :ARG1 (s14c / caterpillar)
+        :manner (s14s / start)
+        :aspect performance
+        :modal-strength full-affirmative)
+    :op2 (s14r / rush-01
+        :ARG0 s14c
+        :manner (s14h / happy)
+        :goal (s14h2 / home)
+        :aspect performance
+        :modal-strength full-affirmative))
+
+# alignment:
+s14a: 8-8
+s14w: 3-4
+s14c: 2-2
+s14s: 7-7
+s14r: 9-9
+s14h: 12-12
+s14h2: 19-19
+
+# document level annotation:
+(s14s0 / sentence
+    :temporal ((s14r :after s14w)
+            (s14w :after s11h))
+    :modal ((author :full-affirmative s14r)
+            (author :full-affirmative s14w))
+    :coref ((s14c :same-entity s13p2)))
+
+

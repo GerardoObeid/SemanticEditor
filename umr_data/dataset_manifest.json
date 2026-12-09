@@ -1,0 +1,7 @@
+{
+  "source_repo": "https://github.com/umr4nlp/umr-data.git",
+  "commit_hash": "ae46502fe27c7bf61978cb466dd2fc8312cb2ef8",
+  "english_file_count": 585,
+  "data_directory": "data/english",
+  "licence": "CC BY-SA 4.0"
+}

@@ -22,8 +22,8 @@ const configuration = {
     {
       client_id: "semproj-web",
       client_secret: "semproj-web-secret",
-      redirect_uris: ["http://127.0.0.1:4318/api/auth/callback"],
-      post_logout_redirect_uris: ["http://127.0.0.1:4318"],
+      redirect_uris: ["http://127.0.0.1:4420/api/auth/callback"],
+      post_logout_redirect_uris: ["http://127.0.0.1:4420"],
       grant_types: ["authorization_code", "refresh_token"],
       response_types: ["code"],
       token_endpoint_auth_method: "client_secret_basic",

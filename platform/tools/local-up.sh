@@ -35,6 +35,6 @@ pnpm db:seed
 
 echo
 echo "Done. Start everything with:  pnpm dev"
-echo "  API  http://127.0.0.1:4317"
-echo "  Web  http://127.0.0.1:4318"
+echo "  API  http://127.0.0.1:4421"
+echo "  Web  http://127.0.0.1:4420"
 echo "  Mock sign-in: http://127.0.0.1:15478 (users in tools/mock-idp)"

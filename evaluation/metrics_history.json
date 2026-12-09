@@ -1,0 +1,229 @@
+{
+ "sentence_parser": [
+  {
+   "generation": 0,
+   "date": "2026-11 (first model)",
+   "model": "BART-large trained on the UMR release",
+   "trained_on": "release sentences (1,789 train)",
+   "predictions": null,
+   "note": "never run on our 170 test sentences; on the release test it scored 0.467",
+   "metrics": null
+  },
+  {
+   "generation": 1,
+   "date": "2026-11-28",
+   "model": "Qwen3-1.7B + LoRA",
+   "trained_on": "628 sentences of 30 documents",
+   "predictions": "models/sentence_parser/previous_run_2026-11-28/1.7B_modal/predictions.jsonl",
+   "metrics": {
+    "sentences": 170,
+    "invalid_graphs": 1,
+    "smatch_precision": 0.7148,
+    "smatch_recall": 0.719,
+    "smatch_f1_frozen_test": 0.717,
+    "smatch_f1_v1_test": 0.7173,
+    "valid_rate": 0.9941,
+    "concept_f1": 0.7567,
+    "role_violation_rate": 0.0257,
+    "unknown_predicate_rate": 0.0663
+   }
+  },
+  {
+   "generation": 2,
+   "date": "2026-12-05",
+   "model": "Qwen3-1.7B + LoRA",
+   "trained_on": "2,035 sentences of 89 documents",
+   "predictions": "models/sentence_parser/predictions_frozen_test.jsonl",
+   "metrics": {
+    "sentences": 170,
+    "invalid_graphs": 0,
+    "smatch_precision": 0.7433,
+    "smatch_recall": 0.7365,
+    "smatch_f1_frozen_test": 0.7399,
+    "smatch_f1_v1_test": 0.741,
+    "valid_rate": 1.0,
+    "concept_f1": 0.7681,
+    "role_violation_rate": 0.024,
+    "unknown_predicate_rate": 0.0654
+   }
+  }
+ ],
+ "document_level": {
+  "run": {
+   "date": "2026-12-08",
+   "predictions": "models/doclevel/predictions.jsonl"
+  },
+  "test": {
+   "samples": 122,
+   "baseline_no_model": {
+    "coref": [
+     98,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "modal": [
+     430,
+     0.753,
+     0.753,
+     0.753
+    ],
+    "relation": [
+     4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same_event": [
+     21,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "temporal": [
+     408,
+     0.458,
+     0.346,
+     0.394
+    ],
+    "ALL": [
+     961,
+     0.63,
+     0.484,
+     0.547
+    ]
+   },
+   "model": {
+    "coref": [
+     98,
+     0.384,
+     0.439,
+     0.41
+    ],
+    "modal": [
+     430,
+     0.779,
+     0.777,
+     0.778
+    ],
+    "relation": [
+     4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same_event": [
+     21,
+     0.5,
+     0.048,
+     0.087
+    ],
+    "temporal": [
+     408,
+     0.613,
+     0.625,
+     0.619
+    ],
+    "ALL": [
+     961,
+     0.66,
+     0.659,
+     0.659
+    ]
+   }
+  },
+  "dev": {
+   "samples": 94,
+   "baseline_no_model": {
+    "coref": [
+     119,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "modal": [
+     283,
+     0.784,
+     0.784,
+     0.784
+    ],
+    "relation": [
+     1,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same_event": [
+     7,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "temporal": [
+     259,
+     0.561,
+     0.409,
+     0.473
+    ],
+    "ALL": [
+     669,
+     0.695,
+     0.49,
+     0.575
+    ]
+   },
+   "model": {
+    "coref": [
+     119,
+     0.743,
+     0.655,
+     0.696
+    ],
+    "modal": [
+     283,
+     0.818,
+     0.823,
+     0.82
+    ],
+    "relation": [
+     1,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same_event": [
+     7,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "temporal": [
+     259,
+     0.59,
+     0.633,
+     0.611
+    ],
+    "ALL": [
+     669,
+     0.709,
+     0.71,
+     0.709
+    ]
+   }
+  }
+ },
+ "data": {
+  "first_40_documents_frozen": {
+   "documents_train_part": 30,
+   "sentences_train_part": 628
+  },
+  "final_data_v1": {
+   "documents": 99,
+   "sentences": 2271
+  },
+  "sentence_parser_trainset_now": {
+   "documents": 89,
+   "sentences": 2035
+  }
+ }
+}

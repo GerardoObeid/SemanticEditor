@@ -1,0 +1,28 @@
+{
+ "_gliner_entities": 209,
+ "_sentences": 195,
+ "GOLD": {
+  "entities": 209,
+  "recall": 0.9090909090909091,
+  "graph_names": 259,
+  "support": 0.9806949806949807,
+  "unparsed_graphs": 0,
+  "sentences_in_file": 195
+ },
+ "ORANGE": {
+  "entities": 209,
+  "recall": 0.6363636363636364,
+  "graph_names": 230,
+  "support": 0.8304347826086956,
+  "unparsed_graphs": 0,
+  "sentences_in_file": 195
+ },
+ "SEMA": {
+  "entities": 209,
+  "recall": 0.7416267942583732,
+  "graph_names": 242,
+  "support": 0.9752066115702479,
+  "unparsed_graphs": 0,
+  "sentences_in_file": 195
+ }
+}

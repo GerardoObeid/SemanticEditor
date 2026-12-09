@@ -1,0 +1,18 @@
+{
+  "name": "semproj-platform",
+  "private": true,
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @semproj/mock-idp start & pnpm --filter @semproj/api dev & pnpm --filter @semproj/web dev & wait",
+    "dev:api": "pnpm --filter @semproj/api dev",
+    "dev:web": "pnpm --filter @semproj/web dev",
+    "build": "pnpm -r build",
+    "check": "pnpm -r typecheck && pnpm -r build",
+    "db:generate": "pnpm --filter @semproj/api db:generate",
+    "db:migrate": "pnpm --filter @semproj/api exec node --env-file=../../.env ../../tools/local-migrate.mjs",
+    "db:seed": "pnpm --filter @semproj/api db:seed"
+  }
+}

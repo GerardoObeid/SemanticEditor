@@ -1722,3 +1722,319 @@ summary:focus-visible,
   font-family: var(--mono);
   font-size: 13px;
 }
+
+.doc-links-switches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 10px 0 4px;
+}
+.link-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.link-switch input {
+  accent-color: currentColor;
+}
+
+/* document-level links on the graph: curved, dashed, one colour per type, label in a pill */
+.graph-viewport .link path {
+  fill: none;
+  stroke-width: 1.8;
+  stroke-dasharray: 6 4;
+  opacity: 0.9;
+}
+.graph-viewport .link rect {
+  fill: #ffffff;
+  stroke-width: 1.2;
+}
+.graph-viewport .link text {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+}
+.graph-viewport .link-arrow {
+  stroke: none;
+}
+.link-temporal path,
+.link-temporal rect,
+.link-temporal-arrow,
+.link-switch-temporal {
+  stroke: #8a5a00;
+}
+.link-temporal text,
+.link-arrow-temporal {
+  fill: #8a5a00;
+}
+.link-modal path,
+.link-modal rect,
+.link-switch-modal {
+  stroke: #6b3fa0;
+}
+.link-modal text,
+.link-arrow-modal {
+  fill: #6b3fa0;
+}
+.link-coref path,
+.link-coref rect,
+.link-switch-coref {
+  stroke: #1d6b3a;
+}
+.link-coref text,
+.link-arrow-coref {
+  fill: #1d6b3a;
+}
+.link-sameEvent path,
+.link-sameEvent rect,
+.link-switch-sameEvent {
+  stroke: #0e7490;
+}
+.link-sameEvent text,
+.link-arrow-sameEvent {
+  fill: #0e7490;
+}
+.link-relations path,
+.link-relations rect,
+.link-switch-relations {
+  stroke: #9b2c2c;
+}
+.link-relations text,
+.link-arrow-relations {
+  fill: #9b2c2c;
+}
+.link-switch-temporal,
+.link-switch-modal,
+.link-switch-coref,
+.link-switch-sameEvent,
+.link-switch-relations {
+  color: inherit;
+}
+.link-switch-temporal {
+  color: #8a5a00;
+}
+.link-switch-modal {
+  color: #6b3fa0;
+}
+.link-switch-coref {
+  color: #1d6b3a;
+}
+.link-switch-sameEvent {
+  color: #0e7490;
+}
+.link-switch-relations {
+  color: #9b2c2c;
+}
+
+/* graph: focus and motion */
+.graph-svg g.node {
+  transition:
+    transform 380ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    opacity 220ms ease;
+  cursor: pointer;
+}
+.graph-svg g.edge,
+.graph-viewport .link {
+  transition: opacity 220ms ease;
+}
+.graph-svg .dim {
+  opacity: 0.14;
+}
+.graph-svg g.node.focused rect {
+  stroke-width: 6;
+}
+.graph-svg .edge-label-pill {
+  fill: #ffffff;
+  stroke: #9aa5b1;
+  stroke-width: 1;
+}
+.graph-svg .graph-edge-label {
+  font-family: var(--mono);
+  font-size: 12px;
+  fill: #55606e;
+}
+@media (prefers-reduced-motion: reduce) {
+  .graph-svg g.node,
+  .graph-svg g.edge,
+  .graph-viewport .link {
+    transition: none;
+  }
+}
+
+/* dataset: one sentence at a time, with previous and next */
+.sentence-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 8px 0 4px;
+}
+.dataset .index-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.dataset .index-link.active {
+  color: var(--ink);
+  font-weight: 600;
+}
+/* the graph frame can open full size, over the whole window */
+.dataset .graph-frame.expanded {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+.dataset .graph-frame-toolbar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+}
+
+/* dataset: full text, sentence view, and the graph windows */
+.dataset .full-text {
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0 0 12px;
+  max-width: 76ch;
+}
+.dataset .sentence-view h4 {
+  margin: 22px 0 8px;
+}
+.dataset .sentence-view .sentence-line {
+  font-size: 19px;
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(10, 37, 64, 0.35);
+}
+.modal {
+  display: flex;
+  flex-direction: column;
+  width: min(1400px, 100%);
+  height: min(900px, 100%);
+  background: #ffffff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--rule);
+}
+.modal-head h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.modal-graph {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+}
+.modal-graph .graph-viewport {
+  position: absolute;
+  inset: 0;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+}
+
+.modal-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* read-only edit preview: a suggestion shown above the assistant thread */
+.edit-preview {
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: #ffffff;
+  max-height: 320px;
+  overflow-y: auto;
+}
+.edit-preview-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.edit-preview-head .button {
+  margin-left: auto;
+}
+.edit-item {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+.edit-item h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+.edit-change {
+  margin: 8px 0;
+  font-size: 14px;
+}
+.edit-change-label {
+  color: var(--muted);
+  font-size: 12px;
+}
+.edit-before {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+.edit-after {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* the document-level links panel scrolls inside a limit, so the graph keeps its height */
+.editor .doc-links {
+  max-height: 150px;
+  overflow-y: auto;
+  flex: 0 0 auto;
+}
+
+/* the edit preview floats over the page, so it never takes height from the graph */
+.prompt-bar .edit-preview {
+  position: fixed;
+  right: 32px;
+  bottom: 150px;
+  width: min(560px, calc(100vw - 64px));
+  max-height: 60vh;
+  z-index: 65;
+  box-shadow: 0 12px 32px rgba(10, 37, 64, 0.14);
+}
+
+/* the affected sentences of an edit preview */
+.edit-affected {
+  margin: 6px 0;
+}
+.edit-target {
+  margin: 6px 0;
+  font-size: 14px;
+}

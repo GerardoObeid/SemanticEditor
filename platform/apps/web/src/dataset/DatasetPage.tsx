@@ -1,8 +1,21 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import type { DatasetDocument, DatasetDocumentSummary, DatasetSentence } from "@semproj/contracts";
+import type {
+  DatasetDocument,
+  DatasetDocumentSummary,
+  DatasetSentence,
+  GraphEdge,
+  GraphNode,
+} from "@semproj/contracts";
 import { useDatasetCatalog, useDatasetDocument } from "../lib/hooks";
-import { DEFAULT_ZOOM, GraphView } from "../graph/GraphView";
+import { DEFAULT_ZOOM, GraphView, ZoomControls } from "../graph/GraphView";
+import {
+  LINK_TYPES,
+  buildDocumentGraph,
+  documentLinks,
+  type LinkAnnotation,
+  type LinkType,
+} from "../graph/document-graph";
 import { PenmanView } from "../app/LandingDemoGraph";
 import { Section } from "../app/Section";
 
@@ -136,6 +149,17 @@ function DocumentView({ doc }: { doc: DatasetDocument }) {
     [doc.docLevel],
   );
   const whole = links.filter((l) => l.sentences.length === 0);
+  const docGraph = useMemo(() => buildDocumentGraph(doc.id, doc.sentences), [doc]);
+  const graphLinks = useMemo(
+    () =>
+      doc.docLevel ? documentLinks(doc.docLevel.annotation as LinkAnnotation, doc.sentences) : [],
+    [doc],
+  );
+  const fullText = useMemo(() => doc.sentences.map((s) => s.text).join(" "), [doc]);
+  const [selected, setSelected] = useState(0);
+  const [modal, setModal] = useState<"document" | null>(null);
+  const current = doc.sentences[selected] ?? doc.sentences[0];
+  const go = (index: number) => setSelected(Math.max(0, Math.min(doc.sentences.length - 1, index)));
 
   return (
     <article>
@@ -165,74 +189,71 @@ function DocumentView({ doc }: { doc: DatasetDocument }) {
         </div>
       </section>
 
-      <section className="doc-part" aria-labelledby="index-title">
-        <h3 id="index-title">Sentences</h3>
-        <p className="note">
-          Each sentence below shows its graph, its alignments and the document-level links it takes
-          part in. Select a number to jump to that sentence.
-        </p>
-        <table className="sentence-table">
-          <thead>
-            <tr>
-              <th scope="col">#</th>
-              <th scope="col">Sentence</th>
-              <th scope="col">Nodes</th>
-              <th scope="col">Links</th>
-            </tr>
-          </thead>
-          <tbody>
-            {doc.sentences.map((s) => {
-              const n = s.index + 1;
-              const count = links.filter((l) => l.sentences.includes(n)).length;
-              return (
-                <tr key={s.index}>
-                  <td>
-                    <a href={`#sentence-${n}`} className="index-link">
-                      {n}
-                    </a>
-                  </td>
-                  <td>{s.text}</td>
-                  <td>{s.penman ? s.nodes.length : "none"}</td>
-                  <td>{doc.docLevel ? count : "–"}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-        {doc.docLevel && (
-          <p className="note">
-            Document-level annotations:{" "}
-            {doc.docLevel.silver
-              ? "silver, generated and checked, not reviewed by a person"
-              : "reviewed"}
-            {doc.docLevel.model ? `. Model: ${doc.docLevel.model}` : ""}.
-          </p>
+      <section className="doc-part" aria-labelledby="text-title">
+        <h3 id="text-title">Full text</h3>
+        <p className="full-text">{fullText}</p>
+        <button
+          type="button"
+          className="button small"
+          onClick={() => setModal("document")}
+          disabled={doc.sentences.length === 0}
+        >
+          Document graph
+        </button>
+      </section>
+
+      <section className="doc-part" aria-labelledby="sentence-title">
+        <h3 id="sentence-title">Sentence</h3>
+        <nav className="sentence-nav" aria-label="Choose a sentence">
+          <button
+            type="button"
+            className="button small"
+            onClick={() => go(selected - 1)}
+            disabled={selected === 0}
+          >
+            ← Previous
+          </button>
+          <span className="note">
+            Sentence {current ? current.index + 1 : 0} of {doc.sentences.length}
+          </span>
+          <button
+            type="button"
+            className="button small"
+            onClick={() => go(selected + 1)}
+            disabled={selected >= doc.sentences.length - 1}
+          >
+            Next →
+          </button>
+        </nav>
+        {current && (
+          <SentenceView sentence={current} links={links} hasDocLevel={doc.docLevel !== null} />
         )}
       </section>
 
-      {doc.sentences.map((s) => (
-        <SentenceBlock
-          key={s.index}
-          sentence={s}
-          links={links}
-          hasDocLevel={doc.docLevel !== null}
-        />
-      ))}
-
       {whole.length > 0 && (
-        <section className="sentence-block" aria-labelledby="whole-title">
-          <div className="sentence-gutter" aria-hidden />
-          <div className="sentence-body">
-            <h3 id="whole-title">Whole document</h3>
-            <LinkTable rows={whole} />
-          </div>
+        <section className="doc-part" aria-labelledby="whole-title">
+          <h3 id="whole-title">Whole document</h3>
+          <LinkTable rows={whole} />
         </section>
+      )}
+
+      {modal && (
+        <DocumentGraphModal
+          title={`${doc.id}: whole document`}
+          nodes={docGraph.nodes}
+          edges={docGraph.edges}
+          links={graphLinks}
+          sentenceCount={doc.sentences.length}
+          onClose={() => setModal(null)}
+        />
       )}
     </article>
   );
 }
 
-function SentenceBlock({
+// One sentence: its text, its PENMAN, its alignments and its document-level links in PENMAN.
+// The graph opens in a window of its own.
+function SentenceView({
   sentence,
   links,
   hasDocLevel,
@@ -244,51 +265,161 @@ function SentenceBlock({
   const n = sentence.index + 1;
   const own = links.filter((l) => l.sentences.includes(n));
   return (
-    <section
-      id={`sentence-${n}`}
-      className="sentence-block"
-      aria-labelledby={`sentence-title-${n}`}
-    >
-      <div className="sentence-gutter" aria-hidden>
-        {n}
+    <div className="sentence-view">
+      <p className="sentence-line">{sentence.text}</p>
+      <p className="note">
+        {sentence.penman
+          ? `${sentence.nodes.length} nodes, ${sentence.edges.length} relations`
+          : "No valid graph for this sentence."}
+        {sentence.tier ? `. Tier: ${sentence.tier}` : ""}
+      </p>
+
+      <h4>PENMAN</h4>
+      {sentence.penman ? (
+        <>
+          <PenmanView code={sentence.penman} />
+        </>
+      ) : (
+        <p className="note">No graph to show.</p>
+      )}
+
+      <h4>Alignments</h4>
+      <AlignmentTable sentence={sentence} />
+
+      <h4>Document-level annotations (PENMAN)</h4>
+      {!hasDocLevel ? (
+        <p className="note">No document-level annotation exists for this document.</p>
+      ) : own.length === 0 ? (
+        <p className="note">No document-level link involves this sentence.</p>
+      ) : (
+        <PenmanView code={own.map((l) => toPenman(l.text)).join("\n")} />
+      )}
+    </div>
+  );
+}
+
+// A document-level link as PENMAN: "a rel b" becomes (a :rel b); anything else stays a comment.
+function toPenman(text: string): string {
+  const parts = text.split(" ");
+  if (parts.length === 3 && !text.includes(":") && !text.includes("(")) {
+    return `(${parts[0]} :${parts[1]} ${parts[2]})`;
+  }
+  return text;
+}
+
+// The whole document's graph in a window of its own. A sentence can be picked: its nodes stay
+// lit, the rest fade, and the view moves to it. Closed with its button or Escape.
+function DocumentGraphModal({
+  title,
+  nodes,
+  edges,
+  links,
+  sentenceCount,
+  onClose,
+}: {
+  title: string;
+  nodes: GraphNode[];
+  edges: GraphEdge[];
+  links: ReturnType<typeof documentLinks>;
+  sentenceCount: number;
+  onClose: () => void;
+}) {
+  const [picked, setPicked] = useState<number | null>(null);
+  // Document-level links on the graph, one switch per type (as in the editor).
+  const [shown, setShown] = useState<Record<LinkType, boolean>>({
+    temporal: true,
+    modal: true,
+    coref: true,
+    sameEvent: true,
+    relations: true,
+  });
+  const drawn = useMemo(() => links.filter((l) => shown[l.type]), [links, shown]);
+  const [zoom, setZoom] = useState<number>(DEFAULT_ZOOM);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
+  // The anchor of a sentence and every node of its graph carry the sentence's prefix.
+  const sentenceIds = (i: number) =>
+    nodes.filter((n) => n.id === `sent-${i}` || n.id.startsWith(`s${i}:`)).map((n) => n.id);
+  const highlight = picked === null ? undefined : sentenceIds(picked);
+  const go = (i: number | null) =>
+    setPicked(i === null ? null : Math.max(0, Math.min(sentenceCount - 1, i)));
+  return (
+    <div className="modal-backdrop" role="presentation" onClick={onClose}>
+      <div
+        className="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label={title}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="modal-head">
+          <h3>{title}</h3>
+          <nav className="modal-picker" aria-label="Choose a sentence">
+            <button
+              type="button"
+              className="button small"
+              onClick={() => go(null)}
+              disabled={picked === null}
+            >
+              All
+            </button>
+            <button
+              type="button"
+              className="button small"
+              onClick={() => go((picked ?? 0) - 1)}
+              disabled={picked === 0}
+            >
+              ← Previous
+            </button>
+            <span className="note">
+              {picked === null
+                ? `${sentenceCount} sentences`
+                : `Sentence ${picked + 1} of ${sentenceCount}`}
+            </span>
+            <button
+              type="button"
+              className="button small"
+              onClick={() => go(picked === null ? 0 : picked + 1)}
+              disabled={picked !== null && picked >= sentenceCount - 1}
+            >
+              Next →
+            </button>
+          </nav>
+          <div className="doc-links-switches">
+            {LINK_TYPES.map(({ type, label }) => (
+              <label key={type} className={`link-switch link-switch-${type}`}>
+                <input
+                  type="checkbox"
+                  checked={shown[type]}
+                  onChange={() => setShown((prev) => ({ ...prev, [type]: !prev[type] }))}
+                />
+                {label}{" "}
+                <span className="doc-meta">{links.filter((l) => l.type === type).length}</span>
+              </label>
+            ))}
+          </div>
+          <ZoomControls zoom={zoom} onChange={setZoom} />
+          <button type="button" className="button small" onClick={onClose}>
+            Close
+          </button>
+        </div>
+        <div className="modal-graph">
+          <GraphView
+            nodes={nodes}
+            edges={edges}
+            zoom={zoom}
+            links={drawn}
+            highlight={highlight}
+            centerOn={picked === null ? undefined : `sent-${picked}`}
+          />
+        </div>
       </div>
-      <div className="sentence-body">
-        <h3 id={`sentence-title-${n}`} className="sentence-heading">
-          Sentence {n}
-        </h3>
-        <p className="sentence-line">{sentence.text}</p>
-        <p className="note">
-          {sentence.penman
-            ? `${sentence.nodes.length} nodes, ${sentence.edges.length} relations`
-            : "No valid graph for this sentence."}
-          {sentence.tier ? `. Tier: ${sentence.tier}` : ""}
-        </p>
-
-        <h4>Sentence-level graph</h4>
-        {sentence.penman ? (
-          <>
-            <div className="graph-frame">
-              <GraphView nodes={sentence.nodes} edges={sentence.edges} zoom={DEFAULT_ZOOM} />
-            </div>
-            <PenmanView code={sentence.penman} />
-          </>
-        ) : (
-          <p className="note">No graph to show.</p>
-        )}
-
-        <h4>Alignments</h4>
-        <AlignmentTable sentence={sentence} />
-
-        <h4>Document-level annotations</h4>
-        {!hasDocLevel ? (
-          <p className="note">No document-level annotation exists for this document.</p>
-        ) : own.length === 0 ? (
-          <p className="note">No document-level link involves this sentence.</p>
-        ) : (
-          <LinkTable rows={own} />
-        )}
-      </div>
-    </section>
+    </div>
   );
 }
 

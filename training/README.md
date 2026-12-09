@@ -8,12 +8,12 @@
 | `kaggle/` | `build_package.py` (code zip and data zips), `build_notebooks.py` (short notebooks that unpack and run that code); see its README |
 | `tests/` | pytest, CPU only: the library, the notebook helpers, a short run of the sentence-parser trainer |
 
-All commands run from this folder, for example `python -m sentence_parser.train --data ../trainsets/sentence --out OUT`. Both trainers take the same main options (`--data --out --model --epochs --lr --lora-r --max-len --batch-size --accum --seed --max-hours --resume --smoke`). Both models are small Qwen3 models adapted with LoRA.
+We run all commands from this folder, for example `python -m sentence_parser.train --data ../trainsets/sentence --out OUT`. Both trainers take the same main options (`--data --out --model --epochs --lr --lora-r --max-len --batch-size --accum --seed --max-hours --resume --smoke`). We adapt both models, small Qwen3 models, with LoRA.
 
 Tests: `cd .. && venv/bin/python -m pytest training/tests -q` (33 passed on 2026-12-09, about 2 minutes).
 
-What the final models used: the sentence parser is the 2026-12-05 adapter and the document-level model the 2026-12-08 run (numbers in `../models/README.md`). Where the data comes from: `../trainsets/` (rebuilt from `../dataset/data/`). The rule-based aligner is runtime code and lives in `../pipeline/aligner.py`.
+Our final models are the 2026-12-05 adapter for the sentence parser and the 2026-12-08 run for the document-level model (numbers in `../models/README.md`). The data comes from `../trainsets/` (we rebuild it from `../dataset/data/`). The rule-based aligner is runtime code and lives in `../pipeline/aligner.py`.
 
-Not in the repository any more (archived outside it, see `../docs/PATH_MAP.md`): the BART baseline trainer and its data copies, the earlier Qwen trainer with its experiment options (retrieval of similar sentences, glossary, document mode, previous-sentence context, size sweeps), and the generated notebooks that embedded copies of the code. The 17-run comparison matrix that chose the model can therefore no longer be re-run from this repository.
+We moved these out of the repository (archived outside it, see `../docs/PATH_MAP.md`): the BART baseline trainer and its data copies, the earlier Qwen trainer with its experiment options (retrieval of similar sentences, glossary, document mode, previous-sentence context, size sweeps), and the generated notebooks that embedded copies of the code. As a result we can no longer re-run, from this repository, the 17-run comparison matrix that chose the model.
 
-Not verified here: a full run on Kaggle, speed with several GPUs, memory on a T4.
+We have not verified a full run on Kaggle, speed with several GPUs, memory on a T4.

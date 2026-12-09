@@ -1,9 +1,9 @@
 # sentence_parser
 
-The sentence-level UMR parser: Qwen3-1.7B + LoRA (r32) writes the PENMAN graph of one sentence.
-Modal data (`:modal-strength`), reduced output vocabulary, PropBank-constrained decoding with
-balanced brackets. Built on the shared library `umr_training/`. Run everything from the `training/`
-folder.
+Our sentence-level UMR parser: Qwen3-1.7B + LoRA (r32) writes the PENMAN graph of one sentence.
+We use modal data (`:modal-strength`), a reduced output vocabulary and PropBank-constrained decoding
+with balanced brackets, and build on the shared library `umr_training/`. We run everything from the
+`training/` folder.
 
 | module | what it does |
 |---|---|
@@ -54,7 +54,7 @@ Notes:
 
 ## Removed from `training/qwen/train_qwen_lora.py` (it stays there, archived)
 
-Retrieval of similar sentences, the role glossary, document mode, previous-sentence context,
+We removed retrieval of similar sentences, the role glossary, document mode, previous-sentence context,
 alignments in the output, random batches, the comparison on the old 28 sentences, model-size and
 experiment sweeps, the `mp.spawn` launcher and `DistributedDataParallel` (replaced by torchrun and
-`umr_training.distributed`), notebook-only code, plain (non-reduced) vocabulary training.
+`umr_training.distributed`), notebook-only code, and plain (non-reduced) vocabulary training.

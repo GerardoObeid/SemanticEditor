@@ -1,0 +1,146 @@
+{
+ "config": {
+  "data": "/kaggle/input/datasets/gerardoobeidguzmn/doclevel",
+  "out": "/kaggle/working/doclevel_run",
+  "model": "Qwen/Qwen3-1.7B",
+  "epochs": 5,
+  "lr": 0.0002,
+  "bs": 1,
+  "accum": 8,
+  "max_len": 4096,
+  "r": 32,
+  "max_new": 400,
+  "seed": 0,
+  "max_hours": 8.0,
+  "resume": "",
+  "log_every": 25,
+  "smoke": false
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_loss": 0.3448,
+   "minutes": 29.2
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1249,
+   "minutes": 29.1
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.0847,
+   "minutes": 29.4
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.046,
+   "minutes": 29.1
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.0189,
+   "minutes": 29.1
+  }
+ ],
+ "dev": {
+  "coref": {
+   "gold": 119,
+   "predicted": 105,
+   "correct": 78,
+   "precision": 0.743,
+   "recall": 0.655,
+   "f1": 0.696
+  },
+  "modal": {
+   "gold": 283,
+   "predicted": 285,
+   "correct": 233,
+   "precision": 0.818,
+   "recall": 0.823,
+   "f1": 0.82
+  },
+  "relation": {
+   "gold": 1,
+   "predicted": 0,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "same_event": {
+   "gold": 7,
+   "predicted": 2,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "temporal": {
+   "gold": 259,
+   "predicted": 278,
+   "correct": 164,
+   "precision": 0.59,
+   "recall": 0.633,
+   "f1": 0.611
+  },
+  "ALL": {
+   "gold": 669,
+   "predicted": 670,
+   "correct": 475,
+   "precision": 0.709,
+   "recall": 0.71,
+   "f1": 0.709
+  }
+ },
+ "test": {
+  "coref": {
+   "gold": 98,
+   "predicted": 112,
+   "correct": 43,
+   "precision": 0.384,
+   "recall": 0.439,
+   "f1": 0.41
+  },
+  "modal": {
+   "gold": 430,
+   "predicted": 429,
+   "correct": 334,
+   "precision": 0.779,
+   "recall": 0.777,
+   "f1": 0.778
+  },
+  "relation": {
+   "gold": 4,
+   "predicted": 0,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "same_event": {
+   "gold": 21,
+   "predicted": 2,
+   "correct": 1,
+   "precision": 0.5,
+   "recall": 0.048,
+   "f1": 0.087
+  },
+  "temporal": {
+   "gold": 408,
+   "predicted": 416,
+   "correct": 255,
+   "precision": 0.613,
+   "recall": 0.625,
+   "f1": 0.619
+  },
+  "ALL": {
+   "gold": 961,
+   "predicted": 959,
+   "correct": 633,
+   "precision": 0.66,
+   "recall": 0.659,
+   "f1": 0.659
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{"orig_doc_id": "d0003", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "formula_like"], "n_sentences": 7}
+{"orig_doc_id": "d0014", "domain": "howto_synthetic", "origin": "first_set", "reasons": ["markup_or_table", "urls"], "n_sentences": 26}
+{"orig_doc_id": "d0018", "domain": "news", "origin": "first_set", "reasons": ["formula_like", "markup_or_table", "number_heavy"], "n_sentences": 8}
+{"orig_doc_id": "d0024", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 6}
+{"orig_doc_id": "d0045", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 8}
+{"orig_doc_id": "d0061", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 4}
+{"orig_doc_id": "d0078", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 5}
+{"orig_doc_id": "d0102", "domain": "science", "origin": "first_set", "reasons": ["formula_like"], "n_sentences": 5}
+{"orig_doc_id": "d0120", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "formula_like"], "n_sentences": 3}
+{"orig_doc_id": "d0132", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 3}
+{"orig_doc_id": "d0153", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "formula_like", "list_heavy"], "n_sentences": 4}
+{"orig_doc_id": "d0161", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 6}
+{"orig_doc_id": "d0177", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 5}
+{"orig_doc_id": "d0178", "domain": "encyclopedia", "origin": "first_set", "reasons": ["formula_like", "markup_or_table", "list_heavy", "number_heavy"], "n_sentences": 3}
+{"orig_doc_id": "d0180", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 10}
+{"orig_doc_id": "d0201", "domain": "howto_synthetic", "origin": "first_set", "reasons": ["latex_or_maths", "markup_or_table"], "n_sentences": 33}
+{"orig_doc_id": "d0203", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 7}
+{"orig_doc_id": "d0212", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 4}
+{"orig_doc_id": "d0220", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 7}
+{"orig_doc_id": "d0244", "domain": "howto_synthetic", "origin": "first_set_refetched_whole", "reasons": ["markup_or_table", "urls", "list_heavy"], "n_sentences": 42}
+{"orig_doc_id": "d0246", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "formula_like", "number_heavy"], "n_sentences": 10}
+{"orig_doc_id": "d0267", "domain": "science", "origin": "first_set", "reasons": ["formula_like"], "n_sentences": 4}
+{"orig_doc_id": "d0275", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "list_heavy"], "n_sentences": 4}
+{"orig_doc_id": "d0283", "domain": "encyclopedia", "origin": "first_set_refetched_whole", "reasons": ["markup_or_table"], "n_sentences": 69}
+{"orig_doc_id": "d0292", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 9}
+{"orig_doc_id": "d0293", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "formula_like", "markup_or_table"], "n_sentences": 4}
+{"orig_doc_id": "d0307", "domain": "science", "origin": "first_set", "reasons": ["formula_like"], "n_sentences": 9}
+{"orig_doc_id": "d0311", "domain": "howto_synthetic", "origin": "first_set", "reasons": ["markup_or_table"], "n_sentences": 23}
+{"orig_doc_id": "d0317", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "markup_or_table"], "n_sentences": 7}
+{"orig_doc_id": "d0321", "domain": "howto_synthetic", "origin": "first_set_refetched_whole", "reasons": ["markup_or_table", "urls"], "n_sentences": 43}
+{"orig_doc_id": "d0338", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 7}
+{"orig_doc_id": "d0352", "domain": "news", "origin": "first_set", "reasons": ["markup_or_table"], "n_sentences": 14}
+{"orig_doc_id": "d0355", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths", "formula_like"], "n_sentences": 6}
+{"orig_doc_id": "d0393", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 9}
+{"orig_doc_id": "d0398", "domain": "news", "origin": "first_set", "reasons": ["markup_or_table", "list_heavy"], "n_sentences": 4}
+{"orig_doc_id": "d0407", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 5}

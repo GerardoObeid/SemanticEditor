@@ -12,9 +12,14 @@
     "dev:api": "pnpm --filter @semproj/api dev",
     "dev:web": "pnpm --filter @semproj/web dev",
     "build": "pnpm -r build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "check": "pnpm -r typecheck && pnpm -r build",
     "db:generate": "pnpm --filter @semproj/api db:generate",
     "db:migrate": "pnpm --filter @semproj/api exec node --env-file=../../.env ../../tools/local-migrate.mjs",
     "db:seed": "pnpm --filter @semproj/api db:seed"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
   }
 }

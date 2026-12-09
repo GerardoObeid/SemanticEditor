@@ -18,6 +18,8 @@ import {
   type AnalyzeDocumentInput,
   analyzeDocumentSchema,
   type CreateDocumentInput,
+  type PreviewEditInput,
+  previewEditSchema,
   type CreatePromptInput,
   type ParseDocumentInput,
   type UpdateDocumentInput,
@@ -89,6 +91,16 @@ export class EditorController {
     @Body(new ZodValidationPipe(analyzeDocumentSchema)) body: AnalyzeDocumentInput,
   ) {
     return this.editor.analyzeDocument(id, user.id, body.confirm === true);
+  }
+
+  // Read-only preview of a prompt: nothing is applied or stored.
+  @Post("documents/:id/preview")
+  previewEdit(
+    @CurrentUser() user: RequestUser,
+    @Param("id", ParseUUIDPipe) id: string,
+    @Body(new ZodValidationPipe(previewEditSchema)) body: PreviewEditInput,
+  ) {
+    return this.editor.previewEdit(id, user.id, body);
   }
 
   @Get("documents/:id/traces/:runId")

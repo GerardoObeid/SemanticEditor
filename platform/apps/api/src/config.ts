@@ -4,14 +4,16 @@ import { z } from "zod";
 // are refused in production (GRAPH_PARSER_MODE=fixture is a development tool).
 const envSchema = z.object({
   DATABASE_URL: z.string().min(1),
-  API_PORT: z.coerce.number().int().default(4317),
-  API_PUBLIC_ORIGIN: z.string().url().default("http://127.0.0.1:4318"),
+  API_PORT: z.coerce.number().int().default(4421),
+  API_PUBLIC_ORIGIN: z.string().url().default("http://127.0.0.1:4420"),
   SESSION_SECRET: z.string().min(16),
   OIDC_ISSUER: z.string().url(),
   OIDC_CLIENT_ID: z.string().min(1),
   OIDC_CLIENT_SECRET: z.string().min(1),
   GRAPH_PARSER_MODE: z.enum(["fixture", "http", "unavailable"]).default("fixture"),
   GRAPH_PARSER_URL: z.string().url().optional(),
+  // The editor's locate and preview service (serving/editor, port 8102).
+  EDITOR_SERVICE_URL: z.string().url().default("http://127.0.0.1:8102"),
   NODE_ENV: z.enum(["development", "test", "production"]).default("development"),
 });
 

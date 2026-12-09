@@ -13,6 +13,8 @@ import {
   type TraceStep,
 } from "@semproj/contracts";
 import { storedFrom } from "./editor.repository";
+import type { Config } from "../../config";
+import type { EditPreview, PreviewEditInput } from "@semproj/contracts";
 import { wordCount, splitSentences } from "./domain/split-sentences";
 import { isBalancedParens, validateGraph } from "./domain/validate-graph";
 import {
@@ -31,6 +33,7 @@ export class EditorService {
   constructor(
     private readonly repository: EditorRepository,
     @Inject("GRAPH_PARSER") private readonly parser: GraphParser,
+    @Inject("CONFIG") private readonly config: Config,
   ) {}
 
   async createDocument(
@@ -131,6 +134,80 @@ export class EditorService {
       sentences.map((_, i) => i),
     );
     return this.repository.storeAnalysis(documentId, analysis, ids, "pipeline");
+  }
+
+  // Read-only preview of a prompt on the document: the editor service proposes which sentences and
+  // nodes the prompt touches and what the graph and text would become. Nothing is stored.
+  async previewEdit(
+    documentId: string,
+    userId: string,
+    input: PreviewEditInput,
+  ): Promise<EditPreview> {
+    const doc = await this.getDocument(documentId, userId);
+    if (doc.sentences.length === 0) {
+      throw new HttpException(
+        { code: "NO_SENTENCES", message: "The document has no sentences" },
+        422,
+      );
+    }
+    // The editor works on graphs: every sentence needs its graph, so analyse the document first.
+    const unanalysed = doc.sentences.filter((s) => !s.penman).map((s) => s.sentenceIndex);
+    if (unanalysed.length > 0) {
+      throw new HttpException(
+        {
+          code: "NOT_ANALYZED",
+          message: "Analyse the document first: every sentence needs its graph for a preview",
+          indexes: unanalysed,
+        },
+        409,
+      );
+    }
+    const payload = {
+      prompt: input.prompt,
+      sentences: doc.sentences.map((s) => ({
+        text: s.sentenceText,
+        penman: s.penman,
+        id: s.sentenceId,
+        alignment: Object.keys(s.alignment).length > 0 ? s.alignment : undefined,
+      })),
+      analysis: doc.analysis ? doc.analysis.annotation : undefined,
+      operations: input.operations,
+    };
+    let response: Response;
+    try {
+      response = await fetch(new URL("/preview", this.config.EDITOR_SERVICE_URL), {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ ...payload, doc_id: documentId }),
+        signal: AbortSignal.timeout(120_000),
+      });
+    } catch (error) {
+      throw new HttpException(
+        {
+          code: "EDITOR_UNAVAILABLE",
+          message: `The editor service is not reachable: ${(error as Error).message}`,
+        },
+        503,
+      );
+    }
+    if (response.status === 422) {
+      const body = (await response.json().catch(() => ({}))) as { detail?: unknown };
+      throw new HttpException(
+        {
+          code: "PREVIEW_REJECTED",
+          message: "The editor service refused the request",
+          detail: body.detail ?? null,
+        },
+        422,
+      );
+    }
+    if (!response.ok) {
+      throw new HttpException(
+        { code: "EDITOR_UNAVAILABLE", message: `The editor service answered ${response.status}` },
+        503,
+      );
+    }
+    return (await response.json()) as EditPreview;
   }
 
   async getDocument(documentId: string, userId: string): Promise<DocumentDetail> {

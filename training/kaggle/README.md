@@ -1,7 +1,7 @@
 # Training on Kaggle
 
 Our notebooks hold no project code. They unzip a code dataset and call the helpers in
-`umr_training/notebook.py`. We have not run anything here on Kaggle yet (see the last section).
+`umr_training/notebook.py`. We ran `parse.ipynb` on Kaggle once (2026-12-09, 2,055 sentences); the two training notebooks have not been run from this package yet (see the last section).
 
 ## 1. Build the zips
 
@@ -51,7 +51,7 @@ that notebook's OUTPUT added as an input (Add input > Notebook output). The note
 
 ## Not verified here
 
-- We did not do a real Kaggle run (dataset upload, the unzip cell on Kaggle's real paths, notebook execution).
+- We ran only `parse.ipynb` for real on Kaggle (private dataset upload, unzip on Kaggle's paths, one T4 used of two, 2,055 sentences in about 65 minutes). The training notebooks were not run from this package.
 - We did not check multi-GPU speed and `nccl` on two T4s (we only tried two CPU processes with gloo).
 - We did not check GPU memory on a T4 (the peak numbers printed are 0.0 on a CPU).
 - We did not run the `sentence_parser` notebooks end to end: they follow the CLI contract of the sentence trainer.

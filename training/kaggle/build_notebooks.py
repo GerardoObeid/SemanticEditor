@@ -128,22 +128,28 @@ Runs `sentence_parser.predict` over a file of sentences with the sentence-parser
 
 **Kaggle settings:** accelerator GPU T4 (one GPU is enough), Internet on. **Attach:**
 `umr_training_code.zip`, `adapter_sentence_parser.zip`, and a dataset with your sentences as a JSONL
-file named `sentences.jsonl` (if there is none, the demo uses the test sentences of
-`data_sentence_parser.zip`, which must then be attached). Change `LIMIT` to parse more or fewer.
+file named `sentences.jsonl` (if there is none, the demo uses the first 20 test sentences of
+`data_sentence_parser.zip`). `data_sentence_parser.zip` must be attached either way: it holds the
+concept inventory the decoder needs. Set `LIMIT` to the number of sentences to parse (0 = all).
 """
     find = """
 adapter = notebook.find_dataset("adapter_sentence_parser", "adapter_config.json")
+data = notebook.find_dataset("data_sentence_parser", "inventory.jsonl")
+INVENTORY = data / "inventory.jsonl"
 INPUT = notebook.find_input("**/sentences.jsonl")
+LIMIT = 0
 if INPUT is None:
-    INPUT = notebook.find_dataset("data_sentence_parser", "ours_test.jsonl") / "ours_test.jsonl"
-LIMIT = 20
-print("adapter:", adapter, "| input:", INPUT)
+    INPUT, LIMIT = data / "ours_test.jsonl", 20
+print("adapter:", adapter, "| input:", INPUT, "| inventory:", INVENTORY, "| limit:", LIMIT)
 """
     run = """
 OUT = "/kaggle/working/parsed"
 notebook.run_module(
     "sentence_parser.predict",
-    ["--adapter", adapter, "--input", INPUT, "--out", OUT, "--limit", LIMIT],
+    [
+        "--adapter", adapter, "--input", INPUT, "--out", OUT, "--limit", LIMIT,
+        "--inventory", INVENTORY, "--gen-batch", 16,
+    ],
 )
 """
     show = """

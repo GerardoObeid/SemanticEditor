@@ -1,0 +1,308 @@
+{
+  "rule_version": "0.2-proposal",
+  "status": "proposal, not yet validated on gold; see GUIDELINES.md section 9 for open items",
+  "core_roles": [
+    "ARG0",
+    "ARG1",
+    "ARG2",
+    "ARG3",
+    "ARG4",
+    "ARG5",
+    "ARG6"
+  ],
+  "inverse_core_allowed": true,
+  "non_core_roles": [
+    "temporal",
+    "place",
+    "manner",
+    "purpose",
+    "cause",
+    "condition",
+    "concession",
+    "instrument",
+    "source",
+    "goal",
+    "direction",
+    "path",
+    "extent",
+    "duration",
+    "frequency",
+    "topic",
+    "medium",
+    "material",
+    "example",
+    "group",
+    "companion",
+    "affectee",
+    "age",
+    "part",
+    "poss",
+    "mod",
+    "ord",
+    "unit",
+    "value",
+    "scale",
+    "range",
+    "name",
+    "op1",
+    "op2",
+    "op3",
+    "op4",
+    "op5",
+    "op6",
+    "op7",
+    "op8",
+    "op9",
+    "op10",
+    "li",
+    "polite",
+    "other-role",
+    "calendar",
+    "century",
+    "day",
+    "dayperiod",
+    "decade",
+    "era",
+    "month",
+    "quarter",
+    "season",
+    "time",
+    "timezone",
+    "weekday",
+    "year",
+    "year2"
+  ],
+  "non_core_order": [
+    "name",
+    "poss",
+    "part",
+    "mod",
+    "ord",
+    "temporal",
+    "place",
+    "manner",
+    "purpose",
+    "cause",
+    "condition",
+    "concession",
+    "instrument",
+    "source",
+    "goal",
+    "direction",
+    "path",
+    "extent",
+    "duration",
+    "frequency",
+    "topic",
+    "medium",
+    "material",
+    "example",
+    "group",
+    "companion",
+    "affectee",
+    "age",
+    "unit",
+    "scale",
+    "range",
+    "li",
+    "polite",
+    "other-role"
+  ],
+  "attributes": {
+    "aspect": {
+      "values": [
+        "state",
+        "habitual",
+        "activity",
+        "endeavor",
+        "performance",
+        "process"
+      ],
+      "required_on": "every eventive node",
+      "rewrite_to_parent": {
+        "semelfactive": "endeavor",
+        "directed-achievement": "performance",
+        "reversible-directed-achievement": "performance",
+        "irreversible-directed-achievement": "performance",
+        "incremental-accomplishment": "performance",
+        "nonincremental-accomplishment": "performance",
+        "undirected-activity": "activity",
+        "directed-activity": "activity",
+        "undirected-endeavor": "endeavor",
+        "directed-endeavor": "endeavor",
+        "reversible-state": "state",
+        "irreversible-state": "state",
+        "inherent-state": "state",
+        "point-state": "state",
+        "imperfective": "process",
+        "perfective": "performance",
+        "atelic-process": "activity"
+      },
+      "needs_review": [
+        "inceptive",
+        "iterative",
+        "generic"
+      ]
+    },
+    "mode": {
+      "values": [
+        "imperative",
+        "interrogative",
+        "expressive"
+      ],
+      "bare_word": true
+    },
+    "polarity": {
+      "values": [
+        "-"
+      ],
+      "node_values": [
+        "umr-unknown"
+      ],
+      "umr_unknown_on": "polar questions"
+    },
+    "refer-person": {
+      "values": [
+        "1st",
+        "2nd",
+        "3rd"
+      ]
+    },
+    "refer-number": {
+      "values": [
+        "singular",
+        "plural"
+      ],
+      "english_only": true
+    },
+    "quant": {
+      "value_type": "number, digits, no commas"
+    },
+    "value": {
+      "value_type": "number or date part"
+    },
+    "degree": {
+      "values": [
+        "intensifier",
+        "downtoner"
+      ],
+      "or": "lexical node (D8)"
+    }
+  },
+  "abstract_predicates": [
+    "have-91",
+    "have-mod-91",
+    "have-role-91",
+    "have-rel-role-91",
+    "have-org-role-91",
+    "identity-91",
+    "belong-91",
+    "include-91",
+    "resemble-91",
+    "have-degree-91",
+    "have-condition-91",
+    "have-concession-91",
+    "exist-91",
+    "be-located-at-91",
+    "publication-91"
+  ],
+  "rewrite_role": {
+    "possessor": "poss",
+    "reason": "cause",
+    "destination": "goal",
+    "list-item": "li"
+  },
+  "drop_from_sentence_graph": [
+    "modstr",
+    "modal-predicate",
+    "quote",
+    "wiki"
+  ],
+  "restructure_not_rewrite": [
+    "domain"
+  ],
+  "forbidden": {
+    "prefixes": [
+      "prep-"
+    ],
+    "roles": [
+      "consist",
+      "consist-of",
+      "conj-as-if",
+      "concessive-conditional",
+      "refer-definiteness",
+      "configuration",
+      "FR",
+      "x",
+      "y",
+      "z",
+      "color",
+      "size",
+      "orientation",
+      "framework",
+      "anchor",
+      "range-start",
+      "range-trajectory",
+      "subevent"
+    ]
+  },
+  "concept_rules": {
+    "single_token": true,
+    "frame_inventory": "propbank/data/frames.jsonl",
+    "no_frame_form": "<lemma>-00 and flag no_frame",
+    "name_node": "(n / name :op1 \"..\")",
+    "multiword": "lowercase lemmas joined with hyphens"
+  },
+  "variable_pattern": "^s[0-9]+[a-z]+[0-9]*$",
+  "attribute_order": [
+    "refer-person",
+    "refer-number",
+    "quant",
+    "value",
+    "degree",
+    "polarity",
+    "aspect",
+    "modal-strength",
+    "mode"
+  ],
+  "degree_lexicon": {
+    "intensifier": [
+      "very",
+      "so",
+      "really",
+      "extremely",
+      "too",
+      "highly",
+      "truly",
+      "totally",
+      "absolutely",
+      "completely",
+      "incredibly",
+      "deeply",
+      "utterly",
+      "terribly",
+      "awfully"
+    ],
+    "downtoner": [
+      "slightly",
+      "somewhat",
+      "little",
+      "bit",
+      "kind-of",
+      "sort-of",
+      "fairly",
+      "rather",
+      "barely",
+      "mildly"
+    ],
+    "ambiguous_left_for_judge": [
+      "quite",
+      "just",
+      "exact",
+      "enough",
+      "pretty",
+      "almost"
+    ]
+  },
+  "side_field": "removed sentence-graph values kept as [{node, concept, role, value}] for the document layer"
+}

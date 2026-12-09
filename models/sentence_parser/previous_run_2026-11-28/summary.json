@@ -1,0 +1,26 @@
+[
+ {
+  "size": "1.7B",
+  "experiment": "modal",
+  "test": 0.7169,
+  "test_no_modal": 0.7128,
+  "compare28": 0.7109,
+  "rare": 0.6962,
+  "rare_n": 11,
+  "modal_f1": 0.5826,
+  "modal_baseline": 0.5214,
+  "dev": 0.6907,
+  "dev_no_modal": 0.6822,
+  "valid": 1.0,
+  "concept_f1": 0.7599,
+  "role_viol": 0.0268,
+  "unknown_pred": 0.066,
+  "epochs": 5,
+  "train_loss": 0.0232,
+  "dev_loss": 0.2887,
+  "best_dev_loss_epoch": 3,
+  "min_dev_loss": 0.2275,
+  "train_minutes": 19.7,
+  "delta_vs_modal": 0.0
+ }
+]

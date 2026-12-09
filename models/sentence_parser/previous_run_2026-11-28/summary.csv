@@ -1,0 +1,2 @@
+size,experiment,test,test_no_modal,compare28,rare,rare_n,modal_f1,modal_baseline,dev,dev_no_modal,valid,concept_f1,role_viol,unknown_pred,epochs,train_loss,dev_loss,best_dev_loss_epoch,min_dev_loss,train_minutes,delta_vs_modal
+1.7B,modal,0.7169,0.7128,0.7109,0.6962,11,0.5826,0.5214,0.6907,0.6822,1.0,0.7599,0.0268,0.066,5,0.0232,0.2887,3,0.2275,19.7,0.0

@@ -61,3 +61,7 @@ docs/*.toc
 
 # verbatim text of the official UMR guidelines (not ours): stays local
 dataset/guidelines/sources/umr_guidelines_0.9.md
+
+# training logs and third-party code that is cloned, not redistributed
+*.log
+evaluation/umrtools/

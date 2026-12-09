@@ -1,6 +1,6 @@
 # pipeline/: raw text -> the three UMR layers
 
-One in-process function that calls both models (with their adapters) and the rule-based aligner. It is what the web page uses (through `serving/`).
+It is one in-process function that calls both models (with their adapters) and the rule-based aligner. The web page uses it (through `serving/`).
 
 ```
 text -> split sentences -> sentence parser (Qwen3-1.7B + LoRA)  -> PENMAN graph per sentence (gate-checked)
@@ -17,17 +17,17 @@ text -> split sentences -> sentence parser (Qwen3-1.7B + LoRA)  -> PENMAN graph 
 | `sentences.py` | sentence splitting (nltk if available, else a rule) and the word tokeniser the parser was trained with |
 | `run.py` | command line (`--no-doclevel`: graphs and alignments only; `document.umr.txt` is still written, without document-level links) |
 
-Models and settings come from `serving/models.json` (slots `parser` and `doclevel`); change a path there, not in code.
+We read models and settings from `serving/models.json` (slots `parser` and `doclevel`); we change a path there, not in code.
 
 ```
 venv/bin/python -B -m pipeline.run --text article.txt --out OUT [--max-sents N] [--no-doclevel]
 ```
-Writes `OUT/document.umr.txt` (layout of the public UMR files) and `OUT/result.json`. As a service: `serving/run_parser.sh`, then `POST /parse_document {text}` (see `serving/README.md`).
+It writes `OUT/document.umr.txt` (layout of the public UMR files) and `OUT/result.json`. To run it as a service, use `serving/run_parser.sh`, then `POST /parse_document {text}` (see `serving/README.md`).
 
-Reuses (not copies): `dataset/code/doclevel/{build_doc_training,doc_view,export_umr}.py`, `pipeline/aligner.py`, `dataset/code/gate/check.py`.
+We reuse (not copy): `dataset/code/doclevel/{build_doc_training,doc_view,export_umr}.py`, `pipeline/aligner.py`, `dataset/code/gate/check.py`.
 
 ## What was checked, and what was not
-- Run end to end on 2026-12-08 on a 3-sentence text on the Mac (MPS, fp32): both adapters loaded, 3 graphs, 5 temporal, 6 modal and 1 coref link, 0 validator problems, 84.8 s including loading the models. That shows the stages connect; it is not a quality measure.
+- We ran it end to end on 2026-12-08 on a 3-sentence text on the Mac (MPS, fp32): both adapters loaded, 3 graphs, 5 temporal, 6 modal and 1 coref link, 0 validator problems, 84.8 s including loading the models. That shows the stages connect; it is not a quality measure.
 - The output is a PREDICTION. The graphs of that run contain visible errors (for example "founded by Pierre Omidyar" came out with `found-00` and `:cause` for the founder). The document-level links come from a model trained on SILVER labels (see `models/README.md`).
-- Not measured: speed on a GPU, memory with both models loaded in the service, behaviour on long documents (max 60 sentences per service call).
+- We have not measured speed on a GPU, memory with both models loaded in the service, or behaviour on long documents (max 60 sentences per service call).
 

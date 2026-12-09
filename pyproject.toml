@@ -1,0 +1,27 @@
+# One formatting rule for all Python in the repository: `venv/bin/black .` (black checks that the code means the same after formatting).
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+extend-exclude = '''
+/(
+    venv
+  | node_modules
+  | frozen_40_v0
+  | umrtools
+)/
+'''
+
+# Editor settings (Pylance/Pyright): several scripts add their sibling folders to sys.path at run time, so the editor needs to know them
+[tool.pyright]
+extraPaths = [
+    "dataset/code/gate",
+    "dataset/code/doclevel",
+    "dataset/code/improve",
+    "dataset/code/parse",
+    "dataset/corpus",
+    "training",
+    "pipeline",
+    "serving/parser",
+    "propbank",
+]
+exclude = ["venv", "**/node_modules", "dataset/data/frozen_40_v0", "evaluation/umrtools"]

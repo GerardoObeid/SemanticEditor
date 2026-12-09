@@ -1,12 +1,37 @@
-import { Body, Controller, Get, HttpCode, HttpException, Inject, Post, Put, Req, Res, UseGuards } from "@nestjs/common";
+import {
+  Body,
+  Controller,
+  Get,
+  HttpCode,
+  HttpException,
+  Inject,
+  Post,
+  Put,
+  Req,
+  Res,
+  UseGuards,
+} from "@nestjs/common";
 import { eq, and } from "drizzle-orm";
 import type { Request, Response } from "express";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
-import { PERMISSIONS, profileSchema, registerSchema, updateMeSchema, type Profile, type RegisterInput, type UpdateMeInput } from "@semproj/contracts";
+import {
+  PERMISSIONS,
+  profileSchema,
+  registerSchema,
+  updateMeSchema,
+  type Profile,
+  type RegisterInput,
+  type UpdateMeInput,
+} from "@semproj/contracts";
 import type { Config } from "../../config";
 import { AuthGuard, RequestUser } from "../../http/auth.guard";
 import { Public } from "../../http/public.decorator";
-import { OAUTH_TX_COOKIE, OAUTH_TX_MINUTES, SESSION_COOKIE, sessionCookieOptions } from "../../http/cookies";
+import {
+  OAUTH_TX_COOKIE,
+  OAUTH_TX_MINUTES,
+  SESSION_COOKIE,
+  sessionCookieOptions,
+} from "../../http/cookies";
 import { CsrfGuard, assertSameOrigin } from "../../http/csrf.guard";
 import { ZodValidationPipe } from "../../http/zod-validation.pipe";
 import { CurrentUser } from "../../http/current-user.decorator";
@@ -19,7 +44,8 @@ export class AuthController {
   constructor(
     private readonly oidc: OidcService,
     private readonly sessions: SessionService,
-    @Inject("DB") private readonly db: ReturnType<typeof import("drizzle-orm/node-postgres").drizzle>,
+    @Inject("DB")
+    private readonly db: ReturnType<typeof import("drizzle-orm/node-postgres").drizzle>,
     @Inject("CONFIG") private readonly config: Config,
   ) {}
 
@@ -50,17 +76,26 @@ export class AuthController {
     response.clearCookie(OAUTH_TX_COOKIE);
     const transaction = raw ? verifyTx(raw, this.config.SESSION_SECRET) : null;
     if (!transaction) {
-      throw new HttpException({ code: "OAUTH_TX", message: "Sign-in transaction expired, try again" }, 400);
+      throw new HttpException(
+        { code: "OAUTH_TX", message: "Sign-in transaction expired, try again" },
+        400,
+      );
     }
     const redirectUri = `${this.config.API_PUBLIC_ORIGIN}/api/auth/callback`;
-    const identity = await this.oidc.exchange(new URL(request.url, this.config.API_PUBLIC_ORIGIN), transaction, redirectUri);
+    const identity = await this.oidc.exchange(
+      new URL(request.url, this.config.API_PUBLIC_ORIGIN),
+      transaction,
+      redirectUri,
+    );
 
     // OIDC proves (issuer, subject); email is display data, not an authorization key.
     const issuer = this.config.OIDC_ISSUER;
     const found = await this.db
       .select()
       .from(schema.users)
-      .where(and(eq(schema.users.oidcIssuer, issuer), eq(schema.users.oidcSubject, identity.subject)))
+      .where(
+        and(eq(schema.users.oidcIssuer, issuer), eq(schema.users.oidcSubject, identity.subject)),
+      )
       .limit(1);
     let user = found[0];
     if (!user) {
@@ -77,16 +112,24 @@ export class AuthController {
           })
           .returning();
         const created = inserted[0]!;
-        await tx.insert(schema.userPermissions).values({ userId: created.id, permission: "editor" });
+        await tx
+          .insert(schema.userPermissions)
+          .values({ userId: created.id, permission: "editor" });
         return created;
       });
     }
     if (user.isDisabled) {
-      throw new HttpException({ code: "ACCOUNT_DISABLED", message: "This account is disabled" }, 403);
+      throw new HttpException(
+        { code: "ACCOUNT_DISABLED", message: "This account is disabled" },
+        403,
+      );
     }
 
     const { token, csrfToken } = await this.sessions.create(user.id, identity.idToken);
-    response.cookie(SESSION_COOKIE, token, { ...sessionCookieOptions(false), maxAge: 8 * 3600 * 1000 });
+    response.cookie(SESSION_COOKIE, token, {
+      ...sessionCookieOptions(false),
+      maxAge: 8 * 3600 * 1000,
+    });
     // Always the configured origin; no return URL from the request is honored.
     response.redirect(this.config.API_PUBLIC_ORIGIN + "/");
   }
@@ -112,7 +155,8 @@ export class AuthController {
         .onConflictDoNothing({ target: schema.users.email })
         .returning({ id: schema.users.id });
       const row = inserted[0];
-      if (row) await tx.insert(schema.userPermissions).values({ userId: row.id, permission: "editor" });
+      if (row)
+        await tx.insert(schema.userPermissions).values({ userId: row.id, permission: "editor" });
       return row;
     });
     if (!created) {
@@ -183,7 +227,9 @@ function verifyTx(raw: string, secret: string): OAuthTransaction | null {
   const b = Buffer.from(expected);
   if (a.length !== b.length || !timingSafeEqual(a, b)) return null;
   try {
-    const transaction = JSON.parse(Buffer.from(payload, "base64url").toString()) as OAuthTransaction;
+    const transaction = JSON.parse(
+      Buffer.from(payload, "base64url").toString(),
+    ) as OAuthTransaction;
     if (Date.now() - transaction.createdAt > OAUTH_TX_MINUTES * 60 * 1000) return null;
     return transaction;
   } catch {

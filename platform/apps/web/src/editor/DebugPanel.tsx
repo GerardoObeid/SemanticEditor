@@ -30,7 +30,9 @@ export function DebugPanel({
       </div>
       {showDebug && (
         <div className="debug-body">
-          {!canDebug && <p className="doc-meta">No parse run in this session yet — press Analyze.</p>}
+          {!canDebug && (
+            <p className="doc-meta">No parse run in this session yet — press Analyze.</p>
+          )}
           {runs.length > 0 && (
             <label className="debug-run-picker">
               Run:{" "}

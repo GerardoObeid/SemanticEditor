@@ -18,12 +18,18 @@ export function validateGraph(nodes: GraphNode[], edges: GraphEdge[]): GraphVali
   }
   for (const edge of edges) {
     if (!ids.has(edge.from) || !ids.has(edge.to)) {
-      issues.push({ code: "DANGLING_EDGE", message: `edge ${edge.from} -> ${edge.to} points outside the graph` });
+      issues.push({
+        code: "DANGLING_EDGE",
+        message: `edge ${edge.from} -> ${edge.to} points outside the graph`,
+      });
     }
   }
   const roots = nodes.filter((n) => n.kind === "root");
   if (nodes.length > 0 && roots.length !== 1) {
-    issues.push({ code: "ROOT_COUNT", message: `expected exactly one root, found ${roots.length}` });
+    issues.push({
+      code: "ROOT_COUNT",
+      message: `expected exactly one root, found ${roots.length}`,
+    });
   }
   return issues;
 }

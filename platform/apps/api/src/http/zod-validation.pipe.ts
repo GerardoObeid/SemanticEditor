@@ -10,7 +10,9 @@ export class ZodValidationPipe<T extends ZodTypeAny> implements PipeTransform {
   transform(value: unknown): T["_output"] {
     const result = this.schema.safeParse(value);
     if (!result.success) {
-      const issues = result.error.issues.map((i) => `${i.path.join(".") || "body"}: ${i.message}`).join("; ");
+      const issues = result.error.issues
+        .map((i) => `${i.path.join(".") || "body"}: ${i.message}`)
+        .join("; ");
       throw new BadRequestException({ code: "VALIDATION_FAILED", message: issues });
     }
     return result.data;

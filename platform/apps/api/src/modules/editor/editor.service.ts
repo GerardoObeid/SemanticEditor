@@ -1,3 +1,4 @@
+import type { DocumentAnalysis, StoredAnalysis } from "@semproj/contracts";
 import { Inject, Injectable } from "@nestjs/common";
 import { HttpException } from "@nestjs/common";
 import {
@@ -11,9 +12,15 @@ import {
   type SentenceGraph,
   type TraceStep,
 } from "@semproj/contracts";
+import { storedFrom } from "./editor.repository";
 import { wordCount, splitSentences } from "./domain/split-sentences";
 import { isBalancedParens, validateGraph } from "./domain/validate-graph";
-import { ParserUnavailableError, type GraphParser, type ParserInput } from "./ports/graph-parser.port";
+import {
+  ParserRejectedError,
+  ParserUnavailableError,
+  type GraphParser,
+  type ParserInput,
+} from "./ports/graph-parser.port";
 import { EditorRepository } from "./editor.repository";
 
 // The use case layer. Authorization (ownership in every query), the business
@@ -26,7 +33,10 @@ export class EditorService {
     @Inject("GRAPH_PARSER") private readonly parser: GraphParser,
   ) {}
 
-  async createDocument(userId: string, input: { title: string; text: string; source: string }): Promise<DocumentSummary> {
+  async createDocument(
+    userId: string,
+    input: { title: string; text: string; source: string },
+  ): Promise<DocumentSummary> {
     const { document } = await this.repository.createDocument({
       userId,
       title: input.title,
@@ -42,14 +52,97 @@ export class EditorService {
     return rows.map((r) => this.toSummary(r, r.sentenceCount, r.text));
   }
 
+  // Whole-document analysis: graphs, word alignments and document-level links from the model
+  // service. Stored, and always a prediction. Replaces what the document had, so it needs confirm.
+  async analyzeDocument(
+    documentId: string,
+    userId: string,
+    confirm: boolean,
+  ): Promise<StoredAnalysis> {
+    const doc = await this.getDocument(documentId, userId);
+    if (doc.text.trim() === "") {
+      throw new HttpException(
+        { code: "NO_TEXT", message: "The document has no text to analyse" },
+        422,
+      );
+    }
+    const sentences = splitSentences(doc.text);
+    if (sentences.length > MAX_ANALYSIS_SENTENCES) {
+      throw new HttpException(
+        {
+          code: "DOCUMENT_TOO_LONG",
+          message: `Whole-document analysis takes at most ${MAX_ANALYSIS_SENTENCES} sentences`,
+        },
+        413,
+      );
+    }
+    const replacing = doc.analysis !== null || doc.sentences.some((s) => s.status === "parsed");
+    if (replacing && !confirm) {
+      throw new HttpException(
+        {
+          code: "ANALYSIS_EXISTS",
+          message:
+            "This document already has graphs or links; analysing again replaces them. Confirm it.",
+        },
+        409,
+      );
+    }
+    if (!this.parser.analyzeDocument) {
+      throw new HttpException(
+        {
+          code: "PARSER_UNAVAILABLE",
+          message: "The active parser does not provide document analysis",
+        },
+        503,
+      );
+    }
+    let analysis: DocumentAnalysis;
+    try {
+      analysis = await this.parser.analyzeDocument({ text: doc.text, sentences });
+    } catch (error) {
+      if (error instanceof ParserUnavailableError) {
+        throw new HttpException({ code: "PARSER_UNAVAILABLE", message: error.message }, 503);
+      }
+      if (error instanceof ParserRejectedError) {
+        const code = error.status === 413 ? "DOCUMENT_TOO_LONG" : "PARSER_REJECTED";
+        throw new HttpException({ code, message: error.message }, error.status);
+      }
+      throw error;
+    }
+    if (analysis.sentences.length !== sentences.length) {
+      throw new HttpException(
+        {
+          code: "SENTENCE_MISMATCH",
+          message: "The parser split the document into a different number of sentences",
+        },
+        422,
+      );
+    }
+    // The text may have been edited while the parser worked: store only if it is unchanged.
+    const current = await this.repository.getDocument(documentId, userId);
+    if (!current || current.document.text !== doc.text) {
+      throw new HttpException(
+        { code: "TEXT_CHANGED", message: "The text changed during the analysis; analyse again" },
+        409,
+      );
+    }
+    const ids = await this.repository.sentenceIdsForIndexes(
+      documentId,
+      sentences.map((_, i) => i),
+    );
+    return this.repository.storeAnalysis(documentId, analysis, ids, "pipeline");
+  }
+
   async getDocument(documentId: string, userId: string): Promise<DocumentDetail> {
     const found = await this.repository.getDocument(documentId, userId);
     if (!found) throw notFound();
     const graphs = await this.repository.getGraphs(documentId);
+    const links = await this.repository.getAnalysis(documentId);
     return documentDetailSchema.parse({
       ...this.toSummary(found.document, found.sentences.length, found.document.text),
       text: found.document.text,
       sentences: found.sentences.map((s) => graphs.get(s.idx) ?? pendingGraph(s.id, s.idx, s.text)),
+      analysis: links ? storedFrom(links) : null,
     });
   }
 
@@ -69,7 +162,9 @@ export class EditorService {
     return documentDetailSchema.parse({
       ...this.toSummary(updated.document, updated.sentences.length, updated.document.text),
       text: updated.document.text,
-      sentences: updated.sentences.map((s) => graphs.get(s.idx) ?? pendingGraph(s.id, s.idx, s.text)),
+      sentences: updated.sentences.map(
+        (s) => graphs.get(s.idx) ?? pendingGraph(s.id, s.idx, s.text),
+      ),
     });
   }
 
@@ -86,7 +181,10 @@ export class EditorService {
     const found = await this.repository.getDocument(documentId, userId);
     if (!found) throw notFound();
     if (found.sentences.length === 0) {
-      throw new HttpException({ code: "NO_SENTENCES", message: "Write or paste some text first" }, 400);
+      throw new HttpException(
+        { code: "NO_SENTENCES", message: "Write or paste some text first" },
+        400,
+      );
     }
 
     const indexes = input.sentenceIndexes?.length
@@ -94,7 +192,10 @@ export class EditorService {
       : found.sentences.map((s) => s.idx);
     const targets = found.sentences.filter((s) => indexes.includes(s.idx));
     if (targets.length === 0) {
-      throw new HttpException({ code: "NO_SENTENCES", message: "No such sentences in this document" }, 400);
+      throw new HttpException(
+        { code: "NO_SENTENCES", message: "No such sentences in this document" },
+        400,
+      );
     }
 
     const steps: TraceStep[] = [];
@@ -107,7 +208,10 @@ export class EditorService {
     });
     push("PLAN", `Parser adapter: ${this.parser.name}`);
 
-    const parserInput: ParserInput = { text: found.document.text, sentences: targets.map((s) => s.text) };
+    const parserInput: ParserInput = {
+      text: found.document.text,
+      sentences: targets.map((s) => s.text),
+    };
     const startedAt = new Date();
     const failures = new Map<number, { status: string; error: string }>();
     let output: import("./ports/graph-parser.port").ParserOutput | null = null;
@@ -120,10 +224,12 @@ export class EditorService {
       });
     } catch (error) {
       if (error instanceof ParserUnavailableError) {
-        for (const s of targets) failures.set(s.idx, { status: "unavailable", error: error.message });
+        for (const s of targets)
+          failures.set(s.idx, { status: "unavailable", error: error.message });
         push("EXECUTE", "Parser unavailable", { error: error.message });
       } else {
-        for (const s of targets) failures.set(s.idx, { status: "failed", error: (error as Error).message });
+        for (const s of targets)
+          failures.set(s.idx, { status: "failed", error: (error as Error).message });
         push("EXECUTE", "Parsing failed", { error: (error as Error).message });
       }
     }
@@ -131,7 +237,10 @@ export class EditorService {
     if (output) {
       for (const result of output.results) {
         if (result.valid === false || result.penman === "") {
-          failures.set(result.index, { status: "failed", error: "parser found no valid graph for this sentence" });
+          failures.set(result.index, {
+            status: "failed",
+            error: "parser found no valid graph for this sentence",
+          });
           push("VERIFY", `Sentence ${result.index + 1}: no valid graph from the parser`, {});
           continue;
         }
@@ -140,7 +249,10 @@ export class EditorService {
           issues.push({ code: "PENMAN", message: "unbalanced parentheses" });
         }
         if (issues.length > 0) {
-          failures.set(result.index, { status: "failed", error: issues.map((i) => `${i.code}: ${i.message}`).join("; ") });
+          failures.set(result.index, {
+            status: "failed",
+            error: issues.map((i) => `${i.code}: ${i.message}`).join("; "),
+          });
           push("VERIFY", `Graph for sentence ${result.index + 1} rejected`, { issues });
         } else {
           push("VERIFY", `Graph for sentence ${result.index + 1} passed invariants`, {
@@ -160,7 +272,12 @@ export class EditorService {
       ? { results: output.results.filter((r) => !failures.has(r.index)) }
       : { results: [] };
     if (successes.results.length > 0 || failures.size > 0) {
-      await this.repository.upsertGraphs(sentenceIds, successes as import("./ports/graph-parser.port").ParserOutput, adapterName, failures);
+      await this.repository.upsertGraphs(
+        sentenceIds,
+        successes as import("./ports/graph-parser.port").ParserOutput,
+        adapterName,
+        failures,
+      );
     }
 
     const runId = await this.repository.recordRun({ documentId, adapter: adapterName, steps });
@@ -184,11 +301,18 @@ export class EditorService {
     };
   }
 
-  async listRuns(documentId: string, userId: string): Promise<Array<{ id: string; adapter: string; startedAt: string }>> {
+  async listRuns(
+    documentId: string,
+    userId: string,
+  ): Promise<Array<{ id: string; adapter: string; startedAt: string }>> {
     const found = await this.repository.getDocument(documentId, userId);
     if (!found) throw notFound();
     const runs = await this.repository.listRuns(documentId);
-    return runs.map((r) => ({ id: r.id, adapter: r.adapter, startedAt: r.startedAt.toISOString() }));
+    return runs.map((r) => ({
+      id: r.id,
+      adapter: r.adapter,
+      startedAt: r.startedAt.toISOString(),
+    }));
   }
 
   // The prompt bar: the request is registered and nothing more, for now. The
@@ -222,7 +346,14 @@ export class EditorService {
   }
 
   private toSummary(
-    document: { id: string; title: string; source: string; text: string; createdAt: Date; updatedAt: Date },
+    document: {
+      id: string;
+      title: string;
+      source: string;
+      text: string;
+      createdAt: Date;
+      updatedAt: Date;
+    },
     sentenceCount: number,
     textForCount?: string,
   ): DocumentSummary {
@@ -238,9 +369,24 @@ export class EditorService {
   }
 }
 
-function pendingGraph(sentenceId: string, sentenceIndex: number, sentenceText: string): SentenceGraph {
-  return { sentenceId, sentenceIndex, sentenceText, status: "pending", nodes: [], edges: [] };
+function pendingGraph(
+  sentenceId: string,
+  sentenceIndex: number,
+  sentenceText: string,
+): SentenceGraph {
+  return {
+    sentenceId,
+    sentenceIndex,
+    sentenceText,
+    status: "pending",
+    nodes: [],
+    edges: [],
+    words: [],
+    alignment: {},
+  };
 }
+
+const MAX_ANALYSIS_SENTENCES = 60;
 
 function notFound(): HttpException {
   return new HttpException({ code: "NOT_FOUND", message: "No such document" }, 404);

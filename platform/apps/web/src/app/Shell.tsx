@@ -38,33 +38,56 @@ export function Shell({ user, children }: { user: Profile; children: ReactNode }
       <div className="shell">
         <aside className="sidebar">
           <nav>
-            <NavLink to="/" end className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+            <NavLink
+              to="/"
+              end
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
+            >
               Home
             </NavLink>
             {user.permissions.includes("editor") && (
-              <NavLink to="/editor" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+              <NavLink
+                to="/editor"
+                className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
+              >
                 Editor
               </NavLink>
             )}
             {user.permissions.includes("developer") && (
-              <NavLink to="/dataset" end className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+              <NavLink
+                to="/dataset"
+                end
+                className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
+              >
                 Dataset
               </NavLink>
             )}
             {user.permissions.includes("developer") && (
-              <NavLink to="/dataset/guidelines" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+              <NavLink
+                to="/dataset/guidelines"
+                className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
+              >
                 Guidelines
               </NavLink>
             )}
             {isAdmin && (
-              <NavLink to="/people" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+              <NavLink
+                to="/people"
+                className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
+              >
                 People &amp; access
-                {waiting > 0 && <span className="nav-badge" aria-label={`${waiting} requests waiting`}>{waiting}</span>}
+                {waiting > 0 && (
+                  <span className="nav-badge" aria-label={`${waiting} requests waiting`}>
+                    {waiting}
+                  </span>
+                )}
               </NavLink>
             )}
           </nav>
           <div className="sidebar-institution">
-            <a href={EURECOM_URL} target="_blank" rel="noreferrer">EURECOM, Sophia Antipolis</a>
+            <a href={EURECOM_URL} target="_blank" rel="noreferrer">
+              EURECOM, Sophia Antipolis
+            </a>
           </div>
         </aside>
         <main className="content">{children}</main>

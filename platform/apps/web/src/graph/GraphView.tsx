@@ -21,7 +21,10 @@ const ATTR_SHORT_MAX = 22;
 // full list in the hover tooltip.
 function nodeValues(meta: GraphNode["meta"]): { short: string; full: string } {
   const pairs = Object.entries(meta ?? {})
-    .filter(([key, value]) => !HIDDEN_META.has(key) && value !== undefined && value !== null && typeof value !== "object")
+    .filter(
+      ([key, value]) =>
+        !HIDDEN_META.has(key) && value !== undefined && value !== null && typeof value !== "object",
+    )
     .map(([key, value]) => `${key}: ${String(value)}`);
   const full = pairs.join(" · ");
   const short = full.length > ATTR_SHORT_MAX ? `${full.slice(0, ATTR_SHORT_MAX - 1)}…` : full;
@@ -36,12 +39,21 @@ const KIND_COLORS: Record<GraphNode["kind"], string> = {
   attribute: "#8a6d3b",
 };
 
-export function GraphView({ nodes, edges, zoom }: { nodes: GraphNode[]; edges: GraphEdge[]; zoom: number }) {
+export function GraphView({
+  nodes,
+  edges,
+  zoom,
+}: {
+  nodes: GraphNode[];
+  edges: GraphEdge[];
+  zoom: number;
+}) {
   const [pan, setPan] = useState({ x: 24, y: 24 });
   const [dragging, setDragging] = useState(false);
   const drag = useRef<{ px: number; py: number; x: number; y: number } | null>(null);
 
-  if (nodes.length === 0) return <p className="graph-empty">No graph yet — write text and press Analyze.</p>;
+  if (nodes.length === 0)
+    return <p className="graph-empty">No graph yet — write text and press Analyze.</p>;
 
   const children = new Map<string, string[]>();
   for (const e of edges) {
@@ -106,7 +118,15 @@ export function GraphView({ nodes, edges, zoom }: { nodes: GraphNode[]; edges: G
     >
       <svg className="graph-svg" width="100%" height="100%" role="img" aria-label="sentence graph">
         <defs>
-          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker
+            id="arrow"
+            viewBox="0 0 10 10"
+            refX="9"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto-start-reverse"
+          >
             <path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa5b1" />
           </marker>
         </defs>
@@ -123,8 +143,18 @@ export function GraphView({ nodes, edges, zoom }: { nodes: GraphNode[]; edges: G
             const labelY = (y1 + y2) / 2;
             return (
               <g key={i}>
-                <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#9aa5b1" strokeWidth={3} markerEnd="url(#arrow)" />
-                <text x={labelX + 12} y={labelY - 8} className="graph-edge-label">{edge.role}</text>
+                <line
+                  x1={x1}
+                  y1={y1}
+                  x2={x2}
+                  y2={y2}
+                  stroke="#9aa5b1"
+                  strokeWidth={3}
+                  markerEnd="url(#arrow)"
+                />
+                <text x={labelX + 12} y={labelY - 8} className="graph-edge-label">
+                  {edge.role}
+                </text>
               </g>
             );
           })}
@@ -146,15 +176,30 @@ export function GraphView({ nodes, edges, zoom }: { nodes: GraphNode[]; edges: G
                   stroke={color}
                   strokeWidth={node.kind === "root" ? 5 : 3}
                 />
-                <text x={pos.x + NODE_W / 2} y={pos.y + 36} textAnchor="middle" className="graph-node-label">
+                <text
+                  x={pos.x + NODE_W / 2}
+                  y={pos.y + 36}
+                  textAnchor="middle"
+                  className="graph-node-label"
+                >
                   {truncate(node.label)}
                 </text>
-                <text x={pos.x + NODE_W / 2} y={pos.y + 64} textAnchor="middle" className="graph-node-kind">
+                <text
+                  x={pos.x + NODE_W / 2}
+                  y={pos.y + 64}
+                  textAnchor="middle"
+                  className="graph-node-kind"
+                >
                   {node.kind}
                   {node.meta?.placeholder ? " (placeholder)" : ""}
                 </text>
                 {values.short && (
-                  <text x={pos.x + NODE_W / 2} y={pos.y + 92} textAnchor="middle" className="graph-node-value">
+                  <text
+                    x={pos.x + NODE_W / 2}
+                    y={pos.y + 92}
+                    textAnchor="middle"
+                    className="graph-node-value"
+                  >
                     {values.short}
                   </text>
                 )}
@@ -175,7 +220,8 @@ function truncate(label: string): string {
 // Zoom buttons: step along ZOOM_LEVELS; reset returns to the default.
 export function ZoomControls({ zoom, onChange }: { zoom: number; onChange: (z: number) => void }) {
   const index = ZOOM_LEVELS.indexOf(zoom as (typeof ZOOM_LEVELS)[number]);
-  const current = index === -1 ? ZOOM_LEVELS.indexOf(DEFAULT_ZOOM as (typeof ZOOM_LEVELS)[number]) : index;
+  const current =
+    index === -1 ? ZOOM_LEVELS.indexOf(DEFAULT_ZOOM as (typeof ZOOM_LEVELS)[number]) : index;
   return (
     <div className="graph-zoom" role="toolbar" aria-label="Graph zoom">
       <button
@@ -187,7 +233,9 @@ export function ZoomControls({ zoom, onChange }: { zoom: number; onChange: (z: n
       >
         −
       </button>
-      <span className="graph-zoom-level" aria-live="polite">{Math.round(zoom * 100)}%</span>
+      <span className="graph-zoom-level" aria-live="polite">
+        {Math.round(zoom * 100)}%
+      </span>
       <button
         className="button small"
         onClick={() => onChange(ZOOM_LEVELS[Math.min(ZOOM_LEVELS.length - 1, current + 1)]!)}
@@ -197,7 +245,12 @@ export function ZoomControls({ zoom, onChange }: { zoom: number; onChange: (z: n
       >
         +
       </button>
-      <button className="button small" onClick={() => onChange(DEFAULT_ZOOM)} disabled={zoom === DEFAULT_ZOOM} title="Reset zoom">
+      <button
+        className="button small"
+        onClick={() => onChange(DEFAULT_ZOOM)}
+        disabled={zoom === DEFAULT_ZOOM}
+        title="Reset zoom"
+      >
         Reset
       </button>
     </div>

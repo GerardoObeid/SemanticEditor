@@ -34,7 +34,10 @@ export function matchSentences(oldSentences: OldSentence[], newTexts: string[]):
   let i = 0;
   let j = 0;
   while (i < n && j < m) {
-    if (oldSentences[i]!.text === newTexts[j] && lcs[i * width + j] === lcs[(i + 1) * width + (j + 1)]! + 1) {
+    if (
+      oldSentences[i]!.text === newTexts[j] &&
+      lcs[i * width + j] === lcs[(i + 1) * width + (j + 1)]! + 1
+    ) {
       keptIds[j] = oldSentences[i]!.id;
       i++;
       j++;

@@ -1696,3 +1696,29 @@ summary:focus-visible,
     height: auto;
   }
 }
+
+/* document-level links of the last analysis: a prediction, shown closed by default */
+.doc-links {
+  margin: 4px 0 0;
+  padding: 8px 0 0;
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+}
+.doc-links summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.doc-links-list {
+  margin: 10px 0 0;
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 4px 12px;
+}
+.doc-links-list dt {
+  color: var(--muted);
+}
+.doc-links-list dd {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 13px;
+}

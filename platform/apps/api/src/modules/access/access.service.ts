@@ -1,7 +1,12 @@
 import { HttpException, Inject, Injectable } from "@nestjs/common";
 import { and, desc, eq } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
-import type { AccessRequest, AccessRequestCreate, AccessRequestDecision, Permission } from "@semproj/contracts";
+import type {
+  AccessRequest,
+  AccessRequestCreate,
+  AccessRequestDecision,
+  Permission,
+} from "@semproj/contracts";
 import * as schema from "../../database/schema";
 
 type Db = ReturnType<typeof drizzle>;
@@ -19,7 +24,10 @@ export class AccessService {
   ): Promise<AccessRequest> {
     const permission = input.permission as Permission;
     if (user.permissions.includes(permission)) {
-      throw new HttpException({ code: "ALREADY_GRANTED", message: "You already have this permission" }, 409);
+      throw new HttpException(
+        { code: "ALREADY_GRANTED", message: "You already have this permission" },
+        409,
+      );
     }
     const pending = await this.db
       .select({ id: schema.accessRequests.id })
@@ -33,7 +41,10 @@ export class AccessService {
       )
       .limit(1);
     if (pending[0]) {
-      throw new HttpException({ code: "REQUEST_PENDING", message: "You already asked for this permission" }, 409);
+      throw new HttpException(
+        { code: "REQUEST_PENDING", message: "You already asked for this permission" },
+        409,
+      );
     }
     try {
       const inserted = await this.db
@@ -44,7 +55,10 @@ export class AccessService {
     } catch (error) {
       // Two requests at the same time: the partial unique index keeps one.
       if ((error as { code?: string }).code === "23505") {
-        throw new HttpException({ code: "REQUEST_PENDING", message: "You already asked for this permission" }, 409);
+        throw new HttpException(
+          { code: "REQUEST_PENDING", message: "You already asked for this permission" },
+          409,
+        );
       }
       throw error;
     }
@@ -59,7 +73,11 @@ export class AccessService {
   }
 
   // Approve grants the permission row (once); deny only records the decision.
-  async decide(actorId: string, requestId: string, input: AccessRequestDecision): Promise<AccessRequest> {
+  async decide(
+    actorId: string,
+    requestId: string,
+    input: AccessRequestDecision,
+  ): Promise<AccessRequest> {
     await this.db.transaction(async (tx) => {
       const found = await tx
         .select()
@@ -69,7 +87,10 @@ export class AccessService {
       const request: RequestRow | undefined = found[0];
       if (!request) throw new HttpException({ code: "NOT_FOUND", message: "No such request" }, 404);
       if (request.status !== "pending") {
-        throw new HttpException({ code: "ALREADY_DECIDED", message: "This request was already decided" }, 409);
+        throw new HttpException(
+          { code: "ALREADY_DECIDED", message: "This request was already decided" },
+          409,
+        );
       }
       if (input.decision === "approve") {
         const has = await tx
@@ -83,7 +104,9 @@ export class AccessService {
           )
           .limit(1);
         if (!has[0]) {
-          await tx.insert(schema.userPermissions).values({ userId: request.userId, permission: request.permission });
+          await tx
+            .insert(schema.userPermissions)
+            .values({ userId: request.userId, permission: request.permission });
         }
       }
       await tx

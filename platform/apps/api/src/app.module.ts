@@ -13,7 +13,14 @@ import { AccessModule } from "./modules/access/access.module";
 
 // Composition root: the only place that knows all implementations.
 @Module({
-  imports: [InfrastructureModule, AuthModule, EditorModule, UsersModule, DatasetModule, AccessModule],
+  imports: [
+    InfrastructureModule,
+    AuthModule,
+    EditorModule,
+    UsersModule,
+    DatasetModule,
+    AccessModule,
+  ],
   providers: [
     { provide: APP_FILTER, useClass: ProblemFilter },
     { provide: APP_GUARD, useClass: AuthGuard },

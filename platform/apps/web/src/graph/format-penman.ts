@@ -22,7 +22,8 @@ export function formatPenman(penman: string | undefined): string {
   function parseNode(): PenmanNode {
     if (next() !== "(") throw new Error("expected (");
     const variable = next();
-    if (variable === undefined || variable === ")" || variable === "(") throw new Error("expected variable");
+    if (variable === undefined || variable === ")" || variable === "(")
+      throw new Error("expected variable");
     const node: PenmanNode = { variable, pairs: [] };
     if (peek() === "/") {
       next();

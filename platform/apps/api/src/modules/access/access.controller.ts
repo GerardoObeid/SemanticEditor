@@ -1,5 +1,19 @@
-import { Body, Controller, Get, HttpCode, Param, ParseUUIDPipe, Post, UseGuards } from "@nestjs/common";
-import { accessRequestCreateSchema, accessRequestDecisionSchema, type AccessRequestCreate, type AccessRequestDecision } from "@semproj/contracts";
+import {
+  Body,
+  Controller,
+  Get,
+  HttpCode,
+  Param,
+  ParseUUIDPipe,
+  Post,
+  UseGuards,
+} from "@nestjs/common";
+import {
+  accessRequestCreateSchema,
+  accessRequestDecisionSchema,
+  type AccessRequestCreate,
+  type AccessRequestDecision,
+} from "@semproj/contracts";
 import { AuthGuard } from "../../http/auth.guard";
 import { CsrfGuard } from "../../http/csrf.guard";
 import { PermissionGuard, RequirePermission } from "../../http/permission.guard";

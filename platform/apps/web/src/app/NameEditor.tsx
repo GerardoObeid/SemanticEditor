@@ -54,7 +54,15 @@ function NameRow({ name, email }: { name: string; email: string }) {
 }
 
 // A native modal dialog: Escape and Cancel close it; a saved name closes it too.
-function NameDialog({ current, email, onDone }: { current: string; email: string; onDone: () => void }) {
+function NameDialog({
+  current,
+  email,
+  onDone,
+}: {
+  current: string;
+  email: string;
+  onDone: () => void;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   const update = useUpdateMyName();
   const [name, setName] = useState(current);
@@ -79,12 +87,22 @@ function NameDialog({ current, email, onDone }: { current: string; email: string
         <h3 id="name-dialog-title">Edit your name</h3>
         <label>
           Display name
-          <input className="input" value={name} maxLength={80} autoFocus onChange={(e) => setName(e.target.value)} />
+          <input
+            className="input"
+            value={name}
+            maxLength={80}
+            autoFocus
+            onChange={(e) => setName(e.target.value)}
+          />
         </label>
         <p className="note">Your sign-in email is {email}. It cannot be changed here.</p>
         {update.isError && <p className="error-text">{(update.error as Error).message}</p>}
         <div className="name-actions">
-          <button className="button small primary" type="submit" disabled={!changed || update.isPending}>
+          <button
+            className="button small primary"
+            type="submit"
+            disabled={!changed || update.isPending}
+          >
             Save
           </button>
           <button className="button small" type="button" onClick={close}>

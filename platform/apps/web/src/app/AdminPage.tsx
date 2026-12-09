@@ -17,14 +17,19 @@ export function AdminPage() {
       <header className="page-head">
         <h1>People &amp; access</h1>
         <p className="lede">
-          Accounts ask for a permission here. Approve a request to grant it, or deny it with a short note.
+          Accounts ask for a permission here. Approve a request to grant it, or deny it with a short
+          note.
         </p>
       </header>
 
       <Section
         id="waiting"
         title="Waiting for a decision"
-        note={pending.length ? `${pending.length} ${pending.length === 1 ? "request" : "requests"}` : undefined}
+        note={
+          pending.length
+            ? `${pending.length} ${pending.length === 1 ? "request" : "requests"}`
+            : undefined
+        }
       >
         {requests.isLoading && <p className="note">Loading requests…</p>}
         {requests.isError && <p className="error-text">Could not load the requests.</p>}
@@ -70,8 +75,12 @@ function PendingTable({ rows }: { rows: AccessRequest[] }) {
                 <div className="note">{r.email}</div>
               </td>
               <td>{PERMISSION_LABELS[r.permission as Permission] ?? r.permission}</td>
-              <td className="reason">{r.reason || <span className="note">No reason given</span>}</td>
-              <td className="nowrap">{new Date(r.createdAt).toLocaleDateString(undefined, { dateStyle: "medium" })}</td>
+              <td className="reason">
+                {r.reason || <span className="note">No reason given</span>}
+              </td>
+              <td className="nowrap">
+                {new Date(r.createdAt).toLocaleDateString(undefined, { dateStyle: "medium" })}
+              </td>
               <td className="answer">
                 <input
                   className="input"
@@ -82,10 +91,18 @@ function PendingTable({ rows }: { rows: AccessRequest[] }) {
                   onChange={(e) => setNotes({ ...notes, [r.id]: e.target.value })}
                 />
                 <div className="request-actions">
-                  <button className="button small primary" onClick={() => answer(r, "approve")} disabled={decide.isPending}>
+                  <button
+                    className="button small primary"
+                    onClick={() => answer(r, "approve")}
+                    disabled={decide.isPending}
+                  >
                     Approve
                   </button>
-                  <button className="button small" onClick={() => answer(r, "deny")} disabled={decide.isPending}>
+                  <button
+                    className="button small"
+                    onClick={() => answer(r, "deny")}
+                    disabled={decide.isPending}
+                  >
                     Deny
                   </button>
                 </div>
@@ -121,7 +138,9 @@ function DecidedTable({ rows }: { rows: AccessRequest[] }) {
             </td>
             <td>{r.decisionNote || <span className="note">—</span>}</td>
             <td className="nowrap">
-              {r.decidedAt ? new Date(r.decidedAt).toLocaleDateString(undefined, { dateStyle: "medium" }) : "—"}
+              {r.decidedAt
+                ? new Date(r.decidedAt).toLocaleDateString(undefined, { dateStyle: "medium" })
+                : "—"}
             </td>
           </tr>
         ))}

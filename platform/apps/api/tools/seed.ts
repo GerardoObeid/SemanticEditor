@@ -41,7 +41,10 @@ async function main() {
   const db = drizzle(pool, { schema });
   try {
     for (const seed of SEED_USERS) {
-      const existing = await db.select().from(schema.users).where(eq(schema.users.email, seed.email));
+      const existing = await db
+        .select()
+        .from(schema.users)
+        .where(eq(schema.users.email, seed.email));
       let userId = existing[0]?.id;
       if (!userId) {
         const inserted = await db
@@ -62,7 +65,9 @@ async function main() {
           .values({ userId, permission })
           .onConflictDoNothing();
       }
-      console.log(`  ${seed.email}: ${seed.permissions.length ? seed.permissions.join(", ") : "no permissions (deny-by-default)"}`);
+      console.log(
+        `  ${seed.email}: ${seed.permissions.length ? seed.permissions.join(", ") : "no permissions (deny-by-default)"}`,
+      );
     }
     console.log("seed done");
   } finally {

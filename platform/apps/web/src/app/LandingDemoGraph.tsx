@@ -8,7 +8,13 @@ import type { ReactNode } from "react";
 const W = 130;
 const H = 42;
 
-type HeroNode = { id: string; label: string; kind: "event" | "entity" | "attribute"; x: number; y: number };
+type HeroNode = {
+  id: string;
+  label: string;
+  kind: "event" | "entity" | "attribute";
+  x: number;
+  y: number;
+};
 
 const HERO_NODES: HeroNode[] = [
   { id: "e", label: "exist-91", kind: "event", x: 175, y: 16 },
@@ -41,9 +47,22 @@ const NODE_DELAY = (i: number) => `${0.1 + i * 0.2}s`;
 
 export function LandingDemoGraph() {
   return (
-    <svg viewBox="0 0 480 330" className="hero-graph" role="img" aria-label="Semantic graph of the sentence: once upon a time there was a big green caterpillar">
+    <svg
+      viewBox="0 0 480 330"
+      className="hero-graph"
+      role="img"
+      aria-label="Semantic graph of the sentence: once upon a time there was a big green caterpillar"
+    >
       <defs>
-        <marker id="hero-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <marker
+          id="hero-arrow"
+          viewBox="0 0 10 10"
+          refX="9"
+          refY="5"
+          markerWidth="6"
+          markerHeight="6"
+          orient="auto-start-reverse"
+        >
           <path d="M 0 0 L 10 5 L 0 10 z" fill="#8a96a3" />
         </marker>
       </defs>
@@ -57,8 +76,20 @@ export function LandingDemoGraph() {
         const midY = (y1 + y2) / 2;
         const d = `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`;
         return (
-          <g key={`${edge.from}-${edge.to}`} className="hero-edge-group" style={{ animationDelay: EDGE_DELAY(i) }}>
-            <path d={d} pathLength={1} fill="none" stroke="#8a96a3" strokeWidth={1.5} markerEnd="url(#hero-arrow)" className="hero-edge" />
+          <g
+            key={`${edge.from}-${edge.to}`}
+            className="hero-edge-group"
+            style={{ animationDelay: EDGE_DELAY(i) }}
+          >
+            <path
+              d={d}
+              pathLength={1}
+              fill="none"
+              stroke="#8a96a3"
+              strokeWidth={1.5}
+              markerEnd="url(#hero-arrow)"
+              className="hero-edge"
+            />
             <text x={(x1 + x2) / 2 + 6} y={midY - 5} className="hero-edge-label">
               {edge.role}
             </text>
@@ -69,7 +100,16 @@ export function LandingDemoGraph() {
         const cx = node.x + W / 2;
         return (
           <g key={node.id} className="hero-node" style={{ animationDelay: NODE_DELAY(i) }}>
-            <rect x={node.x} y={node.y} width={W} height={H} rx={8} fill="#fff" stroke={KIND_STROKE[node.kind]} strokeWidth={node.kind === "event" ? 2.5 : 1.5} />
+            <rect
+              x={node.x}
+              y={node.y}
+              width={W}
+              height={H}
+              rx={8}
+              fill="#fff"
+              stroke={KIND_STROKE[node.kind]}
+              strokeWidth={node.kind === "event" ? 2.5 : 1.5}
+            />
             <text x={cx} y={node.y + 19} textAnchor="middle" className="hero-node-label">
               {node.label}
             </text>
@@ -100,7 +140,12 @@ export function PenmanView({ code }: { code: string }) {
     else if (/^"/i.test(token) || /"$/.test(token)) className = "pen-string";
     else if (prevMeaningful === "/") className = "pen-concept";
     else if (/^s\d/i.test(token)) className = "pen-var";
-    else if (/^(2nd|3rd|singular|plural|performance|imperative|habitual|state|full-affirmative|-)$/.test(token)) className = "pen-value";
+    else if (
+      /^(2nd|3rd|singular|plural|performance|imperative|habitual|state|full-affirmative|-)$/.test(
+        token,
+      )
+    )
+      className = "pen-value";
     prevMeaningful = token;
     out.push(
       <span key={i} className={className}>

@@ -1,4 +1,10 @@
-import { CanActivate, ExecutionContext, HttpException, Injectable, UnauthorizedException } from "@nestjs/common";
+import {
+  CanActivate,
+  ExecutionContext,
+  HttpException,
+  Injectable,
+  UnauthorizedException,
+} from "@nestjs/common";
 import { Reflector } from "@nestjs/core";
 import { SESSION_COOKIE } from "./cookies";
 import { PUBLIC_KEY } from "./public.decorator";
@@ -23,9 +29,11 @@ export class AuthGuard implements CanActivate {
     if (isPublic) return true;
     const request = context.switchToHttp().getRequest();
     const token: string | undefined = request.cookies?.[SESSION_COOKIE];
-    if (!token) throw new UnauthorizedException({ code: "UNAUTHENTICATED", message: "Sign in required" });
+    if (!token)
+      throw new UnauthorizedException({ code: "UNAUTHENTICATED", message: "Sign in required" });
     const user = await this.sessions.validate(token);
-    if (!user) throw new UnauthorizedException({ code: "UNAUTHENTICATED", message: "Session expired" });
+    if (!user)
+      throw new UnauthorizedException({ code: "UNAUTHENTICATED", message: "Session expired" });
     request.user = user;
     return true;
   }

@@ -6,8 +6,34 @@ import type { GraphEdge, GraphNode } from "@semproj/contracts";
 import type { ParserInput, ParserOutput, ParserSentenceResult } from "../ports/graph-parser.port";
 
 const STOPWORDS = new Set([
-  "the", "a", "an", "and", "or", "but", "of", "to", "in", "on", "at", "for", "with", "by", "from",
-  "is", "are", "was", "were", "be", "been", "it", "this", "that", "these", "those", "as", "not",
+  "the",
+  "a",
+  "an",
+  "and",
+  "or",
+  "but",
+  "of",
+  "to",
+  "in",
+  "on",
+  "at",
+  "for",
+  "with",
+  "by",
+  "from",
+  "is",
+  "are",
+  "was",
+  "were",
+  "be",
+  "been",
+  "it",
+  "this",
+  "that",
+  "these",
+  "those",
+  "as",
+  "not",
 ]);
 
 export function placeholderSentenceGraph(sentence: string, index: number): ParserSentenceResult {
@@ -54,5 +80,7 @@ export function placeholderSentenceGraph(sentence: string, index: number): Parse
 }
 
 export function placeholderParse(input: ParserInput): ParserOutput {
-  return { results: input.sentences.map((sentence, index) => placeholderSentenceGraph(sentence, index)) };
+  return {
+    results: input.sentences.map((sentence, index) => placeholderSentenceGraph(sentence, index)),
+  };
 }

@@ -15,7 +15,12 @@ export function buildDocumentGraph(
 
   sentences.forEach((sentence, i) => {
     const anchor = `sent-${i}`;
-    nodes.push({ id: anchor, label: `sentence ${i + 1}`, kind: "concept", meta: { status: sentence.status } });
+    nodes.push({
+      id: anchor,
+      label: `sentence ${i + 1}`,
+      kind: "concept",
+      meta: { status: sentence.status },
+    });
     edges.push({ from: "doc", to: anchor, role: ":sentence" });
     if (previous) edges.push({ from: previous, to: anchor, role: ":next" });
     previous = anchor;

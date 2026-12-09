@@ -45,12 +45,16 @@ export function DatasetPage() {
       <header className="dataset-head">
         <h1>Dataset construction</h1>
         <p className="lede">
-          Our documents by stage. Read each sentence with its graph, its word alignment and the links between
-          sentences. Nothing here is edited yet.
+          Our documents by stage. Read each sentence with its graph, its word alignment and the
+          links between sentences. Nothing here is edited yet.
         </p>
       </header>
 
-      <Section id="stages" title="Stages" note="Each stage is a set of documents with its own status.">
+      <Section
+        id="stages"
+        title="Stages"
+        note="Each stage is a set of documents with its own status."
+      >
         <table className="modes-table">
           <thead>
             <tr>
@@ -62,7 +66,9 @@ export function DatasetPage() {
           <tbody>
             {(catalog.data?.stages ?? []).map((s) => (
               <tr key={s.id}>
-                <td data-label="Stage"><strong>{s.label}</strong></td>
+                <td data-label="Stage">
+                  <strong>{s.label}</strong>
+                </td>
                 <td data-label="Documents">{s.documents}</td>
                 <td data-label="Status">{s.note}</td>
               </tr>
@@ -93,7 +99,9 @@ export function DatasetPage() {
                       >
                         <span className="doc-link-id">{d.id}</span>
                         <span className="doc-link-meta">
-                          {[d.split, d.domain, `${d.sentenceCount} sentences`].filter(Boolean).join(", ")}
+                          {[d.split, d.domain, `${d.sentenceCount} sentences`]
+                            .filter(Boolean)
+                            .join(", ")}
                         </span>
                       </Link>
                     </li>
@@ -123,7 +131,10 @@ export function DatasetPage() {
 
 function DocumentView({ doc }: { doc: DatasetDocument }) {
   const figures = useMemo(() => documentFigures(doc), [doc]);
-  const links = useMemo(() => (doc.docLevel ? docLinks(doc.docLevel.annotation) : []), [doc.docLevel]);
+  const links = useMemo(
+    () => (doc.docLevel ? docLinks(doc.docLevel.annotation) : []),
+    [doc.docLevel],
+  );
   const whole = links.filter((l) => l.sentences.length === 0);
 
   return (
@@ -131,7 +142,9 @@ function DocumentView({ doc }: { doc: DatasetDocument }) {
       <header className="doc-head">
         <h2>{doc.id}</h2>
         <p className="note">
-          {doc.stage === "training" ? `Training set, ${doc.split} split` : "New document, parsed, not reviewed"}
+          {doc.stage === "training"
+            ? `Training set, ${doc.split} split`
+            : "New document, parsed, not reviewed"}
           {doc.domain ? `, ${doc.domain}` : ""}
           {doc.source ? `, source ${doc.source}` : ""}
         </p>
@@ -144,7 +157,10 @@ function DocumentView({ doc }: { doc: DatasetDocument }) {
           <Figure value={figures.valid} label={`with a valid graph (of ${figures.sentences})`} />
           <Figure value={figures.nodes} label="nodes" />
           <Figure value={figures.relations} label="relations" />
-          <Figure value={figures.alignedPct === null ? "–" : `${figures.alignedPct}%`} label="nodes aligned to words" />
+          <Figure
+            value={figures.alignedPct === null ? "–" : `${figures.alignedPct}%`}
+            label="nodes aligned to words"
+          />
           <Figure value={figures.links} label="document-level links" />
         </div>
       </section>
@@ -152,8 +168,8 @@ function DocumentView({ doc }: { doc: DatasetDocument }) {
       <section className="doc-part" aria-labelledby="index-title">
         <h3 id="index-title">Sentences</h3>
         <p className="note">
-          Each sentence below shows its graph, its alignments and the document-level links it takes part in.
-          Select a number to jump to that sentence.
+          Each sentence below shows its graph, its alignments and the document-level links it takes
+          part in. Select a number to jump to that sentence.
         </p>
         <table className="sentence-table">
           <thead>
@@ -170,7 +186,11 @@ function DocumentView({ doc }: { doc: DatasetDocument }) {
               const count = links.filter((l) => l.sentences.includes(n)).length;
               return (
                 <tr key={s.index}>
-                  <td><a href={`#sentence-${n}`} className="index-link">{n}</a></td>
+                  <td>
+                    <a href={`#sentence-${n}`} className="index-link">
+                      {n}
+                    </a>
+                  </td>
                   <td>{s.text}</td>
                   <td>{s.penman ? s.nodes.length : "none"}</td>
                   <td>{doc.docLevel ? count : "–"}</td>
@@ -181,14 +201,22 @@ function DocumentView({ doc }: { doc: DatasetDocument }) {
         </table>
         {doc.docLevel && (
           <p className="note">
-            Document-level annotations: {doc.docLevel.silver ? "silver, generated and checked, not reviewed by a person" : "reviewed"}
+            Document-level annotations:{" "}
+            {doc.docLevel.silver
+              ? "silver, generated and checked, not reviewed by a person"
+              : "reviewed"}
             {doc.docLevel.model ? `. Model: ${doc.docLevel.model}` : ""}.
           </p>
         )}
       </section>
 
       {doc.sentences.map((s) => (
-        <SentenceBlock key={s.index} sentence={s} links={links} hasDocLevel={doc.docLevel !== null} />
+        <SentenceBlock
+          key={s.index}
+          sentence={s}
+          links={links}
+          hasDocLevel={doc.docLevel !== null}
+        />
       ))}
 
       {whole.length > 0 && (
@@ -216,12 +244,18 @@ function SentenceBlock({
   const n = sentence.index + 1;
   const own = links.filter((l) => l.sentences.includes(n));
   return (
-    <section id={`sentence-${n}`} className="sentence-block" aria-labelledby={`sentence-title-${n}`}>
+    <section
+      id={`sentence-${n}`}
+      className="sentence-block"
+      aria-labelledby={`sentence-title-${n}`}
+    >
       <div className="sentence-gutter" aria-hidden>
         {n}
       </div>
       <div className="sentence-body">
-        <h3 id={`sentence-title-${n}`} className="sentence-heading">Sentence {n}</h3>
+        <h3 id={`sentence-title-${n}`} className="sentence-heading">
+          Sentence {n}
+        </h3>
         <p className="sentence-line">{sentence.text}</p>
         <p className="note">
           {sentence.penman
@@ -286,8 +320,12 @@ function AlignmentTable({ sentence }: { sentence: DatasetSentence }) {
       <tbody>
         {sentence.alignments.map((a) => (
           <tr key={a.node}>
-            <td><code>{a.node}</code></td>
-            <td><code>{a.start === 0 ? "0" : `${a.start}-${a.end}`}</code></td>
+            <td>
+              <code>{a.node}</code>
+            </td>
+            <td>
+              <code>{a.start === 0 ? "0" : `${a.start}-${a.end}`}</code>
+            </td>
             <td>{a.words || "no word"}</td>
           </tr>
         ))}
@@ -310,7 +348,9 @@ function LinkTable({ rows }: { rows: DocLink[] }) {
           {rows.map((r, i) => (
             <tr key={i}>
               <td>{r.group}</td>
-              <td><code>{r.text}</code></td>
+              <td>
+                <code>{r.text}</code>
+              </td>
             </tr>
           ))}
         </tbody>
@@ -372,7 +412,9 @@ function docLinks(annotation: Record<string, unknown>): DocLink[] {
   for (const [key, value] of Object.entries(annotation)) {
     for (const text of entries(value)) {
       const sentences =
-        key === "notes" ? [] : [...new Set([...text.matchAll(/\bs(\d+)/g)].map((m) => Number(m[1])))];
+        key === "notes"
+          ? []
+          : [...new Set([...text.matchAll(/\bs(\d+)/g)].map((m) => Number(m[1])))];
       out.push({ group: labelFor(key), text, sentences });
     }
   }
@@ -387,8 +429,10 @@ function entries(value: unknown): string[] {
   if (typeof value === "object") {
     const o = value as Record<string, unknown>;
     if ("event" in o && "rel" in o && "other" in o) return [`${o.event} ${o.rel} ${o.other}`];
-    if ("source" in o && "strength" in o && "event" in o) return [`${o.source} ${o.strength} ${o.event}`];
-    if ("rel" in o && "from" in o && "to" in o) return [`${o.from} ${o.rel} ${o.to}${o.cue ? ` (cue: ${o.cue})` : ""}`];
+    if ("source" in o && "strength" in o && "event" in o)
+      return [`${o.source} ${o.strength} ${o.event}`];
+    if ("rel" in o && "from" in o && "to" in o)
+      return [`${o.from} ${o.rel} ${o.to}${o.cue ? ` (cue: ${o.cue})` : ""}`];
     return [JSON.stringify(value)];
   }
   return [String(value)];

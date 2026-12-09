@@ -16,8 +16,8 @@ export function HomePage() {
   return (
     <div className="home">
       <p className="lede">
-        This is a semester project at EURECOM. The goal is a small language model that edits a document by
-        editing a graph of its meaning, so a rewrite cannot change more than was asked.
+        This is a semester project at EURECOM. The goal is a small language model that edits a
+        document by editing a graph of its meaning, so a rewrite cannot change more than was asked.
       </p>
 
       {profile.data && (
@@ -38,13 +38,17 @@ export function HomePage() {
           </div>
           <div className="stat">
             <span className="stat-num date-text">
-              {lastEdit ? new Date(lastEdit).toLocaleDateString(undefined, { dateStyle: "medium" }) : "–"}
+              {lastEdit
+                ? new Date(lastEdit).toLocaleDateString(undefined, { dateStyle: "medium" })
+                : "–"}
             </span>
             <span className="stat-label">last edit</span>
           </div>
         </div>
         {recent.length === 0 ? (
-          <p className="note">No documents yet. Open the editor and write or paste a text to start.</p>
+          <p className="note">
+            No documents yet. Open the editor and write or paste a text to start.
+          </p>
         ) : (
           <table className="doc-table">
             <thead>
@@ -61,7 +65,12 @@ export function HomePage() {
                     <Link to={`/editor/${d.id}`}>{d.title || "Untitled"}</Link>
                   </td>
                   <td>{d.sentenceCount}</td>
-                  <td>{new Date(d.updatedAt).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}</td>
+                  <td>
+                    {new Date(d.updatedAt).toLocaleString(undefined, {
+                      dateStyle: "medium",
+                      timeStyle: "short",
+                    })}
+                  </td>
                 </tr>
               ))}
             </tbody>

@@ -8,7 +8,13 @@ import { endpoints } from "@semproj/contracts";
 export const EURECOM_URL = "https://www.eurecom.fr";
 
 export function EurecomLogo({ className = "" }: { className?: string }) {
-  return <img className={`eurecom-logo ${className}`} src="/eurecom-logo.png" alt="EURECOM, Sophia Antipolis" />;
+  return (
+    <img
+      className={`eurecom-logo ${className}`}
+      src="/eurecom-logo.png"
+      alt="EURECOM, Sophia Antipolis"
+    />
+  );
 }
 
 export function SiteHeader({ showSignIn = true }: { showSignIn?: boolean }) {

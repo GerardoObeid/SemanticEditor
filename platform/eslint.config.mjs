@@ -8,7 +8,14 @@ export default [
     rules: {
       "no-restricted-imports": [
         "error",
-        { patterns: [{ group: ["@nestjs/*", "drizzle-orm", "pg", "apps/*"], message: "contracts stay dependency-free" }] },
+        {
+          patterns: [
+            {
+              group: ["@nestjs/*", "drizzle-orm", "pg", "apps/*"],
+              message: "contracts stay dependency-free",
+            },
+          ],
+        },
       ],
     },
   },
@@ -20,7 +27,10 @@ export default [
         {
           patterns: [
             { group: ["@nestjs/*", "drizzle-orm", "pg"], message: "domain stays framework-free" },
-            { group: ["**/adapters/**", "**/http/**", "**/database/**"], message: "domain must not import adapters, HTTP or database code" },
+            {
+              group: ["**/adapters/**", "**/http/**", "**/database/**"],
+              message: "domain must not import adapters, HTTP or database code",
+            },
           ],
         },
       ],

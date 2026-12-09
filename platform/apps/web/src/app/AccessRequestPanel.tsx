@@ -1,5 +1,9 @@
 import { useState } from "react";
-import { REQUESTABLE_PERMISSIONS, type Permission, type RequestablePermission } from "@semproj/contracts";
+import {
+  REQUESTABLE_PERMISSIONS,
+  type Permission,
+  type RequestablePermission,
+} from "@semproj/contracts";
 import { useCreateAccessRequest, useMyAccessRequests } from "../lib/hooks";
 import { PERMISSION_LABELS } from "./permission-labels";
 
@@ -46,7 +50,9 @@ export function AccessRequestPanel({ permissions }: { permissions: Permission[] 
                 {owned ? (
                   <span className="access-granted">Granted</span>
                 ) : pending ? (
-                  <span className="note">Requested on {new Date(pending.createdAt).toLocaleDateString()}, waiting</span>
+                  <span className="note">
+                    Requested on {new Date(pending.createdAt).toLocaleDateString()}, waiting
+                  </span>
                 ) : asking === p ? (
                   <form
                     className="request-form"
@@ -57,13 +63,26 @@ export function AccessRequestPanel({ permissions }: { permissions: Permission[] 
                   >
                     <label>
                       Why you need it (optional)
-                      <textarea value={reason} maxLength={500} rows={2} onChange={(e) => setReason(e.target.value)} />
+                      <textarea
+                        value={reason}
+                        maxLength={500}
+                        rows={2}
+                        onChange={(e) => setReason(e.target.value)}
+                      />
                     </label>
                     <div className="request-actions">
-                      <button className="button small primary" type="submit" disabled={create.isPending}>
+                      <button
+                        className="button small primary"
+                        type="submit"
+                        disabled={create.isPending}
+                      >
                         Send request
                       </button>
-                      <button className="button small" type="button" onClick={() => setAsking(null)}>
+                      <button
+                        className="button small"
+                        type="button"
+                        onClick={() => setAsking(null)}
+                      >
                         Cancel
                       </button>
                     </div>

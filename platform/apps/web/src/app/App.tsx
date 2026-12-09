@@ -20,7 +20,8 @@ export function App() {
   }, [profile.data]);
 
   if (profile.isLoading) return <div className="page-loading">Loading…</div>;
-  if (profile.isError) return <div className="page-error">The API is not reachable. Is it running on port 4317?</div>;
+  if (profile.isError)
+    return <div className="page-error">The API is not reachable. Is it running on port 4317?</div>;
 
   const user = profile.data ?? null;
 

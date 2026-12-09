@@ -67,6 +67,15 @@ export function useUpdateDocument(id: string | null) {
   });
 }
 
+export function useAnalyzeDocument(id: string | null) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (input: { confirm?: boolean }) => editorApi.analyze(id!, input),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.document(id ?? "") }),
+    retry: false,
+  });
+}
+
 export function useParseDocument(id: string | null) {
   const queryClient = useQueryClient();
   return useMutation({
@@ -170,7 +179,8 @@ export function useCreatePrompt(documentId: string | null) {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: (text: string) => editorApi.createPrompt(documentId!, text),
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.prompts(documentId ?? "") }),
+    onSuccess: () =>
+      queryClient.invalidateQueries({ queryKey: queryKeys.prompts(documentId ?? "") }),
     retry: false,
   });
 }
@@ -193,11 +203,19 @@ export function getLastRunId(documentId: string): string | null {
 }
 
 export function useDatasetCatalog() {
-  return useQuery({ queryKey: queryKeys.dataset, queryFn: datasetApi.catalog, staleTime: 5 * 60_000 });
+  return useQuery({
+    queryKey: queryKeys.dataset,
+    queryFn: datasetApi.catalog,
+    staleTime: 5 * 60_000,
+  });
 }
 
 export function useDatasetGuidelines() {
-  return useQuery({ queryKey: queryKeys.guidelines, queryFn: datasetApi.guidelines, staleTime: 60 * 60_000 });
+  return useQuery({
+    queryKey: queryKeys.guidelines,
+    queryFn: datasetApi.guidelines,
+    staleTime: 60 * 60_000,
+  });
 }
 
 export function useDatasetDocument(id: string | null) {

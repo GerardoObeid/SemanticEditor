@@ -31,11 +31,18 @@ export function GuidelinesPage() {
 
 function GuidelinesView({ g }: { g: Guidelines }) {
   const ruleCount = g.sections.reduce(
-    (n, s) => n + s.blocks.reduce((m, b) => m + (b.type === "list" ? b.items.filter((i) => i.id).length : 0), 0),
+    (n, s) =>
+      n +
+      s.blocks.reduce(
+        (m, b) => m + (b.type === "list" ? b.items.filter((i) => i.id).length : 0),
+        0,
+      ),
     0,
   );
   const departures = new Set<string>();
-  for (const s of g.sections) for (const b of s.blocks) if (b.type === "table") for (const r of b.rows) if (r.anchor) departures.add(r.anchor);
+  for (const s of g.sections)
+    for (const b of s.blocks)
+      if (b.type === "table") for (const r of b.rows) if (r.anchor) departures.add(r.anchor);
   const citedCount = Object.keys(g.originals).length;
 
   return (
@@ -43,9 +50,9 @@ function GuidelinesView({ g }: { g: Guidelines }) {
       <header className="dataset-head">
         <h1>Annotation guidelines</h1>
         <p className="lede">
-          The rules for the sentence graph of an English sentence, and for the links between sentences. They build on
-          the official UMR 0.9 guidelines. Where UMR is silent, ambiguous or cannot be checked by a program, we choose one
-          reading and record it as a departure.
+          The rules for the sentence graph of an English sentence, and for the links between
+          sentences. They build on the official UMR 0.9 guidelines. Where UMR is silent, ambiguous
+          or cannot be checked by a program, we choose one reading and record it as a departure.
         </p>
         <p className="guide-version">{g.title}</p>
       </header>
@@ -110,8 +117,9 @@ function GuidelinesView({ g }: { g: Guidelines }) {
           <section id="cited" className="guide-section">
             <h2>Official sections cited</h2>
             <p>
-              Each citation in the text, such as U 3-1-1, opens its section here. The excerpts are the official UMR 0.9
-              text, cut at about 3,000 characters; the full text is in the UMR 0.9 file.
+              Each citation in the text, such as U 3-1-1, opens its section here. The excerpts are
+              the official UMR 0.9 text, cut at about 3,000 characters; the full text is in the UMR
+              0.9 file.
             </p>
             {Object.entries(g.originals).map(([num, o]) => (
               <details key={num} id={`umr-${num}`} className="official">
@@ -119,7 +127,9 @@ function GuidelinesView({ g }: { g: Guidelines }) {
                   <span className="official-id">U {num}</span>
                   {o.title || "Not found in the UMR 0.9 file"}
                 </summary>
-                <pre className="official-text">{o.text || "No text for this section in the UMR 0.9 file."}</pre>
+                <pre className="official-text">
+                  {o.text || "No text for this section in the UMR 0.9 file."}
+                </pre>
               </details>
             ))}
           </section>

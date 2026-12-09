@@ -1,9 +1,22 @@
-import { Body, Controller, Delete, Get, HttpCode, Param, ParseUUIDPipe, Post, Put, UseGuards } from "@nestjs/common";
+import {
+  Body,
+  Controller,
+  Delete,
+  Get,
+  HttpCode,
+  Param,
+  ParseUUIDPipe,
+  Post,
+  Put,
+  UseGuards,
+} from "@nestjs/common";
 import {
   createDocumentSchema,
   createPromptSchema,
   parseDocumentSchema,
   updateDocumentSchema,
+  type AnalyzeDocumentInput,
+  analyzeDocumentSchema,
   type CreateDocumentInput,
   type CreatePromptInput,
   type ParseDocumentInput,
@@ -32,7 +45,10 @@ export class EditorController {
 
   @Post("documents")
   @HttpCode(201)
-  createDocument(@CurrentUser() user: RequestUser, @Body(new ZodValidationPipe(createDocumentSchema)) body: CreateDocumentInput) {
+  createDocument(
+    @CurrentUser() user: RequestUser,
+    @Body(new ZodValidationPipe(createDocumentSchema)) body: CreateDocumentInput,
+  ) {
     return this.editor.createDocument(user.id, body);
   }
 
@@ -65,9 +81,23 @@ export class EditorController {
     return this.editor.parseDocument(id, user.id, body);
   }
 
+  // Whole-document analysis from the model service. A prediction, never stored.
+  @Post("documents/:id/analysis")
+  analyzeDocument(
+    @CurrentUser() user: RequestUser,
+    @Param("id", ParseUUIDPipe) id: string,
+    @Body(new ZodValidationPipe(analyzeDocumentSchema)) body: AnalyzeDocumentInput,
+  ) {
+    return this.editor.analyzeDocument(id, user.id, body.confirm === true);
+  }
+
   @Get("documents/:id/traces/:runId")
   @RequirePermission("editor.debug")
-  getTrace(@CurrentUser() user: RequestUser, @Param("id", ParseUUIDPipe) id: string, @Param("runId", ParseUUIDPipe) runId: string) {
+  getTrace(
+    @CurrentUser() user: RequestUser,
+    @Param("id", ParseUUIDPipe) id: string,
+    @Param("runId", ParseUUIDPipe) runId: string,
+  ) {
     return this.editor.getTrace(id, runId, user.id);
   }
 

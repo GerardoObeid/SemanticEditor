@@ -1,0 +1,40 @@
+{"doc": "d0025", "prompt": "I dont think that dehydration signs are useful we better change it for xray", "tools": ["replace_subgraph", "change_concept", "change_frame"], "source": "user", "sentences": [12]}
+{"doc": "d0036", "prompt": "JWHO don't provide abortions", "tools": ["assert_claim", "set_polarity"], "source": "user", "sentences": [6]}
+{"doc": "d0025", "prompt": "Mousepox should be called smallpox in the whole text", "tools": ["change_name", "change_concept"], "source": "assistant", "sentences": [1, 4, 5, 7, 11, 13, 16, 23, 25, 28]}
+{"doc": "d0025", "prompt": "hey can u drop the bit about hand washing", "tools": ["remove_subgraph", "delete_sentence"], "source": "assistant", "sentences": [15]}
+{"doc": "d0025", "prompt": "the intro sounds too stiff, loosen it up", "tools": ["restyle_text"], "source": "assistant", "sentences": [1]}
+{"doc": "d0025", "prompt": "please make the whole article about half as long", "tools": ["resize_document"], "source": "assistant", "sentences": "all"}
+{"doc": "d0025", "prompt": "I'd like a sentence at the end telling readers to call a vet", "tools": ["insert_sentence"], "source": "assistant", "sentences": [30]}
+{"doc": "d0025", "prompt": "the part on symptoms needs to come before the part on testing", "tools": ["reorder_sentences"], "source": "assistant", "sentences": [6, 16]}
+{"doc": "d0025", "prompt": "it isnt true that the disease spreads among mice, it only affects rats", "tools": ["assert_claim", "replace_subgraph", "change_concept", "set_polarity"], "source": "assistant", "sentences": [1, 2]}
+{"doc": "d0025", "prompt": "can we also say that the virus is airborne", "tools": ["add_subgraph", "assert_claim"], "source": "assistant"}
+{"doc": "d0025", "prompt": "sound less sure about the vaccination tip", "tools": ["set_modality"], "source": "assistant", "sentences": [27]}
+{"doc": "d0025", "prompt": "maybe focus more on early diagnosis", "tools": ["reframe_focus"], "source": "assistant", "sentences": [3]}
+{"doc": "d0025", "prompt": "these two sentences about the PCR test are choppy, join them", "tools": ["merge_sentences"], "source": "assistant", "sentences": [17]}
+{"doc": "d0025", "prompt": "too long, chop the first sentence into pieces", "tools": ["split_sentence"], "source": "assistant", "sentences": [1]}
+{"doc": "d0025", "prompt": "tell it as if it already happened", "tools": ["set_aspect"], "source": "assistant", "sentences": "all"}
+{"doc": "d0025", "prompt": "don't mention the isolation advice", "tools": ["remove_subgraph", "delete_sentence"], "source": "assistant", "sentences": [3, 26]}
+{"doc": "d0025", "prompt": "Delete the last sentence", "tools": ["delete_sentence"], "source": "assistant", "sentences": [30]}
+{"doc": "d0025", "prompt": "actually it's step 3 not step 2 that covers lab tests", "tools": ["set_quantity", "assert_claim"], "source": "assistant", "sentences": [11, 16]}
+{"doc": "d0025", "prompt": "say who recommends the biosecurity measures", "tools": ["add_subgraph"], "source": "assistant", "sentences": [25]}
+{"doc": "d0025", "prompt": "make it better", "tools": ["clarify"], "source": "assistant"}
+{"doc": "d0025", "prompt": "give the biosecurity part more detail", "tools": ["resize_document", "add_subgraph"], "source": "assistant", "sentences": [25, 26]}
+{"doc": "d0025", "prompt": "Mice, not the vet, should be the ones examined first", "tools": ["change_role", "assert_claim"], "source": "assistant"}
+{"doc": "d0025", "prompt": "write the guide as if I am the one doing the examination", "tools": ["set_person_number"], "source": "assistant", "sentences": "all"}
+{"doc": "d0025", "prompt": "use 'infect' instead of 'affect' in the introduction", "tools": ["change_frame", "change_concept"], "source": "assistant", "sentences": [1]}
+{"doc": "d0025", "prompt": "make the advice sound friendlier and less clinical", "tools": ["restyle_text"], "source": "assistant", "sentences": "all"}
+{"doc": "d0025", "prompt": "say it in plural, many mice and not one", "tools": ["set_person_number"], "source": "assistant", "sentences": [11, 14]}
+{"doc": "d0036", "prompt": "The clinic closed in 2023", "tools": ["assert_claim", "set_quantity"], "source": "assistant", "sentences": [3]}
+{"doc": "d0036", "prompt": "replace Mississippi with Alabama", "tools": ["change_name"], "source": "assistant", "sentences": [1, 2, 4, 11, 17, 18, 20, 31]}
+{"doc": "d0036", "prompt": "I want this paragraph to be shorter", "tools": ["resize_document", "remove_subgraph"], "source": "assistant", "sentences": "all"}
+{"doc": "d0036", "prompt": "can you write it so the clinic is the one who sued the state", "tools": ["change_role"], "source": "assistant"}
+{"doc": "d0036", "prompt": "remove everything about the Supreme Court", "tools": ["remove_subgraph", "delete_sentence", "resize_document"], "source": "assistant", "sentences": [3, 19, 25, 31]}
+{"doc": "d0036", "prompt": "the owner never agreed to close the clinic", "tools": ["assert_claim", "set_polarity"], "source": "assistant", "sentences": [10, 34]}
+{"doc": "d0036", "prompt": "add a line explaining what the JWHO acronym stands for", "tools": ["insert_sentence", "add_subgraph"], "source": "assistant", "sentences": [1]}
+{"doc": "d0036", "prompt": "the dates are off, 2022 should be 2021", "tools": ["set_quantity"], "source": "assistant", "sentences": [3, 31]}
+{"doc": "d0036", "prompt": "rewrite the second sentence in plain english", "tools": ["restyle_text"], "source": "assistant", "sentences": [2]}
+{"doc": "d0036", "prompt": "swap the order of the first and second sentences", "tools": ["reorder_sentences"], "source": "assistant", "sentences": [1, 2]}
+{"doc": "d0036", "prompt": "stress that it was the only clinic in the state", "tools": ["reframe_focus"], "source": "assistant", "sentences": [2]}
+{"doc": "d0036", "prompt": "it might be that the ban was the reason, don't state it as fact", "tools": ["set_modality"], "source": "assistant", "sentences": [3, 4]}
+{"doc": "d0036", "prompt": "make the tone more neutral", "tools": ["restyle_text"], "source": "assistant", "sentences": "all"}
+{"doc": "d0036", "prompt": "the clinic performed the procedure, not just supported it", "tools": ["change_frame", "assert_claim"], "source": "assistant", "sentences": [29, 30]}

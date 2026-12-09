@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the guidelines bundle shown in the Dataset tab "Guidelines".
 
-Reads our sentence-level guidelines (datasetGeneration/guidelines/OUR_GUIDELINES.md)
-and the official UMR 0.9 text they cite (datasetGeneration/guidelines/sources/
+Reads our sentence-level guidelines (dataset/guidelines/OUR_GUIDELINES.md)
+and the official UMR 0.9 text they cite (dataset/guidelines/sources/
 umr_guidelines_0.9.md). Writes platform/apps/api/data/guidelines-bundle.json, which
 the API serves read-only. Run again after the guidelines change:
 
@@ -18,8 +18,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OURS = ROOT / "datasetGeneration/guidelines/OUR_GUIDELINES.md"
-UMR = ROOT / "datasetGeneration/guidelines/sources/umr_guidelines_0.9.md"
+OURS = ROOT / "dataset/guidelines/OUR_GUIDELINES.md"
+UMR = ROOT / "dataset/guidelines/sources/umr_guidelines_0.9.md"
 OUT = ROOT / "platform/apps/api/data/guidelines-bundle.json"
 
 EXCERPT_LIMIT = 3000  # characters of official text kept per cited section
@@ -63,7 +63,10 @@ def umr_sections(lines):
         body = clean_official("\n".join(lines[i + 1 : end]))
         if len(body) > EXCERPT_LIMIT:
             cut = body.rfind("\n", 0, EXCERPT_LIMIT)
-            body = body[: cut if cut > 0 else EXCERPT_LIMIT].rstrip() + "\n\n[cut: the full text is in the UMR 0.9 file]"
+            body = (
+                body[: cut if cut > 0 else EXCERPT_LIMIT].rstrip()
+                + "\n\n[cut: the full text is in the UMR 0.9 file]"
+            )
         found[number] = {"title": title or "", "text": body}
     return found
 
@@ -81,10 +84,20 @@ def bracket_spans(inner, cited):
         dep = re.match(r"^DEP-\d+", part)
         num = re.match(r"^U\s+(\d+(?:-\d+)*)", part)
         if dep:
-            out.append({"t": "ref", "k": "dep", "id": dep.group(0), "label": dep.group(0), "note": None})
+            out.append(
+                {"t": "ref", "k": "dep", "id": dep.group(0), "label": dep.group(0), "note": None}
+            )
         elif num:
             cited.add(num.group(1))
-            out.append({"t": "ref", "k": "umr", "id": num.group(1), "label": "U " + num.group(1), "note": None})
+            out.append(
+                {
+                    "t": "ref",
+                    "k": "umr",
+                    "id": num.group(1),
+                    "label": "U " + num.group(1),
+                    "note": None,
+                }
+            )
         else:
             out.append({"t": "text", "v": part})
     return out
@@ -150,7 +163,7 @@ def build():
                 rule = None
                 if rid:
                     rule = rid.group(1)
-                    rest = body[rid.end():].lstrip()
+                    rest = body[rid.end() :].lstrip()
                     # Without a closing bold marker the label keeps its opening one: "**DL2 Temporal.**".
                     body = rest if rid.group(2) == "**" else "**" + rest
                 items.append({"id": rule, "checks": checks, "spans": spans(body, cited)})
@@ -234,17 +247,26 @@ def build():
         "sections": sections,
         "originals": cited_out,
         "source": {
-            "ours": "datasetGeneration/guidelines/OUR_GUIDELINES.md",
-            "official": "UMR 0.9 (datasetGeneration/guidelines/sources/umr_guidelines_0.9.md)",
+            "ours": "dataset/guidelines/OUR_GUIDELINES.md",
+            "official": "UMR 0.9 (dataset/guidelines/sources/umr_guidelines_0.9.md)",
         },
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(bundle, ensure_ascii=False, indent=1), encoding="utf-8")
 
     missing = [s for s in cited_sorted if not cited_out[s]["text"]]
-    rules = sum(1 for s in sections for b in s["blocks"] if b["type"] == "list" for it in b["items"] if it["id"])
-    print(f"wrote {OUT.relative_to(ROOT)}: {len(sections)} sections, {rules} rules, "
-          f"{len(cited_sorted)} UMR sections cited, {len(missing)} without text: {missing}")
+    rules = sum(
+        1
+        for s in sections
+        for b in s["blocks"]
+        if b["type"] == "list"
+        for it in b["items"]
+        if it["id"]
+    )
+    print(
+        f"wrote {OUT.relative_to(ROOT)}: {len(sections)} sections, {rules} rules, "
+        f"{len(cited_sorted)} UMR sections cited, {len(missing)} without text: {missing}"
+    )
 
 
 if __name__ == "__main__":

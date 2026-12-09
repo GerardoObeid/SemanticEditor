@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """Build the read-only dataset bundle that the platform's Dataset tab serves.
 
-Reads our dataset files (datasetGeneration/data/...) and writes one JSON file:
-    platform/apps/api/data/dataset-bundle.json
+Reads the final dataset (dataset/data/v1, dataset/data/doclevel, dataset/corpus/raw.jsonl)
+and writes one JSON file:
+    platform/apps/api/data/dataset-bundle.json   (or --out PATH for a trial file)
 
-Per document: its sentences, each with the PENMAN graph, the graph projected to
-nodes and edges (the same shape the editor shows), the word alignment when the
-parser produced one, and the document-level annotation when one exists.
+Per document: its sentences, each with the PENMAN graph, the graph projected to nodes and edges
+(the same shape the editor shows), the word alignment computed by the rule-based aligner
+(pipeline/aligner.py), and the document-level silver annotation (dataset/data/doclevel).
 
 Nothing here changes the source files. Re-run after the dataset changes:
     venv/bin/python platform/tools/build_dataset_bundle.py
 """
+
 import glob
 import json
 import logging
@@ -24,13 +26,32 @@ import penman
 logging.getLogger("penman").setLevel(logging.ERROR)
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "datasetGeneration" / "data"
+DATA = ROOT / "dataset" / "data"
+FINAL = DATA / "v1"
+RAW = ROOT / "dataset" / "corpus" / "raw.jsonl"
+ALIGNER_DIR = ROOT / "pipeline"
 OUT = ROOT / "platform" / "apps" / "api" / "data" / "dataset-bundle.json"
 
 ENTITY_CONCEPTS = {
-    "person", "organization", "city", "country", "state", "nation", "continent",
-    "river", "mountain", "company", "university", "date-entity", "monetary-quantity",
-    "thing", "animal", "planet", "language", "religious-group", "ethnic-group",
+    "person",
+    "organization",
+    "city",
+    "country",
+    "state",
+    "nation",
+    "continent",
+    "river",
+    "mountain",
+    "company",
+    "university",
+    "date-entity",
+    "monetary-quantity",
+    "thing",
+    "animal",
+    "planet",
+    "language",
+    "religious-group",
+    "ethnic-group",
 }
 EVENT = re.compile(r"-\d\d$")
 
@@ -78,18 +99,6 @@ def read_jsonl(path):
         return [json.loads(line) for line in fh if line.strip()]
 
 
-def alignments_for(align, tokens):
-    """[[node, start, end], ...] with 1-based word positions over `tokens`; 0 = no word."""
-    words = tokens.split()
-    out = []
-    for node, start, end in align or []:
-        if start and end:
-            out.append({"node": node, "start": start, "end": end, "words": " ".join(words[start - 1:end])})
-        else:
-            out.append({"node": node, "start": 0, "end": 0, "words": ""})
-    return out
-
-
 def doc_level_for():
     found = {}
     for path in glob.glob(str(DATA / "doclevel" / "*.json")):
@@ -102,70 +111,122 @@ def doc_level_for():
     return found
 
 
-def main():
-    documents = []
+def load_aligner():
+    """The rule-based aligner (pipeline/aligner.py), imported from its folder."""
+    sys.path.insert(0, str(ALIGNER_DIR))
+    import aligner  # noqa: E402  (needs spaCy and penman from the venv)
 
-    # Stage 1: the training set (train / dev / test splits), 40 documents.
-    for split in ("train", "dev", "test"):
-        by_doc = {}
-        for rec in read_jsonl(DATA / "current" / "data" / f"{split}.jsonl"):
-            by_doc.setdefault(rec["doc_id"], []).append(rec)
-        for doc_id, recs in by_doc.items():
-            sentences = []
-            for i, rec in enumerate(recs):
-                nodes, edges = project(rec["graph"])
-                sentences.append({
+    return aligner
+
+
+def sentence_number(sent_id):
+    return int(sent_id.rsplit("-s", 1)[1])
+
+
+def alignments_for(aligner, graph, text, node_ids):
+    """[{node, start, end, words}] for every node. The aligner answers 1-based word positions
+    (its (0, 0) means no word), which is the form the bundle uses."""
+    words = text.split()
+    spans = aligner.align(graph, text)
+    out = []
+    for node in node_ids:
+        start, end = spans.get(node, (0, 0))
+        if start:
+            out.append(
+                {
+                    "node": node,
+                    "start": start,
+                    "end": end,
+                    "words": " ".join(words[start - 1 : end]),
+                }
+            )
+        else:
+            out.append({"node": node, "start": 0, "end": 0, "words": ""})
+    return out
+
+
+def raw_text_of_old40():
+    """sent_id -> original text, for the 40 training documents (old40 rows carry text_raw)."""
+    out = {}
+    for name in ("train.jsonl", "dev.jsonl", "ours_test.jsonl"):
+        for rec in read_jsonl(FINAL / "old40" / name):
+            if rec.get("text_raw"):
+                out[rec["uid"]] = rec["text_raw"]
+    return out
+
+
+def split_of_old40():
+    """Training split of each document of the 40-document set (train / dev / test)."""
+    split = {}
+    for name, label in (
+        ("train.jsonl", "train"),
+        ("dev.jsonl", "dev"),
+        ("ours_test.jsonl", "test"),
+    ):
+        for rec in read_jsonl(FINAL / "old40" / name):
+            split.setdefault(rec["doc_id"], label)
+    return split
+
+
+def main(argv=None):
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("--out", type=Path, default=OUT, help="where to write the bundle")
+    args = parser.parse_args(argv)
+
+    aligner = load_aligner()
+    raw = {r["doc_id"]: r for r in read_jsonl(RAW)}
+    split_of = split_of_old40()
+    by_doc = {}
+    for rec in read_jsonl(FINAL / "clean_docs.jsonl"):
+        by_doc.setdefault(rec["doc_id"], []).append(rec)
+    levels = doc_level_for()
+    raw_text = raw_text_of_old40()
+
+    documents = []
+    for doc_id in sorted(by_doc):
+        recs = sorted(by_doc[doc_id], key=lambda r: sentence_number(r["sent_id"]))
+        stage = "training" if doc_id in split_of else "new"
+        meta = raw.get(doc_id, {})
+        sentences = []
+        tier = "gold" if stage == "training" else None  # the 40 training documents are gold
+        for i, rec in enumerate(recs):
+            graph = rec["graph"] or ""
+            valid = bool(graph.strip())
+            nodes, edges, alignments = [], [], None
+            if valid:
+                nodes, edges = project(graph)
+                alignments = alignments_for(aligner, graph, rec["text"], [n["id"] for n in nodes])
+            sentences.append(
+                {
                     "index": i,
-                    "uid": rec["uid"],
-                    "text": rec.get("text_raw") or rec["text"],
-                    "tier": rec.get("tier", "gold"),
-                    "penman": rec["graph"],
+                    "uid": rec["sent_id"],
+                    "text": rec["text"],
+                    "tier": tier,
+                    "valid": valid,
+                    "penman": graph if valid else None,
                     "nodes": nodes,
                     "edges": edges,
-                    "alignments": None,
-                })
-            documents.append({
+                    "alignments": alignments,
+                }
+            )
+            # The original text of the 40 training sentences (before tokenization); the word
+            # alignments index the tokenized `text`, so `text` stays the one used everywhere else.
+            original = raw_text.get(rec["sent_id"])
+            if original and original != rec["text"]:
+                sentences[-1]["rawText"] = original
+        documents.append(
+            {
                 "id": doc_id,
-                "stage": "training",
-                "split": split,
-                "domain": None,
-                "source": None,
+                "stage": stage,
+                "split": split_of.get(doc_id) if stage == "training" else None,
+                "domain": meta.get("domain"),
+                "source": meta.get("source"),
                 "sentences": sentences,
-            })
-
-    # Stage 2: the 60 new documents, parsed with the chosen parser.
-    meta = {d["doc_id"]: d for d in json.load(open(DATA / "new_docs" / "docs.json", encoding="utf-8"))}
-    by_doc = {}
-    for rec in read_jsonl(DATA / "new_docs" / "parsed" / "parsed.jsonl"):
-        by_doc.setdefault(rec["doc_id"], []).append(rec)
-    for doc_id, recs in by_doc.items():
-        sentences = []
-        for i, rec in enumerate(recs):
-            valid = bool(rec.get("valid")) and bool(rec.get("graph"))
-            nodes, edges = project(rec["graph"]) if valid else ([], [])
-            sentences.append({
-                "index": i,
-                "uid": rec["uid"],
-                "text": rec["text"],  # raw_text holds the PENMAN in some records; text is the sentence
-                "tier": None,
-                "valid": valid,
-                "penman": rec.get("graph") if valid else None,
-                "nodes": nodes,
-                "edges": edges,
-                "alignments": alignments_for(rec.get("align"), rec.get("tokens", "")) if valid else None,
-            })
-        documents.append({
-            "id": doc_id,
-            "stage": "new",
-            "split": None,
-            "domain": (meta.get(doc_id) or {}).get("domain"),
-            "source": (meta.get(doc_id) or {}).get("source"),
-            "sentences": sentences,
-        })
-
-    levels = doc_level_for()
-    for doc in documents:
-        doc["docLevel"] = levels.get(doc["id"])
+                "docLevel": levels.get(doc_id),
+            }
+        )
 
     bundle = {
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -175,22 +236,26 @@ def main():
                 "label": "Training set",
                 "documents": sum(1 for d in documents if d["stage"] == "training"),
                 "note": "The 40 documents the parser is trained on. Not all of them are fully reviewed: "
-                        "20 come from the first growth batch and are judged, not gold.",
+                "20 come from the first growth batch and are judged, not gold.",
             },
             {
                 "id": "new",
                 "label": "New documents",
                 "documents": sum(1 for d in documents if d["stage"] == "new"),
-                "note": "Parsed with the chosen parser, with alignments. Not reviewed; not for evaluation.",
+                "note": "Parsed with the chosen parser and cleaned. Alignments are computed by the "
+                "rule-based aligner. Not reviewed by a person; not for evaluation.",
             },
         ],
         "documents": documents,
     }
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    with open(OUT, "w", encoding="utf-8") as fh:
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with open(args.out, "w", encoding="utf-8") as fh:
         json.dump(bundle, fh, ensure_ascii=False, separators=(",", ":"))
     sentences = sum(len(d["sentences"]) for d in documents)
-    print(f"wrote {OUT} ({OUT.stat().st_size / 1e6:.1f} MB): {len(documents)} documents, {sentences} sentences")
+    print(
+        f"wrote {args.out} ({args.out.stat().st_size / 1e6:.1f} MB): "
+        f"{len(documents)} documents, {sentences} sentences"
+    )
 
 
 if __name__ == "__main__":

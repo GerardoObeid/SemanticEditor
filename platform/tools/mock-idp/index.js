@@ -47,5 +47,7 @@ const configuration = {
 
 const provider = new Provider(ISSUER, configuration);
 provider.listen(PORT, "127.0.0.1", () => {
-  console.log(`mock OIDC provider on ${ISSUER} (discovery at ${ISSUER}/.well-known/openid-configuration)`);
+  console.log(
+    `mock OIDC provider on ${ISSUER} (discovery at ${ISSUER}/.well-known/openid-configuration)`,
+  );
 });

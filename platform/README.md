@@ -108,9 +108,11 @@ pnpm db:seed      # (re)seed the three accounts
 - Dataset documents are shared; concurrent edits of one sentence need a rule, and we have not decided one yet.
 - Before outside collaborators get access to the dataset, we must record its licence and annotators (the release licence is CC BY-SA 4.0, see `umr_curated/README.md`).
 
-## Decisions still open (for the user)
+## Decisions still open
 
-1. Writers: parse on every save, or only when the graph is opened? (Recommendation: every save.)
-2. Writers' texts are never used for training unless the writer opts in per document.
-3. Developer edits: free PENMAN validated on save first, or structured tools?
-4. Do developer annotations need a second developer's acceptance before export?
+We have not decided yet who may improve and annotate the dataset, or who may use which features. These questions depend on that:
+
+1. Should a writer's text be parsed on every save, or only when the graph is opened? We lean towards every save.
+2. A writer's text is not used for training unless the writer agrees, document by document.
+3. Should developers edit PENMAN freely (checked when they save), or only through structured tools?
+4. Should a second developer accept an annotation before it is exported?

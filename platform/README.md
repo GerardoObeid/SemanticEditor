@@ -1,10 +1,10 @@
 # Semantic Graph Editor
 
-The platform of the SEMPROJ semester project: write or paste a text, and each sentence is
-shown as its semantic graph (UMR, PENMAN) while you write. The editor works on the whole
-document; the graph is the document's graph, sentences connected in reading order.
+This is the platform of our SEMPROJ semester project: you write or paste a text, and we show
+each sentence as its semantic graph (UMR, PENMAN) while you write. The editor works on the whole
+document; the graph is the document's graph, with the sentences connected in reading order.
 
-A TypeScript monorepo: a NestJS modular monolith API, a React web app, Zod contracts shared by
+We built it as a TypeScript monorepo: a NestJS modular monolith API, a React web app, Zod contracts shared by
 both, PostgreSQL through Drizzle. The model (the Qwen3-1.7B LoRA sentence parser) runs as a
 separate service.
 
@@ -15,7 +15,7 @@ bash tools/local-up.sh     # .env, dependencies, PostgreSQL (15477), migrations,
 pnpm dev                   # mock OIDC (15478), parser (8101), API (4317), web (4318)
 ```
 
-Open http://127.0.0.1:4318. Visitors who are not signed in see the landing page. The mock
+Open http://127.0.0.1:4318. Visitors who are not signed in get the landing page. The mock
 identity provider accepts any password; the subject is the email. Seeded accounts:
 
 | account              | permissions                                               |
@@ -35,16 +35,16 @@ pnpm --filter @semproj/api user:grant <email> <editor|editor.debug|developer|use
 
 ## What works today
 
-- **Sign-in** (OIDC, authorization code with PKCE): the transaction is bound to the browser by a
-  short-lived signed cookie. The session is opaque, stored as a SHA-256 hash with a CSRF token,
+- **Sign-in** (OIDC, authorization code with PKCE): a short-lived signed cookie binds the
+  transaction to the browser. The session is opaque, and we store it as a SHA-256 hash with a CSRF token,
   8 h absolute and 30 min idle expiry. Logout also ends the provider session.
-- **Editor**: write or paste a text; saving keeps the graphs of unchanged sentences and parses
+- **Editor**: write or paste a text; on save we keep the graphs of unchanged sentences and parse
   again only the new or edited ones (`domain/match-sentences.ts`). The graph view has zoom, drag
-  to pan, a PENMAN view, and a full-size mode (Esc leaves it). Parse decisions are recorded per
+  to pan, a PENMAN view, and a full-size mode (Esc leaves it). We record parse decisions per
   run; users with `editor.debug` can read them in the debug panel.
 - **Access requests**: any account can ask for `editor`, `editor.debug` or `developer`. Only
   `users.manage` approves or denies, in People & access, where pending requests show a counter.
-  `users.manage` is never requested.
+  Nobody can request `users.manage`.
 - **Display name**: each account edits its own name from the header (pencil).
 - **Home**: the project paragraph, the account's access, and its documents.
 - **Dataset construction** (`developer`): our documents by stage, with each sentence's graph,
@@ -79,14 +79,14 @@ apps/api/drizzle/            generated migrations (checked in)
 
 ## Data bundles
 
-`apps/api/data/` holds two files that the API serves read-only. They are generated, not versioned:
+`apps/api/data/` holds two files that the API serves read-only. We generate them and do not version them:
 
 ```bash
 venv/bin/python platform/tools/build_dataset_bundle.py     # reads dataset/data
 venv/bin/python platform/tools/build_guidelines_bundle.py  # reads dataset/guidelines
 ```
 
-The dataset bundle reads the final data: sentence graphs from `dataset/data/v1/clean_docs.jsonl` (the 40 training documents are the `old40` rows, for their split and original text), silver document-level annotation from `dataset/data/doclevel/*.json`, and domain and source from `dataset/corpus/raw.jsonl`. Word alignments are computed by the rule-based aligner (`pipeline/aligner.py`).
+The dataset bundle reads our final data: sentence graphs from `dataset/data/v1/clean_docs.jsonl` (the 40 training documents are the `old40` rows, for their split and original text), silver document-level annotation from `dataset/data/doclevel/*.json`, and domain and source from `dataset/corpus/raw.jsonl`. The rule-based aligner computes the word alignments (`pipeline/aligner.py`).
 
 ## Commands
 
@@ -99,15 +99,14 @@ pnpm db:seed      # (re)seed the three accounts
 
 ## Known gaps
 
-- No automated tests yet. Permissions, access requests and migrations are checked by hand.
-- The session cookie is `SameSite=Lax` and not `Secure`; the origin check is exact. Both must
-  change before deployment (see `DEPLOY_AZURE.md`).
-- Editing actions (developer annotation, graph edits, export for training) are not built.
-- The graph-versus-text question is not measured yet: the platform must make an ablation
-  (rewrite with and without the graph) a first-class experiment before claiming a benefit.
-- Dataset documents are shared; concurrent edits of one sentence need a rule, not decided yet.
-- Before outside collaborators get access to the dataset, its licence and annotators must be
-  recorded (the release licence is CC BY-SA 4.0, see `umr_curated/README.md`).
+- We have no automated tests yet. We check permissions, access requests and migrations by hand.
+- The session cookie is `SameSite=Lax` and not `Secure`; the origin check is exact. We must change both
+  before deployment (see `DEPLOY_AZURE.md`).
+- We have not built the editing actions (developer annotation, graph edits, export for training).
+- We have not measured the graph-versus-text question yet: before we claim a benefit, the platform must make an ablation
+  (rewrite with and without the graph) a first-class experiment.
+- Dataset documents are shared; concurrent edits of one sentence need a rule, and we have not decided one yet.
+- Before outside collaborators get access to the dataset, we must record its licence and annotators (the release licence is CC BY-SA 4.0, see `umr_curated/README.md`).
 
 ## Decisions still open (for the user)
 

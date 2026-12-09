@@ -7,18 +7,26 @@ confidence, alternatives, needs_clarification, notes,
    grounded: [{span, kind, item, score, nodes}], novel: [span], targets: [{index, role, score,
    reasons, nodes: [variable]}], sites: [{index, var, concept}], preserve: [index]}], notes, source}
 `targets` are the relevant sentences (role direct = named by the prompt, linked = reached through
-document links, which do not exist yet, anchor = where to insert) and `nodes` the matched node
-variables of each:
-this is the relevant subgraph. `index` is the position in the `sentences` you sent. Variables are
-the PENMAN variables of that sentence. No document-level links exist yet, so no sentence is reached
-by coreference/temporal/modal.
+document links, which /locate does not receive (use /preview), anchor = where to insert) and `nodes`
+the matched node variables of each: this is the relevant subgraph. `index` is the position in the
+`sentences` you sent. Variables are the PENMAN variables of that sentence.
 Sentences with a graph that does not parse are kept in the index (their text only) and reported in
 `skipped`.
+
+POST /preview {prompt, sentences: [{text, penman, id?, alignment?: {var: [first, last]}}],
+analysis?: {temporal, modal, coref, same_event | sameEvent}, operations?: [{tool, index, node,
+args}]}  ->  the /locate answer for each edit (with the links of `analysis`, so sentences reached by
+coreference / temporal / modal links appear as role "linked") plus, per edit, "preview_status"
+(ready | no_match | needs_arguments) and "previews": [{index, sid, var, concept, before: {graph,
+text}, after: {graph, text | null}, text_patch: {span, old} | null, report: {ok, notes}}] for the
+tools whose arguments are read from the prompt (change_name, set_quantity), and
+"operation_previews" for the explicit `operations` (graph only). Read-only: "applied" is always
+false. Variables must be unique across the document.
 """
 
 import os, sys, threading
 from pathlib import Path
-from typing import List, Optional, Union
+from typing import Dict, List, Optional, Union
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
@@ -27,6 +35,7 @@ os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
 sys.path.insert(0, str(ROOT))
 from graph_editing.graph.doc_graph import DocGraph  # noqa: E402
+from graph_editing.preview import build_document, preview  # noqa: E402
 from graph_editing.routing.index import GraphIndex  # noqa: E402
 from graph_editing.routing.router import route  # noqa: E402
 
@@ -43,6 +52,22 @@ class Sent(BaseModel):
 class LocateIn(BaseModel):
     prompt: str
     sentences: List[Union[Sent, str]]
+
+
+class PreviewSent(BaseModel):
+    text: str
+    penman: str
+    id: Optional[str] = None
+    alignment: Optional[Dict[str, List[int]]] = (
+        None  # {var: [first, last]}, 1-based, [0, 0] = no word
+    )
+
+
+class PreviewIn(BaseModel):
+    prompt: str
+    sentences: List[PreviewSent]  # variables must be unique across the document (s2c, s3p ...)
+    analysis: Optional[dict] = None  # {temporal, modal, coref, same_event | sameEvent}: the links
+    operations: Optional[List[dict]] = None  # [{tool, index, node, args}]: explicit graph changes
 
 
 @app.get("/health")
@@ -118,3 +143,28 @@ def locate(body: LocateIn):
         "source": plan.source,
         "skipped": sorted(set(skipped)),
     }
+
+
+@app.post("/preview")
+def preview_edit(body: PreviewIn):
+    """Read-only: the router's answer for the prompt on this document plus, for a name or number
+    change, the edited graph and text of each affected sentence next to the original. Nothing is
+    saved or applied ("applied": false). See graph_editing/preview.py for the response."""
+    if not body.prompt.strip():
+        raise HTTPException(422, "empty prompt")
+    if not body.sentences:
+        raise HTTPException(422, "no sentences")
+    if len(body.sentences) > 400:
+        raise HTTPException(413, "too many sentences (max 400)")
+    document = build_document([s.model_dump() for s in body.sentences], body.analysis)
+    broken = [i for i, s in enumerate(document.sentences) if s.pg is None]
+    if broken:
+        raise HTTPException(422, f"the graph of sentences {broken} does not parse")
+    with LOCK:
+        ix = GraphIndex([document], cache=False)
+        ix.retrieval = "hybrid"
+        if SHARED["model"] is not None:
+            ix._model = SHARED["model"]
+        ix.dense_ready()
+        SHARED["model"] = ix._model
+        return preview(document, body.prompt, ix, body.operations)

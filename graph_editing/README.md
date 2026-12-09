@@ -14,7 +14,8 @@ graph_editing/
               graph_ops.py (edit tools on a PENMAN string), span_edit.py (edit the text at an aligned span)
   routing/    tools.py (the registry below), router.py (prompt -> EditPlan), index.py and ground.py
               (find the sentences the prompt is about), tool_select.py (tool classifier), schema.py
-  cli/        suggest.py, explain.py, eval_tools.py
+  preview.py  the read-only preview of an edit (router + graph change + text change)
+  cli/        suggest.py, explain.py, eval_tools.py, preview.py
   data/       tool_exemplars.jsonl, eval_prompts.jsonl (40 held-out prompts)
   prompts/    router.md (prompt of the optional LLM step)
   tests/      test_example_doc.py, test_router.py, fixtures/d0185.txt
@@ -24,6 +25,7 @@ graph_editing/
 ```
 venv/bin/python -m graph_editing.cli.suggest "Replace Mousepox with smallpox everywhere" --doc d0025
 venv/bin/python -m graph_editing.cli.suggest "Change the caterpillar into a butterfly" --doc d0185
+venv/bin/python -m graph_editing.cli.preview "Replace Mousepox with smallpox" --doc d0025   # before/after, nothing applied
 venv/bin/python -m graph_editing.cli.suggest --list           # the 99 documents, with their number of links
 venv/bin/python -m graph_editing.cli.explain "JWHO don't provide abortions" --doc d0036   # why these sentences
 venv/bin/python -m graph_editing.cli.eval_tools --retrieval hybrid                         # the 40 held-out prompts
@@ -40,10 +42,39 @@ the links of `dataset/data/doclevel/<doc>.json` and the alignments computed by t
 (`pipeline/aligner.py`). The links are silver (model annotations that nobody has reviewed). The
 embedding cache `graph_editing/.cache/` is generated on the first run and we do not version it.
 
+## Preview (read-only)
+`preview.py` answers "what would this prompt change?" on one of our documents without changing it:
+the router (tool, sentences, nodes, the sentences reached through the document links), and for a
+**name** change ("Replace Mousepox with smallpox") or a **number** change ("change 16 to 18") the edited
+graph and the edited text of every affected sentence next to the originals. The text is patched only
+at the words the sentence's alignment gives to the node, and is `null` when those words cannot be
+found with certainty. For any other tool the preview lists the sites and says `needs_arguments`
+(the planner that chooses the arguments is not built); the caller can send explicit `operations` to
+preview a graph change. `"applied"` is always `false`.
+
+It is served by `serving/editor/app.py` as `POST /preview` (port 8102):
+```
+request   {prompt, sentences: [{text, penman, id?, alignment?: {var: [first, last]}}],
+           analysis?: {temporal, modal, coref, same_event | sameEvent},      # the document-level links
+           operations?: [{tool, index, node, args}]}
+response  {prompt, doc_id, applied: false, has_links, notes,
+           edits: [{tool, confidence, request, alternatives, grounded, novel, notes,
+                    targets: [{index, role: direct|linked|anchor, score, reasons, nodes}],
+                    sites: [{index, var, concept}], preserve: [index],
+                    preview_status: ready | no_match | needs_arguments, preview_note,
+                    previews: [{index, sid, var, concept,
+                                before: {graph, text}, after: {graph, text | null},
+                                text_patch: {span: [first, last], old} | null,
+                                report: {ok, notes}}]}],
+           operation_previews: [{operation, index, sid, before, after: {graph, text: null}, report}]}
+```
+Variables must be unique across the document (`s2c`, `s3p`, ...), because the links name nodes by variable.
+
 ## Tests
 ```
 venv/bin/python -m pytest graph_editing/tests                      # all (about 1 min, loads the embedding model)
-venv/bin/python -m pytest graph_editing/tests/test_example_doc.py  # one complete document, 1 s, no model
+venv/bin/python -m pytest graph_editing/tests/test_example_doc.py  # one complete document, 2 s, no model
+venv/bin/python -m pytest graph_editing/tests/test_preview.py      # the preview on documents with links and alignments
 ```
 `tests/fixtures/d0185.txt` is one complete document (14 sentences) with sentence graphs, word
 alignments and document-level links, in the layout written by `dataset/code/doclevel/export_umr.py`.
@@ -108,6 +139,9 @@ expands into other tools; "planned" = recognised by the router, not implemented.
   `DocGraph.load_gold` loads. The release data is **not in the repository**: `load_gold` raises a
   `FileNotFoundError` that points to `umr_data/README.md` (how to download it) when
   `umr_curated/data/documents_gold.jsonl` is missing, and the test that reads it is skipped.
+- **Preview**: only name and number changes get an edited text; the other tools get no preview unless
+  explicit `operations` are sent (graph only). The old and new values are read from the prompt by
+  syntax, so unusual phrasings can come back as `needs_arguments`.
 - **Not built**: the planner (fill the tool's arguments), text regeneration beyond the span patch,
   re-parse and Smatch check, merge and history. We have not run the decisive experiment of the project (the same small
   model with graph-routed edits against a plain full-text rewrite, measuring collateral change).

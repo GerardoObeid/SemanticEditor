@@ -36,8 +36,9 @@ def document_ids():
     return sorted(_rows_by_document())
 
 
-def _links(annotation, var2sent):
-    """(links, dropped): Link objects from the `annotation` of a document-level file. A link that
+def links_from_annotation(annotation, var2sent):
+    """(links, dropped): Link objects from a document-level annotation (the `annotation` of a
+    dataset/data/doclevel file, or the analysis the platform stores: same keys). A link that
     names a node the final graphs no longer have (the graph was edited after the annotation) is
     dropped and returned in `dropped`."""
 
@@ -46,10 +47,20 @@ def _links(annotation, var2sent):
             kind, source, relation, target, var2sent.get(source, -1), var2sent.get(target, -1)
         )
 
-    links = [link("temporal", x["event"], x["rel"], x["other"]) for x in annotation["temporal"]]
-    links += [link("modal", x["source"], x["strength"], x["event"]) for x in annotation["modal"]]
-    for key, relation in (("coref", "same-entity"), ("same_event", "same-event")):
-        for chain in annotation[key]:
+    links = [
+        link("temporal", x["event"], x["rel"], x["other"]) for x in annotation.get("temporal", [])
+    ]
+    links += [
+        link("modal", x["source"], x["strength"], x["event"]) for x in annotation.get("modal", [])
+    ]
+    same_event = annotation.get(
+        "same_event", annotation.get("sameEvent", [])
+    )  # the API spells it sameEvent
+    for chains, relation in (
+        (annotation.get("coref", []), "same-entity"),
+        (same_event, "same-event"),
+    ):
+        for chain in chains:
             ordered = sorted(chain, key=lambda var: (var2sent.get(var, -1), var))
             links += [
                 link("coref", newer, relation, earlier)
@@ -75,7 +86,9 @@ def load_document(doc_id, align=True):
     path = DOCLEVEL / f"{doc_id}.json"
     if path.exists():
         annotation = json.loads(path.read_text())["annotation"]
-        document.links, document.dropped_links = _links(annotation, document.var2sent())
+        document.links, document.dropped_links = links_from_annotation(
+            annotation, document.var2sent()
+        )
     return document
 
 

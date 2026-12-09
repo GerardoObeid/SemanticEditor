@@ -1,0 +1,63 @@
+{
+ "documents_used": 95,
+ "documents_skipped": [
+  [
+   "d0025",
+   [
+    "DL3: s11s does not reach author"
+   ]
+  ],
+  [
+   "d0127",
+   [
+    "DL2: 17 events without a temporal link (exactly one root is allowed): ['s10h', 's13b', 's15b', 's1b', 's1h', 's1o']",
+    "DL3: event s3e has no modal link"
+   ]
+  ],
+  [
+   "d0276",
+   [
+    "DL2: cycle through s12t"
+   ]
+  ],
+  [
+   "d0289",
+   [
+    "DL2: s1p2 has more than one temporal link"
+   ]
+  ]
+ ],
+ "train_samples": 1966,
+ "dev_samples": 94,
+ "dev_docs": [
+  "d0097",
+  "d0118",
+  "d0163"
+ ],
+ "test_samples": 122,
+ "test_docs": [
+  "d0017",
+  "d0051",
+  "d0053",
+  "d0063",
+  "d0185",
+  "d0217"
+ ],
+ "links_by_type": {
+  "modal": 7596,
+  "temporal": 7270,
+  "coref": 2253,
+  "relation": 43,
+  "same_event": 259
+ },
+ "window": 6,
+ "entity_window": 8,
+ "links_left_out_of_window": {
+  "coref": 176,
+  "same_event": 121,
+  "temporal": 279,
+  "modal": 48
+ },
+ "prompt_chars_max": 6628,
+ "prompt_chars_mean": 2197
+}

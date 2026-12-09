@@ -1,0 +1,213 @@
+{"tool": "add_subgraph", "text": "Mention that it rained all day"}
+{"tool": "add_subgraph", "text": "add a detail about the location"}
+{"tool": "add_subgraph", "text": "also say who signed the contract"}
+{"tool": "add_subgraph", "text": "include the reason for the delay"}
+{"tool": "add_subgraph", "text": "add that the event was free"}
+{"tool": "add_subgraph", "text": "can you add when it happened"}
+{"tool": "add_subgraph", "text": "say how many people attended too"}
+{"tool": "add_subgraph", "text": "put in that the road was closed"}
+{"tool": "add_subgraph", "text": "it would help to say who funded it"}
+{"tool": "add_subgraph", "text": "tell the reader where it took place"}
+{"tool": "remove_subgraph", "text": "Remove the part about the weather"}
+{"tool": "remove_subgraph", "text": "delete the mention of the budget"}
+{"tool": "remove_subgraph", "text": "take out the detail about the colour"}
+{"tool": "remove_subgraph", "text": "leave out who said it"}
+{"tool": "remove_subgraph", "text": "drop the clause about the lawsuit"}
+{"tool": "remove_subgraph", "text": "I don't think that detail is useful, get rid of it"}
+{"tool": "remove_subgraph", "text": "cut the reference to the old version"}
+{"tool": "remove_subgraph", "text": "without the numbers please"}
+{"tool": "remove_subgraph", "text": "that part about prices isn't helpful, lose it"}
+{"tool": "remove_subgraph", "text": "I don't think the quote is necessary, take it out"}
+{"tool": "replace_subgraph", "text": "Replace the example with a clearer one"}
+{"tool": "replace_subgraph", "text": "swap the whole explanation for a simpler argument"}
+{"tool": "replace_subgraph", "text": "I don't think the budget table helps, we should replace it with a chart"}
+{"tool": "replace_subgraph", "text": "that example isn't great, better swap it for a different one"}
+{"tool": "replace_subgraph", "text": "use a different reason there instead"}
+{"tool": "replace_subgraph", "text": "put a new detail in place of the old description"}
+{"tool": "replace_subgraph", "text": "instead of the weather remark, talk about the traffic"}
+{"tool": "replace_subgraph", "text": "that part is weak, substitute something stronger"}
+{"tool": "replace_subgraph", "text": "replace the explanation of the process with a short summary"}
+{"tool": "change_frame", "text": "Use 'murder' instead of 'kill'"}
+{"tool": "change_frame", "text": "change the verb from 'sell' to 'buy'"}
+{"tool": "change_frame", "text": "say they purchased it, not borrowed it"}
+{"tool": "change_frame", "text": "the word 'affect' is wrong, it should be 'infect'"}
+{"tool": "change_frame", "text": "instead of 'arrived' write 'left'"}
+{"tool": "change_frame", "text": "make it 'support' instead of 'oppose'"}
+{"tool": "change_frame", "text": "swap the verb 'build' for 'destroy'"}
+{"tool": "change_frame", "text": "change what happened: they fired him, not hired him"}
+{"tool": "change_frame", "text": "replace 'win' with 'lose' as the action"}
+{"tool": "change_frame", "text": "the action should be 'repair' not 'break'"}
+{"tool": "change_concept", "text": "change the city to a village"}
+{"tool": "change_concept", "text": "say dog instead of cat"}
+{"tool": "change_concept", "text": "it's a bridge, not a tunnel"}
+{"tool": "change_concept", "text": "call it a disease rather than a symptom"}
+{"tool": "change_concept", "text": "replace 'car' with 'bicycle'"}
+{"tool": "change_concept", "text": "the object should be a lamp not a chair"}
+{"tool": "change_concept", "text": "make the animal a horse"}
+{"tool": "change_concept", "text": "say school instead of hospital"}
+{"tool": "change_concept", "text": "it was a river, not a lake"}
+{"tool": "change_concept", "text": "use 'illness' in place of 'disease'"}
+{"tool": "change_name", "text": "Replace Tom with Anna"}
+{"tool": "change_name", "text": "rename the company to Nova"}
+{"tool": "change_name", "text": "it should say Canada, not Mexico"}
+{"tool": "change_name", "text": "change the person's name to Maria"}
+{"tool": "change_name", "text": "call the organisation the Red Cross"}
+{"tool": "change_name", "text": "the clinic is called Sunrise, fix the name"}
+{"tool": "change_name", "text": "Everywhere, call him Peter instead of Paul"}
+{"tool": "change_name", "text": "replace every mention of Acme with Globex"}
+{"tool": "change_name", "text": "use the name Berlin instead of Paris"}
+{"tool": "change_name", "text": "the minister's name is wrong, it's Lopez"}
+{"tool": "set_quantity", "text": "Change the price from 20 to 25 dollars"}
+{"tool": "set_quantity", "text": "make it 300 people instead of 200"}
+{"tool": "set_quantity", "text": "the date is wrong, it should be March 5"}
+{"tool": "set_quantity", "text": "update the temperature to 40 degrees"}
+{"tool": "set_quantity", "text": "it was actually 12 kilometres, not 10"}
+{"tool": "set_quantity", "text": "set the deadline to Friday"}
+{"tool": "set_quantity", "text": "the percentage should be 15"}
+{"tool": "set_quantity", "text": "correct the year to 1998"}
+{"tool": "set_quantity", "text": "make the duration three weeks"}
+{"tool": "set_quantity", "text": "increase the amount to 500"}
+{"tool": "set_polarity", "text": "Say the team did not win"}
+{"tool": "set_polarity", "text": "turn that into a negative statement"}
+{"tool": "set_polarity", "text": "the opposite is true: the bridge was not built"}
+{"tool": "set_polarity", "text": "it never happened, fix the sentence"}
+{"tool": "set_polarity", "text": "deny that the company agreed"}
+{"tool": "set_polarity", "text": "make it say they refused"}
+{"tool": "set_polarity", "text": "actually she didn't attend the meeting"}
+{"tool": "set_polarity", "text": "state that the test wasn't successful"}
+{"tool": "set_polarity", "text": "make that affirmative instead of negative"}
+{"tool": "set_polarity", "text": "reverse the meaning of that claim"}
+{"tool": "set_aspect", "text": "Put it in the past tense"}
+{"tool": "set_aspect", "text": "rewrite everything in the future tense"}
+{"tool": "set_aspect", "text": "make it sound like it happens every day"}
+{"tool": "set_aspect", "text": "this is ongoing, not finished"}
+{"tool": "set_aspect", "text": "use the present tense for the description"}
+{"tool": "set_aspect", "text": "say it will be done tomorrow instead of yesterday"}
+{"tool": "set_aspect", "text": "it had already happened by then"}
+{"tool": "set_aspect", "text": "convert the verbs to past"}
+{"tool": "set_aspect", "text": "describe it as a completed event"}
+{"tool": "set_modality", "text": "Make that claim sound less certain"}
+{"tool": "set_modality", "text": "hedge the statement a bit"}
+{"tool": "set_modality", "text": "say it might have happened rather than it did"}
+{"tool": "set_modality", "text": "I am not sure this is true, soften it"}
+{"tool": "set_modality", "text": "turn the fact into a possibility"}
+{"tool": "set_modality", "text": "make it sound definite, remove the doubt"}
+{"tool": "set_modality", "text": "they allegedly did it, not for sure"}
+{"tool": "set_modality", "text": "express that it is only a rumour"}
+{"tool": "set_modality", "text": "be more tentative about the result"}
+{"tool": "set_modality", "text": "state it with more confidence"}
+{"tool": "set_person_number", "text": "Make it first person"}
+{"tool": "set_person_number", "text": "write it from the reader's point of view, use 'you'"}
+{"tool": "set_person_number", "text": "change 'he' to 'they'"}
+{"tool": "set_person_number", "text": "make the subject plural"}
+{"tool": "set_person_number", "text": "use 'we' instead of 'I'"}
+{"tool": "set_person_number", "text": "switch to the third person"}
+{"tool": "set_person_number", "text": "turn the singular into plural"}
+{"tool": "set_person_number", "text": "address the reader directly"}
+{"tool": "set_person_number", "text": "make it about one person instead of many"}
+{"tool": "set_person_number", "text": "say 'she' instead of 'he'"}
+{"tool": "change_role", "text": "Make the committee the one who approved it"}
+{"tool": "change_role", "text": "use the passive voice here"}
+{"tool": "change_role", "text": "the doctor examined the patient, not the other way round"}
+{"tool": "change_role", "text": "switch subject and object"}
+{"tool": "change_role", "text": "say the customer sent the letter, not the company"}
+{"tool": "change_role", "text": "change who performed the action"}
+{"tool": "change_role", "text": "have the city be responsible instead"}
+{"tool": "change_role", "text": "make the student the one giving the answer"}
+{"tool": "change_role", "text": "write it so the council is the one who requested the study"}
+{"tool": "restyle_text", "text": "Make it more formal"}
+{"tool": "restyle_text", "text": "simplify the language"}
+{"tool": "restyle_text", "text": "reword this so it sounds friendlier"}
+{"tool": "restyle_text", "text": "fix the grammar"}
+{"tool": "restyle_text", "text": "paraphrase the paragraph"}
+{"tool": "restyle_text", "text": "write it in a casual tone"}
+{"tool": "restyle_text", "text": "make the style more professional"}
+{"tool": "restyle_text", "text": "polish the wording"}
+{"tool": "restyle_text", "text": "make it easier to read for kids"}
+{"tool": "reframe_focus", "text": "Stress the number of victims"}
+{"tool": "reframe_focus", "text": "highlight the main result"}
+{"tool": "reframe_focus", "text": "draw attention to the deadline"}
+{"tool": "reframe_focus", "text": "focus more on the benefits"}
+{"tool": "reframe_focus", "text": "make the risk stand out"}
+{"tool": "reframe_focus", "text": "put emphasis on the cost"}
+{"tool": "reframe_focus", "text": "make the warning more prominent"}
+{"tool": "reframe_focus", "text": "underline the importance of safety"}
+{"tool": "reframe_focus", "text": "make a point of the fact that nobody was hurt"}
+{"tool": "split_sentence", "text": "Split the long first sentence"}
+{"tool": "split_sentence", "text": "break that sentence into two"}
+{"tool": "split_sentence", "text": "this sentence is too long, separate it"}
+{"tool": "split_sentence", "text": "make two sentences out of it"}
+{"tool": "split_sentence", "text": "break up the opening line"}
+{"tool": "split_sentence", "text": "split it at the comma"}
+{"tool": "split_sentence", "text": "turn the long sentence into short ones"}
+{"tool": "split_sentence", "text": "separate the two ideas into different sentences"}
+{"tool": "split_sentence", "text": "cut that sentence in two"}
+{"tool": "split_sentence", "text": "chop that sentence into pieces"}
+{"tool": "insert_sentence", "text": "Add a closing sentence about the outcome"}
+{"tool": "insert_sentence", "text": "insert a new sentence after the introduction"}
+{"tool": "insert_sentence", "text": "write an extra paragraph about the history"}
+{"tool": "insert_sentence", "text": "add a sentence at the end summarising it"}
+{"tool": "insert_sentence", "text": "put a new line explaining the risks before the conclusion"}
+{"tool": "insert_sentence", "text": "include a new opening sentence"}
+{"tool": "insert_sentence", "text": "add a transition sentence between these two"}
+{"tool": "insert_sentence", "text": "we need another sentence about the budget"}
+{"tool": "insert_sentence", "text": "append a short conclusion"}
+{"tool": "insert_sentence", "text": "create a sentence that introduces the speaker"}
+{"tool": "delete_sentence", "text": "Delete the sentence about the budget"}
+{"tool": "delete_sentence", "text": "remove the whole sentence that mentions the mayor"}
+{"tool": "delete_sentence", "text": "drop the paragraph about the history"}
+{"tool": "delete_sentence", "text": "get rid of the second sentence"}
+{"tool": "delete_sentence", "text": "cut the sentence explaining the process"}
+{"tool": "delete_sentence", "text": "I don't need the line about the weather, remove it"}
+{"tool": "delete_sentence", "text": "erase the entire sentence on safety"}
+{"tool": "delete_sentence", "text": "take out the last sentence"}
+{"tool": "delete_sentence", "text": "delete that line"}
+{"tool": "delete_sentence", "text": "remove the sentence where he talks about money"}
+{"tool": "merge_sentences", "text": "Combine the first two sentences"}
+{"tool": "merge_sentences", "text": "join these two lines into one"}
+{"tool": "merge_sentences", "text": "merge the sentences about the budget"}
+{"tool": "merge_sentences", "text": "fuse the last two sentences together"}
+{"tool": "merge_sentences", "text": "make one sentence out of the two"}
+{"tool": "merge_sentences", "text": "put the second sentence into the first"}
+{"tool": "merge_sentences", "text": "connect those short sentences"}
+{"tool": "merge_sentences", "text": "blend the two statements into a single sentence"}
+{"tool": "merge_sentences", "text": "merge them"}
+{"tool": "reorder_sentences", "text": "Put the death toll first"}
+{"tool": "reorder_sentences", "text": "move the conclusion to the beginning"}
+{"tool": "reorder_sentences", "text": "swap the second and third sentences"}
+{"tool": "reorder_sentences", "text": "reorder the steps chronologically"}
+{"tool": "reorder_sentences", "text": "the last sentence should come before the first"}
+{"tool": "reorder_sentences", "text": "move that sentence to the end"}
+{"tool": "reorder_sentences", "text": "reverse the order of the paragraphs"}
+{"tool": "reorder_sentences", "text": "the part on costs needs to come before the part on benefits"}
+{"tool": "reorder_sentences", "text": "first talk about the causes, then the effects"}
+{"tool": "reorder_sentences", "text": "rearrange the sentences by importance"}
+{"tool": "resize_document", "text": "Shorten the article to five sentences"}
+{"tool": "resize_document", "text": "make it more concise"}
+{"tool": "resize_document", "text": "summarise the document"}
+{"tool": "resize_document", "text": "condense this text"}
+{"tool": "resize_document", "text": "cut it down to the key points"}
+{"tool": "resize_document", "text": "trim the text by half"}
+{"tool": "resize_document", "text": "give me a short version"}
+{"tool": "resize_document", "text": "make the text longer with more detail"}
+{"tool": "resize_document", "text": "expand the explanation"}
+{"tool": "resize_document", "text": "elaborate on the aftermath"}
+{"tool": "assert_claim", "text": "The clinic does not provide surgeries"}
+{"tool": "assert_claim", "text": "Dogs are not allowed in the building"}
+{"tool": "assert_claim", "text": "the study found no effect on sleep"}
+{"tool": "assert_claim", "text": "The company has more than 500 employees"}
+{"tool": "assert_claim", "text": "In fact the bridge was finished in 1990"}
+{"tool": "assert_claim", "text": "They never signed the agreement"}
+{"tool": "assert_claim", "text": "the museum is open on Sundays"}
+{"tool": "assert_claim", "text": "The medicine doesn't cure the disease, it only helps"}
+{"tool": "assert_claim", "text": "Water boils at a lower temperature on mountains"}
+{"tool": "assert_claim", "text": "the report is wrong, nobody was injured"}
+{"tool": "clarify", "text": "improve this"}
+{"tool": "clarify", "text": "fix it"}
+{"tool": "clarify", "text": "hmm"}
+{"tool": "clarify", "text": "what do you think?"}
+{"tool": "clarify", "text": "do something with the text"}
+{"tool": "clarify", "text": "is this ok?"}
+{"tool": "clarify", "text": "can you help me"}
+{"tool": "clarify", "text": "I don't like it"}
+{"tool": "clarify", "text": "update"}

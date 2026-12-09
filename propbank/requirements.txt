@@ -1,0 +1,13 @@
+# Base Deep Learning Framework
+torch>=2.0.0
+
+# Hugging Face Transformers & Model Dependencies
+transformers>=4.38.0
+einops>=0.7.0
+
+# Vector Indexing & Array Operations
+faiss-cpu>=1.7.4; platform_system != "Linux" or extra == "cpu"
+# Note: If running on CUDA Linux, you can replace faiss-cpu with faiss-gpu:
+# faiss-gpu>=1.7.2
+
+numpy>=1.24.0

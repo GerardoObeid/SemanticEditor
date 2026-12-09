@@ -36,7 +36,7 @@ RUNS = [
         "date": "2026-11-28",
         "model": "Qwen3-1.7B + LoRA",
         "trained_on": "628 sentences of 30 documents",
-        "predictions": "models/sentence_parser/previous_run_2026-11-28/1.7B_modal/predictions.jsonl",
+        "predictions": "models/sentence_parser/2026-11-28/1.7B_modal/predictions.jsonl",
     },
     {
         "generation": 2,

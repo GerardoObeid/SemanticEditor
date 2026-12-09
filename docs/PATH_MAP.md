@@ -4,7 +4,7 @@
 |---|---|
 | `datasetGeneration/` | `dataset/` |
 | `results/qwen17_modal_final/adapter_1p7b/` | `models/sentence_parser/adapter/` |
-| `results/qwen17_modal_final/results/` (2026-11-28 run: metrics, predictions) | `models/sentence_parser/previous_run_2026-11-28/` |
+| `results/qwen17_modal_final/results/` (2026-11-28 run: metrics, predictions) | `models/sentence_parser/2026-11-28/` |
 | `results/ours_100docs_modal_data/` | `trainsets/sentence/` |
 | `dataset/data/doclevel/train/` (document-level training set) | `trainsets/doclevel/` |
 | document-level model run | `models/doclevel/` |

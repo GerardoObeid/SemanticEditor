@@ -1,0 +1,5 @@
+{"epoch": 1, "loss": 0.4444, "min": 5.1, "dev_loss": 0.2103, "dev_smatch": 0.673, "dev_valid": 0.9848}
+{"epoch": 2, "loss": 0.1038, "min": 13.8, "dev_loss": 0.2082, "dev_smatch": 0.6965, "dev_valid": 0.9848}
+{"epoch": 3, "loss": 0.0572, "min": 21.8, "dev_loss": 0.2385, "dev_smatch": 0.6998, "dev_valid": 1.0}
+{"epoch": 4, "loss": 0.0269, "min": 28.7, "dev_loss": 0.2679, "dev_smatch": 0.7148, "dev_valid": 0.9697}
+{"epoch": 5, "loss": 0.0123, "min": 36.3, "dev_loss": 0.3037}

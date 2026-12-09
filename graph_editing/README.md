@@ -1,10 +1,10 @@
 # graph_editing: edit a document through its UMR graphs
 
-A prototype of the editing layer of the project. Given one of our documents (the final UMR graph of
-each sentence, its document-level links and its word alignments) and a user prompt, it decides **which edit tool the prompt calls for** and **which sentences and nodes the
-tool acts on**. It can also run the node-level tools on a graph (`graph/graph_ops.py`) and patch the
-text of a sentence at the words aligned to the edited node (`graph/span_edit.py`). Nothing calls a
-language model unless asked to; the models used are the small local embedding model (bge-base) and spaCy.
+This is our prototype of the editing layer of the project. Given one of our documents (the final UMR graph of
+each sentence, its document-level links and its word alignments) and a user prompt, we decide **which edit tool the prompt calls for** and **which sentences and nodes the
+tool acts on**. We can also run the node-level tools on a graph (`graph/graph_ops.py`) and patch the
+text of a sentence at the words aligned to the edited node (`graph/span_edit.py`). We call no
+language model unless asked to; the only models we use are the small local embedding model (bge-base) and spaCy.
 
 ## Layout
 ```
@@ -29,16 +29,16 @@ venv/bin/python -m graph_editing.cli.explain "JWHO don't provide abortions" --do
 venv/bin/python -m graph_editing.cli.eval_tools --retrieval hybrid                         # the 40 held-out prompts
 venv/bin/python -m graph_editing.routing.tools                # prints the tool tables
 ```
-Per request it prints the tool (with alternatives and confidence), what the prompt is about in the
+For each request we print the tool (with alternatives and confidence), what the prompt is about in the
 graph, the affected sentences with the evidence, the nodes where the tool can act, and the sentences
 to keep verbatim. Install: `pip install -r graph_editing/requirements.txt` and
 `python -m spacy download en_core_web_sm`; the embedding model `BAAI/bge-base-en-v1.5` must be in the
-local Hugging Face cache (the code runs offline).
+local Hugging Face cache (we run the code offline).
 
-The commands read our final dataset by default: the sentences of `dataset/data/v1/clean_docs.jsonl`,
+By default the commands read our final dataset: the sentences of `dataset/data/v1/clean_docs.jsonl`,
 the links of `dataset/data/doclevel/<doc>.json` and the alignments computed by the rule-based aligner
-(`pipeline/aligner.py`). The links are silver (model annotations, not reviewed by a person). The
-embedding cache `graph_editing/.cache/` is generated on the first run and is not versioned.
+(`pipeline/aligner.py`). The links are silver (model annotations that nobody has reviewed). The
+embedding cache `graph_editing/.cache/` is generated on the first run and we do not version it.
 
 ## Tests
 ```
@@ -47,8 +47,8 @@ venv/bin/python -m pytest graph_editing/tests/test_example_doc.py  # one complet
 ```
 `tests/fixtures/d0185.txt` is one complete document (14 sentences) with sentence graphs, word
 alignments and document-level links, in the layout written by `dataset/code/doclevel/export_umr.py`.
-It is **silver**: the graphs pass the structure gate but nobody reviewed them, and the links are model
-annotations. `test_example_doc.py` checks that the dataset loader gives exactly this document (same
+It is **silver**: the graphs pass the structure gate but nobody has reviewed them, and the links are model
+annotations. `test_example_doc.py` checks that the dataset loader returns exactly this document (same
 graphs, alignments and links); that a node edit changes one sentence and keeps every link valid; that
 the router reaches the other sentences through the coreference link (and does not without it); and
 that a text edit changes only the words the sentence's alignment gives to the node. `test_router.py`
@@ -85,33 +85,30 @@ expands into other tools; "planned" = recognised by the router, not implemented.
 | `assert_claim` | document | The user states what should be true; find the sentences that say otherwise or nothing and bring them in line. | composite |
 | `clarify` | document | No identifiable change: ask the user what they want. | planned |
 
-## What was measured, and the limits
+## What we measured, and the limits
 - **Tool selection**: 34/40 first choice, 39/40 within the top 3, on 40 held-out prompts
-  (`cli/eval_tools.py`, hybrid retrieval). The prompts and all labels were written by the project's
-  assistant, 2 of the 40 by the user, so the number is indicative only; with n = 40, 1-2 prompts are noise.
+  (`cli/eval_tools.py`, hybrid retrieval). The project's assistant wrote the prompts and all labels
+  (2 of the 40 come from the user), so the number is indicative only; with n = 40, 1-2 prompts are noise.
 - **Sentence retrieval** on the 36 prompts with expected sentences, on our final dataset with links:
   recall 0.78, precision 0.65, the best-ranked sentence is an expected one in 27 of 36. Precision is
-  lower than on the graphs-only export used before (recall 0.74, precision 0.76) because the router now
-  also returns the sentences reached through coreference links, which the labels do not list. The
-  labels were written on that older export; 2 of their 60 sentence references point to sentences the
-  final dataset no longer has (they are ignored), and some sentences were reworded when the dataset was
-  cleaned.
+  lower than on the graphs-only export used before (recall 0.74, precision 0.76) because our router now
+  also returns the sentences reached through coreference links, which the labels do not list. We
+  wrote the labels on that older export; 2 of their 60 sentence references point to sentences the
+  final dataset no longer has (they are ignored), and we reworded some sentences when we cleaned the dataset.
 - **Graph operations**: every applicable node of the 2,271 sentences (56,693 operations), for each
   executable tool, gives a valid PENMAN graph (`test_graph_ops_on_every_real_sentence`). This checks
   well-formedness, not that the graph is a good UMR graph: the structure gate
-  (`dataset/code/gate/check.py`) is not wired in. Running it on the final graphs found one bug that
-  is fixed: `set_attribute` treated `:polarity` as an attribute even when it is a relation to a node
+  (`dataset/code/gate/check.py`) is not wired in. Running it on the final graphs found one bug, which we fixed: `set_attribute` treated `:polarity` as an attribute even when it is a relation to a node
   (3 graphs, "couldn't help but feel...").
-- **LLM stages** (a closed yes/no filter and a tool choice through Ollama) exist but are off by
+- **LLM stages** (a closed yes/no filter and a tool choice through Ollama) exist but we leave them off by
   default: with qwen2.5 1.5b and 7b they measured no better than retrieval alone.
 - **Document links** are silver. 2 of the 18,842 links name a node that the final graphs no longer have
-  (d0053, d0070: the graph was edited after the annotation); the loader drops them and keeps them in
+  (d0053, d0070: the graph was edited after the annotation); our loader drops them and keeps them in
   `DocGraph.dropped_links`. Gold links exist only in the 7 documents of the UMR release, which
   `DocGraph.load_gold` loads. The release data is **not in the repository**: `load_gold` raises a
   `FileNotFoundError` that points to `umr_data/README.md` (how to download it) when
   `umr_curated/data/documents_gold.jsonl` is missing, and the test that reads it is skipped.
 - **Not built**: the planner (fill the tool's arguments), text regeneration beyond the span patch,
-  re-parse and Smatch check, merge and history. The decisive experiment of the project (the same small
-  model with graph-routed edits against a plain full-text rewrite, measuring collateral change) has not
-  been run.
-- Never tested: several requests in one prompt, long documents, other languages.
+  re-parse and Smatch check, merge and history. We have not run the decisive experiment of the project (the same small
+  model with graph-routed edits against a plain full-text rewrite, measuring collateral change).
+- We never tested: several requests in one prompt, long documents, other languages.

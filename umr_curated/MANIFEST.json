@@ -1,0 +1,25 @@
+{
+ "data/train.jsonl": {
+  "records": 1789,
+  "sha256": "301a9ce9d644800021ffb3e2b748bf34906e8cad59a93ee7818dfcd5bb74f4f1"
+ },
+ "data/dev.jsonl": {
+  "records": 62,
+  "sha256": "cc0e79872b8968e1910d4137a0c3121c702be008bdecd05b631c6327b491f663"
+ },
+ "data/test.jsonl": {
+  "records": 61,
+  "sha256": "ec3fdd8afd94aa14965ea9f52cdfc5799e18a3e25401ee259a31c3c5bd391954"
+ },
+ "data/documents_gold.jsonl": {
+  "records": 88,
+  "sha256": "2781ed3951f860f21a9fdf1565c0b0bf828e6795ed502c27ce2b00ea07cc7443"
+ },
+ "data/inventory.jsonl": {
+  "records": 11267,
+  "sha256": "0dfa2b998c8e9cc4e2d5caebb4752528c97379f537d7868d8a4ea2fc86264af0"
+ },
+ "report.json": {
+  "sha256": "cd035593c7c10df9c7510b6ceacb50c727b70a163e52d328175bd6decb5561d4"
+ }
+}

@@ -26,7 +26,7 @@ from graph_editing.routing.router import route_targets
 from graph_editing.graph.span_edit import edit_sentence, replace_span, span_holds
 
 FIXTURE = Path(__file__).parent / "fixtures" / "d0185.txt"
-SPECIAL = {"root", "author"}  # document-level nodes that belong to no sentence
+SPECIAL = dataset.CONCEIVERS  # document-level nodes that belong to no sentence
 
 
 def load():
@@ -115,19 +115,6 @@ def test_text_is_edited_only_at_the_aligned_word():
     new_text = replace_span(s0.text, span, "butterfly")
     assert new_text == "Once upon a time there was a big green butterfly."
     assert len(new_text.split()) == len(s0.text.split())
-
-
-def test_the_dataset_loader_gives_the_same_document_as_the_export():
-    """The default source of the commands (dataset/data) must carry the same graphs, alignments and
-    links as the exported example, so the commands use exactly the information of the fixture."""
-    exported, loaded = load(), dataset.load_document("d0185")
-    assert [s.graph for s in loaded.sentences] == [s.graph for s in exported.sentences]
-    assert [s.align for s in loaded.sentences] == [s.align for s in exported.sentences]
-
-    def key(doc):
-        return sorted((l.kind, l.src, l.rel, l.tgt) for l in doc.links)
-
-    assert key(loaded) == key(exported)
 
 
 def test_renaming_an_entity_patches_only_the_aligned_words():

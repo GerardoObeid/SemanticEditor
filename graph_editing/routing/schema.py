@@ -38,7 +38,12 @@ class Edit:
     sites: list = field(default_factory=list)
     alternatives: list = field(default_factory=list)  # [(tool, score)] next best
     preserve: list = field(default_factory=list)  # sentence idx that must stay verbatim
-    confidence: float = 0.0
+    confidence: float = (
+        0.0  # calibrated probability that `tool` is the right tool (cli/calibrate.py)
+    )
+    # how firmly the sentences are tied to the prompt: strong (a name, number, concept, entity, frame or
+    # position of the prompt was found), weak (only similarity) or none
+    grounding: str = ""
     needs_clarification: str = ""
     notes: list = field(default_factory=list)
     # what the prompt talks about in the graph: [{span, kind, item, score, how, nodes}]

@@ -7,7 +7,7 @@ verbatim. If the node has no usable span (unaligned, or the span does not contai
 says), the function says so and the caller falls back to rewriting
 the sentence with the other nodes frozen.
 
-    venv/bin/python -m graph_editing.graph.span_edit            # how often the span of a name / number node really holds the name / number (the 2,271 final graphs)
+    venv/bin/python -m graph_editing.graph.span_edit            # how often the span of a name / number node really holds the name / number (the 4,362 final graphs)
 
 Spans come from pipeline/aligner.py: 1-indexed word positions over text.split(), (0, 0) =
 unaligned. Punctuation glued to the first / last word of the span is kept.
@@ -32,6 +32,11 @@ def _core(token):
 
 
 POSS = re.compile(r"(['\u2019]s)$")
+
+
+def normalise(name):
+    """A name or word compared without case, punctuation and a possessive 's."""
+    return _norm(name)
 
 
 def _norm(s):
@@ -65,6 +70,33 @@ def nodes_named(graph, name):
         for s, r, t in g.triples
         if r == ":name" and _norm(node_text(graph, s) or "") == _norm(name)
     ]
+
+
+def names_containing(graph, name):
+    """[(var, full name)] of the nodes whose :name is `name` or has its words in a row inside it ("Derzis" in
+    "Diane Derzis"): the same person or place, called by a part of its name."""
+    g = penman.decode(graph, model=MODEL)
+    want = [_norm(w) for w in name.split()]
+    found = []
+    for s, r, t in g.triples:
+        if r != ":name":
+            continue
+        full = node_text(graph, s) or ""
+        words = [_norm(w) for w in full.split()]
+        if any(words[i : i + len(want)] == want for i in range(len(words) - len(want) + 1)):
+            found.append((s, full))
+    return found
+
+
+def replace_part(full, old, new):
+    """`full` with the words of `old` (found in a row) replaced by `new`: ("Diane Derzis", "Derzis", "Smith") ->
+    "Diane Smith". None when `old` is not in it."""
+    words, want = full.split(), [_norm(w) for w in old.split()]
+    normal = [_norm(w) for w in words]
+    for i in range(len(words) - len(want) + 1):
+        if normal[i : i + len(want)] == want:
+            return " ".join(words[:i] + new.split() + words[i + len(want) :])
+    return None
 
 
 def name_span(text, name):
@@ -167,12 +199,12 @@ def edit_number(text, old_value, new_value):
 
 
 def survey(path=None):
-    """Over the final sentence graphs (dataset/data/v1/clean_docs.jsonl). Names: is the aligned span exactly the name? Numbers (only values that
+    """Over the final sentence graphs (dataset/data/v2/sentences.jsonl). Names: is the aligned span exactly the name? Numbers (only values that
     are plain numbers): is the number one word of the sentence written in digits?
     A number written as a word ("one reporter" = :quant 1, "two doctors") or implied is counted
     apart: it needs a different edit, not a digit replacement.
     """
-    path = path or ROOT / "dataset" / "data" / "v1" / "clean_docs.jsonl"
+    path = path or ROOT / "dataset" / "data" / "v2" / "sentences.jsonl"
     rows = [json.loads(line) for line in open(path) if line.strip()]
     name = [0, 0, 0]  # [targets, unaligned, aligned span is exactly the name]
     num = {"one digit word": 0, "digits repeated": 0, "not written in digits": 0}

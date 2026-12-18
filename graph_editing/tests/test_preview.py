@@ -6,8 +6,6 @@ The input is built the way the platform sends it (sentence graphs, alignments, t
 links), from dataset/data. Needs the embedding model in the local cache (HF_HUB_OFFLINE=1).
 """
 
-import json
-
 import pytest
 
 from graph_editing.graph import dataset
@@ -29,7 +27,7 @@ def platform_input(doc_id):
         }
         for s in document.sentences
     ]
-    analysis = json.loads((dataset.DOCLEVEL / f"{doc_id}.json").read_text())["annotation"]
+    analysis = dataset.annotation(doc_id)
     return sentences, analysis
 
 
@@ -110,7 +108,12 @@ def test_a_tool_without_readable_arguments_says_so():
     assert edit["preview_status"] == "needs_arguments" and edit["previews"] == []
 
 
-def test_explicit_operations_preview_the_graph_only():
+def writer_saying(reply):
+    """A stand-in for the small language model: it always answers `reply`."""
+    return lambda system, user, max_new_tokens=None, shots=(): reply
+
+
+def test_explicit_operations_preview_the_graph_and_the_text_of_a_removal():
     document, result = run(
         "d0185",
         "remove the detail",
@@ -126,6 +129,126 @@ def test_explicit_operations_preview_the_graph_only():
         and "s1b" in good["before"]["graph"]
         and "s1b" not in good["after"]["graph"]
     )
-    assert good["after"]["text"] is None
+    assert good["after"]["text"] == "Once upon a time there was a green caterpillar."
     assert not unknown_node["report"]["ok"] and unknown_node["after"]["graph"] is None
     assert not bad_index["report"]["ok"]
+
+
+def test_a_negation_is_previewed_in_the_graph_and_in_the_words_of_the_event_only():
+    document, _ = run("d0185", "x")
+    index = _cache[("d0185", True)][1]
+    prompt = "Say that the caterpillar did not decide to explore"
+    result = preview(
+        document, prompt, index, writer=writer_saying("the caterpillar did not decide")
+    )
+    edit = result["edits"][0]
+    assert edit["tool"] == "set_polarity" and edit["preview_status"] == "ready"
+    item = next(p for p in edit["previews"] if p["concept"] == "decide-01")
+    assert (
+        item["after"]["text"]
+        == "One day, the caterpillar did not decide he wanted to explore outside his house."
+    )
+    assert ":polarity -" in item["after"]["graph"] and "full-negative" in item["after"]["graph"]
+    assert item["verified"] is True, "the fast spaCy check sees the negation of the event"
+    assert (
+        any(i["relation"] == "temporal" for i in edit["impact"]["items"])
+        or edit["impact"]["link_updates"]
+    )
+
+
+def test_a_wrong_text_from_the_model_is_flagged_not_hidden():
+    document, _ = run("d0185", "x")
+    index = _cache[("d0185", True)][1]
+    result = preview(
+        document,
+        "Say that the caterpillar did not decide to explore",
+        index,
+        writer=writer_saying("the caterpillar decided"),
+    )
+    assert all(
+        p["after"]["text"] is None for p in result["edits"][0]["previews"]
+    ), "a reply without a negation is refused"
+
+
+def test_without_a_writer_the_graph_is_previewed_and_the_text_is_not():
+    document, _ = run("d0185", "x")
+    index = _cache[("d0185", True)][1]
+    result = preview(document, "Say that the caterpillar did not decide to explore", index)
+    item = result["edits"][0]["previews"][0]
+    assert item["after"]["graph"] and item["after"]["text"] is None
+    assert any("no writer" in note for note in item["report"]["notes"])
+
+
+def test_gliner_reads_a_rename_the_syntax_cannot():
+    """A capitalised instruction verb in front of proper names leaves spaCy with several unknown words
+    ("Rename", "Marcus", "Lee"); the entity spans of GLiNER give one old and one new name."""
+    from graph_editing.routing.entities import prompt_entities
+
+    if not prompt_entities("Replace Orioles with Nova"):
+        pytest.skip("GLiNER or its cached model is not available")
+    document = dataset.load_document("d0011")
+    index = GraphIndex([document], cache=False)
+    index.retrieval = "hybrid"
+    index.dense_ready()
+    prompt = "Rename Camden Yards to Marcus Lee"
+    plain = preview(document, prompt, index)["edits"][0]
+    with_entities = preview(document, prompt, index, entities=prompt_entities)["edits"][0]
+    assert plain["preview_status"] == "needs_arguments"
+    assert with_entities["preview_status"] == "ready"
+    assert all(
+        '"Marcus"' in p["after"]["graph"] and '"Lee"' in p["after"]["graph"]
+        for p in with_entities["previews"]
+    )
+
+
+def test_every_proposed_change_has_a_plain_summary():
+    from graph_editing.preview import describe
+
+    insert = {
+        "kind": "insert",
+        "index": 3,
+        "after": {"text": "It rained."},
+        "placed_by": "by meaning",
+    }
+    assert describe(insert)["title"] == "Add a new sentence after sentence 3"
+    extend = {
+        "kind": "extend",
+        "index": 2,
+        "before": {"text": "A."},
+        "after": {"text": "A and B."},
+        "fact": "B",
+    }
+    assert (
+        describe(extend)["title"] == "Extend sentence 3"
+        and "A and B." in describe(extend)["change"]
+    )
+    edit = {"index": 0, "concept": "person", "text_patches": [{"old": "9.8", "new": "12"}]}
+    assert describe(edit)["change"] == "'9.8' -> '12'"
+
+
+def test_a_year_is_changed_like_a_number():
+    _, result = run("d0036", "Change 1995 to 1996")
+    edit = result["edits"][0]
+    assert edit["preview_status"] == "ready"
+    item = edit["previews"][0]
+    assert item["after"]["text"] == "The clinic was established in 1996."
+    assert ":year 1996" in item["after"]["graph"]
+
+
+def test_a_part_of_a_full_name_renames_that_part_everywhere_it_is_written():
+    _, result = run("d0036", "Replace Derzis with Smith")
+    edit = result["edits"][0]
+    assert edit["preview_status"] == "ready"
+    texts = [p["after"]["text"] for p in edit["previews"]]
+    assert "the clinic's owner was Diane Smith." in texts  # the full name keeps its first name
+    assert any(t.startswith("Smith announced") for t in texts)  # the short name is replaced whole
+
+
+def test_a_removal_takes_the_event_that_only_carried_the_removed_thing():
+    _, result = run("d0036", "Remove the detail about the security cameras")
+    edit = result["edits"][0]
+    assert edit["tool"] == "remove_subgraph" and edit["preview_status"] == "ready"
+    item = edit["previews"][0]
+    assert "destroy-01" in item["report"]["notes"][0]  # the event goes with its only argument
+    assert "cameras" not in item["after"]["text"] and "destroyed" not in item["after"]["text"]
+    assert "generator severely damaged" in item["after"]["text"]

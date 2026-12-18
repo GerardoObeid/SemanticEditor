@@ -22,6 +22,7 @@ ATTR_VALUES = {
     ":refer-person": {"1st", "2nd", "3rd"},
     ":refer-number": {"singular", "plural"},
     ":mode": None,
+    ":modal-strength": None,
     ":value": None,
     ":year": None,
     ":month": None,

@@ -7,7 +7,7 @@ links; no hand-written expectations except the held-out prompt file):
 - retrieval: prompts generated from the graphs ("Replace <name> with Foo"), truth from a scan of the
   same graphs (checks the index loses no mention; NOT an evaluation of real prompts)
 - held-out tool accuracy (data/eval_prompts.jsonl), clause splitting, LLM-answer parsing/validation
-Needs the embedding model in the local cache (HF_HUB_OFFLINE=1) and dataset/data (v1 + doclevel).
+Needs the embedding model in the local cache (HF_HUB_OFFLINE=1) and dataset/data/v2.
 The test of one complete example document with links and alignments is `test_example_doc.py`,
 which needs neither.
 """
@@ -82,7 +82,7 @@ def test_dataset_documents_carry_graphs_links_and_alignments():
     assert set(d) == set(dataset.document_ids())
     assert all(s.pg is not None for x in d.values() for s in x.sentences), "every graph parses"
     assert all(x.has_links for x in d.values()), "every document has document-level links"
-    special = {"root", "author"}
+    special = dataset.CONCEIVERS
     for x in d.values():
         nodes = x.var2sent()
         dangling = [
@@ -195,7 +195,7 @@ def test_dates_and_facts_are_indexed():
     # "July 6, 2022" from a date-entity node
     assert any(lo <= g < hi for g, _ in ix.dates[("ymd", 2022, 7, 6)])
     # s006: JWHO provided reproductive health services
-    position = next(s.idx for s in d["d0036"].sentences if s.sid == "d0036-s006")
+    position = next(s.idx for s in d["d0036"].sentences if s.source_id == "d0036-s006")
     f = [ix.facts[i] for i in ix.facts_by_frame["provid"] if ix.facts[i].g == lo + position]
     assert f and "jwho" in f[0].args["ARG0"] and "servic" in f[0].args["ARG1"]
 
@@ -229,11 +229,11 @@ def test_facts_and_dates_rank_the_right_sentence():
         return max(scores.items(), key=lambda kv: kv[1][0])[0]
 
     # who provides what, not just the words
-    assert doc.sentences[top("JWHO don't provide abortions")].sid == "d0036-s006"
+    assert doc.sentences[top("JWHO don't provide abortions")].source_id == "d0036-s006"
     gs, _ = g.ground("the dates are off, 2022 should be 2021", "d0036")
     scores = g.score(gs)
     best = max(x[0] for x in scores.values())
-    sc = {doc.sentences[k].sid[-3:] for k, v in scores.items() if v[0] >= 0.5 * best}
+    sc = {doc.sentences[k].source_id[-3:] for k, v in scores.items() if v[0] >= 0.5 * best}
     assert sc == {"003", "031"}, sc  # only the OLD value's sentences
 
 

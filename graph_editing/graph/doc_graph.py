@@ -50,6 +50,7 @@ class Sentence:
     names: dict = field(default_factory=dict)  # var -> "Red Cross" (from :name (n / name :op1 ..))
     parents: dict = field(default_factory=dict)  # var -> [(parent var, role)]
     sid: str = ""  # id in the source file, e.g. "d0025-s001"
+    source_id: str = ""  # the id the sentence had before the dataset was renumbered (may be empty)
     # var -> {":quant": "200", ":aspect": "state", ...} (non-variable targets)
     attrs: dict = field(default_factory=dict)
     children: dict = field(default_factory=dict)  # var -> [(role, child var)]

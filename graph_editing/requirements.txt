@@ -4,3 +4,4 @@ scikit-learn
 spacy>=3.8   # then: python -m spacy download en_core_web_sm
 sentence-transformers   # BAAI/bge-base-en-v1.5 from the local cache
 pytest
+gliner   # optional: entity spans of the prompt; urchade/gliner_medium-v2.1 from the local cache

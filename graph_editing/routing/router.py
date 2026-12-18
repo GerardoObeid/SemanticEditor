@@ -63,8 +63,9 @@ ORDINALS.update({"last": -1, "final": -1, "opening": 0, "closing": -1, "penultim
 DENSE_FLOOR = 0.5
 # probability margin (best - runner-up) that counts as fully confident (read off the 40-prompt eval:
 # margin < 0.08 -> 5/14 wrong, >= 0.08 -> 2/26 wrong; NOT independent)
-MARGIN_FULL = 0.16
-LLM_BELOW = 0.5  # the small LLM is asked only when confidence is below this (= margin < 0.08)
+LLM_BELOW = (
+    0.5  # the small LLM is asked only when the calibrated probability of the tool is below this
+)
 GATE = 0.7  # probability factor for a node tool that cannot act on the nodes the prompt is about
 
 
@@ -380,11 +381,10 @@ def build_edit(doc, clause, index, notes, llm=None, stages=()):
         return Edit(
             "clarify",
             clause,
-            confidence=round(max(0.0, 1 - s1), 2),
+            confidence=round(min(1.0, s1), 2),
             alternatives=[(c[0], round(c[1], 2)) for c in cand[:3]],
             needs_clarification="I could not tell what kind of change you want.",
         )
-    cconf = min(1.0, (s1 - s2) / MARGIN_FULL)  # margin to the runner-up
     tool, _, targets, sites, preserve, tnotes, info = best
     notes.extend(n for n in tnotes if n not in notes)
     if llm is not None and "filter" in stages:
@@ -398,8 +398,8 @@ def build_edit(doc, clause, index, notes, llm=None, stages=()):
                 else []
             )
             sites = sites_for(doc, tool, targets)
-    rconf = (
-        1.0
+    grounding = (
+        "strong"
         if any(
             r.startswith(
                 ("name", "number", "concept", "entity", "frame", "position", "quote", "p=")
@@ -407,7 +407,7 @@ def build_edit(doc, clause, index, notes, llm=None, stages=()):
             for t in targets
             for r in t.reasons
         )
-        else (0.5 if targets else 0.1)
+        else ("weak" if targets else "none")
     )
     e = Edit(
         tool,
@@ -416,9 +416,10 @@ def build_edit(doc, clause, index, notes, llm=None, stages=()):
         sites,
         [(c[0], round(c[1], 2)) for c in cand[1:4]],
         preserve,
-        round(max(0.05, min(cconf, rconf)), 2),
+        round(min(1.0, s1), 2),  # the calibrated probability of the tool (cli/calibrate.py)
         grounded=info.get("grounded", []),
         novel=info.get("novel", []),
+        grounding=grounding,
     )
     if TOOLS[tool].level == "node" and targets and any(t.nodes for t in targets) and not sites:
         e.notes.append(

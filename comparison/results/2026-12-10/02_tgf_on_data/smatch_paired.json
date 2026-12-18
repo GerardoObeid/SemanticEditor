@@ -1,0 +1,28 @@
+{
+ "T-ours": {
+  "sentences": 311,
+  "documents": 18,
+  "mean_Our": 0.7902,
+  "mean_UMR": 0.5551,
+  "mean_difference": 0.2352,
+  "ci": [
+   0.197,
+   0.271
+  ],
+  "sentences_Our_better": 296,
+  "sentences_UMR_better": 15
+ },
+ "T-release": {
+  "sentences": 60,
+  "documents": 30,
+  "mean_Our": 0.4997,
+  "mean_UMR": 0.4636,
+  "mean_difference": 0.0362,
+  "ci": [
+   0.0,
+   0.07
+  ],
+  "sentences_Our_better": 37,
+  "sentences_UMR_better": 23
+ }
+}

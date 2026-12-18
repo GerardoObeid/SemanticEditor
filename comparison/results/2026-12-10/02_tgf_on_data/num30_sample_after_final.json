@@ -1,0 +1,548 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0217-s001",
+  "token": "two",
+  "value": "2",
+  "text": "In a bustling town called Lexiconville, lived two best friends - Fiona, who loved reading books, and Benny, who was always curious about how things worked.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s010",
+  "token": "five",
+  "value": "5",
+  "text": "Besides \"Torn\" and \"My Heart Will Go On\", five songs stayed at the summit for at least three weeks: \"Back to You\" by Bryan Adams, \"Iris\" by Goo Goo Dolls, \"Crush\" by Jennifer Paige, \"Sweetest Thing\" by U2, and \"Thank U\" by Alanis Morissette.",
+  "graph_numbers": [
+   ":op1=3"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0293-s008",
+  "token": "two",
+  "value": "2",
+  "text": "Forewing dark greyish brown, five white lines in the basal area, a costal from one-quarter to the transverse fascia, a subcostal from base to one-third, bending from costa in distal half, a medial from base to the basal protrusion of the transverse fascia, a slightly oblique subdorsal from one-third to the transverse fascia, a dorsal from beyond base to one-quarter, a broad pale yellow transverse fascia from the middle with a short basal protrusion and an apical prolongation, bordered at the inner edge by two silver metallic subcostal and subdorsal spots, the subcostal spot with a patch of blackish scales on the outside, the subdorsal spot beyond inner edge of transverse fascia and further from base than the subcostal, edged dark brown on the inner side, two similarly coloured costal and dorsal spots at two-thirds of the transverse fascia, both spots opposite, the dorsal spot slightly larger than the costal, a white costal streak connected to the outer costal spot, a broad shining white apical line from the prolongation of the transverse fascia to apex, cilia ochreous-grey around apex, paler towards dorsum.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=0.67"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0193-s029",
+  "token": "one",
+  "value": "1",
+  "text": "In fact the bulk of the project is about the heritage and conservation and the mural is just one part of it, and the most visible because of its situation,\" Mr Whyatt later added.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0293-s008",
+  "token": "two",
+  "value": "2",
+  "text": "Forewing dark greyish brown, five white lines in the basal area, a costal from one-quarter to the transverse fascia, a subcostal from base to one-third, bending from costa in distal half, a medial from base to the basal protrusion of the transverse fascia, a slightly oblique subdorsal from one-third to the transverse fascia, a dorsal from beyond base to one-quarter, a broad pale yellow transverse fascia from the middle with a short basal protrusion and an apical prolongation, bordered at the inner edge by two silver metallic subcostal and subdorsal spots, the subcostal spot with a patch of blackish scales on the outside, the subdorsal spot beyond inner edge of transverse fascia and further from base than the subcostal, edged dark brown on the inner side, two similarly coloured costal and dorsal spots at two-thirds of the transverse fascia, both spots opposite, the dorsal spot slightly larger than the costal, a white costal streak connected to the outer costal spot, a broad shining white apical line from the prolongation of the transverse fascia to apex, cilia ochreous-grey around apex, paler towards dorsum.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=0.67"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0232-s007",
+  "token": "two",
+  "value": "2",
+  "text": "Following the vote, a United States Department of State spokesperson, Morgan Ortagus, indicated the United States was disappointed by the Parliament's decision: \"While we await further clarification on the legal nature and impact of today's resolution,\" he said, \"we strongly urge Iraqi leaders to reconsider the importance of the ongoing economic and security relationship between the two countries and the continued presence of the Global Coalition to Defeat ISIS\".",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0377-s014",
+  "token": "two",
+  "value": "2",
+  "text": "In 1991 and 1992 four of six Yugoslavian republics declared independence but two, Serbia and Montenegro, remained together.",
+  "graph_numbers": [
+   ":quant=4",
+   ":quant=6",
+   ":year=1991",
+   ":year=1992"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0067-s001",
+  "token": "two",
+  "value": "2",
+  "text": "In a faraway land called Europe, there were two best friends named Louis and Philip.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0257-s011",
+  "token": "1955-2011",
+  "value": "2011",
+  "text": "A statement on Apple's website, the homepage of which currently displays a black and white photograph and the text \"Steve Jobs 1955-2011\", states: \"Apple has lost a visionary and creative genius, and the world has lost an amazing human being.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0247-s011",
+  "token": "two",
+  "value": "2",
+  "text": "However, when President Yushchenko was sworn in during the Orange Revolution last year, the two countries gradually improved ties, especially since B\u0103sescu focussed more on the Black Sea region than his predecessor, Ion Illiescu, and said that Romania and Ukraine would try to reach an agreement on their problems without going to international courts.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0091-s026",
+  "token": "two",
+  "value": "2",
+  "text": "Again, keeping the same compass opening, locate two intersections U and V along NR, then find the intersection B forming BA || RO.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0991-s008",
+  "token": "50x",
+  "value": "50",
+  "text": "When measuring the deviations in per user fine-tuning epochs against a 50x larger validation set (oracle), our method achieves a lower mean-absolute-error (3.39) compared to randomly selected subsets of the same size (3.78-8.65).",
+  "graph_numbers": [
+   ":value=3.39",
+   ":op1=3.78",
+   ":op2=8.65"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0480-s037",
+  "token": "1201",
+  "value": "1201",
+  "text": "GitHub also announced any new 1201 takedown notices will be \"carefully scrutinised by legal experts\" to reject \"unwarranted claims\", and said it will side with software developers if the claims are ambiguous.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0497-s040",
+  "token": "six",
+  "value": "6",
+  "text": "The Carroll County militia arrested several members of the Everett faction, but when the militiamen went home six weeks later, the Everetts broke into the jail and freed their friends.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0766-s004",
+  "token": "five",
+  "value": "5",
+  "text": "As they embarked on their journey, One suggested, \"Let's try multiplying twenty hundred one, two, three, four, and five!\"",
+  "graph_numbers": [
+   ":op1=One*",
+   ":op1=2001",
+   ":op2=2002",
+   ":op3=2003",
+   ":op4=2004",
+   ":op5=2005"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0817-s001",
+  "token": "two",
+  "value": "2",
+  "text": "Once upon a time in Harmonyville Elementary School, there were two best friends named Timmy the Tuba and Sally the Soccer Ball.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0438-s018",
+  "token": "1955",
+  "value": "1955",
+  "text": "Though it has not yet happened in the current session, in every Knesset to date (save the remarkably stable 1955 Third), parties have split up during the Knesset's term, leading to the creation of new parties or resulting in MKs sitting as independents.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0392-s023",
+  "token": "670B",
+  "value": "670000000000",
+  "text": "A third 670B was prepared for Jean-Pierre Jabouille/Jean-Pierre Jaussaud while Patrick Depailler/Bob Wollek had an older MS670.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s031",
+  "token": "89p.m.",
+  "value": "T17:00",
+  "text": "), Olivier Mazerolle (89p.m.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0977-s018",
+  "token": "two",
+  "value": "2",
+  "text": "From our bound, we derive two key insights: (1) using only pseudo-labels may be insufficient, but combining pseudo-labels with distributional alignment significantly enhances robust UDA performance; and (2) initializing robust UDA algorithms with a robustly pre-trained model (Robust-PT ) is notably more effective than starting from a non-robust pre-trained model.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0766-s004",
+  "token": "two",
+  "value": "2",
+  "text": "As they embarked on their journey, One suggested, \"Let's try multiplying twenty hundred one, two, three, four, and five!\"",
+  "graph_numbers": [
+   ":op1=One*",
+   ":op1=2001",
+   ":op2=2002",
+   ":op3=2003",
+   ":op4=2004",
+   ":op5=2005"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0506-s003",
+  "token": "a couple of",
+  "value": "2",
+  "text": "Within a couple of years of arriving in Australia, Keith joined school-mates to form a small music group and entered a number of junior talent shows in Adelaide (South Australia).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0461-s035",
+  "token": "a couple of",
+  "value": "2",
+  "text": "I met Amondson at a couple of conventions; otherwise, I knew him only from correspondence and from telephone calls.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0478-s017",
+  "token": "three",
+  "value": "3",
+  "text": "So, we can't observe it at the moment, but two years from now, three years from now, we hope COVID will [be] behind us, and then sort of the difference between before and after 2019 [in] music, trade ought to be showing up as Brexit effects.",
+  "graph_numbers": [
+   ":year=2019"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0999-s030",
+  "token": "two",
+  "value": "2",
+  "text": "The framework consists of two main components: a segmentation module and a classification module.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0631-s001",
+  "token": "two",
+  "value": "2",
+  "text": "Once upon a time there were two friends, a boy and a girl.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0245-s002",
+  "token": "two",
+  "value": "2",
+  "text": "It was run by two best friends, Mia and Lily.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0766-s004",
+  "token": "three",
+  "value": "3",
+  "text": "As they embarked on their journey, One suggested, \"Let's try multiplying twenty hundred one, two, three, four, and five!\"",
+  "graph_numbers": [
+   ":op1=One*",
+   ":op1=2001",
+   ":op2=2002",
+   ":op3=2003",
+   ":op4=2004",
+   ":op5=2005"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0687-s004",
+  "token": "two",
+  "value": "2",
+  "text": "We also report nuclear magnetic resonance studies on AAQST of (i) a two- qubit input register using a one-qubit ancilla in an isotropic liquid-state system and (ii) a three-qubit input register using a two-qubit ancilla register in a partially oriented system.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0400-s026",
+  "token": "3:46",
+  "value": "46",
+  "text": "Getafe committed personal fouls at 4:00 and 3:46 left in the second.",
+  "graph_numbers": [
+   ":time=04:00",
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0463-s018",
+  "token": "fifteen",
+  "value": "15",
+  "text": "In 1836, at the age of fifteen, Brunner was apprenticed to an architect, Thomas Greenshields, to learn architecture and surveying.",
+  "graph_numbers": [
+   ":year=1836"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s030",
+  "token": "68p.m.",
+  "value": "T20:00",
+  "text": "), Ruth Elkrief (68p.m.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0813-s003",
+  "token": "two",
+  "value": "2",
+  "text": "This year, two best friends, Timmy and Sara, decided to collaborate on an extraordinary project they called 'Circular Object Identifier'.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0759-s005",
+  "token": "two",
+  "value": "2",
+  "text": "According to what I read online, mild steel and drawn over mandrel (DOM) steel were two commonly used options.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0513-s015",
+  "token": "5973",
+  "value": "5973",
+  "text": "The GWR Hall Class locomotive 5973 \"Rolleston Hall\" was named after the house.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0966-s011",
+  "token": "one",
+  "value": "1",
+  "text": "In practice, by far the most common case is that functions have many input parameters and few, or even only one, output parameters; in this situation, forward AD is inefficient while reverse AD yields the desired computational complexity.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0963-s024",
+  "token": "2.4",
+  "value": "2.4",
+  "text": "We also detail the localization methods we used in this study and compare their outputs with ET bounding boxes ( 2.3 ) with the appropriate evaluation metrics 2.4.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0410-s013",
+  "token": "two",
+  "value": "2",
+  "text": "The two substances (\"yellow amber\" and \"grey amber\") conceivably became associated or confused because they both were found washed up on beaches.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0173-s023",
+  "token": "two",
+  "value": "2",
+  "text": "There are two main operating systems to choose from: Android and iOS (Apple).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1028-s003",
+  "token": "Two",
+  "value": "2",
+  "text": "Two scenarios are analyzed: one with unrestricted income redistribution to mitigate inequality and another where redistribution is constrained to carbon tax revenues.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0966-s010",
+  "token": "two",
+  "value": "2",
+  "text": "Automatic differentiation (AD) is the most effective technique for efficient computation of derivatives of programs, and it comes in two main flavours: forward AD and reverse AD.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0388-s026",
+  "token": "Two",
+  "value": "2",
+  "text": "Two other Independent presidential candidates also paid the fee to qualify for the Oklahoma ballot: child actor and entrepreneur Brock Pierce; plus pianist and pageant participant Jade Simmons.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0400-s006",
+  "token": "5:10",
+  "value": "10",
+  "text": "By the time there was 6:42 left in the first quarter, ONCE had pulled ahead with an 8-5 lead. native Carlos Medina kept his team in it, scoring two points with 5:10 left in the first.",
+  "graph_numbers": [
+   ":op1=8",
+   ":op2=5",
+   ":value=1",
+   ":quant=6",
+   ":quant=42",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0766-s004",
+  "token": "four",
+  "value": "4",
+  "text": "As they embarked on their journey, One suggested, \"Let's try multiplying twenty hundred one, two, three, four, and five!\"",
+  "graph_numbers": [
+   ":op1=One*",
+   ":op1=2001",
+   ":op2=2002",
+   ":op3=2003",
+   ":op4=2004",
+   ":op5=2005"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0667-s002",
+  "token": "two",
+  "value": "2",
+  "text": "To predict free energy differences with high accuracy, Molecular Dynamics (MD) and other methods based on atomistic Hamiltonians conduct sampling simulations in intermediate thermodynamic states that bridge the configuration space densities between two states of interest ('alchemical transformations').",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0811-s001",
+  "token": "two",
+  "value": "2",
+  "text": "Once upon a time, in a bustling city, lived two friends - Sarah, an active member of the local Jewish community center, and David, who worked as a financial analyst at a prestigious firm.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0802-s002",
+  "token": "two",
+  "value": "2",
+  "text": "This was home to Dylan and Jez, two orphaned twenty-somethings bound together by fate and a shared childhood dream: to live in a grand stately home someday.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0757-s003",
+  "token": "Two",
+  "value": "2",
+  "text": "Two friends, Maya and Leo, who owned a small import business together, found themselves caught in the crossfire.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0460-s015",
+  "token": "217.207",
+  "value": "217.207",
+  "text": "For example, several edits have been made directly to the English-language Wikipedia from the IP address 217.207.85.50, one of sixteen such IP addresses assigned to computers at the NPG by its ISP, Easynet.",
+  "graph_numbers": [
+   ":value=1",
+   ":quant=16"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1038-s023",
+  "token": "two",
+  "value": "2",
+  "text": "Bond prices are computed using two approaches: an analytical method for the standard HW model, leveraging its closed-form solution, and Monte Carlo simulations with 200 paths for both the standard and sinusoidal HW models, ensuring robustness in pricing.",
+  "graph_numbers": [
+   ":quant=200"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0758-s002",
+  "token": "two",
+  "value": "2",
+  "text": "I chose to focus on two giants - Walmart and Target.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0478-s017",
+  "token": "two",
+  "value": "2",
+  "text": "So, we can't observe it at the moment, but two years from now, three years from now, we hope COVID will [be] behind us, and then sort of the difference between before and after 2019 [in] music, trade ought to be showing up as Brexit effects.",
+  "graph_numbers": [
+   ":year=2019"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0418-s029",
+  "token": "two",
+  "value": "2",
+  "text": "On the same date, the two ships (Suzutsuki and Takanami) were classified into the ship classification chart.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0756-s016",
+  "token": "two",
+  "value": "2",
+  "text": "It turns out that merging two seemingly disparate passions - tending to houseplants and meticulously cleaning - resulted in discovering a holistic method that benefited not just my physical surroundings but also my overall mental health.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0412-s001",
+  "token": "two",
+  "value": "2",
+  "text": "Pan Borneo Highway, also known as Trans-Borneo Highway or Trans-Kalimantan Highway, is a road network on Borneo Island connecting two Malaysian states, Sabah and Sarawak, with Brunei and Kalimantan region in Indonesia.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0989-s006",
+  "token": "two",
+  "value": "2",
+  "text": "To address this problem, we suggest two methods for LSH for Euclidean distance and cosine similarity, namely CP-E2LSH, TT-E2LSH, and CP-SRP, TT-SRP, respectively, building on CP and tensor train (TT) decompositions techniques.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1037-s028",
+  "token": "three",
+  "value": "3",
+  "text": "This is particularly challenging for three reasons: First, modeling market dynamics requires LLM agents to understand money, quantities, and mathematical concepts-areas where they initially struggled.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0330-s010",
+  "token": "a couple of",
+  "value": "2",
+  "text": "Fast forward a couple of weeks, and I found myself designing spreadsheets and setting up categories for daily production, sales, and inventory.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0627-s026",
+  "token": "one",
+  "value": "1",
+  "text": "But only one, okay?\" mom said.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0744-s009",
+  "token": "-1",
+  "value": "-1",
+  "text": "Subby added excitedly, \"That means replacing every x with -1, giving us (-1)\u00b2.",
+  "graph_numbers": []
+ }
+]

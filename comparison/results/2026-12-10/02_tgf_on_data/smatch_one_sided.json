@@ -1,0 +1,70 @@
+{
+ "T-ours": {
+  "Model_Our_UMR": {
+   "full": 0.7743,
+   "one_sided": 0.7874,
+   "unscored_or_failed": 2,
+   "pred_layer_triples": 1690,
+   "of_them_matched": 1354
+  },
+  "Model_UMR": {
+   "full": 0.5466,
+   "one_sided": 0.5482,
+   "unscored_or_failed": 3,
+   "pred_layer_triples": 107,
+   "of_them_matched": 57
+  },
+  "paired_difference_full": {
+   "difference": 0.2277,
+   "ci": [
+    0.185,
+    0.265
+   ]
+  },
+  "paired_difference_one_sided": {
+   "difference": 0.2392,
+   "ci": [
+    0.198,
+    0.279
+   ]
+  },
+  "sentences": 311,
+  "documents": 18,
+  "Our_better": 293,
+  "UMR_better": 18
+ },
+ "T-release": {
+  "Model_Our_UMR": {
+   "full": 0.5099,
+   "one_sided": 0.5361,
+   "unscored_or_failed": 0,
+   "pred_layer_triples": 256,
+   "of_them_matched": 128
+  },
+  "Model_UMR": {
+   "full": 0.4772,
+   "one_sided": 0.4796,
+   "unscored_or_failed": 0,
+   "pred_layer_triples": 23,
+   "of_them_matched": 12
+  },
+  "paired_difference_full": {
+   "difference": 0.0327,
+   "ci": [
+    -0.009,
+    0.076
+   ]
+  },
+  "paired_difference_one_sided": {
+   "difference": 0.0565,
+   "ci": [
+    0.014,
+    0.099
+   ]
+  },
+  "sentences": 60,
+  "documents": 30,
+  "Our_better": 36,
+  "UMR_better": 24
+ }
+}

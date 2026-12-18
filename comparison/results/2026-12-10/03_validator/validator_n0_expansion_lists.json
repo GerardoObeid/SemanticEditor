@@ -1,0 +1,83 @@
+{
+ "ours (v2)": {
+  "documents": 719,
+  "sentences": 16010,
+  "by_group": {
+   "Warning": 160889,
+   "Document": 55462,
+   "Format": 719,
+   "Sentence": 683
+  },
+  "by_tag": {
+   "Warning unaligned-token": 105420,
+   "Document missing-temporal": 55462,
+   "Warning sentence-level-modal-strength": 55403,
+   "Format missing-empty-line": 719,
+   "Sentence cycle": 643,
+   "Warning wrong-incoming-name": 34,
+   "Warning missing-incoming-name": 29,
+   "Sentence unexpected-value": 13,
+   "Sentence repeated-relation": 12,
+   "Sentence unknown-node-id": 9,
+   "Sentence missing-attribute": 5,
+   "Warning missing-outgoing-name": 2,
+   "Warning wrong-outgoing-name": 1,
+   "Sentence skipped-op-relation": 1
+  },
+  "per_sentence": {
+   "Warning": 10.049,
+   "Document": 3.464,
+   "Format": 0.045,
+   "Sentence": 0.043
+  },
+  "docs_with_no_sentence_level_error": 440
+ },
+ "UMR release (layout-normalised)": {
+  "documents": 88,
+  "sentences": 416,
+  "by_group": {
+   "Format": 1165,
+   "Warning": 3310,
+   "Sentence": 805,
+   "Document": 927,
+   "Alignment": 1199
+  },
+  "by_tag": {
+   "Warning unaligned-token": 2995,
+   "Alignment missing-alignment": 1194,
+   "Format trailing-whitespace": 969,
+   "Document missing-temporal": 850,
+   "Sentence missing-attribute": 494,
+   "Warning sentence-level-modal-strength": 314,
+   "Sentence unexpected-value": 217,
+   "Format misplaced-comment": 82,
+   "Format too-few-blocks": 82,
+   "Sentence cycle": 44,
+   "Format extra-starting-line": 32,
+   "Document unknown-document-relation": 22,
+   "Document coref-entity-event-mismatch": 20,
+   "Sentence unknown-node-id": 18,
+   "Document invalid-document-level": 18,
+   "Sentence unexpected-attribute": 12,
+   "Sentence skipped-op-relation": 9,
+   "Document temporal-mismatch": 7,
+   "Sentence unknown-relation": 6,
+   "Sentence repeated-relation": 5,
+   "Document unknown-node-id": 4,
+   "Alignment invalid-token-range": 3,
+   "Alignment unknown-node-id": 2,
+   "Document misplaced-document-relation": 2,
+   "Document missing-closing-bracket": 2,
+   "Document non-unique-node-id": 2,
+   "Warning missing-outgoing-name": 1
+  },
+  "per_sentence": {
+   "Format": 2.8,
+   "Warning": 7.957,
+   "Sentence": 1.935,
+   "Document": 2.228,
+   "Alignment": 2.882
+  },
+  "docs_with_no_sentence_level_error": 51
+ }
+}

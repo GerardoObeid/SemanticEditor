@@ -1,0 +1,35 @@
+{
+ "round": 4,
+ "rules": "3.0 final (before the support-side fixes of round 4b, which add only optional mentions)",
+ "labelled_by": "one reader (the evaluation session); 59 of 60 items were already labelled in round 3 (same sentence and token), 1 new (670B, a chassis code: metric error caused by the scaled-suffix rule)",
+ "design": "census of every mention left missing",
+ "n": 60,
+ "real": 45,
+ "precision": {
+  "v3": [
+   10,
+   11
+  ],
+  "expansion": [
+   35,
+   49
+  ],
+  "pooled": 0.75,
+  "pooled_wilson95": [
+   0.628,
+   0.842
+  ]
+ },
+ "caveat": "rules tuned on earlier samples that share sentences with this census: not an independent test; P1 (>= 0.80) NOT met",
+ "remaining_metric_errors": [
+  "metric:algebra_notation",
+  "metric:elided_list",
+  "metric:frequency_or_id_or_code",
+  "metric:game_clock_convention",
+  "metric:model_code_suffix_B",
+  "metric:ocr_garbage",
+  "metric:partitive_or_idiomatic_one",
+  "metric:section_ref",
+  "metric:year_in_name"
+ ]
+}

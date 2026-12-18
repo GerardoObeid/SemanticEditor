@@ -1,0 +1,97 @@
+{
+ "ours (v2)": {
+  "documents": 719,
+  "sentences": 15988,
+  "by_group": {
+   "Sentence": 2317,
+   "Warning": 160897,
+   "Document": 55438,
+   "Format": 718,
+   "Alignment": 1,
+   "Internal": 1
+  },
+  "by_tag": {
+   "Warning unaligned-token": 105840,
+   "Document missing-temporal": 55438,
+   "Warning sentence-level-modal-strength": 54914,
+   "Sentence cycle": 1099,
+   "Format missing-empty-line": 718,
+   "Sentence missing-attribute": 469,
+   "Sentence repeated-relation": 264,
+   "Sentence unknown-relation": 164,
+   "Sentence unexpected-value": 134,
+   "Sentence skipped-op-relation": 61,
+   "Sentence unknown-node-id": 60,
+   "Warning wrong-incoming-name": 54,
+   "Warning missing-incoming-name": 44,
+   "Sentence missing-node-definition": 40,
+   "Warning wrong-outgoing-name": 30,
+   "Warning missing-outgoing-name": 15,
+   "Sentence value-wrong-chars": 11,
+   "Sentence missing-closing-bracket": 7,
+   "Sentence extra-opening-bracket": 5,
+   "Sentence invalid-attribute": 1,
+   "Sentence premature-closing-bracket": 1,
+   "Alignment unknown-node-id": 1,
+   "Sentence invalid-sentence-level": 1,
+   "Internal internal-error": 1
+  },
+  "per_sentence": {
+   "Sentence": 0.145,
+   "Warning": 10.064,
+   "Document": 3.467,
+   "Format": 0.045,
+   "Alignment": 0.0,
+   "Internal": 0.0
+  },
+  "docs_with_no_sentence_level_error": 215
+ },
+ "UMR release (layout-normalised)": {
+  "documents": 88,
+  "sentences": 416,
+  "by_group": {
+   "Format": 1165,
+   "Warning": 3310,
+   "Sentence": 805,
+   "Document": 927,
+   "Alignment": 1199
+  },
+  "by_tag": {
+   "Warning unaligned-token": 2995,
+   "Alignment missing-alignment": 1194,
+   "Format trailing-whitespace": 969,
+   "Document missing-temporal": 850,
+   "Sentence missing-attribute": 494,
+   "Warning sentence-level-modal-strength": 314,
+   "Sentence unexpected-value": 217,
+   "Format misplaced-comment": 82,
+   "Format too-few-blocks": 82,
+   "Sentence cycle": 44,
+   "Format extra-starting-line": 32,
+   "Document unknown-document-relation": 22,
+   "Document coref-entity-event-mismatch": 20,
+   "Sentence unknown-node-id": 18,
+   "Document invalid-document-level": 18,
+   "Sentence unexpected-attribute": 12,
+   "Sentence skipped-op-relation": 9,
+   "Document temporal-mismatch": 7,
+   "Sentence unknown-relation": 6,
+   "Sentence repeated-relation": 5,
+   "Document unknown-node-id": 4,
+   "Alignment invalid-token-range": 3,
+   "Alignment unknown-node-id": 2,
+   "Document misplaced-document-relation": 2,
+   "Document missing-closing-bracket": 2,
+   "Document non-unique-node-id": 2,
+   "Warning missing-outgoing-name": 1
+  },
+  "per_sentence": {
+   "Format": 2.8,
+   "Warning": 7.957,
+   "Sentence": 1.935,
+   "Document": 2.228,
+   "Alignment": 2.882
+  },
+  "docs_with_no_sentence_level_error": 51
+ }
+}

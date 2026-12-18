@@ -1,0 +1,106 @@
+{
+ "model": "gemini-3.6-flash",
+ "cell": "ours-5",
+ "set": "T-ours/dev",
+ "sentences": 17,
+ "smatch": {
+  "plain": 0.6909,
+  "role_agnostic": 0.6954,
+  "unscored": 3,
+  "unreadable": 3
+ },
+ "date": [
+  "2026-12-11"
+ ],
+ "template": [
+  "40bedee0f446"
+ ],
+ "TGF_core_gemini": 0.024,
+ "F_gemini": {
+  "NAME": 0.82,
+  "NUM": 0.545,
+  "NEG": 0.0,
+  "EVT": 0.777
+ },
+ "TGF_core_gold": 0.91,
+ "F_gold": {
+  "NAME": 0.951,
+  "NUM": 0.903,
+  "NEG": 1.0,
+  "EVT": 0.877
+ },
+ "sentence_level": [
+  {
+   "uid": "d0064-s001",
+   "TGF_core_sentence": 0.001
+  },
+  {
+   "uid": "d0064-s002",
+   "TGF_core_sentence": 1.0
+  },
+  {
+   "uid": "d0064-s003",
+   "TGF_core_sentence": 1.0
+  },
+  {
+   "uid": "d0064-s004",
+   "TGF_core_sentence": 0.0
+  },
+  {
+   "uid": "d0064-s005",
+   "TGF_core_sentence": 0.001
+  },
+  {
+   "uid": "d0064-s006",
+   "TGF_core_sentence": 1.0
+  },
+  {
+   "uid": "d0064-s007",
+   "TGF_core_sentence": 1.0
+  },
+  {
+   "uid": "d0064-s008",
+   "TGF_core_sentence": 0.811
+  },
+  {
+   "uid": "d0096-s001",
+   "TGF_core_sentence": 0.874
+  },
+  {
+   "uid": "d0096-s002",
+   "TGF_core_sentence": 1.0
+  },
+  {
+   "uid": "d0096-s003",
+   "TGF_core_sentence": 1.0
+  },
+  {
+   "uid": "d0096-s004",
+   "TGF_core_sentence": 0.009
+  },
+  {
+   "uid": "d0096-s005",
+   "TGF_core_sentence": 1.0
+  },
+  {
+   "uid": "d0096-s006",
+   "TGF_core_sentence": 0.0
+  },
+  {
+   "uid": "d0096-s007",
+   "TGF_core_sentence": 0.0
+  },
+  {
+   "uid": "d0096-s008",
+   "TGF_core_sentence": null
+  },
+  {
+   "uid": "d0096-s009",
+   "TGF_core_sentence": 1.0
+  }
+ ],
+ "tokens": {
+  "in": 357280,
+  "out": 4161
+ }
+}

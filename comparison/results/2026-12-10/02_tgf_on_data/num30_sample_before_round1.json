@@ -1,0 +1,579 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0266-s008",
+  "value": "1",
+  "text": "One particularly insomniac evening, while lying awake listening to every creak and groan of my newly fortified abode, I stumbled across r/whatsthisbird, a subreddit dedicated entirely to bird identification.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0081-s006",
+  "value": "1",
+  "text": "He was together with Team CSC's Ivan Basso the favorite winner in Tour de France, and the Spaniards Oscar Sevilla was one of Ullrich's most important helpers.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0243-s010",
+  "value": "3361",
+  "text": "The first one (regional train number 3361) departed from the Roma Termini station, in Rome at 13:47 and was a local service to Cassino, stopping at the major stations along the route.",
+  "graph_numbers": [
+   ":value=1",
+   ":op1=3361*",
+   ":time=13:47"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s060",
+  "value": "42",
+  "text": "Hill rebuts the government by saying that Nelson controls so long as a claim under 42 U.S.C. 1983 is specific to the method of the execution and not the sentence itself.",
+  "graph_numbers": [
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0125-s002",
+  "value": "10",
+  "text": "They had to come from a goal down to triumph against ten-man Arsenal.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s002",
+  "value": "1",
+  "text": "After winning one of his two races as a two-year-old he emerged as a top-class middle distance performer in 1977 recording victories in the Prix de Courcelles, Prix du Jockey Club and Prix Niel.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2",
+   ":year=1977"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s049",
+  "value": "2254",
+  "text": "Whether a complaint brought under 42 U.S.C. \u00a7 1983 by a death-sentenced state prisoner, who seeks to stay his execution in order to pursue a challenge to the chemicals utilized for carrying out the execution, is properly recharacterized as a habeas corpus petition under 28 U.S.C. \u00a7 2254.",
+  "graph_numbers": [
+   ":op1=42*",
+   ":op3=1983*",
+   ":op1=28*",
+   ":op3=2254*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0246-s001",
+  "value": "2018",
+  "text": "Held from March 16 to 18, Toronto Comicon 2018, in Ontario, Canada, featured dozens of retailers, a large artist's alley, celebrity guests, cosplayers, and community groups.",
+  "graph_numbers": [
+   ":day=16",
+   ":day=18",
+   ":op3=2018*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s010",
+  "value": "1121",
+  "text": "\"We would use a Special Development Plan to rezone 1119-1121 Elmwood and 605 Forest to a C-2 zoning category,\" stated Hassett.",
+  "graph_numbers": [
+   ":op1=605*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s009",
+  "value": "0",
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph_numbers": [
+   ":day=17",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0039-s005",
+  "value": "1",
+  "text": "This is the first impression others will have of you, so make sure it's a good one!",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0193-s030",
+  "value": "7.3",
+  "text": "There will be a public meeting about the heritage and mural project at 7.30 pm tomorrow (Tuesday), at the Neighbourhood Centre, 39 Tottenham Street.",
+  "graph_numbers": [
+   ":time=19:30",
+   ":quant=39"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s058",
+  "value": "1119",
+  "text": "To date, none of the business owners or residents of 1119-1121 Elmwood have received an eviction notice.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0275-s006",
+  "value": "3",
+  "text": "\"If the USB 3.0 have two different standards in the future, the consumer will be the greatest loser in this 'standard' battle.",
+  "graph_numbers": [
+   ":op2=3.0*",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s008",
+  "value": "1816",
+  "text": "It was eventually replaced by the Springfield Model 1835, which is also considered by many to be a continuation of the Model 1816 designated as the Type III.",
+  "graph_numbers": [
+   ":op2=1816*",
+   ":op3=1835*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0244-s010",
+  "value": "1",
+  "text": "\"I was able to be a part of three relays and we were able to put up a solid team effort and we came together as one unit.",
+  "graph_numbers": [
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0316-s010",
+  "value": "2",
+  "text": "Goldberg has starred in such films as \"The Color Purple\" (1985), \"Ghost\" (1990) and \"Sister Act\" One and Two (1992 & 1993)",
+  "graph_numbers": [
+   ":year=1985",
+   ":year=1990",
+   ":op3=One*",
+   ":year=1992",
+   ":op3=Two*",
+   ":year=1993"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0068-s016",
+  "value": "662",
+  "text": "On October 12, 2010, Transafrik International Flight 662, a Lockheed L-100 Hercules registered in Uganda, crashed while trying to land at Kabul.",
+  "graph_numbers": [
+   ":op4=662*",
+   ":day=12",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0111-s005",
+  "value": "1",
+  "text": "Two passengers trains were travelling in the same direction on the same track, when the one in front made an unexpected stop, reportedly after driving over a cow.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0154-s007",
+  "value": "436",
+  "text": "It orbits closely around the Red M-dwarf star Gliese 436 which is significantly smaller and cooler than the Sun.",
+  "graph_numbers": [
+   ":op2=436*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0057-s009",
+  "value": "1",
+  "text": "The voice said, \"Come here, little one.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s007",
+  "value": "1",
+  "text": "In 1992, Hill's relief was granted when it was ruled that the Florida Supreme Court as well as Hill's trial court had not properly reevaluated the aggravating factors warranting a death sentence when one of them was vacated.",
+  "graph_numbers": [
+   ":year=1992"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s005",
+  "value": "4",
+  "text": "The station was owned by Grayson Enterprises in the 1970s under the KMOM-TV call sign; allegations of falsified program logs and other violations, as well as the gutting of Grayson-owned KWAB (channel 4, now KCWO-TV) in Big Spring to rebroadcast KMOM-TV, led to license renewal hearings that culminated in a distress sale to a minority-owned company, Permian Basin Television Corporation.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s054",
+  "value": "1983",
+  "text": "Hill rebuts the government by saying that habeas claims under 28 U.S.C. 2254 are reserved for challenges for the death penalty as a whole, whereas challenges for the specific method of execution should be controlled by 42 U.S.C. 1983.",
+  "graph_numbers": [
+   ":op1=28*",
+   ":op3=2254*",
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s033",
+  "value": "1",
+  "text": "In 1818 Johann Heinrich Schr\u00f6der founded with his brother, the London-based firm Schroders, today one of the world's largest investment banks.",
+  "graph_numbers": [
+   ":year=1818"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s005",
+  "value": "856",
+  "text": "Area residents are being advised to call 919-856-7044 for general information as 911 lines are overloaded.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0127-s007",
+  "value": "1",
+  "text": "The second explosion happened at the Opera House in Charni Road within a few minutes of the first one.",
+  "graph_numbers": [
+   ":value=2",
+   ":value=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s010",
+  "value": "1119",
+  "text": "\"We would use a Special Development Plan to rezone 1119-1121 Elmwood and 605 Forest to a C-2 zoning category,\" stated Hassett.",
+  "graph_numbers": [
+   ":op1=605*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s056",
+  "value": "1983",
+  "text": "Whether, under this Court's decision in Nelson, a challenge to a particular protocol the State plans to use during the execution process constitutes a cognizable claim under 42 U.S.C. \u00a7 1983.",
+  "graph_numbers": [
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s021",
+  "value": "42",
+  "text": "Three days later, on January 20, Hill filed suit in the U.S. District Court for the Middle District of Florida under 42 U.S.C. 1983, challenging that Florida's lethal injection death penalty would cause great bodily harm in violation of his Eighth and Fourteenth Amendment rights.",
+  "graph_numbers": [
+   ":op1=42*",
+   ":op3=1983*",
+   ":day=20",
+   ":quant=3",
+   ":value=8",
+   ":value=14"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0739-s005",
+  "value": "40",
+  "text": "It says minus five sixths, then minus four ninths, followed by plus thirty-two forty-fifths,\" said Ratio excitedly, scratching his head.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=4",
+   ":quant=32"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0526-s001",
+  "value": "1934",
+  "text": "Petroleum And Explosives Safety Organisation (PESO) is a department formed by Government of India under Department for the Promotion of Industry and Internal Trade under Ministry of Commerce and Industry, to administer Explosives Act 1884,Explosive Substance Act, Petroleum (Production) Act 1934, Inflammable substance Act 1952 and Environment Protection Act 1986 to control import, export, transport, storage and usage of explosive materials, flammable materials, pressure vessels, cryogenic vessels, design and installation of all necessary and relevant infrastructure etc.",
+  "graph_numbers": [
+   ":op3=1884*",
+   ":op4=1934*",
+   ":op4=1952*",
+   ":op4=1986*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0100-s025",
+  "value": "1",
+  "text": "And every time I use the phrase \"a samoz\u0159ejm\u011b p\u0159edev\u0161\u00edm\" or come across something reminiscent of my adventures, I am reminded of the power of human connections formed through shared passions and openness to learn from one another.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0534-s001",
+  "value": "2023",
+  "text": "The 2023 Victoria's Voice Foundation 200 was the 2nd stock car race of the 2023 NASCAR Craftsman Truck Series, and the 6th iteration of the event.",
+  "graph_numbers": [
+   ":op1=2023*",
+   ":op5=200*",
+   ":value=2",
+   ":year=2023",
+   ":value=6"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0403-s008",
+  "value": "7",
+  "text": "The extent of the jurisdiction and application of the Bill of Rights (;;;;; Southern Ndebele: ivikelamalungelo;;;; ) is defined by sections seven and eight, entitled \"Rights\" and \"Application\" respectively.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0453-s023",
+  "value": "1",
+  "text": "Potgieter chose the one on the plain, while Uys decided to attack the hill in front of the commando.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0773-s014",
+  "value": "1",
+  "text": "One scout named Alex approached Jim hesitantly, expressing concerns about impersonal interactions taking away from the essence of helping others.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0668-s004",
+  "value": "2",
+  "text": "To solve this problem, we propose a global-residual two-stream recurrent network, which leverages the consecutive crowd video frames as inputs and their corresponding density maps as auxiliary information to predict the future crowd distribution.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1019-s004",
+  "value": "2",
+  "text": "This study investigates whether LLMs can surpass humans in exploration during an open-ended task, using Little Alchemy 2 as a paradigm, where agents combine elements to discover new ones.",
+  "graph_numbers": [
+   ":op3=2*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0303-s008",
+  "value": "1",
+  "text": "Then, the optimal time allocation is found by a one-dimension search to maximize the minimum rate of all users.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0600-s026",
+  "value": "3.4",
+  "text": "3.4 Ears: Above the eyebrows, position two triangular ear shapes facing forward.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0440-s036",
+  "value": "7",
+  "text": "The company issued the 11 April performance on twenty-seven 78rpm sides, and remained the only recording of the work in the catalogue until the advent of the modern Long Play record.",
+  "graph_numbers": [
+   ":day=11",
+   ":quant=78",
+   ":quant=27"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0465-s018",
+  "value": "1",
+  "text": "As well as Two-Face, \"One Year Later\" also saw the return of several other significant elements of the Batman mythos that had previously been written out or retired, including the return of James Gordon as Gotham's police commissioner and Detective Harvey Bullock.",
+  "graph_numbers": [
+   ":op1=One*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0600-s009",
+  "value": "1.2",
+  "text": "1.2 Oval: Place an oval horizontally across the lower part of the circle to represent Kanna's torso.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0405-s006",
+  "value": "1",
+  "text": "One of the most visible Satanic organizations-though one that was never a suspect or charged in any of the Satanic Panic cases-is the, founded by.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0782-s006",
+  "value": "10",
+  "text": "\"It opens at six in the morning and closes at ten in the evening,\" she said, recalling the information she found during her research.",
+  "graph_numbers": [
+   ":time=06:00",
+   ":time=10:00"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1038-s011",
+  "value": 0,
+  "text": "This formulation allows the HW model to produce closed-form solutions for zero-coupon bond prices and certain interest rate derivatives, making it a preferred choice for practitioners in bond pricing, risk management, and derivative valuation.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0543-s016",
+  "value": "1",
+  "text": "Add eggs one at a time, beating well after each addition.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0480-s005",
+  "value": "1201",
+  "text": "Citing alleged violation of 17 U.S. Code \u00a7 1201 Circumvention of copyright protection systems, RIAA's takedown notice had alleged youtube-dl was intended to circumvent the technological protection measures of streaming services and to redistribute music videos without authorisation.",
+  "graph_numbers": [
+   ":op1=17*",
+   ":op5=1201*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0460-s032",
+  "value": "2",
+  "text": "Under United States case law, where both the website and Coetzee are located, a photograph of a non-copyrighted two-dimensional picture (such as a very old portrait) is not capable of being copyrighted, and it may be freely distributed and used by anyone.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0667-s002",
+  "value": "2",
+  "text": "To predict free energy differences with high accuracy, Molecular Dynamics (MD) and other methods based on atomistic Hamiltonians conduct sampling simulations in intermediate thermodynamic states that bridge the configuration space densities between two states of interest ('alchemical transformations').",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0412-s001",
+  "value": "2",
+  "text": "Pan Borneo Highway, also known as Trans-Borneo Highway or Trans-Kalimantan Highway, is a road network on Borneo Island connecting two Malaysian states, Sabah and Sarawak, with Brunei and Kalimantan region in Indonesia.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0824-s010",
+  "value": "1",
+  "text": "Then, something surprising happened - one of Qubit Innovation's competitors approached me privately during a conference.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0147-s003",
+  "value": "4",
+  "text": "As the 4-d spacetime evolves dimension by dimension in the early universe, consistent yet different models emerge one by one with different sets of particles and interactions.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1060-s020",
+  "value": "5",
+  "text": "In this work, we focus on the CeCo 0.5 Rh 0.5 In 5 concentration which is located near the boundary between incommensurate antiferromagnetism and superconductivity and displays both static magnetism and low temperature superconductivity as discussed above.",
+  "graph_numbers": [
+   ":op2=0.5*",
+   ":op4=0.5*",
+   ":op6=5*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0988-s028",
+  "value": "6",
+  "text": "We conclude the paper in Section 6 with a summary of the main contributions and a discussion on potential future research directions.",
+  "graph_numbers": [
+   ":value=6"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1022-s026",
+  "value": 0,
+  "text": "A special case of the violation of the strong factor assumption is when some factor are equal to zero, while all other factors are strong; the inference results of are usually robust towards this specific violation of the strong factor assumption.",
+  "graph_numbers": [
+   ":value=0"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0748-s013",
+  "value": "1",
+  "text": "One sunny afternoon, after visiting Tanah Lot temple, we stopped at a local warung to recharge.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0403-s009",
+  "value": "7",
+  "text": "Section seven provides that the rights apply to \"all people in our country\" (although certain rights are limited to citizens) and requires the state (by which is meant government at all levels) to \"respect, protect, promote and fulfill\" the Bill of Rights.",
+  "graph_numbers": [
+   ":value=7"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "1",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ }
+]

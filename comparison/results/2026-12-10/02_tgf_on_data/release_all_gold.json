@@ -1,0 +1,69 @@
+{
+ "release gold with duplicates": {
+  "sentences": 627,
+  "documents": 94,
+  "TGF_core": 0.86,
+  "doc_ci": [
+   0.824,
+   0.88
+  ],
+  "F": {
+   "NAME": 0.901,
+   "NUM": 0.88,
+   "NEG": 0.821,
+   "EVT": 0.841
+  },
+  "anchors": {
+   "NAME": 270,
+   "NUM": 167,
+   "NEG": 126,
+   "EVT": 1088
+  }
+ },
+ "release gold deduplicated (414)": {
+  "sentences": 414,
+  "documents": 88,
+  "TGF_core": 0.844,
+  "doc_ci": [
+   0.799,
+   0.869
+  ],
+  "F": {
+   "NAME": 0.88,
+   "NUM": 0.853,
+   "NEG": 0.813,
+   "EVT": 0.834
+  },
+  "anchors": {
+   "NAME": 194,
+   "NUM": 127,
+   "NEG": 91,
+   "EVT": 754
+  }
+ },
+ "ours v2": {
+  "sentences": 4362,
+  "documents": 200,
+  "TGF_core": 0.898,
+  "doc_ci": [
+   0.887,
+   0.908
+  ],
+  "F": {
+   "NAME": 0.929,
+   "NUM": 0.827,
+   "NEG": 0.934,
+   "EVT": 0.908
+  },
+  "anchors": {
+   "NAME": 3793,
+   "NUM": 1632,
+   "NEG": 469,
+   "EVT": 10824
+  }
+ },
+ "v2 minus release with duplicates (independent document bootstrap)": [
+  0.015,
+  0.071
+ ]
+}

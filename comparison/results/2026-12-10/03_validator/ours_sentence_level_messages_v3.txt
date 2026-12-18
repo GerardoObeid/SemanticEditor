@@ -1,0 +1,322 @@
+d0011	[Line 1241 Sent snt22]: [L2 Sentence cycle] The node 's22p3', first defined on line 1237, dominates itself. Use inverted relations to prevent cycles.
+d0011	[Line 1240 Sent snt22]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s22f is an event because it has incoming relation :ARG1-of on line 1240 (and it is not a known exception).
+d0017	[Line 319 Sent snt6]: [L2 Sentence cycle] The node 's6p2', first defined on line 304, dominates itself. Use inverted relations to prevent cycles.
+d0017	[Line 336 Sent snt6]: [L2 Sentence cycle] The node 's6p2', first defined on line 304, dominates itself. Use inverted relations to prevent cycles.
+d0017	[Line 339 Sent snt6]: [L2 Sentence cycle] The node 's6p2', first defined on line 304, dominates itself. Use inverted relations to prevent cycles.
+d0017	[Line 341 Sent snt6]: [L2 Sentence cycle] The node 's6p2', first defined on line 304, dominates itself. Use inverted relations to prevent cycles.
+d0020	[Line 822 Sent snt16]: [L2 Sentence cycle] The node 's16m', first defined on line 819, dominates itself. Use inverted relations to prevent cycles.
+d0020	[Line 825 Sent snt16]: [L2 Sentence cycle] The node 's16m', first defined on line 819, dominates itself. Use inverted relations to prevent cycles.
+d0028	[Line 260 Sent snt6]: [L2 Sentence cycle] The node 's6f', first defined on line 255, dominates itself. Use inverted relations to prevent cycles.
+d0036	[Line 300 Sent snt6]: [L2 Sentence cycle] The node 's6o', first defined on line 289, dominates itself. Use inverted relations to prevent cycles.
+d0036	[Line 309 Sent snt6]: [L2 Sentence cycle] The node 's6o', first defined on line 289, dominates itself. Use inverted relations to prevent cycles.
+d0039	[Line 522 Sent snt12]: [L3 Sentence repeated-relation] Node 's12s' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 517.
+d0039	[Line 1567 Sent snt36]: [L2 Sentence cycle] The node 's36o', first defined on line 1560, dominates itself. Use inverted relations to prevent cycles.
+d0043	[Line 318 Sent snt9]: [L2 Sentence cycle] The node 's9t', first defined on line 315, dominates itself. Use inverted relations to prevent cycles.
+d0045	[Line 12 Sent snt1]: [L2 Sentence cycle] The node 's1p', first defined on line 9, dominates itself. Use inverted relations to prevent cycles.
+d0051	[Line 385 Sent snt8]: [L2 Sentence cycle] The node 's8a4', first defined on line 382, dominates itself. Use inverted relations to prevent cycles.
+d0051	[Line 389 Sent snt8]: [L2 Sentence cycle] The node 's8a4', first defined on line 382, dominates itself. Use inverted relations to prevent cycles.
+d0053	[Line 178 Sent snt4]: [L3 Sentence repeated-relation] Node 's4a2' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 161.
+d0053	[Line 291 Sent snt6]: [L2 Sentence cycle] The node 's6p4', first defined on line 284, dominates itself. Use inverted relations to prevent cycles.
+d0053	[Line 294 Sent snt6]: [L2 Sentence cycle] The node 's6p4', first defined on line 284, dominates itself. Use inverted relations to prevent cycles.
+d0053	[Line 341 Sent snt7]: [L2 Sentence cycle] The node 's7p2', first defined on line 338, dominates itself. Use inverted relations to prevent cycles.
+d0053	[Line 517 Sent snt10]: [L2 Sentence cycle] The node 's10p', first defined on line 500, dominates itself. Use inverted relations to prevent cycles.
+d0053	[Line 532 Sent snt10]: [L2 Sentence cycle] The node 's10p', first defined on line 500, dominates itself. Use inverted relations to prevent cycles.
+d0059	[Line 383 Sent snt7]: [L2 Sentence cycle] The node 's7p2', first defined on line 381, dominates itself. Use inverted relations to prevent cycles.
+d0059	[Line 384 Sent snt7]: [L3 Sentence repeated-relation] Node 's7s' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 382.
+d0061	[Line 425 Sent snt10]: [L2 Sentence cycle] The node 's10i', first defined on line 422, dominates itself. Use inverted relations to prevent cycles.
+d0063	[Line 1197 Sent snt21]: [L2 Sentence cycle] The node 's21a3', first defined on line 1195, dominates itself. Use inverted relations to prevent cycles.
+d0064	[Line 102 Sent snt2]: [L2 Sentence cycle] The node 's2r', first defined on line 80, dominates itself. Use inverted relations to prevent cycles.
+d0064	[Line 299 Sent snt6]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s6p2 is an event because it has outgoing relation :ARG1 on line 301 (and it is not a known exception).
+d0073	[Line 195 Sent snt3]: [L2 Sentence cycle] The node 's3r', first defined on line 188, dominates itself. Use inverted relations to prevent cycles.
+d0073	[Line 1192 Sent snt18]: [L2 Sentence cycle] The node 's18r2', first defined on line 1184, dominates itself. Use inverted relations to prevent cycles.
+d0073	[Line 1420 Sent snt21]: [L2 Sentence cycle] The node 's21p', first defined on line 1410, dominates itself. Use inverted relations to prevent cycles.
+d0073	[Line 1440 Sent snt21]: [L2 Sentence cycle] The node 's21p', first defined on line 1410, dominates itself. Use inverted relations to prevent cycles.
+d0074	[Line 814 Sent snt17]: [L2 Sentence cycle] The node 's17t', first defined on line 812, dominates itself. Use inverted relations to prevent cycles.
+d0076	[Line 337 Sent snt7]: [L2 Sentence cycle] The node 's7c', first defined on line 333, dominates itself. Use inverted relations to prevent cycles.
+d0081	[Line 22 Sent snt1]: [L2 Sentence cycle] The node 's1p', first defined on line 14, dominates itself. Use inverted relations to prevent cycles.
+d0081	[Line 304 Sent snt7]: [L2 Sentence cycle] The node 's7c', first defined on line 301, dominates itself. Use inverted relations to prevent cycles.
+d0082	[Line 291 Sent snt7]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s7a2 is an event because it has incoming relation :ARG0-of on line 291 (and it is not a known exception).
+d0090	[Line 321 Sent snt9]: [L2 Sentence cycle] The node 's9r', first defined on line 313, dominates itself. Use inverted relations to prevent cycles.
+d0091	[Line 19 Sent snt1]: [L2 Sentence cycle] The node 's1l2', first defined on line 12, dominates itself. Use inverted relations to prevent cycles.
+d0091	[Line 176 Sent snt4]: [L2 Sentence cycle] The node 's4r', first defined on line 172, dominates itself. Use inverted relations to prevent cycles.
+d0091	[Line 1409 Sent snt26]: [L3 Sentence repeated-relation] Node 's26a3' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1402.
+d0091	[Line 1402 Sent snt26]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s26a3 is an event because it has incoming relation :ARG1-of on line 1402 (and it is not a known exception).
+d0091	[Line 2040 Sent snt38]: [L2 Sentence cycle] The node 's38r', first defined on line 2034, dominates itself. Use inverted relations to prevent cycles.
+d0096	[Line 304 Sent snt6]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '44'.
+d0096	[Line 312 Sent snt6]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '26'.
+d0096	[Line 1330 Sent snt22]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '7'.
+d0097	[Line 98 Sent snt3]: [L2 Sentence cycle] The node 's3g', first defined on line 95, dominates itself. Use inverted relations to prevent cycles.
+d0108	[Line 64 Sent snt2]: [L2 Sentence cycle] The node 's2g', first defined on line 61, dominates itself. Use inverted relations to prevent cycles.
+d0108	[Line 1116 Sent snt24]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s24c is an event because it has outgoing relation :ARG1 on line 1117 (and it is not a known exception).
+d0108	[Line 1122 Sent snt24]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s24d is an event because it has outgoing relation :ARG1 on line 1123 (and it is not a known exception).
+d0110	[Line 609 Sent snt12]: [L2 Sentence cycle] The node 's12s', first defined on line 599, dominates itself. Use inverted relations to prevent cycles.
+d0110	[Line 1578 Sent snt31]: [L2 Sentence cycle] The node 's31s', first defined on line 1572, dominates itself. Use inverted relations to prevent cycles.
+d0113	[Line 502 Sent snt8]: [L2 Sentence cycle] The node 's8r', first defined on line 489, dominates itself. Use inverted relations to prevent cycles.
+d0114	[Line 661 Sent snt14]: [L2 Sentence cycle] The node 's14o', first defined on line 650, dominates itself. Use inverted relations to prevent cycles.
+d0114	[Line 823 Sent snt17]: [L2 Sentence cycle] The node 's17c', first defined on line 798, dominates itself. Use inverted relations to prevent cycles.
+d0115	[Line 358 Sent snt7]: [L2 Sentence cycle] The node 's7r', first defined on line 348, dominates itself. Use inverted relations to prevent cycles.
+d0117	[Line 217 Sent snt6]: [L2 Sentence cycle] The node 's6p', first defined on line 211, dominates itself. Use inverted relations to prevent cycles.
+d0117	[Line 371 Sent snt8]: [L2 Sentence cycle] The node 's8a3', first defined on line 368, dominates itself. Use inverted relations to prevent cycles.
+d0118	[Line 73 Sent snt2]: [L2 Sentence cycle] The node 's2s', first defined on line 71, dominates itself. Use inverted relations to prevent cycles.
+d0118	[Line 170 Sent snt4]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s4q is an event because it has outgoing relation :ARG0 on line 171 (and it is not a known exception).
+d0118	[Line 507 Sent snt12]: [L3 Sentence repeated-relation] Node 's12l' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 505.
+d0120	[Line 466 Sent snt7]: [L2 Sentence cycle] The node 's7p', first defined on line 456, dominates itself. Use inverted relations to prevent cycles.
+d0122	[Line 114 Sent snt3]: [L2 Sentence cycle] The node 's3m', first defined on line 111, dominates itself. Use inverted relations to prevent cycles.
+d0127	[Line 618 Sent snt15]: [L2 Sentence cycle] The node 's15a', first defined on line 608, dominates itself. Use inverted relations to prevent cycles.
+d0128	[Line 195 Sent snt4]: [L2 Sentence cycle] The node 's4n2', first defined on line 189, dominates itself. Use inverted relations to prevent cycles.
+d0130	[Line 863 Sent snt15]: [L2 Sentence cycle] The node 's15f', first defined on line 859, dominates itself. Use inverted relations to prevent cycles.
+d0130	[Line 870 Sent snt15]: [L2 Sentence cycle] The node 's15f', first defined on line 859, dominates itself. Use inverted relations to prevent cycles.
+d0140	[Line 1230 Sent snt24]: [L2 Sentence cycle] The node 's24r', first defined on line 1202, dominates itself. Use inverted relations to prevent cycles.
+d0140	[Line 1553 Sent snt30]: [L2 Sentence cycle] The node 's30r2', first defined on line 1547, dominates itself. Use inverted relations to prevent cycles.
+d0140	[Line 1919 Sent snt37]: [L2 Sentence cycle] The node 's37s', first defined on line 1896, dominates itself. Use inverted relations to prevent cycles.
+d0141	[Line 256 Sent snt6]: [L2 Sentence cycle] The node 's6p2', first defined on line 253, dominates itself. Use inverted relations to prevent cycles.
+d0141	[Line 258 Sent snt6]: [L2 Sentence cycle] The node 's6p2', first defined on line 253, dominates itself. Use inverted relations to prevent cycles.
+d0142	[Line 537 Sent snt9]: [L2 Sentence cycle] The node 's9r', first defined on line 534, dominates itself. Use inverted relations to prevent cycles.
+d0146	[Line 229 Sent snt4]: [L2 Sentence cycle] The node 's4c2', first defined on line 223, dominates itself. Use inverted relations to prevent cycles.
+d0148	[Line 134 Sent snt4]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s4w is an event because it has outgoing relation :ARG1 on line 135 (and it is not a known exception).
+d0148	[Line 176 Sent snt5]: [L2 Sentence cycle] The node 's5s', first defined on line 173, dominates itself. Use inverted relations to prevent cycles.
+d0150	[Line 1616 Sent snt29]: [L2 Sentence cycle] The node 's29d', first defined on line 1607, dominates itself. Use inverted relations to prevent cycles.
+d0151	[Line 12 Sent snt1]: [L2 Sentence cycle] The node 's1o', first defined on line 9, dominates itself. Use inverted relations to prevent cycles.
+d0156	[Line 335 Sent snt8]: [L3 Sentence repeated-relation] Node 's8c' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 332.
+d0156	[Line 636 Sent snt12]: [L3 Sentence unexpected-value] Expected child node because ':ARG3' is relation, not attribute; found atom with value 'intensifier'.
+d0158	[Line 1269 Sent snt27]: [L2 Sentence cycle] The node 's27p3', first defined on line 1263, dominates itself. Use inverted relations to prevent cycles.
+d0158	[Line 1272 Sent snt27]: [L2 Sentence cycle] The node 's27p3', first defined on line 1263, dominates itself. Use inverted relations to prevent cycles.
+d0158	[Line 2313 Sent snt50]: [L2 Sentence cycle] The node 's50d', first defined on line 2309, dominates itself. Use inverted relations to prevent cycles.
+d0167	[Line 630 Sent snt16]: [L2 Sentence cycle] The node 's16m', first defined on line 627, dominates itself. Use inverted relations to prevent cycles.
+d0167	[Line 639 Sent snt16]: [L2 Sentence cycle] The node 's16m', first defined on line 627, dominates itself. Use inverted relations to prevent cycles.
+d0167	[Line 1015 Sent snt25]: [L2 Sentence cycle] The node 's25p', first defined on line 1012, dominates itself. Use inverted relations to prevent cycles.
+d0170	[Line 83 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 80, dominates itself. Use inverted relations to prevent cycles.
+d0170	[Line 94 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 80, dominates itself. Use inverted relations to prevent cycles.
+d0170	[Line 97 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 80, dominates itself. Use inverted relations to prevent cycles.
+d0170	[Line 101 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 80, dominates itself. Use inverted relations to prevent cycles.
+d0170	[Line 553 Sent snt11]: [L2 Sentence cycle] The node 's11a', first defined on line 542, dominates itself. Use inverted relations to prevent cycles.
+d0180	[Line 1126 Sent snt20]: [L2 Sentence cycle] The node 's20p5', first defined on line 1113, dominates itself. Use inverted relations to prevent cycles.
+d0180	[Line 1668 Sent snt28]: [L2 Sentence cycle] The node 's28t', first defined on line 1659, dominates itself. Use inverted relations to prevent cycles.
+d0180	[Line 1732 Sent snt29]: [L2 Sentence cycle] The node 's29p', first defined on line 1729, dominates itself. Use inverted relations to prevent cycles.
+d0180	[Line 1763 Sent snt29]: [L2 Sentence cycle] The node 's29p3', first defined on line 1753, dominates itself. Use inverted relations to prevent cycles.
+d0181	[Line 1023 Sent snt20]: [L2 Sentence cycle] The node 's20d', first defined on line 1016, dominates itself. Use inverted relations to prevent cycles.
+d0184	[Line 2044 Sent snt44]: [L2 Sentence cycle] The node 's44f', first defined on line 2039, dominates itself. Use inverted relations to prevent cycles.
+d0184	[Line 2055 Sent snt44]: [L2 Sentence cycle] The node 's44f', first defined on line 2039, dominates itself. Use inverted relations to prevent cycles.
+d0184	[Line 2062 Sent snt44]: [L2 Sentence cycle] The node 's44f', first defined on line 2039, dominates itself. Use inverted relations to prevent cycles.
+d0184	[Line 2066 Sent snt44]: [L2 Sentence cycle] The node 's44w', first defined on line 2043, dominates itself. Use inverted relations to prevent cycles.
+d0184	[Line 2382 Sent snt51]: [L3 Sentence repeated-relation] Node 's51u' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 2380.
+d0184	[Line 2808 Sent snt59]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s59a2 is an event because it has outgoing relation :ARG0 on line 2809 (and it is not a known exception).
+d0184	[Line 2959 Sent snt62]: [L2 Sentence cycle] The node 's62f2', first defined on line 2954, dominates itself. Use inverted relations to prevent cycles.
+d0184	[Line 2964 Sent snt62]: [L2 Sentence cycle] The node 's62f2', first defined on line 2954, dominates itself. Use inverted relations to prevent cycles.
+d0187	[Line 91 Sent snt3]: [L2 Sentence cycle] The node 's3f', first defined on line 88, dominates itself. Use inverted relations to prevent cycles.
+d0192	[Line 180 Sent snt4]: [L2 Sentence cycle] The node 's4p', first defined on line 153, dominates itself. Use inverted relations to prevent cycles.
+d0193	[Line 201 Sent snt4]: [L3 Sentence repeated-relation] Node 's4i' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 200.
+d0193	[Line 267 Sent snt5]: [L3 Sentence repeated-relation] Node 's5c' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 266.
+d0193	[Line 1011 Sent snt20]: [L2 Sentence cycle] The node 's20p', first defined on line 1008, dominates itself. Use inverted relations to prevent cycles.
+d0198	[Line 60 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 54, dominates itself. Use inverted relations to prevent cycles.
+d0198	[Line 64 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 54, dominates itself. Use inverted relations to prevent cycles.
+d0198	[Line 67 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 54, dominates itself. Use inverted relations to prevent cycles.
+d0198	[Line 74 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 54, dominates itself. Use inverted relations to prevent cycles.
+d0198	[Line 163 Sent snt3]: [L2 Sentence cycle] The node 's3b', first defined on line 157, dominates itself. Use inverted relations to prevent cycles.
+d0198	[Line 278 Sent snt5]: [L2 Sentence cycle] The node 's5p2', first defined on line 273, dominates itself. Use inverted relations to prevent cycles.
+d0198	[Line 281 Sent snt5]: [L2 Sentence cycle] The node 's5p2', first defined on line 273, dominates itself. Use inverted relations to prevent cycles.
+d0199	[Line 262 Sent snt7]: [L2 Sentence cycle] The node 's7a', first defined on line 254, dominates itself. Use inverted relations to prevent cycles.
+d0201	[Line 523 Sent snt10]: [L2 Sentence cycle] The node 's10f', first defined on line 521, dominates itself. Use inverted relations to prevent cycles.
+d0201	[Line 531 Sent snt10]: [L2 Sentence cycle] The node 's10p', first defined on line 522, dominates itself. Use inverted relations to prevent cycles.
+d0201	[Line 535 Sent snt10]: [L2 Sentence cycle] The node 's10p', first defined on line 522, dominates itself. Use inverted relations to prevent cycles.
+d0202	[Line 1073 Sent snt18]: [L2 Sentence cycle] The node 's18p', first defined on line 1064, dominates itself. Use inverted relations to prevent cycles.
+d0210	[Line 486 Sent snt9]: [L2 Sentence cycle] The node 's9b', first defined on line 482, dominates itself. Use inverted relations to prevent cycles.
+d0210	[Line 492 Sent snt9]: [L2 Sentence cycle] The node 's9b', first defined on line 482, dominates itself. Use inverted relations to prevent cycles.
+d0213	[Line 92 Sent snt2]: [L2 Sentence cycle] The node 's2t', first defined on line 88, dominates itself. Use inverted relations to prevent cycles.
+d0213	[Line 95 Sent snt2]: [L2 Sentence cycle] The node 's2t', first defined on line 88, dominates itself. Use inverted relations to prevent cycles.
+d0214	[Line 223 Sent snt5]: [L2 Sentence cycle] The node 's5p2', first defined on line 207, dominates itself. Use inverted relations to prevent cycles.
+d0214	[Line 225 Sent snt5]: [L2 Sentence cycle] The node 's5p2', first defined on line 207, dominates itself. Use inverted relations to prevent cycles.
+d0215	[Line 15 Sent snt1]: [L2 Sentence cycle] The node 's1p', first defined on line 9, dominates itself. Use inverted relations to prevent cycles.
+d0217	[Line 13 Sent snt1]: [L2 Sentence cycle] The node 's1p', first defined on line 10, dominates itself. Use inverted relations to prevent cycles.
+d0217	[Line 24 Sent snt1]: [L2 Sentence cycle] The node 's1p', first defined on line 10, dominates itself. Use inverted relations to prevent cycles.
+d0218	[Line 721 Sent snt15]: [L2 Sentence cycle] The node 's15g', first defined on line 718, dominates itself. Use inverted relations to prevent cycles.
+d0218	[Line 726 Sent snt15]: [L2 Sentence cycle] The node 's15g', first defined on line 718, dominates itself. Use inverted relations to prevent cycles.
+d0218	[Line 941 Sent snt19]: [L2 Sentence cycle] The node 's19o', first defined on line 925, dominates itself. Use inverted relations to prevent cycles.
+d0218	[Line 1148 Sent snt23]: [L2 Sentence cycle] The node 's23p3', first defined on line 1145, dominates itself. Use inverted relations to prevent cycles.
+d0218	[Line 1155 Sent snt23]: [L2 Sentence cycle] The node 's23p3', first defined on line 1145, dominates itself. Use inverted relations to prevent cycles.
+d0218	[Line 1203 Sent snt24]: [L2 Sentence cycle] The node 's24c', first defined on line 1186, dominates itself. Use inverted relations to prevent cycles.
+d0225	[Line 79 Sent snt2]: [L2 Sentence cycle] The node 's2s', first defined on line 76, dominates itself. Use inverted relations to prevent cycles.
+d0225	[Line 149 Sent snt3]: [L2 Sentence cycle] The node 's3o', first defined on line 133, dominates itself. Use inverted relations to prevent cycles.
+d0225	[Line 711 Sent snt14]: [L2 Sentence cycle] The node 's14l', first defined on line 708, dominates itself. Use inverted relations to prevent cycles.
+d0226	[Line 967 Sent snt18]: [L3 Sentence repeated-relation] Node 's18d2' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 966.
+d0226	[Line 1604 Sent snt29]: [L2 Sentence cycle] The node 's29j', first defined on line 1596, dominates itself. Use inverted relations to prevent cycles.
+d0226	[Line 1695 Sent snt31]: [L2 Sentence cycle] The node 's31f', first defined on line 1689, dominates itself. Use inverted relations to prevent cycles.
+d0226	[Line 1697 Sent snt31]: [L2 Sentence cycle] The node 's31f', first defined on line 1689, dominates itself. Use inverted relations to prevent cycles.
+d0226	[Line 1697 Sent snt31]: [L3 Sentence repeated-relation] Node 's31f' is not supposed to have more than one relation ':ARG1' but it has 3: first on line 1693.
+d0226	[Line 1867 Sent snt34]: [L2 Sentence cycle] The node 's34s', first defined on line 1863, dominates itself. Use inverted relations to prevent cycles.
+d0226	[Line 1870 Sent snt34]: [L2 Sentence cycle] The node 's34s', first defined on line 1863, dominates itself. Use inverted relations to prevent cycles.
+d0226	[Line 1877 Sent snt34]: [L2 Sentence cycle] The node 's34s', first defined on line 1863, dominates itself. Use inverted relations to prevent cycles.
+d0226	[Line 1879 Sent snt34]: [L2 Sentence cycle] The node 's34u', first defined on line 1869, dominates itself. Use inverted relations to prevent cycles.
+d0232	[Line 264 Sent snt6]: [L2 Sentence cycle] The node 's6c2', first defined on line 261, dominates itself. Use inverted relations to prevent cycles.
+d0235	[Line 280 Sent snt5]: [L2 Sentence cycle] The node 's5s', first defined on line 267, dominates itself. Use inverted relations to prevent cycles.
+d0235	[Line 331 Sent snt6]: [L2 Sentence cycle] The node 's6w', first defined on line 328, dominates itself. Use inverted relations to prevent cycles.
+d0238	[Line 676 Sent snt11]: [L2 Sentence cycle] The node 's11s', first defined on line 674, dominates itself. Use inverted relations to prevent cycles.
+d0243	[Line 1252 Sent snt29]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s29w is an event because it has outgoing relation :ARG1 on line 1253 (and it is not a known exception).
+d0243	[Line 1468 Sent snt34]: [L3 Sentence unexpected-value] Expected child node because ':ARG4' is relation, not attribute; found atom with value '69'.
+d0243	[Line 1475 Sent snt34]: [L3 Sentence unexpected-value] Expected child node because ':ARG4' is relation, not attribute; found atom with value '1'.
+d0246	[Line 898 Sent snt16]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s16f2 is an event because it has incoming relation :ARG1-of on line 898 (and it is not a known exception).
+d0246	[Line 1036 Sent snt18]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s18f2 is an event because it has incoming relation :ARG1-of on line 1036 (and it is not a known exception).
+d0247	[Line 447 Sent snt7]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s7r is an event because it has outgoing relation :ARG1 on line 448 (and it is not a known exception).
+d0247	[Line 723 Sent snt11]: [L3 Sentence unexpected-value] Expected child node because ':ARG3' is relation, not attribute; found atom with value 'more'.
+d0251	[Line 594 Sent snt13]: [L2 Sentence cycle] The node 's13p', first defined on line 590, dominates itself. Use inverted relations to prevent cycles.
+d0257	[Line 590 Sent snt12]: [L2 Sentence cycle] The node 's12p', first defined on line 586, dominates itself. Use inverted relations to prevent cycles.
+d0257	[Line 597 Sent snt12]: [L2 Sentence cycle] The node 's12p', first defined on line 586, dominates itself. Use inverted relations to prevent cycles.
+d0262	[Line 1346 Sent snt29]: [L2 Sentence cycle] The node 's29f', first defined on line 1340, dominates itself. Use inverted relations to prevent cycles.
+d0264	[Line 30 Sent snt1]: [L3 Sentence repeated-relation] Node 's1p3' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 28.
+d0266	[Line 787 Sent snt14]: [L2 Sentence cycle] The node 's14s4', first defined on line 784, dominates itself. Use inverted relations to prevent cycles.
+d0266	[Line 1386 Sent snt24]: [L3 Sentence repeated-relation] Node 's24d' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1384.
+d0270	[Line 12 Sent snt1]: [L2 Sentence cycle] The node 's1b', first defined on line 9, dominates itself. Use inverted relations to prevent cycles.
+d0270	[Line 146 Sent snt5]: [L2 Sentence cycle] The node 's5b', first defined on line 143, dominates itself. Use inverted relations to prevent cycles.
+d0270	[Line 154 Sent snt5]: [L2 Sentence cycle] The node 's5b', first defined on line 143, dominates itself. Use inverted relations to prevent cycles.
+d0270	[Line 158 Sent snt5]: [L2 Sentence cycle] The node 's5k', first defined on line 144, dominates itself. Use inverted relations to prevent cycles.
+d0275	[Line 245 Sent snt4]: [L2 Sentence cycle] The node 's4s', first defined on line 238, dominates itself. Use inverted relations to prevent cycles.
+d0276	[Line 576 Sent snt10]: [L3 Sentence repeated-relation] Node 's10c' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 574.
+d0276	[Line 570 Sent snt10]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s10i is an event because it has outgoing relation :ARG0 on line 571 (and it is not a known exception).
+d0276	[Line 1091 Sent snt18]: [L2 Sentence cycle] The node 's18d', first defined on line 1085, dominates itself. Use inverted relations to prevent cycles.
+d0276	[Line 1114 Sent snt18]: [L2 Sentence cycle] The node 's18s', first defined on line 1090, dominates itself. Use inverted relations to prevent cycles.
+d0277	[Line 47 Sent snt1]: [L2 Sentence cycle] The node 's1c2', first defined on line 38, dominates itself. Use inverted relations to prevent cycles.
+d0277	[Line 54 Sent snt1]: [L2 Sentence cycle] The node 's1p', first defined on line 45, dominates itself. Use inverted relations to prevent cycles.
+d0282	[Line 107 Sent snt2]: [L2 Sentence cycle] The node 's2s', first defined on line 75, dominates itself. Use inverted relations to prevent cycles.
+d0285	[Line 1968 Sent snt36]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s36r is an event because it has outgoing relation :ARG1 on line 1969 (and it is not a known exception).
+d0286	[Line 949 Sent snt18]: [L2 Sentence cycle] The node 's18n', first defined on line 946, dominates itself. Use inverted relations to prevent cycles.
+d0286	[Line 957 Sent snt18]: [L2 Sentence cycle] The node 's18n', first defined on line 946, dominates itself. Use inverted relations to prevent cycles.
+d0286	[Line 1132 Sent snt21]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s21c2 is an event because it has outgoing relation :ARG0 on line 1133 (and it is not a known exception).
+d0286	[Line 1346 Sent snt25]: [L3 Sentence repeated-relation] Node 's25c' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1345.
+d0286	[Line 1407 Sent snt26]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s26b is an event because it has outgoing relation :ARG1 on line 1408 (and it is not a known exception).
+d0286	[Line 1644 Sent snt29]: [L3 Sentence repeated-relation] Node 's29e3' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1643.
+d0291	[Line 787 Sent snt16]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s16r is an event because it has outgoing relation :ARG1 on line 788 (and it is not a known exception).
+d0291	[Line 1439 Sent snt29]: [L2 Sentence cycle] The node 's29a2', first defined on line 1436, dominates itself. Use inverted relations to prevent cycles.
+d0291	[Line 1443 Sent snt29]: [L2 Sentence cycle] The node 's29a2', first defined on line 1436, dominates itself. Use inverted relations to prevent cycles.
+d0291	[Line 1519 Sent snt31]: [L2 Sentence cycle] The node 's31a', first defined on line 1502, dominates itself. Use inverted relations to prevent cycles.
+d0291	[Line 1888 Sent snt39]: [L3 Sentence repeated-relation] Node 's39e2' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1882.
+d0291	[Line 2013 Sent snt41]: [L2 Sentence cycle] The node 's41b', first defined on line 2007, dominates itself. Use inverted relations to prevent cycles.
+d0294	[Line 260 Sent snt6]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s6a2 is an event because it has incoming relation :ARG1-of on line 260 (and it is not a known exception).
+d0294	[Line 1242 Sent snt25]: [L3 Sentence unexpected-value] Expected child node because ':li' is relation, not attribute; found atom with value '6'.
+d0294	[Line 1244 Sent snt25]: [L3 Sentence unexpected-value] Expected child node because ':li' is relation, not attribute; found atom with value '7'.
+d0294	[Line 1422 Sent snt28]: [L2 Sentence cycle] The node 's28p2', first defined on line 1420, dominates itself. Use inverted relations to prevent cycles.
+d0294	[Line 1423 Sent snt28]: [L3 Sentence repeated-relation] Node 's28o' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1421.
+d0294	[Line 1631 Sent snt33]: [L3 Sentence unexpected-value] Expected child node because ':li' is relation, not attribute; found atom with value '9'.
+d0294	[Line 1633 Sent snt33]: [L3 Sentence unexpected-value] Expected child node because ':li' is relation, not attribute; found atom with value '10'.
+d0294	[Line 1733 Sent snt35]: [L2 Sentence cycle] The node 's35u', first defined on line 1722, dominates itself. Use inverted relations to prevent cycles.
+d0295	[Line 556 Sent snt11]: [L2 Sentence cycle] The node 's11l', first defined on line 544, dominates itself. Use inverted relations to prevent cycles.
+d0296	[Line 359 Sent snt8]: [L2 Sentence cycle] The node 's8r', first defined on line 356, dominates itself. Use inverted relations to prevent cycles.
+d0296	[Line 383 Sent snt8]: [L2 Sentence cycle] The node 's8r', first defined on line 356, dominates itself. Use inverted relations to prevent cycles.
+d0296	[Line 385 Sent snt8]: [L2 Sentence cycle] The node 's8r', first defined on line 356, dominates itself. Use inverted relations to prevent cycles.
+d0296	[Line 935 Sent snt20]: [L2 Sentence cycle] The node 's20a2', first defined on line 933, dominates itself. Use inverted relations to prevent cycles.
+d0296	[Line 936 Sent snt20]: [L3 Sentence repeated-relation] Node 's20a3' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 934.
+d0305	[Line 195 Sent snt4]: [L2 Sentence cycle] The node 's4f', first defined on line 193, dominates itself. Use inverted relations to prevent cycles.
+d0306	[Line 147 Sent snt3]: [L3 Sentence repeated-relation] Node 's3i' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 145.
+d0306	[Line 352 Sent snt6]: [L2 Sentence cycle] The node 's6p', first defined on line 349, dominates itself. Use inverted relations to prevent cycles.
+d0306	[Line 355 Sent snt6]: [L2 Sentence cycle] The node 's6b', first defined on line 351, dominates itself. Use inverted relations to prevent cycles.
+d0306	[Line 358 Sent snt6]: [L2 Sentence cycle] The node 's6p', first defined on line 349, dominates itself. Use inverted relations to prevent cycles.
+d0306	[Line 360 Sent snt6]: [L2 Sentence cycle] The node 's6b', first defined on line 351, dominates itself. Use inverted relations to prevent cycles.
+d0307	[Line 125 Sent snt3]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '12'.
+d0309	[Line 912 Sent snt18]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s18b is an event because it has incoming relation :ARG1-of on line 912 (and it is not a known exception).
+d0309	[Line 1044 Sent snt20]: [L2 Sentence cycle] The node 's20s', first defined on line 1027, dominates itself. Use inverted relations to prevent cycles.
+d0309	[Line 1049 Sent snt20]: [L2 Sentence cycle] The node 's20s', first defined on line 1027, dominates itself. Use inverted relations to prevent cycles.
+d0310	[Line 248 Sent snt5]: [L2 Sentence cycle] The node 's5p2', first defined on line 237, dominates itself. Use inverted relations to prevent cycles.
+d0310	[Line 251 Sent snt5]: [L2 Sentence cycle] The node 's5p2', first defined on line 237, dominates itself. Use inverted relations to prevent cycles.
+d0310	[Line 273 Sent snt5]: [L2 Sentence cycle] The node 's5p4', first defined on line 263, dominates itself. Use inverted relations to prevent cycles.
+d0310	[Line 995 Sent snt20]: [L2 Sentence cycle] The node 's20w', first defined on line 991, dominates itself. Use inverted relations to prevent cycles.
+d0310	[Line 1005 Sent snt20]: [L2 Sentence cycle] The node 's20w', first defined on line 991, dominates itself. Use inverted relations to prevent cycles.
+d0310	[Line 1725 Sent snt31]: [L2 Sentence cycle] The node 's31p', first defined on line 1722, dominates itself. Use inverted relations to prevent cycles.
+d0314	[Line 75 Sent snt2]: [L2 Sentence cycle] The node 's2t', first defined on line 72, dominates itself. Use inverted relations to prevent cycles.
+d0314	[Line 409 Sent snt10]: [L2 Sentence cycle] The node 's10p3', first defined on line 406, dominates itself. Use inverted relations to prevent cycles.
+d0314	[Line 573 Sent snt13]: [L2 Sentence cycle] The node 's13d', first defined on line 564, dominates itself. Use inverted relations to prevent cycles.
+d0314	[Line 577 Sent snt13]: [L2 Sentence cycle] The node 's13d', first defined on line 564, dominates itself. Use inverted relations to prevent cycles.
+d0325	[Line 79 Sent snt2]: [L2 Sentence cycle] The node 's2p2', first defined on line 76, dominates itself. Use inverted relations to prevent cycles.
+d0328	[Line 531 Sent snt11]: [L2 Sentence cycle] The node 's11j', first defined on line 523, dominates itself. Use inverted relations to prevent cycles.
+d0328	[Line 967 Sent snt20]: [L2 Sentence cycle] The node 's20o', first defined on line 959, dominates itself. Use inverted relations to prevent cycles.
+d0328	[Line 973 Sent snt20]: [L2 Sentence cycle] The node 's20o', first defined on line 959, dominates itself. Use inverted relations to prevent cycles.
+d0329	[Line 240 Sent snt5]: [L2 Sentence cycle] The node 's5p2', first defined on line 234, dominates itself. Use inverted relations to prevent cycles.
+d0332	[Line 359 Sent snt6]: [L2 Sentence cycle] The node 's6s3', first defined on line 326, dominates itself. Use inverted relations to prevent cycles.
+d0334	[Line 375 Sent snt8]: [L2 Sentence cycle] The node 's8p', first defined on line 355, dominates itself. Use inverted relations to prevent cycles.
+d0340	[Line 963 Sent snt19]: [L2 Sentence cycle] The node 's19s', first defined on line 957, dominates itself. Use inverted relations to prevent cycles.
+d0345	[Line 796 Sent snt17]: [L2 Sentence cycle] The node 's17p3', first defined on line 794, dominates itself. Use inverted relations to prevent cycles.
+d0345	[Line 955 Sent snt21]: [L2 Sentence cycle] The node 's21c', first defined on line 949, dominates itself. Use inverted relations to prevent cycles.
+d0345	[Line 1712 Sent snt36]: [L3 Sentence repeated-relation] Node 's36b' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1711.
+d0346	[Line 13 Sent snt1]: [L3 Sentence repeated-relation] Node 's1s' is not supposed to have more than one relation ':name' but it has 2: first on line 10.
+d0346	[Line 672 Sent snt10]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s10r is an event because it has outgoing relation :ARG1 on line 673 (and it is not a known exception).
+d0349	[Line 99 Sent snt2]: [L2 Sentence cycle] The node 's2p3', first defined on line 91, dominates itself. Use inverted relations to prevent cycles.
+d0349	[Line 599 Sent snt12]: [L2 Sentence cycle] The node 's12c', first defined on line 591, dominates itself. Use inverted relations to prevent cycles.
+d0349	[Line 1104 Sent snt22]: [L2 Sentence cycle] The node 's22a2', first defined on line 1099, dominates itself. Use inverted relations to prevent cycles.
+d0349	[Line 1811 Sent snt34]: [L2 Sentence cycle] The node 's34r', first defined on line 1808, dominates itself. Use inverted relations to prevent cycles.
+d0349	[Line 1819 Sent snt34]: [L2 Sentence cycle] The node 's34r', first defined on line 1808, dominates itself. Use inverted relations to prevent cycles.
+d0350	[Line 154 Sent snt4]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s4p is an event because it has outgoing relation :ARG1 on line 155 (and it is not a known exception).
+d0350	[Line 1117 Sent snt21]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s21p2 is an event because it has incoming relation :ARG1-of on line 1117 (and it is not a known exception).
+d0350	[Line 1213 Sent snt23]: [L2 Sentence cycle] The node 's23h', first defined on line 1201, dominates itself. Use inverted relations to prevent cycles.
+d0351	[Line 230 Sent snt6]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s6r is an event because it has outgoing relation :ARG1 on line 231 (and it is not a known exception).
+d0351	[Line 405 Sent snt10]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s10r is an event because it has outgoing relation :ARG1 on line 406 (and it is not a known exception).
+d0351	[Line 1510 Sent snt33]: [L2 Sentence cycle] The node 's33l', first defined on line 1498, dominates itself. Use inverted relations to prevent cycles.
+d0351	[Line 1905 Sent snt41]: [L2 Sentence cycle] The node 's41i', first defined on line 1885, dominates itself. Use inverted relations to prevent cycles.
+d0351	[Line 3200 Sent snt67]: [L2 Sentence cycle] The node 's67p5', first defined on line 3198, dominates itself. Use inverted relations to prevent cycles.
+d0351	[Line 3201 Sent snt67]: [L3 Sentence repeated-relation] Node 's67m' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 3199.
+d0351	[Line 4053 Sent snt81]: [L2 Sentence cycle] The node 's81p2', first defined on line 4045, dominates itself. Use inverted relations to prevent cycles.
+d0355	[Line 727 Sent snt14]: [L2 Sentence cycle] The node 's14c', first defined on line 718, dominates itself. Use inverted relations to prevent cycles.
+d0357	[Line 306 Sent snt6]: [L2 Sentence cycle] The node 's6v', first defined on line 300, dominates itself. Use inverted relations to prevent cycles.
+d0357	[Line 391 Sent snt8]: [L2 Sentence cycle] The node 's8c2', first defined on line 387, dominates itself. Use inverted relations to prevent cycles.
+d0357	[Line 403 Sent snt8]: [L2 Sentence cycle] The node 's8c2', first defined on line 387, dominates itself. Use inverted relations to prevent cycles.
+d0357	[Line 410 Sent snt8]: [L2 Sentence cycle] The node 's8c2', first defined on line 387, dominates itself. Use inverted relations to prevent cycles.
+d0357	[Line 414 Sent snt8]: [L2 Sentence cycle] The node 's8c2', first defined on line 387, dominates itself. Use inverted relations to prevent cycles.
+d0357	[Line 755 Sent snt13]: [L3 Sentence repeated-relation] Node 's13d2' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 753.
+d0358	[Line 60 Sent snt2]: [L2 Sentence cycle] The node 's2p', first defined on line 56, dominates itself. Use inverted relations to prevent cycles.
+d0358	[Line 1196 Sent snt24]: [L3 Sentence repeated-relation] Node 's24t' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 1195.
+d0358	[Line 1467 Sent snt29]: [L2 Sentence cycle] The node 's29d', first defined on line 1457, dominates itself. Use inverted relations to prevent cycles.
+d0358	[Line 1641 Sent snt32]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s32r is an event because it has outgoing relation :ARG1 on line 1642 (and it is not a known exception).
+d0360	[Line 472 Sent snt8]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '133'.
+d0360	[Line 974 Sent snt16]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '4'.
+d0360	[Line 1076 Sent snt18]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '4'.
+d0360	[Line 1738 Sent snt26]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '10'.
+d0360	[Line 1882 Sent snt29]: [L2 Sentence cycle] The node 's29p2', first defined on line 1879, dominates itself. Use inverted relations to prevent cycles.
+d0360	[Line 1901 Sent snt29]: [L2 Sentence cycle] The node 's29p2', first defined on line 1879, dominates itself. Use inverted relations to prevent cycles.
+d0360	[Line 1907 Sent snt29]: [L2 Sentence cycle] The node 's29p2', first defined on line 1879, dominates itself. Use inverted relations to prevent cycles.
+d0360	[Line 1910 Sent snt29]: [L2 Sentence cycle] The node 's29p2', first defined on line 1879, dominates itself. Use inverted relations to prevent cycles.
+d0360	[Line 1920 Sent snt29]: [L2 Sentence cycle] The node 's29p2', first defined on line 1879, dominates itself. Use inverted relations to prevent cycles.
+d0360	[Line 1888 Sent snt29]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '1'.
+d0360	[Line 2113 Sent snt32]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '132'.
+d0360	[Line 2114 Sent snt32]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s32b is an event because it has outgoing relation :ARG1 on line 2115 (and it is not a known exception).
+d0369	[Line 113 Sent snt2]: [L2 Sentence cycle] The node 's2a2', first defined on line 110, dominates itself. Use inverted relations to prevent cycles.
+d0371	[Line 35 Sent snt1]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s1a is an event because it has outgoing relation :ARG0 on line 36 (and it is not a known exception).
+d0373	[Line 20 Sent snt1]: [L2 Sentence cycle] The node 's1p2', first defined on line 12, dominates itself. Use inverted relations to prevent cycles.
+d0373	[Line 340 Sent snt6]: [L2 Sentence cycle] The node 's6d', first defined on line 337, dominates itself. Use inverted relations to prevent cycles.
+d0373	[Line 1088 Sent snt20]: [L2 Sentence cycle] The node 's20s', first defined on line 1084, dominates itself. Use inverted relations to prevent cycles.
+d0376	[Line 1211 Sent snt24]: [L2 Sentence cycle] The node 's24p', first defined on line 1207, dominates itself. Use inverted relations to prevent cycles.
+d0376	[Line 1218 Sent snt24]: [L2 Sentence cycle] The node 's24p2', first defined on line 1209, dominates itself. Use inverted relations to prevent cycles.
+d0376	[Line 1241 Sent snt24]: [L2 Sentence cycle] The node 's24a', first defined on line 1206, dominates itself. Use inverted relations to prevent cycles.
+d0380	[Line 221 Sent snt4]: [L2 Sentence cycle] The node 's4u', first defined on line 212, dominates itself. Use inverted relations to prevent cycles.
+d0380	[Line 228 Sent snt4]: [L2 Sentence cycle] The node 's4u', first defined on line 212, dominates itself. Use inverted relations to prevent cycles.
+d0380	[Line 1126 Sent snt20]: [L2 Sentence cycle] The node 's20p', first defined on line 1123, dominates itself. Use inverted relations to prevent cycles.
+d0390	[Line 1518 Sent snt25]: [L2 Sentence cycle] The node 's25p2', first defined on line 1515, dominates itself. Use inverted relations to prevent cycles.
+d0390	[Line 1884 Sent snt31]: [L2 Sentence cycle] The node 's31o', first defined on line 1879, dominates itself. Use inverted relations to prevent cycles.
+d0390	[Line 2870 Sent snt46]: [L2 Sentence cycle] The node 's46c', first defined on line 2864, dominates itself. Use inverted relations to prevent cycles.
+d0390	[Line 2878 Sent snt46]: [L2 Sentence cycle] The node 's46c', first defined on line 2864, dominates itself. Use inverted relations to prevent cycles.
+d0390	[Line 2888 Sent snt46]: [L2 Sentence cycle] The node 's46c', first defined on line 2864, dominates itself. Use inverted relations to prevent cycles.
+d0390	[Line 2950 Sent snt47]: [L2 Sentence cycle] The node 's47g', first defined on line 2945, dominates itself. Use inverted relations to prevent cycles.
+d0435	[Line 365 Sent snt9]: [L2 Sentence cycle] The node 's9t', first defined on line 363, dominates itself. Use inverted relations to prevent cycles.
+d0435	[Line 367 Sent snt9]: [L2 Sentence cycle] The node 's9t', first defined on line 363, dominates itself. Use inverted relations to prevent cycles.
+d0435	[Line 370 Sent snt9]: [L2 Sentence cycle] The node 's9t', first defined on line 363, dominates itself. Use inverted relations to prevent cycles.
+d0435	[Line 366 Sent snt9]: [L3 Sentence repeated-relation] Node 's9r' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 364.
+d0435	[Line 878 Sent snt21]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s21e is an event because it has outgoing relation :ARG1 on line 879 (and it is not a known exception).
+d0435	[Line 2624 Sent snt59]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s59c is an event because it has outgoing relation :ARG1 on line 2625 (and it is not a known exception).
+d0435	[Line 3278 Sent snt73]: [L2 Sentence cycle] The node 's73o2', first defined on line 3272, dominates itself. Use inverted relations to prevent cycles.
+d0455	[Line 52 Sent snt2]: [L3 Sentence unexpected-value] Expected child node because ':ARG2' is relation, not attribute; found atom with value '177'.
+d0455	[Line 635 Sent snt12]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s12a is an event because it has outgoing relation :ARG0 on line 636 (and it is not a known exception).
+d0455	[Line 1637 Sent snt34]: [L2 Sentence cycle] The node 's34p', first defined on line 1634, dominates itself. Use inverted relations to prevent cycles.
+d0455	[Line 2058 Sent snt43]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s43a3 is an event because it has outgoing relation :ARG1 on line 2059 (and it is not a known exception).
+d0455	[Line 2729 Sent snt57]: [L2 Sentence cycle] The node 's57s', first defined on line 2718, dominates itself. Use inverted relations to prevent cycles.
+d0455	[Line 2965 Sent snt61]: [L3 Sentence missing-attribute] Missing attribute :aspect. Node s61e is an event because it has incoming relation :ARG1-of on line 2965 (and it is not a known exception).
+d0455	[Line 3680 Sent snt70]: [L2 Sentence cycle] The node 's70s2', first defined on line 3675, dominates itself. Use inverted relations to prevent cycles.
+d0459	[Line 635 Sent snt10]: [L2 Sentence cycle] The node 's10p2', first defined on line 632, dominates itself. Use inverted relations to prevent cycles.
+d0459	[Line 641 Sent snt10]: [L2 Sentence cycle] The node 's10p2', first defined on line 632, dominates itself. Use inverted relations to prevent cycles.
+d0459	[Line 2882 Sent snt49]: [L2 Sentence cycle] The node 's49p', first defined on line 2870, dominates itself. Use inverted relations to prevent cycles.
+d0459	[Line 2888 Sent snt49]: [L2 Sentence cycle] The node 's49p', first defined on line 2870, dominates itself. Use inverted relations to prevent cycles.
+d0459	[Line 2892 Sent snt49]: [L2 Sentence cycle] The node 's49e', first defined on line 2881, dominates itself. Use inverted relations to prevent cycles.
+d0459	[Line 2964 Sent snt50]: [L3 Sentence repeated-relation] Node 's50c' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 2963.
+d0467	[Line 791 Sent snt14]: [L2 Sentence cycle] The node 's14p4', first defined on line 786, dominates itself. Use inverted relations to prevent cycles.
+d0467	[Line 1765 Sent snt31]: [L2 Sentence cycle] The node 's31p3', first defined on line 1762, dominates itself. Use inverted relations to prevent cycles.
+d0467	[Line 1768 Sent snt31]: [L2 Sentence cycle] The node 's31p3', first defined on line 1762, dominates itself. Use inverted relations to prevent cycles.
+d0467	[Line 4852 Sent snt80]: [L2 Sentence cycle] The node 's80p', first defined on line 4849, dominates itself. Use inverted relations to prevent cycles.
+d0467	[Line 4864 Sent snt80]: [L2 Sentence cycle] The node 's80p', first defined on line 4849, dominates itself. Use inverted relations to prevent cycles.
+d0467	[Line 4872 Sent snt80]: [L2 Sentence cycle] The node 's80p', first defined on line 4849, dominates itself. Use inverted relations to prevent cycles.
+d0467	[Line 5561 Sent snt90]: [L2 Sentence cycle] The node 's90p3', first defined on line 5537, dominates itself. Use inverted relations to prevent cycles.
+d0467	[Line 6304 Sent snt100]: [L3 Sentence repeated-relation] Node 's100s' is not supposed to have more than one relation ':ARG1' but it has 2: first on line 6299.

@@ -1,0 +1,192 @@
+{
+ "sentences": 311,
+ "documents": 18,
+ "unreadable_predictions": 3,
+ "parser": {
+  "TGF_core": 0.842,
+  "interval_documents": [
+   0.791,
+   0.878
+  ],
+  "per_category": {
+   "NAME": {
+    "text": 274,
+    "graph": 362,
+    "R": 0.814,
+    "S": 0.876,
+    "F": 0.844
+   },
+   "NUM": {
+    "text": 119,
+    "graph": 115,
+    "R": 0.832,
+    "S": 0.861,
+    "F": 0.846
+   },
+   "NEG": {
+    "text": 29,
+    "graph": 32,
+    "R": 0.828,
+    "S": 0.75,
+    "F": 0.787
+   },
+   "EVT": {
+    "text": 798,
+    "graph": 942,
+    "R": 0.841,
+    "S": 0.952,
+    "F": 0.893
+   }
+  },
+  "validity": {
+   "senses": 0.968,
+   "roles": 0.985
+  },
+  "completeness": {
+   "aspect": 0.983,
+   "modal": 0.983
+  }
+ },
+ "gold": {
+  "TGF_core": 0.888,
+  "interval_documents": [
+   0.842,
+   0.917
+  ],
+  "per_category": {
+   "NAME": {
+    "text": 274,
+    "graph": 378,
+    "R": 0.869,
+    "S": 0.937,
+    "F": 0.901
+   },
+   "NUM": {
+    "text": 119,
+    "graph": 120,
+    "R": 0.874,
+    "S": 0.867,
+    "F": 0.87
+   },
+   "NEG": {
+    "text": 29,
+    "graph": 28,
+    "R": 0.862,
+    "S": 0.893,
+    "F": 0.877
+   },
+   "EVT": {
+    "text": 798,
+    "graph": 984,
+    "R": 0.863,
+    "S": 0.947,
+    "F": 0.903
+   }
+  },
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.987,
+   "modal": 0.987
+  }
+ },
+ "per_document": {
+  "d0020": {
+   "sentences": 16,
+   "parser": 0.027,
+   "gold": 0.031
+  },
+  "d0036": {
+   "sentences": 30,
+   "parser": 0.917,
+   "gold": 0.926
+  },
+  "d0059": {
+   "sentences": 10,
+   "parser": 0.738,
+   "gold": 0.895
+  },
+  "d0105": {
+   "sentences": 10,
+   "parser": 0.0,
+   "gold": 0.001
+  },
+  "d0130": {
+   "sentences": 43,
+   "parser": 0.728,
+   "gold": 0.831
+  },
+  "d0163": {
+   "sentences": 26,
+   "parser": 0.029,
+   "gold": 0.929
+  },
+  "d0171": {
+   "sentences": 5,
+   "parser": 0.746,
+   "gold": 0.746
+  },
+  "d0177": {
+   "sentences": 15,
+   "parser": 0.932,
+   "gold": 0.935
+  },
+  "d0209": {
+   "sentences": 19,
+   "parser": 0.878,
+   "gold": 0.865
+  },
+  "d0213": {
+   "sentences": 10,
+   "parser": 0.86,
+   "gold": 0.9
+  },
+  "d0215": {
+   "sentences": 12,
+   "parser": 0.028,
+   "gold": 0.028
+  },
+  "d0217": {
+   "sentences": 22,
+   "parser": 0.029,
+   "gold": 0.028
+  },
+  "d0265": {
+   "sentences": 12,
+   "parser": 0.758,
+   "gold": 0.885
+  },
+  "d0271": {
+   "sentences": 16,
+   "parser": 0.794,
+   "gold": 0.863
+  },
+  "d0295": {
+   "sentences": 36,
+   "parser": 0.915,
+   "gold": 0.941
+  },
+  "d0306": {
+   "sentences": 11,
+   "parser": 0.932,
+   "gold": 0.946
+  },
+  "d0320": {
+   "sentences": 9,
+   "parser": 0.937,
+   "gold": 0.917
+  },
+  "d0361": {
+   "sentences": 9,
+   "parser": 0.024,
+   "gold": 0.024
+  }
+ },
+ "sentence_level": {
+  "defined": 311,
+  "perfect": 143,
+  "below_0.5": 63
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "v3": {
+  ":cause": {
+   "cues_in_text": 88,
+   "matched": 83,
+   "relations_in_graph": 309,
+   "recall": 0.943,
+   "support": 0.269,
+   "recall_95": [
+    0.874,
+    0.975
+   ]
+  },
+  ":condition": {
+   "cues_in_text": 125,
+   "matched": 95,
+   "relations_in_graph": 126,
+   "recall": 0.76,
+   "support": 0.754,
+   "recall_95": [
+    0.678,
+    0.826
+   ]
+  },
+  ":concession": {
+   "cues_in_text": 77,
+   "matched": 73,
+   "relations_in_graph": 98,
+   "recall": 0.948,
+   "support": 0.745,
+   "recall_95": [
+    0.874,
+    0.98
+   ]
+  },
+  ":purpose": {
+   "cues_in_text": 280,
+   "matched": 208,
+   "relations_in_graph": 530,
+   "recall": 0.743,
+   "support": 0.392,
+   "recall_95": [
+    0.689,
+    0.791
+   ]
+  },
+  ":temporal": {
+   "cues_in_text": 673,
+   "matched": 605,
+   "relations_in_graph": 2159,
+   "recall": 0.899,
+   "support": 0.28,
+   "recall_95": [
+    0.874,
+    0.92
+   ]
+  }
+ },
+ "release gold (native)": {
+  ":cause": {
+   "cues_in_text": 13,
+   "matched": 3,
+   "relations_in_graph": 10,
+   "recall": 0.231,
+   "support": 0.3,
+   "recall_95": [
+    0.082,
+    0.503
+   ]
+  },
+  ":condition": {
+   "cues_in_text": 15,
+   "matched": 7,
+   "relations_in_graph": 14,
+   "recall": 0.467,
+   "support": 0.5,
+   "recall_95": [
+    0.248,
+    0.699
+   ]
+  },
+  ":concession": {
+   "cues_in_text": 7,
+   "matched": 4,
+   "relations_in_graph": 10,
+   "recall": 0.571,
+   "support": 0.4,
+   "recall_95": [
+    0.25,
+    0.842
+   ]
+  },
+  ":purpose": {
+   "cues_in_text": 11,
+   "matched": 7,
+   "relations_in_graph": 21,
+   "recall": 0.636,
+   "support": 0.333,
+   "recall_95": [
+    0.354,
+    0.848
+   ]
+  },
+  ":temporal": {
+   "cues_in_text": 42,
+   "matched": 31,
+   "relations_in_graph": 127,
+   "recall": 0.738,
+   "support": 0.244,
+   "recall_95": [
+    0.589,
+    0.847
+   ]
+  }
+ },
+ "release auto-converted from AMR (5,000 sampled)": {
+  ":cause": {
+   "cues_in_text": 24,
+   "matched": 1,
+   "relations_in_graph": 4,
+   "recall": 0.042,
+   "support": 0.25,
+   "recall_95": [
+    0.007,
+    0.202
+   ]
+  },
+  ":condition": {
+   "cues_in_text": 97,
+   "matched": 48,
+   "relations_in_graph": 67,
+   "recall": 0.495,
+   "support": 0.716,
+   "recall_95": [
+    0.397,
+    0.593
+   ]
+  },
+  ":concession": {
+   "cues_in_text": 20,
+   "matched": 6,
+   "relations_in_graph": 27,
+   "recall": 0.3,
+   "support": 0.222,
+   "recall_95": [
+    0.145,
+    0.519
+   ]
+  },
+  ":purpose": {
+   "cues_in_text": 69,
+   "matched": 37,
+   "relations_in_graph": 83,
+   "recall": 0.536,
+   "support": 0.446,
+   "recall_95": [
+    0.42,
+    0.649
+   ]
+  },
+  ":temporal": {
+   "cues_in_text": 113,
+   "matched": 82,
+   "relations_in_graph": 840,
+   "recall": 0.726,
+   "support": 0.098,
+   "recall_95": [
+    0.637,
+    0.799
+   ]
+  }
+ }
+}

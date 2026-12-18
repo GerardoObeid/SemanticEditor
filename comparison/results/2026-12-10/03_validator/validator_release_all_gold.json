@@ -1,0 +1,49 @@
+{
+ "documents": 94,
+ "sentences": 627,
+ "by_group": {
+  "Warning": 3523,
+  "Sentence": 925,
+  "Document": 992,
+  "Alignment": 1215,
+  "Format": 734
+ },
+ "by_tag": {
+  "Warning unaligned-token": 3207,
+  "Alignment missing-alignment": 1206,
+  "Document missing-temporal": 912,
+  "Sentence missing-attribute": 567,
+  "Warning sentence-level-modal-strength": 315,
+  "Format misplaced-comment": 262,
+  "Format too-few-blocks": 262,
+  "Sentence unexpected-value": 254,
+  "Format extra-starting-line": 209,
+  "Sentence cycle": 47,
+  "Document unknown-document-relation": 22,
+  "Document coref-entity-event-mismatch": 21,
+  "Sentence unknown-node-id": 18,
+  "Document invalid-document-level": 18,
+  "Sentence unexpected-attribute": 15,
+  "Sentence skipped-op-relation": 9,
+  "Sentence repeated-relation": 8,
+  "Document temporal-mismatch": 7,
+  "Sentence unknown-relation": 6,
+  "Alignment unknown-node-id": 6,
+  "Document unknown-node-id": 6,
+  "Alignment invalid-token-range": 3,
+  "Document misplaced-document-relation": 2,
+  "Document missing-closing-bracket": 2,
+  "Document non-unique-node-id": 2,
+  "Format invalid-line": 1,
+  "Sentence premature-closing-bracket": 1,
+  "Warning missing-outgoing-name": 1
+ },
+ "per_1000": {
+  "Warning": 5618.8,
+  "Sentence": 1475.3,
+  "Document": 1582.1,
+  "Alignment": 1937.8,
+  "Format": 1170.7
+ },
+ "docs_with_no_sentence_level_error": 55
+}

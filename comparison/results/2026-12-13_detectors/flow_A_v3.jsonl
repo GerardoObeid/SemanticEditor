@@ -1,0 +1,914 @@
+{"uid": "d0007-s001", "missing": [{"word": "much", "pos": "ADJ", "index": 5}]}
+{"uid": "d0007-s008", "missing": [{"word": "least", "pos": "ADJ", "index": 2}]}
+{"uid": "d0007-s021", "missing": [{"word": "secret", "pos": "ADJ", "index": 6}, {"word": "such", "pos": "ADJ", "index": 20}]}
+{"uid": "d0007-s023", "missing": [{"word": "lost", "pos": "VERB", "index": 17}]}
+{"uid": "d0010-s003", "missing": [{"word": "According", "pos": "VERB", "index": 1}, {"word": "PASOK", "pos": "PROPN", "index": 12}, {"word": "hold", "pos": "VERB", "index": 16}]}
+{"uid": "d0010-s004", "missing": [{"word": "due", "pos": "ADJ", "index": 15}]}
+{"uid": "d0010-s006", "missing": [{"word": "party", "pos": "NOUN", "index": 15}]}
+{"uid": "d0011-s003", "missing": [{"word": "area", "pos": "NOUN", "index": 31}]}
+{"uid": "d0011-s013", "missing": [{"word": "Feeling", "pos": "VERB", "index": 1}]}
+{"uid": "d0011-s016", "missing": [{"word": "much", "pos": "ADJ", "index": 30}]}
+{"uid": "d0011-s021", "missing": [{"word": "None", "pos": "NOUN", "index": 1}, {"word": "other", "pos": "ADJ", "index": 2}]}
+{"uid": "d0011-s022", "missing": [{"word": "top", "pos": "VERB", "index": 2}]}
+{"uid": "d0017-s001", "missing": [{"word": "launched", "pos": "VERB", "index": 29}]}
+{"uid": "d0017-s002", "missing": [{"word": "course", "pos": "NOUN", "index": 24}]}
+{"uid": "d0017-s005", "missing": [{"word": "earth", "pos": "NOUN", "index": 7}]}
+{"uid": "d0017-s006", "missing": [{"word": "fact", "pos": "NOUN", "index": 44}]}
+{"uid": "d0017-s007", "missing": [{"word": "left", "pos": "VERB", "index": 13}, {"word": "operation", "pos": "NOUN", "index": 31}]}
+{"uid": "d0020-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 7}]}
+{"uid": "d0020-s013", "missing": [{"word": "including", "pos": "VERB", "index": 6}]}
+{"uid": "d0020-s014", "missing": [{"word": "end", "pos": "NOUN", "index": 3}]}
+{"uid": "d0025-s009", "missing": [{"word": "including", "pos": "VERB", "index": 9}]}
+{"uid": "d0025-s011", "missing": [{"word": "perform", "pos": "VERB", "index": 9}]}
+{"uid": "d0025-s017", "missing": [{"word": "PCR", "pos": "PROPN", "index": 11}]}
+{"uid": "d0025-s018", "missing": [{"word": "response", "pos": "NOUN", "index": 14}]}
+{"uid": "d0025-s027", "missing": [{"word": "large", "pos": "ADJ", "index": 13}]}
+{"uid": "d0028-s005", "missing": [{"word": "other", "pos": "ADJ", "index": 6}, {"word": "hand", "pos": "NOUN", "index": 7}, {"word": "seems", "pos": "VERB", "index": 22}]}
+{"uid": "d0028-s007", "missing": [{"word": "order", "pos": "NOUN", "index": 26}, {"word": "thrown", "pos": "VERB", "index": 43}]}
+{"uid": "d0028-s008", "missing": [{"word": "question", "pos": "NOUN", "index": 4}, {"word": "ask", "pos": "VERB", "index": 6}]}
+{"uid": "d0028-s009", "missing": [{"word": "mean", "pos": "VERB", "index": 2}]}
+{"uid": "d0028-s011", "missing": [{"word": "mean", "pos": "VERB", "index": 2}]}
+{"uid": "d0030-s004", "missing": [{"word": "including", "pos": "VERB", "index": 15}]}
+{"uid": "d0036-s001", "missing": [{"word": "located", "pos": "VERB", "index": 21}, {"word": "neighborhood", "pos": "NOUN", "index": 33}]}
+{"uid": "d0036-s005", "missing": [{"word": "multiple", "pos": "ADJ", "index": 3}]}
+{"uid": "d0036-s010", "missing": [{"word": "perform", "pos": "VERB", "index": 27}]}
+{"uid": "d0036-s011", "missing": [{"word": "performed", "pos": "VERB", "index": 14}]}
+{"uid": "d0036-s012", "missing": [{"word": "response", "pos": "NOUN", "index": 2}]}
+{"uid": "d0036-s015", "missing": [{"word": "issued", "pos": "VERB", "index": 10}]}
+{"uid": "d0036-s016", "missing": [{"word": "issued", "pos": "VERB", "index": 20}]}
+{"uid": "d0036-s024", "missing": [{"word": "case", "pos": "NOUN", "index": 5}]}
+{"uid": "d0036-s027", "missing": [{"word": "provided", "pos": "VERB", "index": 2}]}
+{"uid": "d0036-s028", "missing": [{"word": "existed", "pos": "VERB", "index": 11}]}
+{"uid": "d0039-s001", "missing": [{"word": "other", "pos": "ADJ", "index": 19}]}
+{"uid": "d0039-s029", "missing": [{"word": "Show", "pos": "NOUN", "index": 1}]}
+{"uid": "d0039-s039", "missing": [{"word": "regarding", "pos": "VERB", "index": 3}]}
+{"uid": "d0039-s040", "missing": [{"word": "such", "pos": "ADJ", "index": 6}]}
+{"uid": "d0040-s002", "missing": [{"word": "much", "pos": "ADJ", "index": 5}]}
+{"uid": "d0040-s005", "missing": [{"word": "Mommy", "pos": "PROPN", "index": 8}]}
+{"uid": "d0043-s001", "missing": [{"word": "city", "pos": "NOUN", "index": 4}]}
+{"uid": "d0043-s006", "missing": [{"word": "union", "pos": "NOUN", "index": 3}]}
+{"uid": "d0043-s012", "missing": [{"word": "called", "pos": "VERB", "index": 7}]}
+{"uid": "d0043-s019", "missing": [{"word": "response", "pos": "NOUN", "index": 2}, {"word": "statement", "pos": "NOUN", "index": 7}]}
+{"uid": "d0045-s003", "missing": [{"word": "film", "pos": "NOUN", "index": 21}]}
+{"uid": "d0045-s010", "missing": [{"word": "more", "pos": "ADJ", "index": 10}]}
+{"uid": "d0045-s017", "missing": [{"word": "sequel", "pos": "NOUN", "index": 43}]}
+{"uid": "d0046-s001", "missing": [{"word": "occurred", "pos": "VERB", "index": 20}]}
+{"uid": "d0046-s004", "missing": [{"word": "run", "pos": "VERB", "index": 7}]}
+{"uid": "d0046-s014", "missing": [{"word": "including", "pos": "VERB", "index": 39}]}
+{"uid": "d0051-s001", "missing": [{"word": "wake", "pos": "NOUN", "index": 12}]}
+{"uid": "d0051-s002", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0051-s011", "missing": [{"word": "channel", "pos": "NOUN", "index": 3}, {"word": "village", "pos": "NOUN", "index": 11}]}
+{"uid": "d0051-s012", "missing": [{"word": "channels", "pos": "NOUN", "index": 5}]}
+{"uid": "d0051-s013", "missing": [{"word": "channel", "pos": "NOUN", "index": 2}]}
+{"uid": "d0051-s014", "missing": [{"word": "likely", "pos": "ADJ", "index": 6}]}
+{"uid": "d0051-s016", "missing": [{"word": "likely", "pos": "ADJ", "index": 6}, {"word": "extreme", "pos": "ADJ", "index": 14}]}
+{"uid": "d0051-s021", "missing": [{"word": "Alliance", "pos": "PROPN", "index": 25}]}
+{"uid": "d0053-s009", "missing": [{"word": "members", "pos": "NOUN", "index": 7}]}
+{"uid": "d0053-s012", "missing": [{"word": "team", "pos": "NOUN", "index": 31}]}
+{"uid": "d0053-s014", "missing": [{"word": "UTC-4", "pos": "PROPN", "index": 16}]}
+{"uid": "d0055-s001", "missing": [{"word": "called", "pos": "VERB", "index": 7}]}
+{"uid": "d0055-s002", "missing": [{"word": "old", "pos": "ADJ", "index": 6}]}
+{"uid": "d0055-s015", "missing": [{"word": "fell", "pos": "VERB", "index": 7}]}
+{"uid": "d0057-s002", "missing": [{"word": "old", "pos": "ADJ", "index": 5}]}
+{"uid": "d0058-s001", "missing": [{"word": "capital", "pos": "NOUN", "index": 18}]}
+{"uid": "d0058-s010", "missing": [{"word": "local", "pos": "ADJ", "index": 13}]}
+{"uid": "d0059-s001", "missing": [{"word": "age", "pos": "NOUN", "index": 21}]}
+{"uid": "d0059-s008", "missing": [{"word": "much", "pos": "ADJ", "index": 8}]}
+{"uid": "d0059-s010", "missing": [{"word": "order", "pos": "NOUN", "index": 51}, {"word": "favour", "pos": "NOUN", "index": 58}]}
+{"uid": "d0061-s002", "missing": [{"word": "city", "pos": "NOUN", "index": 16}]}
+{"uid": "d0061-s005", "missing": [{"word": "coupled", "pos": "VERB", "index": 8}]}
+{"uid": "d0061-s007", "missing": [{"word": "According", "pos": "VERB", "index": 1}, {"word": "reports", "pos": "NOUN", "index": 3}, {"word": "gunmen", "pos": "NOUN", "index": 12}]}
+{"uid": "d0063-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 9}]}
+{"uid": "d0063-s004", "missing": [{"word": "tended", "pos": "VERB", "index": 10}, {"word": "other", "pos": "ADJ", "index": 22}]}
+{"uid": "d0063-s006", "missing": [{"word": "much", "pos": "ADJ", "index": 12}]}
+{"uid": "d0063-s018", "missing": [{"word": "according", "pos": "VERB", "index": 9}, {"word": "accompanied", "pos": "VERB", "index": 21}]}
+{"uid": "d0064-s001", "missing": [{"word": "aim", "pos": "VERB", "index": 19}]}
+{"uid": "d0064-s002", "missing": [{"word": "Directed", "pos": "PROPN", "index": 13}, {"word": "knowledge", "pos": "NOUN", "index": 35}]}
+{"uid": "d0064-s008", "missing": [{"word": "terms", "pos": "NOUN", "index": 18}]}
+{"uid": "d0067-s011", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 5}]}
+{"uid": "d0067-s017", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 15}]}
+{"uid": "d0068-s001", "missing": [{"word": "based", "pos": "VERB", "index": 7}]}
+{"uid": "d0068-s006", "missing": [{"word": "CRGH", "pos": "PROPN", "index": 21}]}
+{"uid": "d0068-s008", "missing": [{"word": "World", "pos": "PROPN", "index": 38}, {"word": "Food", "pos": "PROPN", "index": 39}, {"word": "Program", "pos": "PROPN", "index": 40}]}
+{"uid": "d0068-s009", "missing": [{"word": "reasons", "pos": "NOUN", "index": 29}]}
+{"uid": "d0068-s010", "missing": [{"word": "conducted", "pos": "VERB", "index": 4}]}
+{"uid": "d0068-s012", "missing": [{"word": "such", "pos": "ADJ", "index": 10}, {"word": "other", "pos": "ADJ", "index": 26}]}
+{"uid": "d0070-s001", "missing": [{"word": "MPRP", "pos": "PROPN", "index": 9}, {"word": "rigging", "pos": "NOUN", "index": 28}, {"word": "leveled", "pos": "VERB", "index": 28}, {"word": "ruling", "pos": "VERB", "index": 31}]}
+{"uid": "d0070-s007", "missing": [{"word": "according", "pos": "VERB", "index": 8}]}
+{"uid": "d0070-s012", "missing": [{"word": "city", "pos": "NOUN", "index": 17}]}
+{"uid": "d0070-s014", "missing": [{"word": "city", "pos": "NOUN", "index": 8}]}
+{"uid": "d0071-s004", "missing": [{"word": "more", "pos": "ADJ", "index": 9}]}
+{"uid": "d0073-s004", "missing": [{"word": "17th", "pos": "ADJ", "index": 6}]}
+{"uid": "d0073-s008", "missing": [{"word": "British", "pos": "PROPN", "index": 20}]}
+{"uid": "d0073-s012", "missing": [{"word": "response", "pos": "NOUN", "index": 16}]}
+{"uid": "d0073-s015", "missing": [{"word": "terms", "pos": "NOUN", "index": 2}]}
+{"uid": "d0073-s025", "missing": [{"word": "total", "pos": "ADJ", "index": 2}]}
+{"uid": "d0073-s026", "missing": [{"word": "Other", "pos": "ADJ", "index": 1}]}
+{"uid": "d0073-s028", "missing": [{"word": "such", "pos": "ADJ", "index": 12}]}
+{"uid": "d0073-s030", "missing": [{"word": "British", "pos": "ADJ", "index": 7}]}
+{"uid": "d0073-s033", "missing": [{"word": "firm", "pos": "ADJ", "index": 13}]}
+{"uid": "d0073-s034", "missing": [{"word": "agency", "pos": "NOUN", "index": 10}]}
+{"uid": "d0073-s036", "missing": [{"word": "honour", "pos": "NOUN", "index": 35}]}
+{"uid": "d0074-s019", "missing": [{"word": "left", "pos": "VERB", "index": 3}]}
+{"uid": "d0076-s004", "missing": [{"word": "making", "pos": "NOUN", "index": 27}]}
+{"uid": "d0076-s009", "missing": [{"word": "called", "pos": "VERB", "index": 15}]}
+{"uid": "d0076-s013", "missing": [{"word": "channel", "pos": "NOUN", "index": 7}, {"word": "including", "pos": "VERB", "index": 21}]}
+{"uid": "d0077-s001", "missing": [{"word": "vector", "pos": "NOUN", "index": 26}]}
+{"uid": "d0077-s002", "missing": [{"word": "people", "pos": "NOUN", "index": 6}]}
+{"uid": "d0077-s004", "missing": [{"word": "type", "pos": "NOUN", "index": 9}, {"word": "based", "pos": "VERB", "index": 17}]}
+{"uid": "d0077-s012", "missing": [{"word": "other", "pos": "ADJ", "index": 8}]}
+{"uid": "d0077-s013", "missing": [{"word": "due", "pos": "ADJ", "index": 19}]}
+{"uid": "d0077-s021", "missing": [{"word": "leaving", "pos": "VERB", "index": 14}]}
+{"uid": "d0080-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 8}]}
+{"uid": "d0081-s001", "missing": [{"word": "STRASBOURG", "pos": "NOUN", "index": 1}]}
+{"uid": "d0081-s005", "missing": [{"word": "old", "pos": "ADJ", "index": 3}]}
+{"uid": "d0082-s009", "missing": [{"word": "age", "pos": "NOUN", "index": 10}]}
+{"uid": "d0083-s003", "missing": [{"word": "including", "pos": "VERB", "index": 18}]}
+{"uid": "d0083-s005", "missing": [{"word": "board", "pos": "NOUN", "index": 5}]}
+{"uid": "d0088-s004", "missing": [{"word": "such", "pos": "ADJ", "index": 22}]}
+{"uid": "d0091-s005", "missing": [{"word": "call", "pos": "VERB", "index": 17}]}
+{"uid": "d0091-s016", "missing": [{"word": "passing", "pos": "VERB", "index": 12}]}
+{"uid": "d0091-s017", "missing": [{"word": "half", "pos": "NOUN", "index": 12}]}
+{"uid": "d0091-s021", "missing": [{"word": "label", "pos": "VERB", "index": 17}]}
+{"uid": "d0091-s029", "missing": [{"word": "respective", "pos": "ADJ", "index": 13}]}
+{"uid": "d0091-s032", "missing": [{"word": "paths", "pos": "NOUN", "index": 14}]}
+{"uid": "d0096-s002", "missing": [{"word": "MLB", "pos": "PROPN", "index": 8}]}
+{"uid": "d0096-s006", "missing": [{"word": "performance", "pos": "NOUN", "index": 20}]}
+{"uid": "d0096-s012", "missing": [{"word": "team", "pos": "NOUN", "index": 17}]}
+{"uid": "d0096-s025", "missing": [{"word": "most", "pos": "ADJ", "index": 14}]}
+{"uid": "d0096-s026", "missing": [{"word": "recipient", "pos": "NOUN", "index": 18}, {"word": "occurrences", "pos": "NOUN", "index": 24}]}
+{"uid": "d0096-s028", "missing": [{"word": "exchange", "pos": "NOUN", "index": 16}]}
+{"uid": "d0096-s037", "missing": [{"word": "signed", "pos": "VERB", "index": 7}]}
+{"uid": "d0096-s042", "missing": [{"word": "defendant", "pos": "NOUN", "index": 6}]}
+{"uid": "d0097-s009", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}, {"word": "fewer", "pos": "ADJ", "index": 9}]}
+{"uid": "d0097-s012", "missing": [{"word": "instance", "pos": "NOUN", "index": 2}]}
+{"uid": "d0097-s013", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0097-s017", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0097-s018", "missing": [{"word": "such", "pos": "ADJ", "index": 5}]}
+{"uid": "d0097-s021", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}, {"word": "activity", "pos": "NOUN", "index": 20}]}
+{"uid": "d0097-s022", "missing": [{"word": "few", "pos": "ADJ", "index": 15}]}
+{"uid": "d0097-s023", "missing": [{"word": "including", "pos": "VERB", "index": 5}]}
+{"uid": "d0097-s025", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0097-s029", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}, {"word": "based", "pos": "VERB", "index": 10}]}
+{"uid": "d0105-s006", "missing": [{"word": "little", "pos": "ADJ", "index": 10}]}
+{"uid": "d0107-s006", "missing": [{"word": "forced", "pos": "VERB", "index": 6}]}
+{"uid": "d0108-s001", "missing": [{"word": "person", "pos": "NOUN", "index": 4}]}
+{"uid": "d0108-s005", "missing": [{"word": "others", "pos": "NOUN", "index": 7}]}
+{"uid": "d0108-s006", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0108-s011", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0108-s015", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}, {"word": "such", "pos": "ADJ", "index": 10}]}
+{"uid": "d0108-s016", "missing": [{"word": "providing", "pos": "VERB", "index": 14}]}
+{"uid": "d0108-s018", "missing": [{"word": "based", "pos": "VERB", "index": 8}]}
+{"uid": "d0108-s019", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0108-s020", "missing": [{"word": "own", "pos": "ADJ", "index": 6}, {"word": "manner", "pos": "NOUN", "index": 21}]}
+{"uid": "d0108-s022", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0108-s025", "missing": [{"word": "example", "pos": "NOUN", "index": 2}]}
+{"uid": "d0108-s026", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0108-s030", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}, {"word": "own", "pos": "ADJ", "index": 10}]}
+{"uid": "d0110-s005", "missing": [{"word": "according", "pos": "VERB", "index": 12}]}
+{"uid": "d0110-s007", "missing": [{"word": "instance", "pos": "NOUN", "index": 2}]}
+{"uid": "d0110-s009", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0110-s014", "missing": [{"word": "causing", "pos": "VERB", "index": 21}]}
+{"uid": "d0110-s018", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "guideline", "pos": "NOUN", "index": 2}]}
+{"uid": "d0110-s027", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0111-s004", "missing": [{"word": "village", "pos": "NOUN", "index": 6}, {"word": "city", "pos": "NOUN", "index": 12}]}
+{"uid": "d0111-s007", "missing": [{"word": "news", "pos": "NOUN", "index": 9}]}
+{"uid": "d0111-s009", "missing": [{"word": "Tens", "pos": "NOUN", "index": 1}]}
+{"uid": "d0112-s008", "missing": [{"word": "general", "pos": "ADJ", "index": 2}]}
+{"uid": "d0113-s001", "missing": [{"word": "BND", "pos": "PROPN", "index": 4}]}
+{"uid": "d0113-s002", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0113-s003", "missing": [{"word": "capital", "pos": "NOUN", "index": 29}, {"word": "DIA", "pos": "PROPN", "index": 40}]}
+{"uid": "d0113-s004", "missing": [{"word": "condition", "pos": "NOUN", "index": 8}]}
+{"uid": "d0113-s008", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0113-s010", "missing": [{"word": "conducted", "pos": "VERB", "index": 18}]}
+{"uid": "d0113-s015", "missing": [{"word": "sitting", "pos": "NOUN", "index": 10}, {"word": "parties", "pos": "NOUN", "index": 16}]}
+{"uid": "d0113-s017", "missing": [{"word": "response", "pos": "NOUN", "index": 23}, {"word": "truth", "pos": "NOUN", "index": 39}, {"word": "matter", "pos": "NOUN", "index": 42}]}
+{"uid": "d0114-s009", "missing": [{"word": "due", "pos": "ADJ", "index": 11}]}
+{"uid": "d0114-s013", "missing": [{"word": "such", "pos": "ADJ", "index": 7}]}
+{"uid": "d0114-s024", "missing": [{"word": "instance", "pos": "NOUN", "index": 2}, {"word": "occur", "pos": "VERB", "index": 21}]}
+{"uid": "d0114-s025", "missing": [{"word": "such", "pos": "ADJ", "index": 7}]}
+{"uid": "d0114-s027", "missing": [{"word": "enough", "pos": "ADJ", "index": 23}]}
+{"uid": "d0115-s004", "missing": [{"word": "old", "pos": "ADJ", "index": 6}]}
+{"uid": "d0115-s006", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0115-s007", "missing": [{"word": "served", "pos": "VERB", "index": 19}]}
+{"uid": "d0115-s009", "missing": [{"word": "case", "pos": "NOUN", "index": 26}]}
+{"uid": "d0116-s019", "missing": [{"word": "prisoners", "pos": "NOUN", "index": 21}]}
+{"uid": "d0117-s007", "missing": [{"word": "job", "pos": "NOUN", "index": 24}]}
+{"uid": "d0117-s008", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0118-s001", "missing": [{"word": "PGDM", "pos": "PROPN", "index": 10}]}
+{"uid": "d0118-s002", "missing": [{"word": "choice", "pos": "NOUN", "index": 15}]}
+{"uid": "d0118-s007", "missing": [{"word": "Self", "pos": "NOUN", "index": 1}]}
+{"uid": "d0118-s018", "missing": [{"word": "members", "pos": "NOUN", "index": 14}]}
+{"uid": "d0118-s024", "missing": [{"word": "sure", "pos": "ADJ", "index": 2}]}
+{"uid": "d0118-s027", "missing": [{"word": "such", "pos": "ADJ", "index": 5}]}
+{"uid": "d0120-s003", "missing": [{"word": "military", "pos": "ADJ", "index": 17}, {"word": "unit", "pos": "NOUN", "index": 18}, {"word": "anti", "pos": "ADJ", "index": 33}]}
+{"uid": "d0120-s004", "missing": [{"word": "soldiers", "pos": "NOUN", "index": 11}, {"word": "president", "pos": "NOUN", "index": 27}]}
+{"uid": "d0120-s005", "missing": [{"word": "couple", "pos": "NOUN", "index": 33}, {"word": "street", "pos": "NOUN", "index": 41}]}
+{"uid": "d0122-s007", "missing": [{"word": "known", "pos": "VERB", "index": 6}, {"word": "amounting", "pos": "VERB", "index": 31}]}
+{"uid": "d0127-s001", "missing": [{"word": "city", "pos": "NOUN", "index": 16}]}
+{"uid": "d0127-s003", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0127-s006", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0127-s009", "missing": [{"word": "purpose", "pos": "NOUN", "index": 24}]}
+{"uid": "d0127-s011", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0127-s014", "missing": [{"word": "state", "pos": "NOUN", "index": 16}]}
+{"uid": "d0128-s001", "missing": [{"word": "most", "pos": "ADJ", "index": 2}]}
+{"uid": "d0130-s004", "missing": [{"word": "USP", "pos": "PROPN", "index": 13}]}
+{"uid": "d0130-s007", "missing": [{"word": "user", "pos": "NOUN", "index": 11}, {"word": "interface", "pos": "NOUN", "index": 12}]}
+{"uid": "d0130-s011", "missing": [{"word": "such", "pos": "ADJ", "index": 10}]}
+{"uid": "d0130-s026", "missing": [{"word": "perform", "pos": "VERB", "index": 5}]}
+{"uid": "d0130-s030", "missing": [{"word": "Conduct", "pos": "VERB", "index": 1}, {"word": "involving", "pos": "VERB", "index": 4}, {"word": "regarding", "pos": "VERB", "index": 11}]}
+{"uid": "d0130-s041", "missing": [{"word": "KPIs", "pos": "NOUN", "index": 6}]}
+{"uid": "d0135-s002", "missing": [{"word": "doublet", "pos": "ADJ", "index": 18}, {"word": "elementary", "pos": "ADJ", "index": 27}]}
+{"uid": "d0140-s011", "missing": [{"word": "Key", "pos": "ADJ", "index": 4}, {"word": "Tip", "pos": "PROPN", "index": 5}, {"word": "maintenance", "pos": "NOUN", "index": 24}]}
+{"uid": "d0140-s015", "missing": [{"word": "combination", "pos": "NOUN", "index": 2}, {"word": "capable", "pos": "ADJ", "index": 14}]}
+{"uid": "d0140-s017", "missing": [{"word": "Key", "pos": "PROPN", "index": 4}, {"word": "Guideline", "pos": "PROPN", "index": 5}]}
+{"uid": "d0140-s020", "missing": [{"word": "such", "pos": "ADJ", "index": 10}]}
+{"uid": "d0140-s022", "missing": [{"word": "round", "pos": "NOUN", "index": 22}]}
+{"uid": "d0140-s030", "missing": [{"word": "Key", "pos": "PROPN", "index": 4}, {"word": "Warning", "pos": "PROPN", "index": 5}]}
+{"uid": "d0140-s031", "missing": [{"word": "regarding", "pos": "VERB", "index": 10}]}
+{"uid": "d0141-s012", "missing": [{"word": "called", "pos": "VERB", "index": 20}]}
+{"uid": "d0141-s014", "missing": [{"word": "Feeling", "pos": "VERB", "index": 1}]}
+{"uid": "d0142-s001", "missing": [{"word": "city", "pos": "NOUN", "index": 4}, {"word": "according", "pos": "VERB", "index": 26}]}
+{"uid": "d0142-s004", "missing": [{"word": "entered", "pos": "VERB", "index": 14}, {"word": "Dom", "pos": "PROPN", "index": 28}]}
+{"uid": "d0143-s008", "missing": [{"word": "thanks", "pos": "NOUN", "index": 2}]}
+{"uid": "d0143-s009", "missing": [{"word": "waterway", "pos": "NOUN", "index": 15}]}
+{"uid": "d0143-s011", "missing": [{"word": "regarding", "pos": "VERB", "index": 10}]}
+{"uid": "d0143-s014", "missing": [{"word": "leaving", "pos": "VERB", "index": 9}]}
+{"uid": "d0143-s015", "missing": [{"word": "surrounding", "pos": "VERB", "index": 18}]}
+{"uid": "d0146-s008", "missing": [{"word": "Full", "pos": "ADJ", "index": 1}, {"word": "template", "pos": "NOUN", "index": 2}, {"word": "support", "pos": "NOUN", "index": 3}]}
+{"uid": "d0146-s011", "missing": [{"word": "Unix", "pos": "PROPN", "index": 1}, {"word": "style", "pos": "NOUN", "index": 2}, {"word": "control", "pos": "NOUN", "index": 4}, {"word": "restrictions", "pos": "NOUN", "index": 5}]}
+{"uid": "d0146-s012", "missing": [{"word": "permissions", "pos": "NOUN", "index": 3}]}
+{"uid": "d0146-s013", "missing": [{"word": "Minimal", "pos": "ADJ", "index": 1}]}
+{"uid": "d0146-s015", "missing": [{"word": "Extensive", "pos": "ADJ", "index": 1}, {"word": "API", "pos": "NOUN", "index": 2}]}
+{"uid": "d0149-s004", "missing": [{"word": "millions", "pos": "NOUN", "index": 20}]}
+{"uid": "d0149-s007", "missing": [{"word": "size", "pos": "NOUN", "index": 25}]}
+{"uid": "d0149-s012", "missing": [{"word": "place", "pos": "NOUN", "index": 8}, {"word": "place", "pos": "NOUN", "index": 39}]}
+{"uid": "d0150-s001", "missing": [{"word": "amount", "pos": "NOUN", "index": 14}]}
+{"uid": "d0150-s004", "missing": [{"word": "question", "pos": "NOUN", "index": 18}]}
+{"uid": "d0150-s005", "missing": [{"word": "putting", "pos": "NOUN", "index": 24}]}
+{"uid": "d0150-s006", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}, {"word": "millions", "pos": "NOUN", "index": 7}]}
+{"uid": "d0150-s011", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}, {"word": "based", "pos": "VERB", "index": 16}]}
+{"uid": "d0150-s012", "missing": [{"word": "many", "pos": "ADJ", "index": 3}]}
+{"uid": "d0150-s015", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0150-s016", "missing": [{"word": "hand", "pos": "NOUN", "index": 16}]}
+{"uid": "d0150-s017", "missing": [{"word": "Strong", "pos": "PROPN", "index": 2}, {"word": "Odors", "pos": "PROPN", "index": 3}, {"word": "Optional", "pos": "PROPN", "index": 5}]}
+{"uid": "d0150-s018", "missing": [{"word": "example", "pos": "NOUN", "index": 2}]}
+{"uid": "d0150-s020", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0150-s024", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0150-s026", "missing": [{"word": "process", "pos": "NOUN", "index": 3}]}
+{"uid": "d0150-s029", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0150-s031", "missing": [{"word": "multiple", "pos": "ADJ", "index": 6}]}
+{"uid": "d0150-s033", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0150-s034", "missing": [{"word": "Praise", "pos": "VERB", "index": 1}, {"word": "Cook", "pos": "PROPN", "index": 3}, {"word": "Applicable", "pos": "ADJ", "index": 6}]}
+{"uid": "d0150-s036", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}, {"word": "such", "pos": "ADJ", "index": 20}]}
+{"uid": "d0150-s038", "missing": [{"word": "conclusion", "pos": "NOUN", "index": 2}]}
+{"uid": "d0151-s001", "missing": [{"word": "OECD", "pos": "PROPN", "index": 11}, {"word": "era", "pos": "NOUN", "index": 33}]}
+{"uid": "d0151-s002", "missing": [{"word": "Compared", "pos": "VERB", "index": 1}]}
+{"uid": "d0151-s007", "missing": [{"word": "aged", "pos": "VERB", "index": 4}]}
+{"uid": "d0151-s008", "missing": [{"word": "aged", "pos": "VERB", "index": 13}]}
+{"uid": "d0151-s013", "missing": [{"word": "aged", "pos": "VERB", "index": 19}]}
+{"uid": "d0151-s014", "missing": [{"word": "terms", "pos": "NOUN", "index": 9}]}
+{"uid": "d0151-s016", "missing": [{"word": "data", "pos": "NOUN", "index": 18}, {"word": "collected", "pos": "VERB", "index": 20}]}
+{"uid": "d0153-s011", "missing": [{"word": "worked", "pos": "VERB", "index": 13}]}
+{"uid": "d0153-s013", "missing": [{"word": "many", "pos": "ADJ", "index": 9}]}
+{"uid": "d0154-s004", "missing": [{"word": "fact", "pos": "NOUN", "index": 20}]}
+{"uid": "d0156-s007", "missing": [{"word": "addition", "pos": "NOUN", "index": 2}]}
+{"uid": "d0158-s006", "missing": [{"word": "according", "pos": "VERB", "index": 5}]}
+{"uid": "d0158-s009", "missing": [{"word": "according", "pos": "VERB", "index": 15}]}
+{"uid": "d0158-s012", "missing": [{"word": "property", "pos": "NOUN", "index": 24}]}
+{"uid": "d0158-s029", "missing": [{"word": "place", "pos": "NOUN", "index": 6}]}
+{"uid": "d0158-s032", "missing": [{"word": "called", "pos": "VERB", "index": 15}]}
+{"uid": "d0158-s037", "missing": [{"word": "supposed", "pos": "VERB", "index": 4}]}
+{"uid": "d0158-s047", "missing": [{"word": "First", "pos": "ADJ", "index": 2}]}
+{"uid": "d0158-s050", "missing": [{"word": "such", "pos": "ADJ", "index": 3}]}
+{"uid": "d0158-s052", "missing": [{"word": "regarding", "pos": "VERB", "index": 11}]}
+{"uid": "d0158-s058", "missing": [{"word": "none", "pos": "NOUN", "index": 4}]}
+{"uid": "d0158-s062", "missing": [{"word": "work", "pos": "NOUN", "index": 5}]}
+{"uid": "d0159-s003", "missing": [{"word": "likes", "pos": "NOUN", "index": 4}]}
+{"uid": "d0159-s006", "missing": [{"word": "tournament", "pos": "NOUN", "index": 32}]}
+{"uid": "d0159-s007", "missing": [{"word": "age", "pos": "NOUN", "index": 7}, {"word": "overall", "pos": "ADJ", "index": 13}, {"word": "totals", "pos": "NOUN", "index": 14}, {"word": "due", "pos": "ADJ", "index": 28}]}
+{"uid": "d0159-s009", "missing": [{"word": "loss", "pos": "NOUN", "index": 35}]}
+{"uid": "d0163-s008", "missing": [{"word": "extent", "pos": "NOUN", "index": 14}]}
+{"uid": "d0163-s012", "missing": [{"word": "label", "pos": "NOUN", "index": 11}, {"word": "Wir", "pos": "PROPN", "index": 15}, {"word": "Kapitulieren", "pos": "PROPN", "index": 16}, {"word": "Niemals", "pos": "PROPN", "index": 17}]}
+{"uid": "d0163-s018", "missing": [{"word": "several", "pos": "ADJ", "index": 5}]}
+{"uid": "d0163-s020", "missing": [{"word": "single", "pos": "ADJ", "index": 11}]}
+{"uid": "d0163-s024", "missing": [{"word": "owing", "pos": "VERB", "index": 9}, {"word": "including", "pos": "VERB", "index": 21}]}
+{"uid": "d0163-s025", "missing": [{"word": "bands", "pos": "NOUN", "index": 12}, {"word": "band", "pos": "NOUN", "index": 22}, {"word": "band", "pos": "NOUN", "index": 37}]}
+{"uid": "d0165-s003", "missing": [{"word": "year", "pos": "NOUN", "index": 18}]}
+{"uid": "d0165-s006", "missing": [{"word": "last", "pos": "ADJ", "index": 3}]}
+{"uid": "d0165-s010", "missing": [{"word": "such", "pos": "ADJ", "index": 63}]}
+{"uid": "d0165-s013", "missing": [{"word": "www", "pos": "NOUN", "index": 6}, {"word": "com", "pos": "NOUN", "index": 10}]}
+{"uid": "d0167-s004", "missing": [{"word": "began", "pos": "VERB", "index": 7}]}
+{"uid": "d0167-s009", "missing": [{"word": "played", "pos": "VERB", "index": 4}]}
+{"uid": "d0167-s010", "missing": [{"word": "dear", "pos": "ADJ", "index": 4}, {"word": "artist", "pos": "NOUN", "index": 5}]}
+{"uid": "d0167-s016", "missing": [{"word": "shared", "pos": "VERB", "index": 12}]}
+{"uid": "d0169-s011", "missing": [{"word": "based", "pos": "VERB", "index": 11}]}
+{"uid": "d0170-s009", "missing": [{"word": "EPA", "pos": "PROPN", "index": 6}]}
+{"uid": "d0170-s010", "missing": [{"word": "including", "pos": "VERB", "index": 20}]}
+{"uid": "d0170-s013", "missing": [{"word": "such", "pos": "ADJ", "index": 4}]}
+{"uid": "d0170-s014", "missing": [{"word": "behalf", "pos": "NOUN", "index": 15}]}
+{"uid": "d0170-s015", "missing": [{"word": "site", "pos": "NOUN", "index": 4}, {"word": "DTW", "pos": "PROPN", "index": 13}]}
+{"uid": "d0177-s001", "missing": [{"word": "committed", "pos": "VERB", "index": 10}, {"word": "according", "pos": "VERB", "index": 12}]}
+{"uid": "d0177-s015", "missing": [{"word": "result", "pos": "NOUN", "index": 28}]}
+{"uid": "d0180-s001", "missing": [{"word": "works", "pos": "VERB", "index": 17}]}
+{"uid": "d0180-s002", "missing": [{"word": "drivers", "pos": "NOUN", "index": 25}]}
+{"uid": "d0180-s004", "missing": [{"word": "drivers", "pos": "NOUN", "index": 23}]}
+{"uid": "d0180-s005", "missing": [{"word": "JRM", "pos": "PROPN", "index": 17}]}
+{"uid": "d0180-s007", "missing": [{"word": "late", "pos": "ADJ", "index": 2}]}
+{"uid": "d0180-s017", "missing": [{"word": "scored", "pos": "VERB", "index": 7}]}
+{"uid": "d0180-s023", "missing": [{"word": "According", "pos": "VERB", "index": 1}, {"word": "according", "pos": "VERB", "index": 19}]}
+{"uid": "d0180-s025", "missing": [{"word": "supposed", "pos": "VERB", "index": 8}]}
+{"uid": "d0181-s006", "missing": [{"word": "feeling", "pos": "VERB", "index": 22}]}
+{"uid": "d0181-s007", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0181-s012", "missing": [{"word": "degrees", "pos": "NOUN", "index": 13}, {"word": "Celsius", "pos": "PROPN", "index": 14}]}
+{"uid": "d0181-s014", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}, {"word": "responsible", "pos": "ADJ", "index": 26}]}
+{"uid": "d0181-s016", "missing": [{"word": "such", "pos": "ADJ", "index": 12}]}
+{"uid": "d0181-s031", "missing": [{"word": "including", "pos": "VERB", "index": 18}]}
+{"uid": "d0181-s033", "missing": [{"word": "feel", "pos": "VERB", "index": 8}, {"word": "free", "pos": "ADJ", "index": 9}]}
+{"uid": "d0184-s001", "missing": [{"word": "colored", "pos": "VERB", "index": 18}]}
+{"uid": "d0184-s012", "missing": [{"word": "member", "pos": "NOUN", "index": 5}]}
+{"uid": "d0184-s025", "missing": [{"word": "range", "pos": "NOUN", "index": 17}]}
+{"uid": "d0184-s026", "missing": [{"word": "own", "pos": "ADJ", "index": 9}]}
+{"uid": "d0184-s029", "missing": [{"word": "most", "pos": "ADJ", "index": 31}]}
+{"uid": "d0184-s030", "missing": [{"word": "due", "pos": "ADJ", "index": 5}]}
+{"uid": "d0184-s035", "missing": [{"word": "wing", "pos": "NOUN", "index": 15}]}
+{"uid": "d0184-s045", "missing": [{"word": "addition", "pos": "NOUN", "index": 2}]}
+{"uid": "d0184-s047", "missing": [{"word": "other", "pos": "ADJ", "index": 7}]}
+{"uid": "d0184-s049", "missing": [{"word": "addition", "pos": "NOUN", "index": 2}, {"word": "multiple", "pos": "ADJ", "index": 4}]}
+{"uid": "d0184-s050", "missing": [{"word": "about", "pos": "ADJ", "index": 7}]}
+{"uid": "d0184-s051", "missing": [{"word": "certain", "pos": "ADJ", "index": 14}, {"word": "such", "pos": "ADJ", "index": 16}, {"word": "vicinity", "pos": "NOUN", "index": 39}]}
+{"uid": "d0184-s052", "missing": [{"word": "such", "pos": "ADJ", "index": 4}]}
+{"uid": "d0184-s054", "missing": [{"word": "such", "pos": "ADJ", "index": 11}]}
+{"uid": "d0184-s056", "missing": [{"word": "fact", "pos": "NOUN", "index": 2}, {"word": "date", "pos": "NOUN", "index": 20}]}
+{"uid": "d0184-s066", "missing": [{"word": "April", "pos": "PROPN", "index": 20}, {"word": "June", "pos": "PROPN", "index": 32}]}
+{"uid": "d0184-s069", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0184-s071", "missing": [{"word": "turn", "pos": "NOUN", "index": 15}, {"word": "resulting", "pos": "VERB", "index": 34}]}
+{"uid": "d0184-s073", "missing": [{"word": "whole", "pos": "NOUN", "index": 26}]}
+{"uid": "d0186-s002", "missing": [{"word": "respect", "pos": "NOUN", "index": 14}]}
+{"uid": "d0186-s003", "missing": [{"word": "many", "pos": "ADJ", "index": 15}]}
+{"uid": "d0191-s016", "missing": [{"word": "Sarah", "pos": "PROPN", "index": 12}]}
+{"uid": "d0192-s001", "missing": [{"word": "gained", "pos": "VERB", "index": 18}]}
+{"uid": "d0192-s003", "missing": [{"word": "NSA", "pos": "PROPN", "index": 18}]}
+{"uid": "d0192-s005", "missing": [{"word": "computer", "pos": "NOUN", "index": 24}]}
+{"uid": "d0192-s006", "missing": [{"word": "gained", "pos": "VERB", "index": 7}]}
+{"uid": "d0192-s009", "missing": [{"word": "same", "pos": "ADJ", "index": 9}]}
+{"uid": "d0192-s010", "missing": [{"word": "numerous", "pos": "ADJ", "index": 15}]}
+{"uid": "d0192-s012", "missing": [{"word": "old", "pos": "ADJ", "index": 6}]}
+{"uid": "d0193-s012", "missing": [{"word": "next", "pos": "ADJ", "index": 10}]}
+{"uid": "d0193-s013", "missing": [{"word": "possible", "pos": "ADJ", "index": 13}]}
+{"uid": "d0193-s025", "missing": [{"word": "other", "pos": "ADJ", "index": 29}]}
+{"uid": "d0193-s027", "missing": [{"word": "long", "pos": "ADJ", "index": 12}]}
+{"uid": "d0193-s029", "missing": [{"word": "fact", "pos": "NOUN", "index": 2}]}
+{"uid": "d0198-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 5}, {"word": "Professor", "pos": "PROPN", "index": 15}]}
+{"uid": "d0198-s008", "missing": [{"word": "such", "pos": "ADJ", "index": 4}]}
+{"uid": "d0198-s011", "missing": [{"word": "much", "pos": "ADJ", "index": 4}]}
+{"uid": "d0198-s020", "missing": [{"word": "moon", "pos": "NOUN", "index": 11}, {"word": "moon", "pos": "NOUN", "index": 14}]}
+{"uid": "d0198-s024", "missing": [{"word": "good", "pos": "PROPN", "index": 30}]}
+{"uid": "d0198-s029", "missing": [{"word": "Armed", "pos": "VERB", "index": 1}]}
+{"uid": "d0199-s005", "missing": [{"word": "status", "pos": "NOUN", "index": 6}]}
+{"uid": "d0199-s007", "missing": [{"word": "faced", "pos": "VERB", "index": 3}]}
+{"uid": "d0201-s001", "missing": [{"word": "case", "pos": "NOUN", "index": 17}, {"word": "such", "pos": "ADJ", "index": 26}]}
+{"uid": "d0201-s006", "missing": [{"word": "Conducting", "pos": "VERB", "index": 1}]}
+{"uid": "d0201-s007", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0201-s013", "missing": [{"word": "such", "pos": "ADJ", "index": 15}]}
+{"uid": "d0201-s017", "missing": [{"word": "instance", "pos": "NOUN", "index": 2}]}
+{"uid": "d0201-s025", "missing": [{"word": "conclusion", "pos": "NOUN", "index": 2}, {"word": "regarding", "pos": "VERB", "index": 15}]}
+{"uid": "d0202-s001", "missing": [{"word": "DJIA", "pos": "PROPN", "index": 18}]}
+{"uid": "d0202-s002", "missing": [{"word": "drop", "pos": "NOUN", "index": 11}]}
+{"uid": "d0202-s003", "missing": [{"word": "index", "pos": "NOUN", "index": 21}]}
+{"uid": "d0202-s004", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0202-s006", "missing": [{"word": "became", "pos": "VERB", "index": 15}, {"word": "result", "pos": "NOUN", "index": 25}]}
+{"uid": "d0202-s011", "missing": [{"word": "agency", "pos": "NOUN", "index": 4}]}
+{"uid": "d0202-s012", "missing": [{"word": "instance", "pos": "NOUN", "index": 12}, {"word": "firm", "pos": "NOUN", "index": 15}]}
+{"uid": "d0202-s021", "missing": [{"word": "happen", "pos": "VERB", "index": 21}]}
+{"uid": "d0206-s001", "missing": [{"word": "leaving", "pos": "VERB", "index": 19}]}
+{"uid": "d0206-s003", "missing": [{"word": "UTC", "pos": "NOUN", "index": 20}]}
+{"uid": "d0206-s004", "missing": [{"word": "turn", "pos": "NOUN", "index": 30}]}
+{"uid": "d0206-s011", "missing": [{"word": "leaving", "pos": "VERB", "index": 10}]}
+{"uid": "d0206-s013", "missing": [{"word": "many", "pos": "ADJ", "index": 5}]}
+{"uid": "d0206-s015", "missing": [{"word": "holiday", "pos": "NOUN", "index": 23}]}
+{"uid": "d0206-s020", "missing": [{"word": "conducted", "pos": "VERB", "index": 13}]}
+{"uid": "d0206-s024", "missing": [{"word": "service", "pos": "NOUN", "index": 12}]}
+{"uid": "d0208-s001", "missing": [{"word": "Starting", "pos": "VERB", "index": 1}]}
+{"uid": "d0208-s008", "missing": [{"word": "individuals", "pos": "NOUN", "index": 5}]}
+{"uid": "d0208-s009", "missing": [{"word": "agencies", "pos": "NOUN", "index": 7}, {"word": "including", "pos": "VERB", "index": 8}]}
+{"uid": "d0208-s010", "missing": [{"word": "such", "pos": "ADJ", "index": 10}]}
+{"uid": "d0208-s014", "missing": [{"word": "Speaking", "pos": "VERB", "index": 1}]}
+{"uid": "d0209-s001", "missing": [{"word": "people", "pos": "NOUN", "index": 6}, {"word": "people", "pos": "NOUN", "index": 14}]}
+{"uid": "d0209-s005", "missing": [{"word": "people", "pos": "NOUN", "index": 12}]}
+{"uid": "d0209-s006", "missing": [{"word": "people", "pos": "NOUN", "index": 10}]}
+{"uid": "d0209-s008", "missing": [{"word": "such", "pos": "ADJ", "index": 12}]}
+{"uid": "d0209-s015", "missing": [{"word": "realm", "pos": "NOUN", "index": 16}, {"word": "called", "pos": "VERB", "index": 17}]}
+{"uid": "d0209-s016", "missing": [{"word": "spirits", "pos": "NOUN", "index": 10}, {"word": "spirits", "pos": "NOUN", "index": 16}]}
+{"uid": "d0209-s017", "missing": [{"word": "people", "pos": "NOUN", "index": 3}, {"word": "such", "pos": "ADJ", "index": 12}]}
+{"uid": "d0209-s018", "missing": [{"word": "people", "pos": "NOUN", "index": 3}]}
+{"uid": "d0210-s001", "missing": [{"word": "MRO", "pos": "PROPN", "index": 7}]}
+{"uid": "d0210-s003", "missing": [{"word": "conduct", "pos": "VERB", "index": 12}]}
+{"uid": "d0210-s005", "missing": [{"word": "JPL", "pos": "PROPN", "index": 35}]}
+{"uid": "d0210-s007", "missing": [{"word": "conducted", "pos": "VERB", "index": 16}]}
+{"uid": "d0210-s009", "missing": [{"word": "craft", "pos": "NOUN", "index": 22}]}
+{"uid": "d0210-s011", "missing": [{"word": "spend", "pos": "VERB", "index": 9}]}
+{"uid": "d0213-s009", "missing": [{"word": "including", "pos": "VERB", "index": 11}]}
+{"uid": "d0214-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 9}]}
+{"uid": "d0214-s014", "missing": [{"word": "causing", "pos": "VERB", "index": 23}]}
+{"uid": "d0214-s015", "missing": [{"word": "none", "pos": "NOUN", "index": 26}]}
+{"uid": "d0214-s016", "missing": [{"word": "feeling", "pos": "VERB", "index": 8}]}
+{"uid": "d0215-s001", "missing": [{"word": "called", "pos": "VERB", "index": 7}]}
+{"uid": "d0215-s004", "missing": [{"word": "started", "pos": "VERB", "index": 6}]}
+{"uid": "d0215-s006", "missing": [{"word": "œDonâ", "pos": "PROPN", "index": 6}]}
+{"uid": "d0217-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 4}, {"word": "called", "pos": "VERB", "index": 5}]}
+{"uid": "d0217-s005", "missing": [{"word": "Benny", "pos": "PROPN", "index": 6}]}
+{"uid": "d0217-s012", "missing": [{"word": "many", "pos": "ADJ", "index": 18}]}
+{"uid": "d0217-s013", "missing": [{"word": "piles", "pos": "NOUN", "index": 5}, {"word": "single", "pos": "ADJ", "index": 15}]}
+{"uid": "d0218-s022", "missing": [{"word": "such", "pos": "ADJ", "index": 11}]}
+{"uid": "d0218-s030", "missing": [{"word": "talent", "pos": "NOUN", "index": 20}, {"word": "show", "pos": "NOUN", "index": 21}]}
+{"uid": "d0218-s033", "missing": [{"word": "bound", "pos": "VERB", "index": 9}, {"word": "leaves", "pos": "VERB", "index": 20}]}
+{"uid": "d0219-s002", "missing": [{"word": "performed", "pos": "VERB", "index": 16}]}
+{"uid": "d0219-s003", "missing": [{"word": "sex", "pos": "NOUN", "index": 4}]}
+{"uid": "d0223-s001", "missing": [{"word": "hundreds", "pos": "NOUN", "index": 15}, {"word": "thousands", "pos": "NOUN", "index": 17}]}
+{"uid": "d0223-s004", "missing": [{"word": "such", "pos": "ADJ", "index": 14}]}
+{"uid": "d0225-s001", "missing": [{"word": "call", "pos": "VERB", "index": 31}]}
+{"uid": "d0225-s005", "missing": [{"word": "regarding", "pos": "VERB", "index": 16}]}
+{"uid": "d0225-s007", "missing": [{"word": "raised", "pos": "VERB", "index": 2}]}
+{"uid": "d0225-s008", "missing": [{"word": "much", "pos": "ADJ", "index": 17}]}
+{"uid": "d0225-s009", "missing": [{"word": "sake", "pos": "NOUN", "index": 17}]}
+{"uid": "d0226-s003", "missing": [{"word": "qualities", "pos": "NOUN", "index": 17}]}
+{"uid": "d0226-s006", "missing": [{"word": "code", "pos": "NOUN", "index": 14}]}
+{"uid": "d0226-s008", "missing": [{"word": "potential", "pos": "ADJ", "index": 9}]}
+{"uid": "d0226-s011", "missing": [{"word": "regarding", "pos": "VERB", "index": 18}]}
+{"uid": "d0226-s015", "missing": [{"word": "night", "pos": "NOUN", "index": 5}]}
+{"uid": "d0226-s016", "missing": [{"word": "case", "pos": "NOUN", "index": 6}]}
+{"uid": "d0226-s018", "missing": [{"word": "Most", "pos": "ADJ", "index": 1}]}
+{"uid": "d0231-s001", "missing": [{"word": "city", "pos": "NOUN", "index": 4}]}
+{"uid": "d0231-s002", "missing": [{"word": "news", "pos": "NOUN", "index": 4}]}
+{"uid": "d0231-s005", "missing": [{"word": "open", "pos": "VERB", "index": 23}]}
+{"uid": "d0231-s011", "missing": [{"word": "states", "pos": "NOUN", "index": 2}]}
+{"uid": "d0232-s006", "missing": [{"word": "ISIS", "pos": "PROPN", "index": 32}]}
+{"uid": "d0232-s008", "missing": [{"word": "third", "pos": "NOUN", "index": 16}]}
+{"uid": "d0235-s001", "missing": [{"word": "heart", "pos": "NOUN", "index": 3}]}
+{"uid": "d0235-s017", "missing": [{"word": "others", "pos": "NOUN", "index": 15}]}
+{"uid": "d0235-s019", "missing": [{"word": "dear", "pos": "ADJ", "index": 4}, {"word": "reader", "pos": "NOUN", "index": 5}]}
+{"uid": "d0238-s008", "missing": [{"word": "following", "pos": "VERB", "index": 18}, {"word": "effect", "pos": "NOUN", "index": 26}]}
+{"uid": "d0238-s009", "missing": [{"word": "addition", "pos": "NOUN", "index": 2}, {"word": "league", "pos": "NOUN", "index": 5}]}
+{"uid": "d0240-s002", "missing": [{"word": "CEERI", "pos": "PROPN", "index": 16}]}
+{"uid": "d0240-s004", "missing": [{"word": "CEERI", "pos": "PROPN", "index": 30}]}
+{"uid": "d0240-s005", "missing": [{"word": "stint", "pos": "NOUN", "index": 67}]}
+{"uid": "d0242-s002", "missing": [{"word": "people", "pos": "NOUN", "index": 10}]}
+{"uid": "d0243-s002", "missing": [{"word": "people", "pos": "NOUN", "index": 8}]}
+{"uid": "d0243-s006", "missing": [{"word": "Operator", "pos": "PROPN", "index": 16}]}
+{"uid": "d0243-s012", "missing": [{"word": "final", "pos": "ADJ", "index": 30}, {"word": "destination", "pos": "NOUN", "index": 31}]}
+{"uid": "d0243-s026", "missing": [{"word": "sense", "pos": "NOUN", "index": 15}]}
+{"uid": "d0243-s027", "missing": [{"word": "Several", "pos": "ADJ", "index": 1}, {"word": "most", "pos": "ADJ", "index": 13}]}
+{"uid": "d0244-s001", "missing": [{"word": "place", "pos": "NOUN", "index": 56}]}
+{"uid": "d0246-s003", "missing": [{"word": "others", "pos": "NOUN", "index": 57}]}
+{"uid": "d0246-s005", "missing": [{"word": "called", "pos": "VERB", "index": 20}]}
+{"uid": "d0246-s007", "missing": [{"word": "began", "pos": "VERB", "index": 6}]}
+{"uid": "d0246-s012", "missing": [{"word": "other", "pos": "ADJ", "index": 8}]}
+{"uid": "d0246-s014", "missing": [{"word": "people", "pos": "NOUN", "index": 22}]}
+{"uid": "d0246-s022", "missing": [{"word": "lead", "pos": "NOUN", "index": 10}]}
+{"uid": "d0247-s005", "missing": [{"word": "Republic", "pos": "PROPN", "index": 16}]}
+{"uid": "d0247-s006", "missing": [{"word": "most", "pos": "ADJ", "index": 30}]}
+{"uid": "d0247-s007", "missing": [{"word": "last", "pos": "ADJ", "index": 13}]}
+{"uid": "d0247-s008", "missing": [{"word": "construction", "pos": "NOUN", "index": 16}]}
+{"uid": "d0247-s009", "missing": [{"word": "grounds", "pos": "NOUN", "index": 10}]}
+{"uid": "d0248-s011", "missing": [{"word": "felt", "pos": "VERB", "index": 4}]}
+{"uid": "d0249-s001", "missing": [{"word": "city", "pos": "NOUN", "index": 9}]}
+{"uid": "d0249-s004", "missing": [{"word": "lay", "pos": "VERB", "index": 12}]}
+{"uid": "d0249-s006", "missing": [{"word": "man", "pos": "NOUN", "index": 3}]}
+{"uid": "d0249-s009", "missing": [{"word": "dear", "pos": "ADJ", "index": 10}, {"word": "friend", "pos": "NOUN", "index": 11}, {"word": "own", "pos": "ADJ", "index": 21}]}
+{"uid": "d0249-s011", "missing": [{"word": "other", "pos": "ADJ", "index": 20}]}
+{"uid": "d0249-s014", "missing": [{"word": "conducting", "pos": "VERB", "index": 22}]}
+{"uid": "d0249-s016", "missing": [{"word": "such", "pos": "ADJ", "index": 35}]}
+{"uid": "d0251-s008", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0251-s013", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 11}]}
+{"uid": "d0251-s015", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 1}, {"word": "according", "pos": "VERB", "index": 10}]}
+{"uid": "d0251-s017", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 3}]}
+{"uid": "d0251-s018", "missing": [{"word": "found", "pos": "VERB", "index": 15}]}
+{"uid": "d0251-s024", "missing": [{"word": "feeling", "pos": "NOUN", "index": 8}]}
+{"uid": "d0252-s002", "missing": [{"word": "spelled", "pos": "VERB", "index": 4}, {"word": "Sinjah", "pos": "PROPN", "index": 5}]}
+{"uid": "d0252-s006", "missing": [{"word": "such", "pos": "ADJ", "index": 11}]}
+{"uid": "d0257-s001", "missing": [{"word": "age", "pos": "NOUN", "index": 8}, {"word": "according", "pos": "VERB", "index": 12}]}
+{"uid": "d0257-s011", "missing": [{"word": "being", "pos": "NOUN", "index": 48}]}
+{"uid": "d0257-s015", "missing": [{"word": "many", "pos": "ADJ", "index": 42}]}
+{"uid": "d0262-s001", "missing": [{"word": "ages", "pos": "NOUN", "index": 18}]}
+{"uid": "d0262-s002", "missing": [{"word": "more", "pos": "ADJ", "index": 10}]}
+{"uid": "d0262-s007", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0262-s011", "missing": [{"word": "able", "pos": "ADJ", "index": 15}]}
+{"uid": "d0262-s012", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0262-s018", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0262-s024", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0262-s027", "missing": [{"word": "such", "pos": "ADJ", "index": 5}]}
+{"uid": "d0262-s029", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0262-s033", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0262-s039", "missing": [{"word": "Afterall", "pos": "PROPN", "index": 1}]}
+{"uid": "d0264-s012", "missing": [{"word": "more", "pos": "ADJ", "index": 21}]}
+{"uid": "d0265-s001", "missing": [{"word": "late", "pos": "ADJ", "index": 28}]}
+{"uid": "d0265-s005", "missing": [{"word": "deliver", "pos": "VERB", "index": 17}]}
+{"uid": "d0265-s010", "missing": [{"word": "favour", "pos": "NOUN", "index": 5}, {"word": "formed", "pos": "VERB", "index": 14}]}
+{"uid": "d0265-s011", "missing": [{"word": "Operation", "pos": "PROPN", "index": 3}, {"word": "early", "pos": "ADJ", "index": 12}]}
+{"uid": "d0266-s006", "missing": [{"word": "own", "pos": "ADJ", "index": 26}]}
+{"uid": "d0266-s011", "missing": [{"word": "Armed", "pos": "VERB", "index": 1}, {"word": "pair", "pos": "NOUN", "index": 4}]}
+{"uid": "d0266-s013", "missing": [{"word": "regarding", "pos": "VERB", "index": 22}]}
+{"uid": "d0266-s018", "missing": [{"word": "none", "pos": "NOUN", "index": 15}, {"word": "other", "pos": "ADJ", "index": 16}, {"word": "happened", "pos": "VERB", "index": 30}]}
+{"uid": "d0266-s019", "missing": [{"word": "morning", "pos": "NOUN", "index": 10}]}
+{"uid": "d0266-s021", "missing": [{"word": "turns", "pos": "VERB", "index": 3}]}
+{"uid": "d0266-s022", "missing": [{"word": "provided", "pos": "VERB", "index": 20}]}
+{"uid": "d0266-s025", "missing": [{"word": "full", "pos": "ADJ", "index": 10}]}
+{"uid": "d0267-s002", "missing": [{"word": "years", "pos": "NOUN", "index": 5}]}
+{"uid": "d0270-s004", "missing": [{"word": "feel", "pos": "VERB", "index": 11}]}
+{"uid": "d0271-s006", "missing": [{"word": "old", "pos": "ADJ", "index": 9}]}
+{"uid": "d0271-s008", "missing": [{"word": "group", "pos": "NOUN", "index": 16}]}
+{"uid": "d0271-s012", "missing": [{"word": "quarter", "pos": "NOUN", "index": 4}]}
+{"uid": "d0271-s016", "missing": [{"word": "album", "pos": "NOUN", "index": 3}]}
+{"uid": "d0273-s003", "missing": [{"word": "surrounded", "pos": "VERB", "index": 3}]}
+{"uid": "d0273-s010", "missing": [{"word": "position", "pos": "NOUN", "index": 7}]}
+{"uid": "d0276-s001", "missing": [{"word": "likely", "pos": "ADJ", "index": 28}]}
+{"uid": "d0276-s006", "missing": [{"word": "to-1", "pos": "NOUN", "index": 14}]}
+{"uid": "d0276-s009", "missing": [{"word": "speaking", "pos": "VERB", "index": 7}, {"word": "condition", "pos": "NOUN", "index": 9}]}
+{"uid": "d0276-s015", "missing": [{"word": "According", "pos": "VERB", "index": 1}, {"word": "total", "pos": "NOUN", "index": 10}]}
+{"uid": "d0276-s021", "missing": [{"word": "likely", "pos": "ADJ", "index": 11}]}
+{"uid": "d0277-s001", "missing": [{"word": "LYYC", "pos": "NOUN", "index": 6}, {"word": "IYYF", "pos": "PROPN", "index": 24}]}
+{"uid": "d0277-s005", "missing": [{"word": "AMYY", "pos": "PROPN", "index": 11}]}
+{"uid": "d0277-s006", "missing": [{"word": "addition", "pos": "NOUN", "index": 2}, {"word": "WYYC", "pos": "NOUN", "index": 13}]}
+{"uid": "d0277-s007", "missing": [{"word": "IYYF", "pos": "PROPN", "index": 6}]}
+{"uid": "d0281-s001", "missing": [{"word": "occurring", "pos": "VERB", "index": 10}]}
+{"uid": "d0281-s004", "missing": [{"word": "Pang", "pos": "PROPN", "index": 27}]}
+{"uid": "d0282-s001", "missing": [{"word": "abbreviated", "pos": "VERB", "index": 11}, {"word": "BPI", "pos": "PROPN", "index": 13}, {"word": "responsible", "pos": "ADJ", "index": 27}]}
+{"uid": "d0282-s002", "missing": [{"word": "virtue", "pos": "NOUN", "index": 8}]}
+{"uid": "d0282-s004", "missing": [{"word": "concerning", "pos": "VERB", "index": 10}]}
+{"uid": "d0282-s005", "missing": [{"word": "series", "pos": "NOUN", "index": 4}]}
+{"uid": "d0283-s007", "missing": [{"word": "felt", "pos": "VERB", "index": 2}]}
+{"uid": "d0283-s017", "missing": [{"word": "felt", "pos": "VERB", "index": 2}]}
+{"uid": "d0285-s002", "missing": [{"word": "walk", "pos": "VERB", "index": 5}]}
+{"uid": "d0285-s005", "missing": [{"word": "including", "pos": "VERB", "index": 10}]}
+{"uid": "d0285-s012", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0285-s020", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "guideline", "pos": "NOUN", "index": 2}]}
+{"uid": "d0285-s023", "missing": [{"word": "mechanics", "pos": "NOUN", "index": 2}, {"word": "such", "pos": "ADJ", "index": 8}]}
+{"uid": "d0285-s024", "missing": [{"word": "agency", "pos": "NOUN", "index": 2}]}
+{"uid": "d0285-s025", "missing": [{"word": "Balance", "pos": "NOUN", "index": 1}]}
+{"uid": "d0285-s026", "missing": [{"word": "Iterative", "pos": "NOUN", "index": 1}, {"word": "development", "pos": "NOUN", "index": 2}]}
+{"uid": "d0285-s028", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0285-s032", "missing": [{"word": "IPs", "pos": "PROPN", "index": 7}]}
+{"uid": "d0285-s033", "missing": [{"word": "presenting", "pos": "VERB", "index": 3}, {"word": "game", "pos": "NOUN", "index": 15}]}
+{"uid": "d0285-s035", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "guideline", "pos": "NOUN", "index": 2}]}
+{"uid": "d0285-s039", "missing": [{"word": "social", "pos": "ADJ", "index": 11}, {"word": "such", "pos": "ADJ", "index": 14}]}
+{"uid": "d0285-s043", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}, {"word": "expressing", "pos": "VERB", "index": 15}]}
+{"uid": "d0285-s044", "missing": [{"word": "video", "pos": "NOUN", "index": 4}]}
+{"uid": "d0285-s045", "missing": [{"word": "video", "pos": "NOUN", "index": 45}]}
+{"uid": "d0286-s013", "missing": [{"word": "regarding", "pos": "VERB", "index": 14}]}
+{"uid": "d0286-s020", "missing": [{"word": "Finnish", "pos": "PROPN", "index": 3}, {"word": "own", "pos": "ADJ", "index": 21}]}
+{"uid": "d0286-s021", "missing": [{"word": "Combined", "pos": "VERB", "index": 1}]}
+{"uid": "d0286-s025", "missing": [{"word": "centered", "pos": "VERB", "index": 17}]}
+{"uid": "d0286-s026", "missing": [{"word": "Sami", "pos": "PROPN", "index": 3}, {"word": "Sami", "pos": "PROPN", "index": 9}, {"word": "people", "pos": "NOUN", "index": 30}]}
+{"uid": "d0286-s030", "missing": [{"word": "armed", "pos": "VERB", "index": 3}]}
+{"uid": "d0289-s001", "missing": [{"word": "held", "pos": "VERB", "index": 16}]}
+{"uid": "d0290-s001", "missing": [{"word": "ran", "pos": "VERB", "index": 22}, {"word": "home", "pos": "NOUN", "index": 26}]}
+{"uid": "d0290-s008", "missing": [{"word": "mates", "pos": "NOUN", "index": 12}]}
+{"uid": "d0290-s013", "missing": [{"word": "sustained", "pos": "VERB", "index": 15}]}
+{"uid": "d0290-s014", "missing": [{"word": "race", "pos": "NOUN", "index": 6}, {"word": "trio", "pos": "NOUN", "index": 46}]}
+{"uid": "d0291-s009", "missing": [{"word": "such", "pos": "ADJ", "index": 6}]}
+{"uid": "d0291-s011", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0291-s014", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0291-s017", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0291-s023", "missing": [{"word": "example", "pos": "NOUN", "index": 2}]}
+{"uid": "d0291-s024", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0291-s029", "missing": [{"word": "mutual", "pos": "ADJ", "index": 18}]}
+{"uid": "d0291-s032", "missing": [{"word": "placing", "pos": "VERB", "index": 3}]}
+{"uid": "d0291-s033", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0291-s037", "missing": [{"word": "togethers", "pos": "NOUN", "index": 4}]}
+{"uid": "d0291-s041", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0293-s005", "missing": [{"word": "quarters", "pos": "NOUN", "index": 52}, {"word": "third", "pos": "ADJ", "index": 56}, {"word": "followed", "pos": "VERB", "index": 109}]}
+{"uid": "d0293-s008", "missing": [{"word": "side", "pos": "NOUN", "index": 138}]}
+{"uid": "d0294-s002", "missing": [{"word": "dumbbell", "pos": "NOUN", "index": 10}, {"word": "bench", "pos": "NOUN", "index": 11}, {"word": "press", "pos": "NOUN", "index": 12}, {"word": "dumbbell", "pos": "PROPN", "index": 19}, {"word": "press", "pos": "NOUN", "index": 20}]}
+{"uid": "d0294-s014", "missing": [{"word": "focusing", "pos": "VERB", "index": 19}]}
+{"uid": "d0294-s018", "missing": [{"word": "facing", "pos": "VERB", "index": 18}]}
+{"uid": "d0294-s025", "missing": [{"word": "reps", "pos": "NOUN", "index": 11}]}
+{"uid": "d0294-s033", "missing": [{"word": "reps", "pos": "NOUN", "index": 11}]}
+{"uid": "d0295-s006", "missing": [{"word": "point", "pos": "NOUN", "index": 10}]}
+{"uid": "d0295-s029", "missing": [{"word": "member", "pos": "NOUN", "index": 13}]}
+{"uid": "d0295-s030", "missing": [{"word": "News", "pos": "PROPN", "index": 11}]}
+{"uid": "d0295-s032", "missing": [{"word": "News", "pos": "PROPN", "index": 22}]}
+{"uid": "d0295-s034", "missing": [{"word": "regarding", "pos": "VERB", "index": 17}]}
+{"uid": "d0295-s036", "missing": [{"word": "News", "pos": "PROPN", "index": 15}, {"word": "period", "pos": "NOUN", "index": 23}]}
+{"uid": "d0296-s021", "missing": [{"word": "turn", "pos": "NOUN", "index": 5}]}
+{"uid": "d0298-s001", "missing": [{"word": "tag", "pos": "NOUN", "index": 14}]}
+{"uid": "d0298-s011", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0298-s025", "missing": [{"word": "Embellish", "pos": "ADJ", "index": 1}, {"word": "Optional", "pos": "PROPN", "index": 3}]}
+{"uid": "d0298-s026", "missing": [{"word": "means", "pos": "NOUN", "index": 13}]}
+{"uid": "d0305-s005", "missing": [{"word": "counts", "pos": "NOUN", "index": 7}]}
+{"uid": "d0305-s007", "missing": [{"word": "city", "pos": "NOUN", "index": 9}]}
+{"uid": "d0306-s005", "missing": [{"word": "numerous", "pos": "ADJ", "index": 29}]}
+{"uid": "d0306-s007", "missing": [{"word": "leading", "pos": "VERB", "index": 25}]}
+{"uid": "d0306-s010", "missing": [{"word": "based", "pos": "VERB", "index": 11}, {"word": "own", "pos": "ADJ", "index": 14}, {"word": "undergo", "pos": "VERB", "index": 22}, {"word": "due", "pos": "ADJ", "index": 26}]}
+{"uid": "d0307-s008", "missing": [{"word": "including", "pos": "VERB", "index": 10}]}
+{"uid": "d0309-s011", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0309-s015", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0309-s020", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0309-s023", "missing": [{"word": "such", "pos": "ADJ", "index": 5}]}
+{"uid": "d0309-s028", "missing": [{"word": "Optional", "pos": "PROPN", "index": 1}, {"word": "Enhancement", "pos": "PROPN", "index": 2}]}
+{"uid": "d0310-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 11}]}
+{"uid": "d0310-s018", "missing": [{"word": "level", "pos": "NOUN", "index": 16}]}
+{"uid": "d0310-s020", "missing": [{"word": "offering", "pos": "VERB", "index": 24}]}
+{"uid": "d0310-s026", "missing": [{"word": "derived", "pos": "VERB", "index": 7}]}
+{"uid": "d0310-s028", "missing": [{"word": "place", "pos": "NOUN", "index": 11}]}
+{"uid": "d0310-s030", "missing": [{"word": "people", "pos": "NOUN", "index": 2}]}
+{"uid": "d0310-s031", "missing": [{"word": "fueled", "pos": "VERB", "index": 13}]}
+{"uid": "d0311-s006", "missing": [{"word": "JPL", "pos": "PROPN", "index": 6}]}
+{"uid": "d0314-s001", "missing": [{"word": "channel", "pos": "NOUN", "index": 5}]}
+{"uid": "d0314-s011", "missing": [{"word": "ran", "pos": "VERB", "index": 3}]}
+{"uid": "d0314-s017", "missing": [{"word": "month", "pos": "NOUN", "index": 14}]}
+{"uid": "d0316-s001", "missing": [{"word": "place", "pos": "NOUN", "index": 22}]}
+{"uid": "d0316-s009", "missing": [{"word": "hosted", "pos": "ADJ", "index": 5}]}
+{"uid": "d0316-s010", "missing": [{"word": "such", "pos": "ADJ", "index": 5}]}
+{"uid": "d0320-s001", "missing": [{"word": "town", "pos": "NOUN", "index": 21}]}
+{"uid": "d0320-s002", "missing": [{"word": "English", "pos": "PROPN", "index": 9}, {"word": "Cherokee", "pos": "PROPN", "index": 11}]}
+{"uid": "d0320-s004", "missing": [{"word": "connection", "pos": "NOUN", "index": 8}]}
+{"uid": "d0320-s009", "missing": [{"word": "According", "pos": "VERB", "index": 1}, {"word": "become", "pos": "VERB", "index": 18}]}
+{"uid": "d0321-s009", "missing": [{"word": "case", "pos": "NOUN", "index": 3}]}
+{"uid": "d0322-s006", "missing": [{"word": "position", "pos": "NOUN", "index": 14}]}
+{"uid": "d0325-s005", "missing": [{"word": "possible", "pos": "ADJ", "index": 5}]}
+{"uid": "d0325-s007", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0325-s010", "missing": [{"word": "muscle", "pos": "NOUN", "index": 9}]}
+{"uid": "d0325-s014", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}, {"word": "including", "pos": "VERB", "index": 12}]}
+{"uid": "d0325-s017", "missing": [{"word": "such", "pos": "ADJ", "index": 11}]}
+{"uid": "d0325-s019", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0325-s021", "missing": [{"word": "such", "pos": "ADJ", "index": 9}]}
+{"uid": "d0325-s023", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}, {"word": "total", "pos": "ADJ", "index": 11}, {"word": "amount", "pos": "NOUN", "index": 12}, {"word": "lifted", "pos": "VERB", "index": 13}]}
+{"uid": "d0325-s028", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0325-s030", "missing": [{"word": "including", "pos": "VERB", "index": 12}]}
+{"uid": "d0325-s033", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0325-s036", "missing": [{"word": "factors", "pos": "NOUN", "index": 25}]}
+{"uid": "d0325-s037", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0328-s001", "missing": [{"word": "known", "pos": "VERB", "index": 15}, {"word": "television", "pos": "NOUN", "index": 22}, {"word": "series", "pos": "NOUN", "index": 23}]}
+{"uid": "d0328-s005", "missing": [{"word": "long", "pos": "ADJ", "index": 14}]}
+{"uid": "d0328-s010", "missing": [{"word": "Find", "pos": "VERB", "index": 1}]}
+{"uid": "d0328-s015", "missing": [{"word": "confines", "pos": "NOUN", "index": 14}]}
+{"uid": "d0328-s017", "missing": [{"word": "provide", "pos": "VERB", "index": 4}]}
+{"uid": "d0328-s023", "missing": [{"word": "top", "pos": "NOUN", "index": 2}]}
+{"uid": "d0328-s025", "missing": [{"word": "found", "pos": "VERB", "index": 14}]}
+{"uid": "d0329-s001", "missing": [{"word": "artist", "pos": "NOUN", "index": 10}]}
+{"uid": "d0332-s007", "missing": [{"word": "issue", "pos": "NOUN", "index": 51}]}
+{"uid": "d0334-s013", "missing": [{"word": "people", "pos": "NOUN", "index": 14}]}
+{"uid": "d0336-s017", "missing": [{"word": "such", "pos": "ADJ", "index": 8}]}
+{"uid": "d0340-s006", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0340-s010", "missing": [{"word": "Key", "pos": "PROPN", "index": 1}, {"word": "Guideline", "pos": "PROPN", "index": 2}]}
+{"uid": "d0340-s013", "missing": [{"word": "such", "pos": "ADJ", "index": 5}, {"word": "force", "pos": "NOUN", "index": 10}]}
+{"uid": "d0340-s015", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0340-s019", "missing": [{"word": "example", "pos": "NOUN", "index": 2}]}
+{"uid": "d0340-s021", "missing": [{"word": "Key", "pos": "PROPN", "index": 1}, {"word": "Guideline", "pos": "PROPN", "index": 2}]}
+{"uid": "d0340-s025", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0340-s026", "missing": [{"word": "Example", "pos": "NOUN", "index": 1}]}
+{"uid": "d0340-s028", "missing": [{"word": "left", "pos": "VERB", "index": 10}]}
+{"uid": "d0340-s029", "missing": [{"word": "Key", "pos": "PROPN", "index": 1}, {"word": "Guideline", "pos": "PROPN", "index": 2}, {"word": "case", "pos": "NOUN", "index": 14}]}
+{"uid": "d0341-s001", "missing": [{"word": "able", "pos": "ADJ", "index": 4}, {"word": "based", "pos": "VERB", "index": 47}, {"word": "structure", "pos": "NOUN", "index": 47}]}
+{"uid": "d0342-s003", "missing": [{"word": "individuals", "pos": "NOUN", "index": 8}]}
+{"uid": "d0342-s004", "missing": [{"word": "according", "pos": "VERB", "index": 16}]}
+{"uid": "d0342-s009", "missing": [{"word": "considered", "pos": "VERB", "index": 13}]}
+{"uid": "d0343-s005", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 4}]}
+{"uid": "d0343-s006", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 1}, {"word": "Smart", "pos": "PROPN", "index": 3}, {"word": "smiling", "pos": "VERB", "index": 6}]}
+{"uid": "d0343-s020", "missing": [{"word": "Mrs", "pos": "PROPN", "index": 5}]}
+{"uid": "d0345-s006", "missing": [{"word": "human", "pos": "ADJ", "index": 8}, {"word": "people", "pos": "NOUN", "index": 16}]}
+{"uid": "d0345-s007", "missing": [{"word": "question", "pos": "NOUN", "index": 15}]}
+{"uid": "d0345-s010", "missing": [{"word": "Facial", "pos": "PROPN", "index": 1}, {"word": "Expressions", "pos": "PROPN", "index": 2}]}
+{"uid": "d0345-s011", "missing": [{"word": "Physical", "pos": "ADJ", "index": 1}]}
+{"uid": "d0345-s012", "missing": [{"word": "Posture", "pos": "NOUN", "index": 1}, {"word": "actions", "pos": "NOUN", "index": 21}]}
+{"uid": "d0345-s013", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0345-s016", "missing": [{"word": "Frequency", "pos": "PROPN", "index": 1}, {"word": "Interaction", "pos": "PROPN", "index": 3}]}
+{"uid": "d0345-s017", "missing": [{"word": "Conversation", "pos": "PROPN", "index": 3}, {"word": "other", "pos": "ADJ", "index": 22}]}
+{"uid": "d0345-s018", "missing": [{"word": "Skills", "pos": "PROPN", "index": 2}, {"word": "such", "pos": "ADJ", "index": 7}]}
+{"uid": "d0345-s019", "missing": [{"word": "Voice", "pos": "PROPN", "index": 3}]}
+{"uid": "d0345-s020", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0345-s024", "missing": [{"word": "Flirting", "pos": "VERB", "index": 1}]}
+{"uid": "d0345-s025", "missing": [{"word": "Nervousness", "pos": "NOUN", "index": 1}]}
+{"uid": "d0345-s026", "missing": [{"word": "Attention", "pos": "NOUN", "index": 1}]}
+{"uid": "d0345-s028", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}, {"word": "such", "pos": "ADJ", "index": 11}]}
+{"uid": "d0345-s030", "missing": [{"word": "Level", "pos": "PROPN", "index": 2}, {"word": "feel", "pos": "VERB", "index": 8}, {"word": "compared", "pos": "VERB", "index": 11}, {"word": "others", "pos": "NOUN", "index": 13}]}
+{"uid": "d0345-s032", "missing": [{"word": "parties", "pos": "NOUN", "index": 12}]}
+{"uid": "d0345-s033", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0345-s035", "missing": [{"word": "question", "pos": "NOUN", "index": 10}]}
+{"uid": "d0345-s039", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "PROPN", "index": 2}]}
+{"uid": "d0345-s044", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0346-s002", "missing": [{"word": "degree", "pos": "NOUN", "index": 5}, {"word": "amount", "pos": "NOUN", "index": 21}]}
+{"uid": "d0346-s006", "missing": [{"word": "order", "pos": "NOUN", "index": 30}]}
+{"uid": "d0346-s007", "missing": [{"word": "individuals", "pos": "NOUN", "index": 24}]}
+{"uid": "d0346-s013", "missing": [{"word": "example", "pos": "NOUN", "index": 6}]}
+{"uid": "d0347-s003", "missing": [{"word": "likely", "pos": "ADJ", "index": 20}]}
+{"uid": "d0347-s005", "missing": [{"word": "depending", "pos": "VERB", "index": 17}]}
+{"uid": "d0347-s008", "missing": [{"word": "much", "pos": "ADJ", "index": 12}, {"word": "form", "pos": "NOUN", "index": 21}]}
+{"uid": "d0349-s001", "missing": [{"word": "Falling", "pos": "VERB", "index": 1}]}
+{"uid": "d0349-s003", "missing": [{"word": "falling", "pos": "VERB", "index": 11}]}
+{"uid": "d0349-s004", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0349-s005", "missing": [{"word": "first", "pos": "ADJ", "index": 26}, {"word": "place", "pos": "NOUN", "index": 27}]}
+{"uid": "d0349-s008", "missing": [{"word": "Key", "pos": "PROPN", "index": 1}, {"word": "Guideline", "pos": "PROPN", "index": 2}]}
+{"uid": "d0349-s010", "missing": [{"word": "including", "pos": "VERB", "index": 8}]}
+{"uid": "d0349-s012", "missing": [{"word": "Seek", "pos": "VERB", "index": 1}, {"word": "Professional", "pos": "ADJ", "index": 2}, {"word": "Help", "pos": "PROPN", "index": 3}, {"word": "Optional", "pos": "PROPN", "index": 5}, {"word": "Key", "pos": "PROPN", "index": 7}, {"word": "Tip", "pos": "NOUN", "index": 8}]}
+{"uid": "d0349-s016", "missing": [{"word": "Key", "pos": "PROPN", "index": 1}, {"word": "Guideline", "pos": "PROPN", "index": 2}]}
+{"uid": "d0349-s018", "missing": [{"word": "hold", "pos": "VERB", "index": 9}]}
+{"uid": "d0349-s020", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0349-s024", "missing": [{"word": "Key", "pos": "PROPN", "index": 1}, {"word": "Guideline", "pos": "PROPN", "index": 2}]}
+{"uid": "d0349-s027", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0349-s030", "missing": [{"word": "Key", "pos": "PROPN", "index": 1}, {"word": "Guideline", "pos": "PROPN", "index": 2}, {"word": "making", "pos": "NOUN", "index": 14}]}
+{"uid": "d0349-s032", "missing": [{"word": "moving", "pos": "VERB", "index": 20}]}
+{"uid": "d0349-s033", "missing": [{"word": "free", "pos": "ADJ", "index": 2}]}
+{"uid": "d0350-s012", "missing": [{"word": "Key", "pos": "ADJ", "index": 1}, {"word": "Tip", "pos": "NOUN", "index": 2}]}
+{"uid": "d0350-s021", "missing": [{"word": "Guideline", "pos": "NOUN", "index": 1}]}
+{"uid": "d0350-s023", "missing": [{"word": "popping", "pos": "VERB", "index": 9}]}
+{"uid": "d0350-s027", "missing": [{"word": "Riding", "pos": "VERB", "index": 1}]}
+{"uid": "d0351-s001", "missing": [{"word": "soap", "pos": "NOUN", "index": 12}]}
+{"uid": "d0351-s005", "missing": [{"word": "Kristy", "pos": "PROPN", "index": 13}, {"word": "Wright", "pos": "PROPN", "index": 14}]}
+{"uid": "d0351-s013", "missing": [{"word": "James", "pos": "PROPN", "index": 6}]}
+{"uid": "d0351-s014", "missing": [{"word": "following", "pos": "VERB", "index": 9}]}
+{"uid": "d0351-s015", "missing": [{"word": "Isla", "pos": "PROPN", "index": 33}, {"word": "Fisher", "pos": "PROPN", "index": 34}]}
+{"uid": "d0351-s017", "missing": [{"word": "Kristy", "pos": "PROPN", "index": 9}, {"word": "Wright", "pos": "PROPN", "index": 10}]}
+{"uid": "d0351-s030", "missing": [{"word": "likely", "pos": "ADJ", "index": 7}]}
+{"uid": "d0351-s039", "missing": [{"word": "James", "pos": "PROPN", "index": 2}]}
+{"uid": "d0351-s041", "missing": [{"word": "Soap", "pos": "PROPN", "index": 3}, {"word": "ends", "pos": "VERB", "index": 22}]}
+{"uid": "d0351-s044", "missing": [{"word": "told", "pos": "VERB", "index": 4}]}
+{"uid": "d0351-s082", "missing": [{"word": "result", "pos": "NOUN", "index": 17}]}
+{"uid": "d0351-s085", "missing": [{"word": "Claire", "pos": "PROPN", "index": 10}, {"word": "Parradine", "pos": "PROPN", "index": 11}, {"word": "Nicole", "pos": "PROPN", "index": 18}, {"word": "Nabout", "pos": "PROPN", "index": 19}]}
+{"uid": "d0351-s089", "missing": [{"word": "caused", "pos": "VERB", "index": 13}, {"word": "Ben", "pos": "PROPN", "index": 18}, {"word": "Unwin", "pos": "PROPN", "index": 19}, {"word": "Lynne", "pos": "PROPN", "index": 40}]}
+{"uid": "d0351-s093", "missing": [{"word": "other", "pos": "ADJ", "index": 15}]}
+{"uid": "d0355-s013", "missing": [{"word": "other", "pos": "ADJ", "index": 13}]}
+{"uid": "d0357-s008", "missing": [{"word": "speed", "pos": "NOUN", "index": 9}]}
+{"uid": "d0357-s011", "missing": [{"word": "Sergeant", "pos": "PROPN", "index": 7}]}
+{"uid": "d0357-s013", "missing": [{"word": "Sergeant", "pos": "PROPN", "index": 11}]}
+{"uid": "d0357-s015", "missing": [{"word": "emergency", "pos": "NOUN", "index": 37}]}
+{"uid": "d0358-s002", "missing": [{"word": "PAs", "pos": "PROPN", "index": 27}]}
+{"uid": "d0358-s012", "missing": [{"word": "called", "pos": "VERB", "index": 13}]}
+{"uid": "d0358-s019", "missing": [{"word": "own", "pos": "ADJ", "index": 5}]}
+{"uid": "d0358-s020", "missing": [{"word": "food", "pos": "NOUN", "index": 19}]}
+{"uid": "d0358-s024", "missing": [{"word": "devoid", "pos": "ADJ", "index": 16}]}
+{"uid": "d0358-s025", "missing": [{"word": "flora", "pos": "NOUN", "index": 12}]}
+{"uid": "d0358-s026", "missing": [{"word": "following", "pos": "VERB", "index": 18}]}
+{"uid": "d0358-s031", "missing": [{"word": "making", "pos": "NOUN", "index": 8}]}
+{"uid": "d0360-s002", "missing": [{"word": "recording", "pos": "NOUN", "index": 21}, {"word": "victories", "pos": "NOUN", "index": 22}]}
+{"uid": "d0360-s008", "missing": [{"word": "included", "pos": "VERB", "index": 19}]}
+{"uid": "d0360-s013", "missing": [{"word": "old", "pos": "ADJ", "index": 10}, {"word": "debut", "pos": "NOUN", "index": 18}]}
+{"uid": "d0360-s015", "missing": [{"word": "old", "pos": "ADJ", "index": 11}]}
+{"uid": "d0360-s017", "missing": [{"word": "place", "pos": "NOUN", "index": 18}]}
+{"uid": "d0360-s019", "missing": [{"word": "opponents", "pos": "NOUN", "index": 7}, {"word": "only", "pos": "ADJ", "index": 27}]}
+{"uid": "d0360-s020", "missing": [{"word": "rest", "pos": "NOUN", "index": 25}]}
+{"uid": "d0360-s022", "missing": [{"word": "fact", "pos": "NOUN", "index": 17}]}
+{"uid": "d0360-s024", "missing": [{"word": "settled", "pos": "VERB", "index": 3}]}
+{"uid": "d0360-s029", "missing": [{"word": "odds", "pos": "NOUN", "index": 5}]}
+{"uid": "d0360-s030", "missing": [{"word": "old", "pos": "ADJ", "index": 12}]}
+{"uid": "d0360-s031", "missing": [{"word": "best", "pos": "ADJ", "index": 29}, {"word": "age", "pos": "NOUN", "index": 35}]}
+{"uid": "d0361-s002", "missing": [{"word": "TAITRA", "pos": "PROPN", "index": 12}]}
+{"uid": "d0361-s005", "missing": [{"word": "total", "pos": "NOUN", "index": 2}]}
+{"uid": "d0361-s006", "missing": [{"word": "order", "pos": "NOUN", "index": 10}, {"word": "including", "pos": "VERB", "index": 21}]}
+{"uid": "d0361-s007", "missing": [{"word": "addition", "pos": "NOUN", "index": 2}]}
+{"uid": "d0368-s002", "missing": [{"word": "month", "pos": "NOUN", "index": 28}]}
+{"uid": "d0368-s003", "missing": [{"word": "document", "pos": "NOUN", "index": 24}, {"word": "expected", "pos": "VERB", "index": 26}]}
+{"uid": "d0368-s005", "missing": [{"word": "left", "pos": "VERB", "index": 13}]}
+{"uid": "d0368-s008", "missing": [{"word": "Tăriceanu", "pos": "PROPN", "index": 8}]}
+{"uid": "d0369-s001", "missing": [{"word": "charge", "pos": "NOUN", "index": 17}]}
+{"uid": "d0369-s004", "missing": [{"word": "According", "pos": "VERB", "index": 1}]}
+{"uid": "d0369-s008", "missing": [{"word": "assailants", "pos": "NOUN", "index": 16}]}
+{"uid": "d0371-s002", "missing": [{"word": "same", "pos": "ADJ", "index": 3}]}
+{"uid": "d0371-s005", "missing": [{"word": "brought", "pos": "VERB", "index": 11}]}
+{"uid": "d0371-s007", "missing": [{"word": "pope", "pos": "NOUN", "index": 32}]}
+{"uid": "d0371-s008", "missing": [{"word": "reported", "pos": "VERB", "index": 5}]}
+{"uid": "d0371-s009", "missing": [{"word": "official", "pos": "ADJ", "index": 11}]}
+{"uid": "d0373-s020", "missing": [{"word": "history", "pos": "NOUN", "index": 23}]}
+{"uid": "d0373-s021", "missing": [{"word": "thanks", "pos": "NOUN", "index": 3}, {"word": "reader", "pos": "NOUN", "index": 17}]}
+{"uid": "d0373-s022", "missing": [{"word": "retrospect", "pos": "NOUN", "index": 2}]}
+{"uid": "d0376-s001", "missing": [{"word": "centimeters", "pos": "NOUN", "index": 37}]}
+{"uid": "d0376-s002", "missing": [{"word": "much", "pos": "ADJ", "index": 8}]}
+{"uid": "d0376-s003", "missing": [{"word": "hour", "pos": "NOUN", "index": 22}]}
+{"uid": "d0376-s004", "missing": [{"word": "ground", "pos": "NOUN", "index": 7}]}
+{"uid": "d0376-s008", "missing": [{"word": "city", "pos": "NOUN", "index": 26}]}
+{"uid": "d0376-s009", "missing": [{"word": "amount", "pos": "NOUN", "index": 3}]}
+{"uid": "d0376-s019", "missing": [{"word": "due", "pos": "ADJ", "index": 20}]}
+{"uid": "d0376-s024", "missing": [{"word": "rendering", "pos": "VERB", "index": 15}, {"word": "pair", "pos": "NOUN", "index": 35}]}
+{"uid": "d0377-s002", "missing": [{"word": "such", "pos": "ADJ", "index": 5}]}
+{"uid": "d0377-s008", "missing": [{"word": "based", "pos": "VERB", "index": 21}]}
+{"uid": "d0380-s001", "missing": [{"word": "help", "pos": "NOUN", "index": 34}]}
+{"uid": "d0380-s004", "missing": [{"word": "regarding", "pos": "VERB", "index": 28}]}
+{"uid": "d0380-s006", "missing": [{"word": "Door", "pos": "PROPN", "index": 21}]}
+{"uid": "d0380-s010", "missing": [{"word": "based", "pos": "VERB", "index": 14}]}
+{"uid": "d0380-s020", "missing": [{"word": "endless", "pos": "ADJ", "index": 25}]}
+{"uid": "d0390-s005", "missing": [{"word": "channel", "pos": "NOUN", "index": 35}, {"word": "KCWO", "pos": "PROPN", "index": 39}]}
+{"uid": "d0390-s009", "missing": [{"word": "station", "pos": "NOUN", "index": 19}]}
+{"uid": "d0390-s011", "missing": [{"word": "process", "pos": "NOUN", "index": 17}]}
+{"uid": "d0390-s013", "missing": [{"word": "FCC", "pos": "PROPN", "index": 9}]}
+{"uid": "d0390-s015", "missing": [{"word": "KCKM", "pos": "PROPN", "index": 33}]}
+{"uid": "d0390-s019", "missing": [{"word": "such", "pos": "ADJ", "index": 6}, {"word": "cities", "pos": "NOUN", "index": 7}]}
+{"uid": "d0390-s026", "missing": [{"word": "began", "pos": "VERB", "index": 12}]}
+{"uid": "d0390-s030", "missing": [{"word": "Monahans", "pos": "PROPN", "index": 9}, {"word": "Odessa", "pos": "PROPN", "index": 10}, {"word": "Midland", "pos": "PROPN", "index": 10}, {"word": "beset", "pos": "VERB", "index": 24}]}
+{"uid": "d0390-s032", "missing": [{"word": "move", "pos": "NOUN", "index": 41}]}
+{"uid": "d0390-s038", "missing": [{"word": "channel", "pos": "NOUN", "index": 11}]}
+{"uid": "d0390-s040", "missing": [{"word": "practice", "pos": "NOUN", "index": 18}, {"word": "top", "pos": "NOUN", "index": 30}]}
+{"uid": "d0390-s041", "missing": [{"word": "possible", "pos": "ADJ", "index": 41}, {"word": "unapproved", "pos": "ADJ", "index": 42}]}
+{"uid": "d0390-s043", "missing": [{"word": "sale", "pos": "NOUN", "index": 4}]}
+{"uid": "d0390-s044", "missing": [{"word": "law", "pos": "NOUN", "index": 7}]}
+{"uid": "d0390-s049", "missing": [{"word": "presenting", "pos": "VERB", "index": 7}, {"word": "much", "pos": "ADJ", "index": 20}]}
+{"uid": "d0390-s051", "missing": [{"word": "commission", "pos": "NOUN", "index": 19}]}
+{"uid": "d0390-s053", "missing": [{"word": "same", "pos": "ADJ", "index": 28}]}
+{"uid": "d0390-s062", "missing": [{"word": "unable", "pos": "ADJ", "index": 6}]}
+{"uid": "d0390-s063", "missing": [{"word": "cited", "pos": "VERB", "index": 32}, {"word": "causes", "pos": "NOUN", "index": 34}]}
+{"uid": "d0390-s068", "missing": [{"word": "next", "pos": "ADJ", "index": 3}, {"word": "including", "pos": "VERB", "index": 20}]}
+{"uid": "d0390-s069", "missing": [{"word": "station", "pos": "NOUN", "index": 30}]}
+{"uid": "d0435-s006", "missing": [{"word": "goal", "pos": "NOUN", "index": 26}]}
+{"uid": "d0435-s010", "missing": [{"word": "such", "pos": "ADJ", "index": 5}]}
+{"uid": "d0435-s011", "missing": [{"word": "nerve", "pos": "NOUN", "index": 14}]}
+{"uid": "d0435-s016", "missing": [{"word": "other", "pos": "ADJ", "index": 20}]}
+{"uid": "d0435-s039", "missing": [{"word": "VII", "pos": "PROPN", "index": 18}, {"word": "VIII", "pos": "PROPN", "index": 20}]}
+{"uid": "d0435-s045", "missing": [{"word": "VII", "pos": "PROPN", "index": 20}, {"word": "VIII", "pos": "PROPN", "index": 22}]}
+{"uid": "d0435-s047", "missing": [{"word": "result", "pos": "NOUN", "index": 3}]}
+{"uid": "d0435-s048", "missing": [{"word": "order", "pos": "NOUN", "index": 14}]}
+{"uid": "d0435-s057", "missing": [{"word": "present", "pos": "ADJ", "index": 13}]}
+{"uid": "d0435-s062", "missing": [{"word": "form", "pos": "VERB", "index": 21}]}
+{"uid": "d0435-s064", "missing": [{"word": "type", "pos": "NOUN", "index": 6}]}
+{"uid": "d0435-s065", "missing": [{"word": "response", "pos": "NOUN", "index": 17}]}
+{"uid": "d0435-s066", "missing": [{"word": "order", "pos": "NOUN", "index": 20}]}
+{"uid": "d0435-s072", "missing": [{"word": "example", "pos": "NOUN", "index": 2}, {"word": "occurs", "pos": "VERB", "index": 7}]}
+{"uid": "d0435-s075", "missing": [{"word": "process", "pos": "NOUN", "index": 20}, {"word": "called", "pos": "VERB", "index": 21}]}
+{"uid": "d0435-s077", "missing": [{"word": "evoked", "pos": "VERB", "index": 14}, {"word": "SCM", "pos": "PROPN", "index": 22}]}
+{"uid": "d0435-s080", "missing": [{"word": "vice", "pos": "NOUN", "index": 34}]}
+{"uid": "d0435-s081", "missing": [{"word": "self", "pos": "NOUN", "index": 16}]}
+{"uid": "d0435-s082", "missing": [{"word": "SOT", "pos": "PROPN", "index": 12}, {"word": "CDP", "pos": "PROPN", "index": 20}]}
+{"uid": "d0435-s084", "missing": [{"word": "plays", "pos": "VERB", "index": 10}, {"word": "play", "pos": "VERB", "index": 25}]}
+{"uid": "d0435-s085", "missing": [{"word": "terms", "pos": "NOUN", "index": 2}]}
+{"uid": "d0435-s089", "missing": [{"word": "enough", "pos": "ADJ", "index": 19}]}
+{"uid": "d0455-s001", "missing": [{"word": "world", "pos": "NOUN", "index": 9}]}
+{"uid": "d0455-s002", "missing": [{"word": "based", "pos": "VERB", "index": 25}]}
+{"uid": "d0455-s006", "missing": [{"word": "such", "pos": "ADJ", "index": 15}, {"word": "such", "pos": "ADJ", "index": 28}]}
+{"uid": "d0455-s007", "missing": [{"word": "including", "pos": "VERB", "index": 18}]}
+{"uid": "d0455-s008", "missing": [{"word": "function", "pos": "NOUN", "index": 8}]}
+{"uid": "d0455-s009", "missing": [{"word": "NIN", "pos": "PROPN", "index": 9}]}
+{"uid": "d0455-s013", "missing": [{"word": "VPNs", "pos": "NOUN", "index": 22}]}
+{"uid": "d0455-s020", "missing": [{"word": "Ayatollah", "pos": "PROPN", "index": 22}]}
+{"uid": "d0455-s027", "missing": [{"word": "example", "pos": "NOUN", "index": 8}]}
+{"uid": "d0455-s028", "missing": [{"word": "face", "pos": "VERB", "index": 13}]}
+{"uid": "d0455-s033", "missing": [{"word": "charge", "pos": "NOUN", "index": 11}]}
+{"uid": "d0455-s036", "missing": [{"word": "concerning", "pos": "VERB", "index": 8}]}
+{"uid": "d0455-s044", "missing": [{"word": "code", "pos": "NOUN", "index": 6}]}
+{"uid": "d0455-s048", "missing": [{"word": "present", "pos": "ADJ", "index": 23}]}
+{"uid": "d0455-s053", "missing": [{"word": "years", "pos": "NOUN", "index": 7}]}
+{"uid": "d0455-s060", "missing": [{"word": "example", "pos": "NOUN", "index": 5}]}
+{"uid": "d0455-s061", "missing": [{"word": "targeted", "pos": "VERB", "index": 30}, {"word": "regarding", "pos": "VERB", "index": 42}]}
+{"uid": "d0455-s063", "missing": [{"word": "press", "pos": "NOUN", "index": 26}]}
+{"uid": "d0455-s064", "missing": [{"word": "including", "pos": "VERB", "index": 25}]}
+{"uid": "d0455-s065", "missing": [{"word": "likely", "pos": "ADJ", "index": 15}]}
+{"uid": "d0455-s066", "missing": [{"word": "radio", "pos": "NOUN", "index": 6}]}
+{"uid": "d0455-s067", "missing": [{"word": "Voice", "pos": "PROPN", "index": 12}, {"word": "order", "pos": "NOUN", "index": 34}]}
+{"uid": "d0455-s068", "missing": [{"word": "Uncle", "pos": "PROPN", "index": 8}, {"word": "program", "pos": "NOUN", "index": 41}, {"word": "pet", "pos": "ADJ", "index": 44}, {"word": "air", "pos": "NOUN", "index": 53}]}
+{"uid": "d0455-s069", "missing": [{"word": "RSF", "pos": "PROPN", "index": 9}]}
+{"uid": "d0455-s070", "missing": [{"word": "media", "pos": "NOUN", "index": 11}, {"word": "such", "pos": "ADJ", "index": 13}]}
+{"uid": "d0455-s071", "missing": [{"word": "first", "pos": "ADJ", "index": 3}, {"word": "decade", "pos": "NOUN", "index": 4}, {"word": "21st", "pos": "ADJ", "index": 7}, {"word": "century", "pos": "NOUN", "index": 8}]}
+{"uid": "d0455-s076", "missing": [{"word": "such", "pos": "ADJ", "index": 9}]}
+{"uid": "d0455-s083", "missing": [{"word": "following", "pos": "VERB", "index": 5}]}
+{"uid": "d0455-s085", "missing": [{"word": "example", "pos": "NOUN", "index": 2}]}
+{"uid": "d0455-s087", "missing": [{"word": "example", "pos": "NOUN", "index": 2}]}
+{"uid": "d0459-s012", "missing": [{"word": "first", "pos": "ADJ", "index": 50}, {"word": "followed", "pos": "VERB", "index": 68}]}
+{"uid": "d0459-s014", "missing": [{"word": "regarding", "pos": "VERB", "index": 17}]}
+{"uid": "d0459-s015", "missing": [{"word": "injection", "pos": "NOUN", "index": 20}]}
+{"uid": "d0459-s017", "missing": [{"word": "great", "pos": "ADJ", "index": 16}, {"word": "bodily", "pos": "ADJ", "index": 17}, {"word": "fact", "pos": "NOUN", "index": 59}]}
+{"uid": "d0459-s024", "missing": [{"word": "matter", "pos": "NOUN", "index": 26}]}
+{"uid": "d0459-s025", "missing": [{"word": "corpus", "pos": "NOUN", "index": 27}, {"word": "result", "pos": "NOUN", "index": 33}]}
+{"uid": "d0459-s027", "missing": [{"word": "fact", "pos": "NOUN", "index": 14}]}
+{"uid": "d0459-s049", "missing": [{"word": "brought", "pos": "VERB", "index": 4}, {"word": "order", "pos": "NOUN", "index": 28}, {"word": "carrying", "pos": "VERB", "index": 38}]}
+{"uid": "d0459-s052", "missing": [{"word": "statute", "pos": "NOUN", "index": 37}, {"word": "supposed", "pos": "VERB", "index": 44}]}
+{"uid": "d0459-s056", "missing": [{"word": "process", "pos": "NOUN", "index": 25}]}
+{"uid": "d0467-s002", "missing": [{"word": "Michelle", "pos": "PROPN", "index": 19}, {"word": "Collins", "pos": "PROPN", "index": 20}]}
+{"uid": "d0467-s003", "missing": [{"word": "Witness", "pos": "PROPN", "index": 27}]}
+{"uid": "d0467-s007", "missing": [{"word": "Ben", "pos": "PROPN", "index": 13}, {"word": "Hardy", "pos": "PROPN", "index": 14}, {"word": "Hetti", "pos": "PROPN", "index": 20}, {"word": "Bywater", "pos": "PROPN", "index": 21}]}
+{"uid": "d0467-s008", "missing": [{"word": "established", "pos": "VERB", "index": 4}, {"word": "terms", "pos": "NOUN", "index": 22}, {"word": "Killed", "pos": "VERB", "index": 34}]}
+{"uid": "d0467-s010", "missing": [{"word": "Michelle", "pos": "PROPN", "index": 8}, {"word": "Collins", "pos": "PROPN", "index": 9}, {"word": "Dominic", "pos": "PROPN", "index": 15}, {"word": "Taylor", "pos": "PROPN", "index": 16}, {"word": "Adam", "pos": "PROPN", "index": 38}, {"word": "Woodyatt", "pos": "PROPN", "index": 39}]}
+{"uid": "d0467-s012", "missing": [{"word": "Diane", "pos": "PROPN", "index": 18}, {"word": "Langton", "pos": "PROPN", "index": 19}, {"word": "Nicola", "pos": "PROPN", "index": 26}, {"word": "Cowper", "pos": "PROPN", "index": 27}]}
+{"uid": "d0467-s016", "missing": [{"word": "old", "pos": "ADJ", "index": 6}]}
+{"uid": "d0467-s017", "missing": [{"word": "Ben", "pos": "PROPN", "index": 25}, {"word": "Hardy", "pos": "PROPN", "index": 26}]}
+{"uid": "d0467-s019", "missing": [{"word": "Steve", "pos": "PROPN", "index": 11}, {"word": "McFadden", "pos": "PROPN", "index": 12}, {"word": "Rudolph", "pos": "PROPN", "index": 27}, {"word": "Walker", "pos": "PROPN", "index": 28}]}
+{"uid": "d0467-s020", "missing": [{"word": "James", "pos": "PROPN", "index": 10}, {"word": "Forde", "pos": "PROPN", "index": 11}, {"word": "George", "pos": "PROPN", "index": 23}, {"word": "Sargeant", "pos": "PROPN", "index": 24}]}
+{"uid": "d0467-s023", "missing": [{"word": "Luisa", "pos": "PROPN", "index": 10}, {"word": "Bradshaw", "pos": "PROPN", "index": 11}, {"word": "White", "pos": "PROPN", "index": 12}]}
+{"uid": "d0467-s024", "missing": [{"word": "prompting", "pos": "VERB", "index": 12}]}
+{"uid": "d0467-s026", "missing": [{"word": "Hetti", "pos": "PROPN", "index": 15}, {"word": "Bywater", "pos": "PROPN", "index": 16}, {"word": "Laurie", "pos": "PROPN", "index": 29}, {"word": "Brett", "pos": "PROPN", "index": 30}]}
+{"uid": "d0467-s028", "missing": [{"word": "off", "pos": "NOUN", "index": 24}]}
+{"uid": "d0467-s031", "missing": [{"word": "Diane", "pos": "PROPN", "index": 22}, {"word": "Parish", "pos": "PROPN", "index": 23}]}
+{"uid": "d0467-s032", "missing": [{"word": "shows", "pos": "VERB", "index": 2}]}
+{"uid": "d0467-s039", "missing": [{"word": "Anna", "pos": "PROPN", "index": 7}, {"word": "Acton", "pos": "PROPN", "index": 8}]}
+{"uid": "d0467-s041", "missing": [{"word": "Eliot", "pos": "PROPN", "index": 30}, {"word": "Carrington", "pos": "PROPN", "index": 31}]}
+{"uid": "d0467-s042", "missing": [{"word": "found", "pos": "VERB", "index": 25}]}
+{"uid": "d0467-s043", "missing": [{"word": "including", "pos": "VERB", "index": 13}]}
+{"uid": "d0467-s046", "missing": [{"word": "feels", "pos": "VERB", "index": 17}]}
+{"uid": "d0467-s054", "missing": [{"word": "same", "pos": "ADJ", "index": 25}]}
+{"uid": "d0467-s056", "missing": [{"word": "Ian", "pos": "PROPN", "index": 22}, {"word": "behalf", "pos": "NOUN", "index": 24}]}
+{"uid": "d0467-s057", "missing": [{"word": "Lindsey", "pos": "PROPN", "index": 12}, {"word": "Coulson", "pos": "PROPN", "index": 13}]}
+{"uid": "d0467-s060", "missing": [{"word": "Feeling", "pos": "VERB", "index": 1}]}
+{"uid": "d0467-s063", "missing": [{"word": "good", "pos": "ADJ", "index": 6}]}
+{"uid": "d0467-s064", "missing": [{"word": "Jake", "pos": "PROPN", "index": 5}, {"word": "Wood", "pos": "PROPN", "index": 6}]}
+{"uid": "d0467-s065", "missing": [{"word": "causing", "pos": "VERB", "index": 14}]}
+{"uid": "d0467-s069", "missing": [{"word": "exchange", "pos": "NOUN", "index": 11}]}
+{"uid": "d0467-s070", "missing": [{"word": "Sid", "pos": "PROPN", "index": 15}, {"word": "Owen", "pos": "PROPN", "index": 16}]}
+{"uid": "d0467-s072", "missing": [{"word": "Letitia", "pos": "PROPN", "index": 12}, {"word": "Dean", "pos": "PROPN", "index": 13}]}
+{"uid": "d0467-s075", "missing": [{"word": "Michelle", "pos": "PROPN", "index": 10}, {"word": "Collins", "pos": "PROPN", "index": 11}, {"word": "Adam", "pos": "PROPN", "index": 22}, {"word": "Woodyatt", "pos": "PROPN", "index": 23}]}
+{"uid": "d0467-s076", "missing": [{"word": "Michael", "pos": "PROPN", "index": 38}, {"word": "French", "pos": "PROPN", "index": 39}]}
+{"uid": "d0467-s077", "missing": [{"word": "children", "pos": "NOUN", "index": 14}]}
+{"uid": "d0467-s078", "missing": [{"word": "Shaun", "pos": "PROPN", "index": 32}, {"word": "Williamson", "pos": "PROPN", "index": 33}]}
+{"uid": "d0467-s079", "missing": [{"word": "Dominic", "pos": "PROPN", "index": 12}, {"word": "Taylor", "pos": "PROPN", "index": 13}]}
+{"uid": "d0467-s081", "missing": [{"word": "moments", "pos": "NOUN", "index": 11}, {"word": "Steve", "pos": "PROPN", "index": 27}, {"word": "Weston", "pos": "PROPN", "index": 28}]}
+{"uid": "d0467-s084", "missing": [{"word": "Ella", "pos": "PROPN", "index": 10}, {"word": "Wortley", "pos": "PROPN", "index": 11}, {"word": "Cydney", "pos": "PROPN", "index": 13}, {"word": "Parker", "pos": "PROPN", "index": 14}]}
+{"uid": "d0467-s087", "missing": [{"word": "Diane", "pos": "PROPN", "index": 16}, {"word": "Langton", "pos": "PROPN", "index": 17}]}
+{"uid": "d0467-s088", "missing": [{"word": "Nicola", "pos": "PROPN", "index": 9}, {"word": "Cowper", "pos": "PROPN", "index": 10}]}
+{"uid": "d0467-s092", "missing": [{"word": "Lindsey", "pos": "PROPN", "index": 5}, {"word": "Coulson", "pos": "PROPN", "index": 6}, {"word": "Patsy", "pos": "PROPN", "index": 34}, {"word": "Palmer", "pos": "PROPN", "index": 35}, {"word": "Jacqueline", "pos": "PROPN", "index": 44}, {"word": "Jossa", "pos": "PROPN", "index": 45}]}
+{"uid": "d0467-s097", "missing": [{"word": "tbh", "pos": "NOUN", "index": 15}]}

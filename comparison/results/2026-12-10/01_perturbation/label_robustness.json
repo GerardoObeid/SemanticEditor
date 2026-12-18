@@ -1,0 +1,252 @@
+{
+ "release (release labels, raw)": {
+  "TGF_core": 0.844,
+  "F": {
+   "NAME": 0.88,
+   "NUM": 0.853,
+   "NEG": 0.813,
+   "EVT": 0.834
+  },
+  "anchors": {
+   "NAME": [
+    194,
+    251
+   ],
+   "NUM": [
+    127,
+    131
+   ],
+   "NEG": [
+    91,
+    96
+   ],
+   "EVT": [
+    754,
+    1341
+   ]
+  },
+  "doc_ci": [
+   0.799,
+   0.869
+  ]
+ },
+ "release converted to our labels": {
+  "TGF_core": 0.844,
+  "F": {
+   "NAME": 0.88,
+   "NUM": 0.853,
+   "NEG": 0.813,
+   "EVT": 0.834
+  },
+  "anchors": {
+   "NAME": [
+    194,
+    251
+   ],
+   "NUM": [
+    127,
+    131
+   ],
+   "NEG": [
+    91,
+    96
+   ],
+   "EVT": [
+    754,
+    1341
+   ]
+  },
+  "doc_ci": [
+   0.799,
+   0.869
+  ]
+ },
+ "v3 (our labels, raw)": {
+  "TGF_core": 0.898,
+  "F": {
+   "NAME": 0.929,
+   "NUM": 0.824,
+   "NEG": 0.934,
+   "EVT": 0.908
+  },
+  "anchors": {
+   "NAME": [
+    3793,
+    4881
+   ],
+   "NUM": [
+    1632,
+    1551
+   ],
+   "NEG": [
+    469,
+    465
+   ],
+   "EVT": [
+    10824,
+    13506
+   ]
+  },
+  "doc_ci": [
+   0.887,
+   0.907
+  ]
+ },
+ "v3 converted to release labels": {
+  "TGF_core": 0.898,
+  "F": {
+   "NAME": 0.929,
+   "NUM": 0.824,
+   "NEG": 0.934,
+   "EVT": 0.908
+  },
+  "anchors": {
+   "NAME": [
+    3793,
+    4881
+   ],
+   "NUM": [
+    1632,
+    1551
+   ],
+   "NEG": [
+    469,
+    465
+   ],
+   "EVT": [
+    10824,
+    13506
+   ]
+  },
+  "doc_ci": [
+   0.887,
+   0.907
+  ]
+ },
+ "our labels: v3 minus release converted": [
+  0.025,
+  0.103
+ ],
+ "release labels: v3 converted minus release raw": [
+  0.025,
+  0.103
+ ],
+ "mixed (as before): v3 raw minus release raw": [
+  0.025,
+  0.103
+ ],
+ "relation cue recall, release gold, profile umr": {
+  "cause": {
+   "cues_in_text": 13,
+   "matched": 3,
+   "relations_in_graph": 10,
+   "recall": 0.231,
+   "recall_95": [
+    0.082,
+    0.503
+   ],
+   "support": 0.3
+  },
+  "condition": {
+   "cues_in_text": 15,
+   "matched": 8,
+   "relations_in_graph": 15,
+   "recall": 0.533,
+   "recall_95": [
+    0.301,
+    0.752
+   ],
+   "support": 0.533
+  },
+  "concession": {
+   "cues_in_text": 7,
+   "matched": 4,
+   "relations_in_graph": 11,
+   "recall": 0.571,
+   "recall_95": [
+    0.25,
+    0.842
+   ],
+   "support": 0.364
+  },
+  "purpose": {
+   "cues_in_text": 11,
+   "matched": 7,
+   "relations_in_graph": 22,
+   "recall": 0.636,
+   "recall_95": [
+    0.354,
+    0.848
+   ],
+   "support": 0.318
+  },
+  "temporal": {
+   "cues_in_text": 42,
+   "matched": 31,
+   "relations_in_graph": 129,
+   "recall": 0.738,
+   "recall_95": [
+    0.589,
+    0.847
+   ],
+   "support": 0.24
+  }
+ },
+ "relation cue recall, release gold, profile umr-release": {
+  "cause": {
+   "cues_in_text": 13,
+   "matched": 11,
+   "relations_in_graph": 34,
+   "recall": 0.846,
+   "recall_95": [
+    0.578,
+    0.957
+   ],
+   "support": 0.324
+  },
+  "condition": {
+   "cues_in_text": 15,
+   "matched": 8,
+   "relations_in_graph": 15,
+   "recall": 0.533,
+   "recall_95": [
+    0.301,
+    0.752
+   ],
+   "support": 0.533
+  },
+  "concession": {
+   "cues_in_text": 7,
+   "matched": 4,
+   "relations_in_graph": 11,
+   "recall": 0.571,
+   "recall_95": [
+    0.25,
+    0.842
+   ],
+   "support": 0.364
+  },
+  "purpose": {
+   "cues_in_text": 11,
+   "matched": 7,
+   "relations_in_graph": 22,
+   "recall": 0.636,
+   "recall_95": [
+    0.354,
+    0.848
+   ],
+   "support": 0.318
+  },
+  "temporal": {
+   "cues_in_text": 42,
+   "matched": 31,
+   "relations_in_graph": 129,
+   "recall": 0.738,
+   "recall_95": [
+    0.589,
+    0.847
+   ],
+   "support": 0.24
+  }
+ }
+}

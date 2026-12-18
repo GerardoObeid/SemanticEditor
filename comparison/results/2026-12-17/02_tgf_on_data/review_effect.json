@@ -1,0 +1,1323 @@
+{
+ "sentences_total": 15873,
+ "labelled": 3104,
+ "changed_by_reviewer": 1477,
+ "graph_changed_all": 1503,
+ "graph_changed_among_labelled": 1477,
+ "graph_changed_outside_labelled": 26,
+ "Q1": {
+  "a_all_expansion": {
+   "sentences": 15873,
+   "documents": 719,
+   "TGF_before": 0.923,
+   "TGF_after": 0.925,
+   "difference": 0.002,
+   "ci": [
+    0.001,
+    0.003
+   ],
+   "F_before": {
+    "NAME": 0.92,
+    "NUM": 0.947,
+    "NEG": 0.924,
+    "EVT": 0.904,
+    "SAY": 0.914
+   },
+   "F_after": {
+    "NAME": 0.922,
+    "NUM": 0.953,
+    "NEG": 0.923,
+    "EVT": 0.904,
+    "SAY": 0.916
+   },
+   "F_difference": {
+    "NAME": {
+     "d": 0.002,
+     "ci": [
+      0.001,
+      0.004
+     ]
+    },
+    "NUM": {
+     "d": 0.006,
+     "ci": [
+      0.002,
+      0.009
+     ]
+    },
+    "NEG": {
+     "d": -0.001,
+     "ci": [
+      -0.004,
+      0.003
+     ]
+    },
+    "EVT": {
+     "d": 0.0,
+     "ci": [
+      0.0,
+      0.001
+     ]
+    }
+   }
+  },
+  "b_long_3104": {
+   "sentences": 3104,
+   "documents": 514,
+   "TGF_before": 0.911,
+   "TGF_after": 0.915,
+   "difference": 0.004,
+   "ci": [
+    0.001,
+    0.008
+   ],
+   "F_before": {
+    "NAME": 0.913,
+    "NUM": 0.944,
+    "NEG": 0.902,
+    "EVT": 0.886,
+    "SAY": 0.84
+   },
+   "F_after": {
+    "NAME": 0.92,
+    "NUM": 0.957,
+    "NEG": 0.898,
+    "EVT": 0.887,
+    "SAY": 0.847
+   },
+   "F_difference": {
+    "NAME": {
+     "d": 0.007,
+     "ci": [
+      0.004,
+      0.01
+     ]
+    },
+    "NUM": {
+     "d": 0.013,
+     "ci": [
+      0.005,
+      0.022
+     ]
+    },
+    "NEG": {
+     "d": -0.004,
+     "ci": [
+      -0.014,
+      0.006
+     ]
+    },
+    "EVT": {
+     "d": 0.001,
+     "ci": [
+      0.0,
+      0.003
+     ]
+    }
+   }
+  },
+  "c_corrected_1477": {
+   "sentences": 1477,
+   "documents": 424,
+   "TGF_before": 0.908,
+   "TGF_after": 0.916,
+   "difference": 0.008,
+   "ci": [
+    0.001,
+    0.015
+   ],
+   "F_before": {
+    "NAME": 0.915,
+    "NUM": 0.929,
+    "NEG": 0.899,
+    "EVT": 0.888,
+    "SAY": 0.825
+   },
+   "F_after": {
+    "NAME": 0.928,
+    "NUM": 0.954,
+    "NEG": 0.891,
+    "EVT": 0.891,
+    "SAY": 0.837
+   },
+   "F_difference": {
+    "NAME": {
+     "d": 0.013,
+     "ci": [
+      0.007,
+      0.02
+     ]
+    },
+    "NUM": {
+     "d": 0.025,
+     "ci": [
+      0.01,
+      0.043
+     ]
+    },
+    "NEG": {
+     "d": -0.008,
+     "ci": [
+      -0.028,
+      0.012
+     ]
+    },
+    "EVT": {
+     "d": 0.003,
+     "ci": [
+      0.0,
+      0.005
+     ]
+    }
+   }
+  },
+  "control_long_not_changed": {
+   "sentences": 1627,
+   "documents": 438,
+   "TGF_before": 0.914,
+   "TGF_after": 0.914,
+   "difference": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "F_before": {
+    "NAME": 0.911,
+    "NUM": 0.959,
+    "NEG": 0.904,
+    "EVT": 0.883,
+    "SAY": 0.858
+   },
+   "F_after": {
+    "NAME": 0.911,
+    "NUM": 0.959,
+    "NEG": 0.904,
+    "EVT": 0.883,
+    "SAY": 0.858
+   },
+   "F_difference": {
+    "NAME": {
+     "d": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "NUM": {
+     "d": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "NEG": {
+     "d": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "EVT": {
+     "d": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "control_short_not_labelled": {
+   "sentences": 12769,
+   "documents": 717,
+   "TGF_before": 0.929,
+   "TGF_after": 0.93,
+   "difference": 0.001,
+   "ci": [
+    0.0,
+    0.001
+   ],
+   "F_before": {
+    "NAME": 0.923,
+    "NUM": 0.95,
+    "NEG": 0.933,
+    "EVT": 0.912,
+    "SAY": 0.937
+   },
+   "F_after": {
+    "NAME": 0.923,
+    "NUM": 0.951,
+    "NEG": 0.934,
+    "EVT": 0.912,
+    "SAY": 0.937
+   },
+   "F_difference": {
+    "NAME": {
+     "d": 0.0,
+     "ci": [
+      0.0,
+      0.001
+     ]
+    },
+    "NUM": {
+     "d": 0.001,
+     "ci": [
+      0.0,
+      0.003
+     ]
+    },
+    "NEG": {
+     "d": 0.001,
+     "ci": [
+      0.0,
+      0.003
+     ]
+    },
+    "EVT": {
+     "d": 0.0,
+     "ci": [
+      0.0,
+      0.001
+     ]
+    }
+   }
+  },
+  "graph_changed_outside_labelled": {
+   "sentences": 26,
+   "documents": 25,
+   "TGF_before": 0.213,
+   "TGF_after": 0.913,
+   "difference": 0.7,
+   "ci": [
+    0.024,
+    0.704
+   ],
+   "F_before": {
+    "NAME": 0.927,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.895,
+    "SAY": 1.0
+   },
+   "F_after": {
+    "NAME": 0.952,
+    "NUM": 1.0,
+    "NEG": 0.8,
+    "EVT": 0.912,
+    "SAY": 1.0
+   },
+   "F_difference": {
+    "NAME": {
+     "d": 0.025,
+     "ci": [
+      0.0,
+      0.077
+     ]
+    },
+    "NUM": {
+     "d": 1.0,
+     "ci": [
+      0.0,
+      1.0
+     ]
+    },
+    "NEG": {
+     "d": 0.8,
+     "ci": [
+      0.0,
+      0.8
+     ]
+    },
+    "EVT": {
+     "d": 0.017,
+     "ci": [
+      0.0,
+      0.046
+     ]
+    }
+   }
+  },
+  "d_by_source_long": {
+   "Fumika/Wikinews-multilingual": {
+    "sentences": 259,
+    "documents": 34,
+    "TGF_before": 0.929,
+    "TGF_after": 0.929,
+    "difference": 0.0,
+    "ci": [
+     -0.008,
+     0.006
+    ],
+    "F_before": {
+     "NAME": 0.938,
+     "NUM": 0.963,
+     "NEG": 0.933,
+     "EVT": 0.883,
+     "SAY": 0.852
+    },
+    "F_after": {
+     "NAME": 0.946,
+     "NUM": 0.969,
+     "NEG": 0.917,
+     "EVT": 0.888,
+     "SAY": 0.874
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.008,
+      "ci": [
+       0.003,
+       0.015
+      ]
+     },
+     "NUM": {
+      "d": 0.006,
+      "ci": [
+       0.0,
+       0.012
+      ]
+     },
+     "NEG": {
+      "d": -0.016,
+      "ci": [
+       -0.049,
+       0.0
+      ]
+     },
+     "EVT": {
+      "d": 0.005,
+      "ci": [
+       0.0,
+       0.009
+      ]
+     }
+    }
+   },
+   "HuggingFaceTB/cosmopedia": {
+    "sentences": 575,
+    "documents": 161,
+    "TGF_before": 0.9,
+    "TGF_after": 0.904,
+    "difference": 0.004,
+    "ci": [
+     -0.005,
+     0.015
+    ],
+    "F_before": {
+     "NAME": 0.912,
+     "NUM": 0.909,
+     "NEG": 0.871,
+     "EVT": 0.91,
+     "SAY": 0.883
+    },
+    "F_after": {
+     "NAME": 0.919,
+     "NUM": 0.92,
+     "NEG": 0.868,
+     "EVT": 0.912,
+     "SAY": 0.878
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.007,
+      "ci": [
+       0.0,
+       0.017
+      ]
+     },
+     "NUM": {
+      "d": 0.011,
+      "ci": [
+       -0.018,
+       0.045
+      ]
+     },
+     "NEG": {
+      "d": -0.003,
+      "ci": [
+       -0.022,
+       0.016
+      ]
+     },
+     "EVT": {
+      "d": 0.002,
+      "ci": [
+       0.0,
+       0.003
+      ]
+     }
+    }
+   },
+   "UniverseTBD/arxiv-abstracts-large": {
+    "sentences": 223,
+    "documents": 82,
+    "TGF_before": 0.888,
+    "TGF_after": 0.874,
+    "difference": -0.014,
+    "ci": [
+     -0.056,
+     0.013
+    ],
+    "F_before": {
+     "NAME": 0.853,
+     "NUM": 0.944,
+     "NEG": 0.895,
+     "EVT": 0.862,
+     "SAY": 0.444
+    },
+    "F_after": {
+     "NAME": 0.781,
+     "NUM": 0.944,
+     "NEG": 0.915,
+     "EVT": 0.865,
+     "SAY": 0.6
+    },
+    "F_difference": {
+     "NAME": {
+      "d": -0.072,
+      "ci": [
+       -0.196,
+       0.0
+      ]
+     },
+     "NUM": {
+      "d": 0.0,
+      "ci": [
+       -0.042,
+       0.034
+      ]
+     },
+     "NEG": {
+      "d": 0.02,
+      "ci": [
+       0.0,
+       0.071
+      ]
+     },
+     "EVT": {
+      "d": 0.003,
+      "ci": [
+       0.0,
+       0.007
+      ]
+     }
+    }
+   },
+   "arxiv.org": {
+    "sentences": 1035,
+    "documents": 88,
+    "TGF_before": 0.881,
+    "TGF_after": 0.891,
+    "difference": 0.01,
+    "ci": [
+     -0.001,
+     0.023
+    ],
+    "F_before": {
+     "NAME": 0.829,
+     "NUM": 0.895,
+     "NEG": 0.923,
+     "EVT": 0.878,
+     "SAY": 0.658
+    },
+    "F_after": {
+     "NAME": 0.848,
+     "NUM": 0.918,
+     "NEG": 0.923,
+     "EVT": 0.877,
+     "SAY": 0.639
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.019,
+      "ci": [
+       0.004,
+       0.04
+      ]
+     },
+     "NUM": {
+      "d": 0.023,
+      "ci": [
+       0.0,
+       0.052
+      ]
+     },
+     "NEG": {
+      "d": 0.0,
+      "ci": [
+       -0.017,
+       0.024
+      ]
+     },
+     "EVT": {
+      "d": -0.001,
+      "ci": [
+       -0.002,
+       0.001
+      ]
+     }
+    }
+   },
+   "kernelmachine/open-license-corpus": {
+    "sentences": 382,
+    "documents": 48,
+    "TGF_before": 0.921,
+    "TGF_after": 0.922,
+    "difference": 0.001,
+    "ci": [
+     -0.006,
+     0.009
+    ],
+    "F_before": {
+     "NAME": 0.928,
+     "NUM": 0.956,
+     "NEG": 0.914,
+     "EVT": 0.888,
+     "SAY": 0.904
+    },
+    "F_after": {
+     "NAME": 0.933,
+     "NUM": 0.973,
+     "NEG": 0.895,
+     "EVT": 0.891,
+     "SAY": 0.907
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.005,
+      "ci": [
+       -0.001,
+       0.011
+      ]
+     },
+     "NUM": {
+      "d": 0.017,
+      "ci": [
+       0.0,
+       0.039
+      ]
+     },
+     "NEG": {
+      "d": -0.019,
+      "ci": [
+       -0.045,
+       0.002
+      ]
+     },
+     "EVT": {
+      "d": 0.003,
+      "ci": [
+       -0.001,
+       0.007
+      ]
+     }
+    }
+   },
+   "roneneldan/TinyStories": {
+    "sentences": 16,
+    "documents": 16,
+    "TGF_before": 0.894,
+    "TGF_after": 0.894,
+    "difference": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "F_before": {
+     "NAME": 0.87,
+     "NUM": 1.0,
+     "NEG": 0.8,
+     "EVT": 0.919,
+     "SAY": 1.0
+    },
+    "F_after": {
+     "NAME": 0.87,
+     "NUM": 1.0,
+     "NEG": 0.8,
+     "EVT": 0.919,
+     "SAY": 1.0
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "NUM": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "NEG": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "EVT": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "wikimedia/wikipedia": {
+    "sentences": 614,
+    "documents": 85,
+    "TGF_before": 0.905,
+    "TGF_after": 0.915,
+    "difference": 0.01,
+    "ci": [
+     0.003,
+     0.017
+    ],
+    "F_before": {
+     "NAME": 0.912,
+     "NUM": 0.952,
+     "NEG": 0.882,
+     "EVT": 0.876,
+     "SAY": 0.687
+    },
+    "F_after": {
+     "NAME": 0.919,
+     "NUM": 0.964,
+     "NEG": 0.902,
+     "EVT": 0.877,
+     "SAY": 0.692
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.007,
+      "ci": [
+       0.003,
+       0.012
+      ]
+     },
+     "NUM": {
+      "d": 0.012,
+      "ci": [
+       0.0,
+       0.029
+      ]
+     },
+     "NEG": {
+      "d": 0.02,
+      "ci": [
+       0.0,
+       0.039
+      ]
+     },
+     "EVT": {
+      "d": 0.001,
+      "ci": [
+       -0.003,
+       0.005
+      ]
+     }
+    }
+   }
+  },
+  "d_by_source_corrected": {
+   "Fumika/Wikinews-multilingual": {
+    "sentences": 154,
+    "documents": 32,
+    "TGF_before": 0.926,
+    "TGF_after": 0.925,
+    "difference": -0.001,
+    "ci": [
+     -0.018,
+     0.01
+    ],
+    "F_before": {
+     "NAME": 0.929,
+     "NUM": 0.965,
+     "NEG": 0.924,
+     "EVT": 0.886,
+     "SAY": 0.844
+    },
+    "F_after": {
+     "NAME": 0.943,
+     "NUM": 0.974,
+     "NEG": 0.894,
+     "EVT": 0.893,
+     "SAY": 0.882
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.014,
+      "ci": [
+       0.005,
+       0.027
+      ]
+     },
+     "NUM": {
+      "d": 0.009,
+      "ci": [
+       0.0,
+       0.02
+      ]
+     },
+     "NEG": {
+      "d": -0.03,
+      "ci": [
+       -0.093,
+       0.0
+      ]
+     },
+     "EVT": {
+      "d": 0.007,
+      "ci": [
+       0.001,
+       0.014
+      ]
+     }
+    }
+   },
+   "HuggingFaceTB/cosmopedia": {
+    "sentences": 263,
+    "documents": 127,
+    "TGF_before": 0.911,
+    "TGF_after": 0.919,
+    "difference": 0.008,
+    "ci": [
+     -0.016,
+     0.035
+    ],
+    "F_before": {
+     "NAME": 0.931,
+     "NUM": 0.918,
+     "NEG": 0.882,
+     "EVT": 0.913,
+     "SAY": 0.845
+    },
+    "F_after": {
+     "NAME": 0.946,
+     "NUM": 0.94,
+     "NEG": 0.874,
+     "EVT": 0.917,
+     "SAY": 0.835
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.015,
+      "ci": [
+       0.0,
+       0.034
+      ]
+     },
+     "NUM": {
+      "d": 0.022,
+      "ci": [
+       -0.057,
+       0.105
+      ]
+     },
+     "NEG": {
+      "d": -0.008,
+      "ci": [
+       -0.051,
+       0.035
+      ]
+     },
+     "EVT": {
+      "d": 0.004,
+      "ci": [
+       0.0,
+       0.007
+      ]
+     }
+    }
+   },
+   "UniverseTBD/arxiv-abstracts-large": {
+    "sentences": 103,
+    "documents": 61,
+    "TGF_before": 0.891,
+    "TGF_after": 0.866,
+    "difference": -0.025,
+    "ci": [
+     -0.1,
+     0.033
+    ],
+    "F_before": {
+     "NAME": 0.842,
+     "NUM": 0.913,
+     "NEG": 0.947,
+     "EVT": 0.864,
+     "SAY": 0.0
+    },
+    "F_after": {
+     "NAME": 0.706,
+     "NUM": 0.913,
+     "NEG": 1.0,
+     "EVT": 0.872,
+     "SAY": 0.0
+    },
+    "F_difference": {
+     "NAME": {
+      "d": -0.136,
+      "ci": [
+       -0.325,
+       0.0
+      ]
+     },
+     "NUM": {
+      "d": 0.0,
+      "ci": [
+       -0.082,
+       0.055
+      ]
+     },
+     "NEG": {
+      "d": 0.053,
+      "ci": [
+       0.0,
+       0.2
+      ]
+     },
+     "EVT": {
+      "d": 0.008,
+      "ci": [
+       0.001,
+       0.014
+      ]
+     }
+    }
+   },
+   "arxiv.org": {
+    "sentences": 457,
+    "documents": 84,
+    "TGF_before": 0.882,
+    "TGF_after": 0.903,
+    "difference": 0.021,
+    "ci": [
+     -0.002,
+     0.048
+    ],
+    "F_before": {
+     "NAME": 0.856,
+     "NUM": 0.877,
+     "NEG": 0.913,
+     "EVT": 0.882,
+     "SAY": 0.733
+    },
+    "F_after": {
+     "NAME": 0.899,
+     "NUM": 0.921,
+     "NEG": 0.913,
+     "EVT": 0.881,
+     "SAY": 0.702
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.043,
+      "ci": [
+       0.01,
+       0.089
+      ]
+     },
+     "NUM": {
+      "d": 0.044,
+      "ci": [
+       0.0,
+       0.108
+      ]
+     },
+     "NEG": {
+      "d": 0.0,
+      "ci": [
+       -0.042,
+       0.058
+      ]
+     },
+     "EVT": {
+      "d": -0.001,
+      "ci": [
+       -0.005,
+       0.002
+      ]
+     }
+    }
+   },
+   "kernelmachine/open-license-corpus": {
+    "sentences": 206,
+    "documents": 43,
+    "TGF_before": 0.92,
+    "TGF_after": 0.922,
+    "difference": 0.002,
+    "ci": [
+     -0.016,
+     0.016
+    ],
+    "F_before": {
+     "NAME": 0.932,
+     "NUM": 0.935,
+     "NEG": 0.927,
+     "EVT": 0.887,
+     "SAY": 0.884
+    },
+    "F_after": {
+     "NAME": 0.941,
+     "NUM": 0.968,
+     "NEG": 0.89,
+     "EVT": 0.893,
+     "SAY": 0.89
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.009,
+      "ci": [
+       -0.002,
+       0.021
+      ]
+     },
+     "NUM": {
+      "d": 0.033,
+      "ci": [
+       0.0,
+       0.065
+      ]
+     },
+     "NEG": {
+      "d": -0.037,
+      "ci": [
+       -0.1,
+       0.007
+      ]
+     },
+     "EVT": {
+      "d": 0.006,
+      "ci": [
+       -0.002,
+       0.012
+      ]
+     }
+    }
+   },
+   "roneneldan/TinyStories": {
+    "sentences": 2,
+    "documents": 2,
+    "TGF_before": 0.982,
+    "TGF_after": 0.982,
+    "difference": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "F_before": {
+     "NAME": 1.0,
+     "NUM": 1.0,
+     "NEG": 1.0,
+     "EVT": 0.947,
+     "SAY": 1.0
+    },
+    "F_after": {
+     "NAME": 1.0,
+     "NUM": 1.0,
+     "NEG": 1.0,
+     "EVT": 0.947,
+     "SAY": 1.0
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "NUM": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "NEG": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "EVT": {
+      "d": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "wikimedia/wikipedia": {
+    "sentences": 292,
+    "documents": 75,
+    "TGF_before": 0.882,
+    "TGF_after": 0.903,
+    "difference": 0.021,
+    "ci": [
+     0.007,
+     0.033
+    ],
+    "F_before": {
+     "NAME": 0.906,
+     "NUM": 0.927,
+     "NEG": 0.821,
+     "EVT": 0.878,
+     "SAY": 0.719
+    },
+    "F_after": {
+     "NAME": 0.921,
+     "NUM": 0.955,
+     "NEG": 0.859,
+     "EVT": 0.88,
+     "SAY": 0.73
+    },
+    "F_difference": {
+     "NAME": {
+      "d": 0.015,
+      "ci": [
+       0.006,
+       0.024
+      ]
+     },
+     "NUM": {
+      "d": 0.028,
+      "ci": [
+       0.0,
+       0.061
+      ]
+     },
+     "NEG": {
+      "d": 0.038,
+      "ci": [
+       0.0,
+       0.066
+      ]
+     },
+     "EVT": {
+      "d": 0.002,
+      "ci": [
+       -0.006,
+       0.009
+      ]
+     }
+    }
+   }
+  },
+  "corrected_sentences_TGF": {
+   "falls": 82,
+   "rises": 160,
+   "same": 1235
+  }
+ },
+ "Q2": {
+  "sentences": 3104,
+  "noisy_major_gt0": 1433,
+  "share_noisy": 0.462,
+  "documents": 514,
+  "auc": {
+   "length (words)": {
+    "auc": 0.541,
+    "ci": [
+     0.521,
+     0.561
+    ],
+    "auc_within_length_quintiles": 0.5
+   },
+   "TGF-C": {
+    "auc": 0.515,
+    "ci": [
+     0.494,
+     0.535
+    ],
+    "auc_within_length_quintiles": 0.51
+   },
+   "NAME": {
+    "auc": 0.512,
+    "ci": [
+     0.5,
+     0.522
+    ],
+    "auc_within_length_quintiles": 0.51
+   },
+   "NUM": {
+    "auc": 0.511,
+    "ci": [
+     0.505,
+     0.517
+    ],
+    "auc_within_length_quintiles": 0.51
+   },
+   "NEG": {
+    "auc": 0.501,
+    "ci": [
+     0.495,
+     0.507
+    ],
+    "auc_within_length_quintiles": 0.501
+   },
+   "EVT": {
+    "auc": 0.5,
+    "ci": [
+     0.479,
+     0.519
+    ],
+    "auc_within_length_quintiles": 0.494
+   }
+  },
+  "noisy_rate_by_length_quintile": {
+   "25-30 words": {
+    "sentences": 580,
+    "share_noisy": 0.402
+   },
+   "30-32 words": {
+    "sentences": 458,
+    "share_noisy": 0.454
+   },
+   "32-36 words": {
+    "sentences": 730,
+    "share_noisy": 0.456
+   },
+   "36-43 words": {
+    "sentences": 712,
+    "share_noisy": 0.466
+   },
+   "43-176 words": {
+    "sentences": 624,
+    "share_noisy": 0.524
+   }
+  },
+  "cv_auc_grouped_by_document": {
+   "length only": {
+    "auc": 0.539,
+    "ci": [
+     0.518,
+     0.558
+    ]
+   },
+   "TGF-C only": {
+    "auc": 0.511,
+    "ci": [
+     0.491,
+     0.533
+    ]
+   },
+   "length + TGF-C": {
+    "auc": 0.545,
+    "ci": [
+     0.524,
+     0.566
+    ]
+   },
+   "all signals + length": {
+    "auc": 0.551,
+    "ci": [
+     0.53,
+     0.572
+    ]
+   },
+   "all signals, no length": {
+    "auc": 0.549,
+    "ci": [
+     0.528,
+     0.57
+    ]
+   }
+  },
+  "cv_auc_within_length_quintiles": {
+   "length only": 0.498,
+   "TGF-C only": 0.506,
+   "length + TGF-C": 0.508,
+   "all signals + length": 0.536,
+   "all signals, no length": 0.539
+  },
+  "review_top": {
+   "total_noisy_sentences": 1433,
+   "total_errors": 1700,
+   "10%": {
+    "random_expected": {
+     "noisy_sentences_found": 143.3,
+     "errors_found": 170.0
+    },
+    "longest_first": {
+     "sentences_reviewed": 310,
+     "noisy_sentences_found": 163,
+     "errors_found": 205
+    },
+    "worst_TGF-C": {
+     "sentences_reviewed": 310,
+     "noisy_sentences_found": 159,
+     "errors_found": 185
+    },
+    "combined_all_signals_cv": {
+     "sentences_reviewed": 310,
+     "noisy_sentences_found": 181,
+     "errors_found": 223
+    },
+    "combined_no_length_cv": {
+     "sentences_reviewed": 310,
+     "noisy_sentences_found": 181,
+     "errors_found": 224
+    }
+   },
+   "20%": {
+    "random_expected": {
+     "noisy_sentences_found": 286.6,
+     "errors_found": 340.0
+    },
+    "longest_first": {
+     "sentences_reviewed": 621,
+     "noisy_sentences_found": 327,
+     "errors_found": 418
+    },
+    "worst_TGF-C": {
+     "sentences_reviewed": 621,
+     "noisy_sentences_found": 309,
+     "errors_found": 362
+    },
+    "combined_all_signals_cv": {
+     "sentences_reviewed": 621,
+     "noisy_sentences_found": 334,
+     "errors_found": 411
+    },
+    "combined_no_length_cv": {
+     "sentences_reviewed": 621,
+     "noisy_sentences_found": 335,
+     "errors_found": 413
+    }
+   },
+   "30%": {
+    "random_expected": {
+     "noisy_sentences_found": 429.9,
+     "errors_found": 510.0
+    },
+    "longest_first": {
+     "sentences_reviewed": 931,
+     "noisy_sentences_found": 476,
+     "errors_found": 597
+    },
+    "worst_TGF-C": {
+     "sentences_reviewed": 931,
+     "noisy_sentences_found": 441,
+     "errors_found": 516
+    },
+    "combined_all_signals_cv": {
+     "sentences_reviewed": 931,
+     "noisy_sentences_found": 501,
+     "errors_found": 615
+    },
+    "combined_no_length_cv": {
+     "sentences_reviewed": 931,
+     "noisy_sentences_found": 485,
+     "errors_found": 591
+    }
+   }
+  }
+ }
+}

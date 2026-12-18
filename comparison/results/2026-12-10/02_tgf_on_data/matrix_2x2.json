@@ -1,0 +1,182 @@
+{
+ "v2_adapter_3876_not_in_comparison on T-ours": {
+  "n_sentences": 311,
+  "n_docs": 18,
+  "TGF_C": 0.842,
+  "TGF_C_95": [
+   0.791,
+   0.878
+  ],
+  "F": {
+   "NAME": 0.844,
+   "NUM": 0.846,
+   "NEG": 0.787,
+   "EVT": 0.893
+  },
+  "unreadable_graphs": 3,
+  "Smatch_release_conv": 0.8016,
+  "Smatch_ours_conv": 0.8016,
+  "Smatch_role_agnostic_release_conv": 0.8089,
+  "Smatch_unscored": 3,
+  "Smatch_sentence_mean_release_conv": 0.809,
+  "Smatch_sentence_mean_95": [
+   0.784,
+   0.831
+  ],
+  "NUM_F_rules_3.0": 0.959
+ },
+ "Model_UMR on T-ours": {
+  "n_sentences": 311,
+  "n_docs": 18,
+  "TGF_C": 0.794,
+  "TGF_C_95": [
+   0.756,
+   0.82
+  ],
+  "F": {
+   "NAME": 0.763,
+   "NUM": 0.854,
+   "NEG": 0.704,
+   "EVT": 0.865
+  },
+  "unreadable_graphs": 5,
+  "Smatch_release_conv": 0.5397,
+  "Smatch_ours_conv": 0.5397,
+  "Smatch_role_agnostic_release_conv": 0.5515,
+  "Smatch_unscored": 5,
+  "Smatch_sentence_mean_release_conv": 0.5461,
+  "Smatch_sentence_mean_95": [
+   0.526,
+   0.567
+  ],
+  "NUM_F_rules_3.0": 0.922
+ },
+ "Model_Our_UMR on T-ours": {
+  "n_sentences": 311,
+  "n_docs": 18,
+  "TGF_C": 0.857,
+  "TGF_C_95": [
+   0.793,
+   0.9
+  ],
+  "F": {
+   "NAME": 0.826,
+   "NUM": 0.867,
+   "NEG": 0.842,
+   "EVT": 0.895
+  },
+  "unreadable_graphs": 0,
+  "Smatch_release_conv": 0.7973,
+  "Smatch_ours_conv": 0.7973,
+  "Smatch_role_agnostic_release_conv": 0.8061,
+  "Smatch_unscored": 0,
+  "Smatch_sentence_mean_release_conv": 0.8045,
+  "Smatch_sentence_mean_95": [
+   0.787,
+   0.82
+  ],
+  "NUM_F_rules_3.0": 0.973
+ },
+ "TGF-C difference on T-ours: v2_adapter_3876_not_in_comparison minus Model_UMR": [
+  0.007,
+  0.093
+ ],
+ "TGF-C difference on T-ours: v2_adapter_3876_not_in_comparison minus Model_Our_UMR": [
+  -0.045,
+  0.015
+ ],
+ "TGF-C difference on T-ours: Model_UMR minus Model_Our_UMR": [
+  -0.101,
+  -0.017
+ ],
+ "v2_adapter_3876_not_in_comparison on T-release": {
+  "n_sentences": 61,
+  "n_docs": 30,
+  "TGF_C": 0.729,
+  "TGF_C_95": [
+   0.025,
+   0.817
+  ],
+  "F": {
+   "NAME": 0.616,
+   "NUM": 0.64,
+   "NEG": 0.848,
+   "EVT": 0.844
+  },
+  "unreadable_graphs": 0,
+  "Smatch_release_conv": 0.5279,
+  "Smatch_ours_conv": 0.5279,
+  "Smatch_role_agnostic_release_conv": 0.5444,
+  "Smatch_unscored": 0,
+  "Smatch_sentence_mean_release_conv": 0.5169,
+  "Smatch_sentence_mean_95": [
+   0.477,
+   0.558
+  ],
+  "NUM_F_rules_3.0": 0.83
+ },
+ "Model_UMR on T-release": {
+  "n_sentences": 61,
+  "n_docs": 30,
+  "TGF_C": 0.653,
+  "TGF_C_95": [
+   0.024,
+   0.777
+  ],
+  "F": {
+   "NAME": 0.509,
+   "NUM": 0.545,
+   "NEG": 0.8,
+   "EVT": 0.816
+  },
+  "unreadable_graphs": 0,
+  "Smatch_release_conv": 0.4809,
+  "Smatch_ours_conv": 0.4809,
+  "Smatch_role_agnostic_release_conv": 0.5013,
+  "Smatch_unscored": 0,
+  "Smatch_sentence_mean_release_conv": 0.463,
+  "Smatch_sentence_mean_95": [
+   0.429,
+   0.504
+  ],
+  "NUM_F_rules_3.0": 0.706
+ },
+ "Model_Our_UMR on T-release": {
+  "n_sentences": 61,
+  "n_docs": 30,
+  "TGF_C": 0.679,
+  "TGF_C_95": [
+   0.027,
+   0.813
+  ],
+  "F": {
+   "NAME": 0.721,
+   "NUM": 0.444,
+   "NEG": 0.788,
+   "EVT": 0.843
+  },
+  "unreadable_graphs": 0,
+  "Smatch_release_conv": 0.526,
+  "Smatch_ours_conv": 0.526,
+  "Smatch_role_agnostic_release_conv": 0.5457,
+  "Smatch_unscored": 0,
+  "Smatch_sentence_mean_release_conv": 0.5052,
+  "Smatch_sentence_mean_95": [
+   0.466,
+   0.546
+  ],
+  "NUM_F_rules_3.0": 0.875
+ },
+ "TGF-C difference on T-release: v2_adapter_3876_not_in_comparison minus Model_UMR": [
+  -0.1,
+  0.236
+ ],
+ "TGF-C difference on T-release: v2_adapter_3876_not_in_comparison minus Model_Our_UMR": [
+  -0.144,
+  0.16
+ ],
+ "TGF-C difference on T-release: Model_UMR minus Model_Our_UMR": [
+  -0.185,
+  0.057
+ ]
+}

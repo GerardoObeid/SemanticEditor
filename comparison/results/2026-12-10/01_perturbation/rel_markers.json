@@ -1,0 +1,196 @@
+{
+ "v3": {
+  ":cause": {
+   "cues_in_text": 88,
+   "relations_in_graph": 309,
+   "recall": 0.943,
+   "support": 0.269
+  },
+  ":condition": {
+   "cues_in_text": 125,
+   "relations_in_graph": 126,
+   "recall": 0.76,
+   "support": 0.754
+  },
+  ":concession": {
+   "cues_in_text": 77,
+   "relations_in_graph": 98,
+   "recall": 0.948,
+   "support": 0.745
+  },
+  ":purpose": {
+   "cues_in_text": 280,
+   "relations_in_graph": 530,
+   "recall": 0.743,
+   "support": 0.392
+  },
+  ":temporal": {
+   "cues_in_text": 673,
+   "relations_in_graph": 2159,
+   "recall": 0.899,
+   "support": 0.28
+  }
+ },
+ "release gold": {
+  ":cause": {
+   "cues_in_text": 13,
+   "relations_in_graph": 10,
+   "recall": 0.231,
+   "support": 0.3
+  },
+  ":condition": {
+   "cues_in_text": 15,
+   "relations_in_graph": 14,
+   "recall": 0.467,
+   "support": 0.5
+  },
+  ":concession": {
+   "cues_in_text": 7,
+   "relations_in_graph": 10,
+   "recall": 0.571,
+   "support": 0.4
+  },
+  ":purpose": {
+   "cues_in_text": 11,
+   "relations_in_graph": 21,
+   "recall": 0.636,
+   "support": 0.333
+  },
+  ":temporal": {
+   "cues_in_text": 42,
+   "relations_in_graph": 127,
+   "recall": 0.738,
+   "support": 0.244
+  }
+ },
+ "relabel": {
+  ":cause -> :purpose at 25 %": {
+   "cues_in_text": 88,
+   "relations_in_graph": 233,
+   "recall": 0.659,
+   "support": 0.249
+  },
+  ":cause -> :purpose at 50 %": {
+   "cues_in_text": 88,
+   "relations_in_graph": 154,
+   "recall": 0.42,
+   "support": 0.24
+  },
+  ":condition -> :concession at 25 %": {
+   "cues_in_text": 125,
+   "relations_in_graph": 102,
+   "recall": 0.592,
+   "support": 0.725
+  },
+  ":condition -> :concession at 50 %": {
+   "cues_in_text": 125,
+   "relations_in_graph": 60,
+   "recall": 0.328,
+   "support": 0.683
+  },
+  ":purpose -> :manner at 25 %": {
+   "cues_in_text": 280,
+   "relations_in_graph": 405,
+   "recall": 0.571,
+   "support": 0.395
+  },
+  ":purpose -> :manner at 50 %": {
+   "cues_in_text": 280,
+   "relations_in_graph": 266,
+   "recall": 0.379,
+   "support": 0.398
+  }
+ },
+ "examples_graph_relation_without_cue": {
+  ":temporal": [
+   [
+    "d0007-s003",
+    "She took our two cats, most of her clothes, and some books that were technically mine but had been given to her as gifts over the "
+   ],
+   [
+    "d0007-s005",
+    "We both enjoyed music, but she was always more into Jazz than I ever was."
+   ],
+   [
+    "d0007-s009",
+    "One day, about six months after she left, I stumbled upon that old copy of \"A Love Supreme.\""
+   ],
+   [
+    "d0007-s014",
+    "As I delved deeper into the first part of the album, \"Acknowledgment,\" something strange happened."
+   ]
+  ],
+  ":cause": [
+   [
+    "d0007-s020",
+    "Curiosity piqued, I listened to the second movement, titled \"Resolution.\""
+   ],
+   [
+    "d0010-s004",
+    "Prime Minister Costas Karamanlis called in September for polls to be held early, due in part to a faltering economy and numerous s"
+   ],
+   [
+    "d0011-s001",
+    "I recently had the opportunity to visit Baltimore for work, and since I'm a huge baseball fan, I made sure to catch an Orioles gam"
+   ],
+   [
+    "d0011-s006",
+    "As a kid who grew up idolizing him, it felt surreal walking through his childhood home and seeing all those artifacts from his lif"
+   ]
+  ],
+  ":purpose": [
+   [
+    "d0011-s001",
+    "I recently had the opportunity to visit Baltimore for work, and since I'm a huge baseball fan, I made sure to catch an Orioles gam"
+   ],
+   [
+    "d0011-s016",
+    "On my way back to the hotel, I decided to swing by The Baltimore Museum of Art and The Walters Art Museum, even though I wasn't mu"
+   ],
+   [
+    "d0011-s024",
+    "So if you ever find yourself near Camden Yards or anywhere else listed above, take the time to explore these treasures."
+   ],
+   [
+    "d0020-s004",
+    "Farmer Flo suggested teaching kids about plants by starting a school garden where they could grow vegetables and flowers together."
+   ]
+  ],
+  ":condition": [
+   [
+    "d0051-s020",
+    "Without a formal request, EU assistance cannot begin."
+   ],
+   [
+    "d0064-s001",
+    "We propose an end-to-end solution to address the problem of object localisation in partial scenes, where we aim to estimate the po"
+   ],
+   [
+    "d0110-s003",
+    "Whether you're looking to update an existing cushion or create something new from scratch, this tutorial will guide you through th"
+   ],
+   [
+    "d0110-s012",
+    "Typically, buttons should be spaced evenly every 4-6 inches depending on personal preference and cushion size."
+   ]
+  ],
+  ":concession": [
+   [
+    "d0067-s020",
+    "However, instead of giving up, they vowed to continue learning and growing, knowing that these experiences would help them succeed"
+   ],
+   [
+    "d0073-s025",
+    "The total number of German nationals resident in the UK, regardless of ethnic origin or birthplace, is estimated at 126,000 in 201"
+   ],
+   [
+    "d0077-s018",
+    "This reminded them that no matter how advanced technology gets, nature still holds its secrets and limitations."
+   ],
+   [
+    "d0111-s003",
+    "Police officials have warned, however, that the true death toll might be much higher."
+   ]
+  ]
+ }
+}

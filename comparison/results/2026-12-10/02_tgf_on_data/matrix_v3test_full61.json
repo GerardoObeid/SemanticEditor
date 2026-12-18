@@ -1,0 +1,404 @@
+{
+ "Model_Our_UMR_v3 on T-ours (v3 labels)": {
+  "4.1": {
+   "TGF_C": 0.87,
+   "ci": [
+    0.825,
+    0.899
+   ],
+   "F": {
+    "NAME": 0.805,
+    "NUM": 0.971,
+    "NEG": 0.822,
+    "EVT": 0.891
+   },
+   "R": {
+    "NAME": 0.774,
+    "NUM": 0.961,
+    "NEG": 0.759,
+    "EVT": 0.843
+   },
+   "S": {
+    "NAME": 0.839,
+    "NUM": 0.981,
+    "NEG": 0.897,
+    "EVT": 0.944
+   }
+  },
+  "1.1": {
+   "TGF_C": 0.847,
+   "ci": [
+    0.795,
+    0.883
+   ],
+   "F": {
+    "NAME": 0.819,
+    "NUM": 0.863,
+    "NEG": 0.815,
+    "EVT": 0.895
+   },
+   "R": {
+    "NAME": 0.774,
+    "NUM": 0.849,
+    "NEG": 0.759,
+    "EVT": 0.843
+   },
+   "S": {
+    "NAME": 0.87,
+    "NUM": 0.878,
+    "NEG": 0.88,
+    "EVT": 0.953
+   }
+  },
+  "Smatch_release_conv": 0.7793,
+  "Smatch_sentence_mean": 0.7902,
+  "Smatch_sentence_mean_95": [
+   0.769,
+   0.808
+  ],
+  "cue_recall": 0.8632
+ },
+ "Model_Our_UMR_v2 on T-ours (v3 labels)": {
+  "4.1": {
+   "TGF_C": 0.875,
+   "ci": [
+    0.813,
+    0.91
+   ],
+   "F": {
+    "NAME": 0.803,
+    "NUM": 0.971,
+    "NEG": 0.844,
+    "EVT": 0.889
+   },
+   "R": {
+    "NAME": 0.799,
+    "NUM": 0.971,
+    "NEG": 0.828,
+    "EVT": 0.853
+   },
+   "S": {
+    "NAME": 0.807,
+    "NUM": 0.971,
+    "NEG": 0.862,
+    "EVT": 0.929
+   }
+  },
+  "1.1": {
+   "TGF_C": 0.857,
+   "ci": [
+    0.793,
+    0.9
+   ],
+   "F": {
+    "NAME": 0.826,
+    "NUM": 0.867,
+    "NEG": 0.842,
+    "EVT": 0.895
+   },
+   "R": {
+    "NAME": 0.799,
+    "NUM": 0.849,
+    "NEG": 0.828,
+    "EVT": 0.853
+   },
+   "S": {
+    "NAME": 0.855,
+    "NUM": 0.886,
+    "NEG": 0.857,
+    "EVT": 0.941
+   }
+  },
+  "Smatch_release_conv": 0.7974,
+  "Smatch_sentence_mean": 0.8044,
+  "Smatch_sentence_mean_95": [
+   0.787,
+   0.82
+  ],
+  "cue_recall": 0.9053
+ },
+ "Model_UMR on T-ours (v3 labels)": {
+  "4.1": {
+   "TGF_C": 0.776,
+   "ci": [
+    0.422,
+    0.839
+   ],
+   "F": {
+    "NAME": 0.889,
+    "NUM": 0.921,
+    "NEG": 0.559,
+    "EVT": 0.791
+   },
+   "R": {
+    "NAME": 0.858,
+    "NUM": 0.951,
+    "NEG": 0.862,
+    "EVT": 0.89
+   },
+   "S": {
+    "NAME": 0.923,
+    "NUM": 0.893,
+    "NEG": 0.414,
+    "EVT": 0.712
+   }
+  },
+  "1.1": {
+   "TGF_C": 0.825,
+   "ci": [
+    0.788,
+    0.854
+   ],
+   "F": {
+    "NAME": 0.897,
+    "NUM": 0.846,
+    "NEG": 0.704,
+    "EVT": 0.867
+   },
+   "R": {
+    "NAME": 0.858,
+    "NUM": 0.857,
+    "NEG": 0.862,
+    "EVT": 0.89
+   },
+   "S": {
+    "NAME": 0.94,
+    "NUM": 0.836,
+    "NEG": 0.595,
+    "EVT": 0.845
+   }
+  },
+  "Smatch_release_conv": 0.5496,
+  "Smatch_sentence_mean": 0.5551,
+  "Smatch_sentence_mean_95": [
+   0.531,
+   0.581
+  ],
+  "cue_recall": 0.6947
+ },
+ "TGF-C 4.1 difference on T-ours (v3 labels): Model_Our_UMR_v3 minus Model_Our_UMR_v2": [
+  -0.036,
+  0.042
+ ],
+ "TGF-C 4.1 difference on T-ours (v3 labels): Model_Our_UMR_v3 minus Model_UMR": [
+  0.006,
+  0.442
+ ],
+ "TGF-C 4.1 difference on T-ours (v3 labels): Model_Our_UMR_v2 minus Model_UMR": [
+  0.01,
+  0.431
+ ],
+ "TGF-C 1.1 difference on T-ours (v3 labels): Model_Our_UMR_v3 minus Model_Our_UMR_v2": [
+  -0.042,
+  0.025
+ ],
+ "TGF-C 1.1 difference on T-ours (v3 labels): Model_Our_UMR_v3 minus Model_UMR": [
+  -0.03,
+  0.07
+ ],
+ "TGF-C 1.1 difference on T-ours (v3 labels): Model_Our_UMR_v2 minus Model_UMR": [
+  -0.02,
+  0.075
+ ],
+ "Model_Our_UMR_v3 on T-release": {
+  "4.1": {
+   "TGF_C": 0.778,
+   "ci": [
+    0.642,
+    0.854
+   ],
+   "F": {
+    "NAME": 0.629,
+    "NUM": 0.857,
+    "NEG": 0.833,
+    "EVT": 0.814
+   },
+   "R": {
+    "NAME": 0.458,
+    "NUM": 0.75,
+    "NEG": 0.833,
+    "EVT": 0.737
+   },
+   "S": {
+    "NAME": 1.0,
+    "NUM": 1.0,
+    "NEG": 0.833,
+    "EVT": 0.909
+   }
+  },
+  "1.1": {
+   "TGF_C": 0.746,
+   "ci": [
+    0.026,
+    0.827
+   ],
+   "F": {
+    "NAME": 0.629,
+    "NUM": 0.72,
+    "NEG": 0.833,
+    "EVT": 0.821
+   },
+   "R": {
+    "NAME": 0.458,
+    "NUM": 0.6,
+    "NEG": 0.833,
+    "EVT": 0.737
+   },
+   "S": {
+    "NAME": 1.0,
+    "NUM": 0.9,
+    "NEG": 0.833,
+    "EVT": 0.926
+   }
+  },
+  "Smatch_release_conv": 0.5162,
+  "Smatch_sentence_mean": 0.4981,
+  "Smatch_sentence_mean_95": [
+   0.459,
+   0.536
+  ],
+  "cue_recall": 0.7692
+ },
+ "Model_Our_UMR_v2 on T-release": {
+  "4.1": {
+   "TGF_C": 0.748,
+   "ci": [
+    0.366,
+    0.876
+   ],
+   "F": {
+    "NAME": 0.713,
+    "NUM": 0.667,
+    "NEG": 0.797,
+    "EVT": 0.826
+   },
+   "R": {
+    "NAME": 0.583,
+    "NUM": 1.0,
+    "NEG": 0.722,
+    "EVT": 0.788
+   },
+   "S": {
+    "NAME": 0.917,
+    "NUM": 0.5,
+    "NEG": 0.889,
+    "EVT": 0.869
+   }
+  },
+  "1.1": {
+   "TGF_C": 0.679,
+   "ci": [
+    0.027,
+    0.813
+   ],
+   "F": {
+    "NAME": 0.721,
+    "NUM": 0.444,
+    "NEG": 0.788,
+    "EVT": 0.843
+   },
+   "R": {
+    "NAME": 0.583,
+    "NUM": 0.4,
+    "NEG": 0.722,
+    "EVT": 0.788
+   },
+   "S": {
+    "NAME": 0.944,
+    "NUM": 0.5,
+    "NEG": 0.867,
+    "EVT": 0.906
+   }
+  },
+  "Smatch_release_conv": 0.526,
+  "Smatch_sentence_mean": 0.5052,
+  "Smatch_sentence_mean_95": [
+   0.466,
+   0.546
+  ],
+  "cue_recall": 0.6923
+ },
+ "Model_UMR on T-release": {
+  "4.1": {
+   "TGF_C": 0.349,
+   "ci": [
+    0.258,
+    0.807
+   ],
+   "F": {
+    "NAME": 0.5,
+    "NUM": 0.0,
+    "NEG": 0.805,
+    "EVT": 0.738
+   },
+   "R": {
+    "NAME": 0.375,
+    "NUM": 0.75,
+    "NEG": 0.778,
+    "EVT": 0.798
+   },
+   "S": {
+    "NAME": 0.75,
+    "NUM": 0.0,
+    "NEG": 0.833,
+    "EVT": 0.687
+   }
+  },
+  "1.1": {
+   "TGF_C": 0.653,
+   "ci": [
+    0.024,
+    0.777
+   ],
+   "F": {
+    "NAME": 0.509,
+    "NUM": 0.545,
+    "NEG": 0.8,
+    "EVT": 0.816
+   },
+   "R": {
+    "NAME": 0.375,
+    "NUM": 0.6,
+    "NEG": 0.778,
+    "EVT": 0.798
+   },
+   "S": {
+    "NAME": 0.793,
+    "NUM": 0.5,
+    "NEG": 0.824,
+    "EVT": 0.835
+   }
+  },
+  "Smatch_release_conv": 0.4809,
+  "Smatch_sentence_mean": 0.463,
+  "Smatch_sentence_mean_95": [
+   0.429,
+   0.504
+  ],
+  "cue_recall": 0.5385
+ },
+ "TGF-C 4.1 difference on T-release: Model_Our_UMR_v3 minus Model_Our_UMR_v2": [
+  -0.116,
+  0.387
+ ],
+ "TGF-C 4.1 difference on T-release: Model_Our_UMR_v3 minus Model_UMR": [
+  -0.03,
+  0.497
+ ],
+ "TGF-C 4.1 difference on T-release: Model_Our_UMR_v2 minus Model_UMR": [
+  0.018,
+  0.431
+ ],
+ "TGF-C 1.1 difference on T-release: Model_Our_UMR_v3 minus Model_Our_UMR_v2": [
+  -0.039,
+  0.15
+ ],
+ "TGF-C 1.1 difference on T-release: Model_Our_UMR_v3 minus Model_UMR": [
+  -0.03,
+  0.278
+ ],
+ "TGF-C 1.1 difference on T-release: Model_Our_UMR_v2 minus Model_UMR": [
+  -0.057,
+  0.185
+ ]
+}

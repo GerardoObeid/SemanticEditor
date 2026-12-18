@@ -1,0 +1,37 @@
+{
+ "input": "/private/tmp/claude-501/s/107387257010/scratchpad/expansion_kept.jsonl",
+ "sentences": 15919,
+ "documents": 719,
+ "unreadable_graphs": 0,
+ "TGF_core": 0.874,
+ "doc_bootstrap_95": [
+  0.865,
+  0.881
+ ],
+ "F": {
+  "NAME": 0.914,
+  "NUM": 0.767,
+  "NEG": 0.922,
+  "EVT": 0.902
+ },
+ "anchors_text_graph": {
+  "NAME": [
+   9466,
+   12072
+  ],
+  "NUM": [
+   4049,
+   3830
+  ],
+  "NEG": [
+   1695,
+   1599
+  ],
+  "EVT": [
+   39581,
+   48813
+  ]
+ },
+ "sentences_with_missing_quantity_or_time": 559,
+ "sentences_with_unmatched_verb": 4482
+}

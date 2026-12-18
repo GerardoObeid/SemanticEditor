@@ -1,0 +1,807 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0244-s003",
+  "role": ":quant",
+  "value": "209.34",
+  "raw": "209.34",
+  "text": "In addition to Phelps, Aaron Piersol, Brendan Hansen, and Jason Lezak were in the winning Olympic team, which had a time of 3:29.34, which was a new world record.",
+  "graph_numbers": [
+   ":quant=209.34"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s005",
+  "role": ":op1",
+  "value": "1000",
+  "raw": "1000",
+  "text": "In 1709 and 1710, thousands of Germans from the Electorate of the Palatinate, which had been invaded by French forces and suffered a severe winter, also migrated to England.",
+  "graph_numbers": [
+   ":op1=1000",
+   ":year=1709",
+   ":year=1710"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s017",
+  "role": ":value",
+  "value": "0.69",
+  "raw": "0.69",
+  "text": "Some Confederate regiments were still carrying .69 caliber muskets at the Battle of Franklin in November 1864.",
+  "graph_numbers": [
+   ":value=0.69",
+   ":year=1864"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s029",
+  "role": ":op1",
+  "value": "0.241",
+  "raw": "0.241",
+  "text": "In 2016 he batted .241/.347/.406 in 293 at bats, and led the major leagues in hit by pitch, with 31.",
+  "graph_numbers": [
+   ":op1=0.241",
+   ":op2=0.347",
+   ":op3=0.406",
+   ":quant=293",
+   ":year=2016",
+   ":quant=31"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0206-s012",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "A segment of one of the rails was torn up, and the engine came to rest approximately a mile away from the initial site of the derailment.",
+  "graph_numbers": [
+   ":quant=1",
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s045",
+  "role": ":value",
+  "value": "8",
+  "raw": "8",
+  "text": "Fibers run down to the anterior funiculus to the cervical spinal cord segments and terminate on neurons of laminae VII and VIII.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s015",
+  "role": ":value",
+  "value": "3",
+  "raw": "3",
+  "text": "In 2010, playing for the Chicago Cubs Tennessee Smokies affiliate in the Southern League, he was second in the league in batting (.344), third in doubles (39) and slugging percentage (.588), tied for seventh in steals (30), and ninth in OBP (.398).",
+  "graph_numbers": [
+   ":value=2",
+   ":value=0.344",
+   ":quant=39",
+   ":value=3",
+   ":value=3",
+   ":value=0.588",
+   ":quant=30",
+   ":value=7",
+   ":value=9",
+   ":value=0.398",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s033",
+  "role": ":op2",
+  "value": "0.3",
+  "raw": "0.300",
+  "text": "In 2018, Guyer batted .206/.300/.371 in 194 at bats.",
+  "graph_numbers": [
+   ":op1=0.206",
+   ":op2=0.300",
+   ":op3=0.371",
+   ":year=2018",
+   ":quant=194"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s014",
+  "role": ":quant",
+  "value": "0.69",
+  "raw": "0.69",
+  "text": "During the latter, .69 caliber muskets (mostly percussion, but some flintlocks as well) were common in the early part of the war (either in their original form or converted to rifling).",
+  "graph_numbers": [
+   ":quant=0.69"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0165-s010",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "There are six Associate Editors from four different geographic regions: Lesley Steyn (UK), Bernard Reith (Europe), Bruce Reis (North America), Beatriz de Le\u00f3n de Bernardi (Latin America), Georg Bruns and Sara Boffito; an Executive Editor, Catherine Humble (London); and Editors of specific sections, such as Education, The Analyst at Work, Psychoanalytic Controversies, Book Reviews, Psychoanalysis in the Community and Film Essays.",
+  "graph_numbers": [
+   ":quant=4",
+   ":quant=6",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s015",
+  "role": ":value",
+  "value": "0.398",
+  "raw": "0.398",
+  "text": "In 2010, playing for the Chicago Cubs Tennessee Smokies affiliate in the Southern League, he was second in the league in batting (.344), third in doubles (39) and slugging percentage (.588), tied for seventh in steals (30), and ninth in OBP (.398).",
+  "graph_numbers": [
+   ":value=2",
+   ":value=0.344",
+   ":quant=39",
+   ":value=3",
+   ":value=3",
+   ":value=0.588",
+   ":quant=30",
+   ":value=7",
+   ":value=9",
+   ":value=0.398",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s019",
+  "role": ":year",
+  "value": "1935",
+  "raw": "1935",
+  "text": "The leading theologian and anti-Nazi activist Dietrich Bonhoeffer was also associated with the work of St George's when Bonhoeffer was pastor at the nearby St Paul's church between 1933 and 1935.",
+  "graph_numbers": [
+   ":year=1933",
+   ":year=1935",
+   ":year=1933",
+   ":year=1935"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0149-s009",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "The flames continue to rage in Northern Minnesota as the fire expands by the hour, now engulfing more than 6,000 acres of the Boundary Waters Canoe Area, as reported by the Minneapolis Star Tribune today.",
+  "graph_numbers": [
+   ":quant=1",
+   ":op1=6000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0343-s002",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "Tommy, a curious little boy, received lots of letters in his mailbox every day.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0202-s023",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Peter Boockvar an equity strategist for Miller Tabak, commented: \"The market is now realizing that Greece is going to go through a depression over the next couple of years.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s026",
+  "role": ":ARG1",
+  "value": "7",
+  "raw": "7",
+  "text": "Crystal Palace next appeared on 11 September, when he started 7/10 favourite for the Prix Niel at Longchamp, a trial race for the Prix de l'Arc de Triomphe.",
+  "graph_numbers": [
+   ":day=11",
+   ":ARG1=7",
+   ":quant=10"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s015",
+  "role": ":value",
+  "value": "1762",
+  "raw": "1762",
+  "text": "In terms of religion, St Georges, a Lutheran Church dating from 1762/63, is the oldest German church in the UK.",
+  "graph_numbers": [
+   ":value=1762",
+   ":value=1763"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s029",
+  "role": ":op3",
+  "value": "0.406",
+  "raw": "0.406",
+  "text": "In 2016 he batted .241/.347/.406 in 293 at bats, and led the major leagues in hit by pitch, with 31.",
+  "graph_numbers": [
+   ":op1=0.241",
+   ":op2=0.347",
+   ":op3=0.406",
+   ":quant=293",
+   ":year=2016",
+   ":quant=31"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0294-s028",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Stand tall with your feet hip-width apart, holding a dumbbell in each hand at shoulder height, palms facing forward.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s012",
+  "role": ":year",
+  "value": "1917",
+  "raw": "1917",
+  "text": "The British Royal Family retained the German surname Saxe-Coburg-Gotha until 1917, when, in response to anti-German sentiment during the First World War, it legally changed it to the English-sounding Windsor.",
+  "graph_numbers": [
+   ":year=1917",
+   ":year=1917"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s033",
+  "role": ":op1",
+  "value": "0.206",
+  "raw": "0.206",
+  "text": "In 2018, Guyer batted .206/.300/.371 in 194 at bats.",
+  "graph_numbers": [
+   ":op1=0.206",
+   ":op2=0.300",
+   ":op3=0.371",
+   ":year=2018",
+   ":quant=194"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0089-s001",
+  "role": ":op1",
+  "value": "10000",
+  "raw": "10000",
+  "text": "On the fourth anniversary of Baghdad's fall to United States forces, tens if not hundreds of thousands of Iraqis marched peacefully in protest of the continued occupation.",
+  "graph_numbers": [
+   ":op1=10000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0071-s003",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "He had a bowl of lemons and he wanted to make something sweet.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s020",
+  "role": ":op3",
+  "value": "0.521",
+  "raw": "0.521",
+  "text": "On May 8, he was optioned back to Durham, for whom for the season he batted .312/.384/.521.",
+  "graph_numbers": [
+   ":day=8",
+   ":op1=0.312",
+   ":op2=0.384",
+   ":op3=0.521"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s039",
+  "role": ":value",
+  "value": "8",
+  "raw": "8",
+  "text": "Fibers run down the total length of the spinal cord and terminate at the interneurons of laminae VII and VIII.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0281-s003",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "To amortize reading time, we collect five summaries per document, with the first giving an overview and the subsequent four addressing specific questions.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=1",
+   ":value=1",
+   ":quant=4"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s018",
+  "role": ":quant",
+  "value": "4",
+  "raw": "4",
+  "text": "On 5 June, ridden as usual by Gerard Dubroeucq, started 6/4 favourite for the Prix du Jockey Club over 2400m at Chantilly Racecourse.",
+  "graph_numbers": [
+   ":ARG1=6",
+   ":quant=4",
+   ":day=5",
+   ":quant=2400"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s019",
+  "role": ":year",
+  "value": "1933",
+  "raw": "1933",
+  "text": "The leading theologian and anti-Nazi activist Dietrich Bonhoeffer was also associated with the work of St George's when Bonhoeffer was pastor at the nearby St Paul's church between 1933 and 1935.",
+  "graph_numbers": [
+   ":year=1933",
+   ":year=1935",
+   ":year=1933",
+   ":year=1935"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0071-s009",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "He put a spoonful of cream in the glass.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0180-s025",
+  "role": ":year",
+  "value": "2019",
+  "raw": "2019",
+  "text": "Before the 2019 season, Walter was supposed to be the car chief for Ty Gibbs' No. 17 team in the K&N East Series for DGR-Crosley, but ahead of the season, he was given another hefty suspension, this time for illegally testing in January of that year.",
+  "graph_numbers": [
+   ":op2=17*",
+   ":year=2019",
+   ":year=2019",
+   ":year=2019"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0484-s016",
+  "role": ":value",
+  "value": "1",
+  "raw": "1",
+  "text": "He then introduced the first three members of the panel: Parents Gloria Maldonado and Socorro Molina, and teacher Tammy Sanchez.",
+  "graph_numbers": [
+   ":value=1",
+   ":value=1",
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0415-s026",
+  "role": ":quant",
+  "value": "10",
+  "raw": "10",
+  "text": "For the next fifteen years, Anthony remained in the area, spending the first years as the disciple of another local hermit.",
+  "graph_numbers": [
+   ":quant=15",
+   ":quant=10",
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0138-s006",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "\"Well,\" pondered Peter aloud, \"one third of my birds are ducks, so the remaining two thirds must be chickens.\"",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1038-s021",
+  "role": ":quant",
+  "value": "10",
+  "raw": "10",
+  "text": "A Fourier Transform (FT) analysis of the yield data reveals dominant periodicities of approximately 3.7, 5.5, 11, and 22 years, with the 22-year cycle being the most consistent across all tenors.",
+  "graph_numbers": [
+   ":op1=3.7",
+   ":op1=5.5",
+   ":quant=11",
+   ":quant=22",
+   ":quant=22",
+   ":quant=10"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s023",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Between 6pm and 11:30pm, during BFM Soir, BFMTV carried a newscast every half-hour with Ruth Elkrief (6pm/7pm), Olivier Mazerolle (8pm), Florence Duprat (7:30pm/9pm/11pm) and Jean-Alexandre Baril (6:30pm/9pm/10pm).",
+  "graph_numbers": [
+   ":time=18:00",
+   ":time=23:30",
+   ":ARG1=0.5",
+   ":quant=1",
+   ":time=18:00",
+   ":time=19:00",
+   ":time=19:00",
+   ":time=20:00",
+   ":time=19:30",
+   ":time=21:00",
+   ":time=23:00",
+   ":time=18:30",
+   ":time=21:00",
+   ":time=22:00"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0487-s007",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Being in one's 30s was considered \"getting old\" a generation ago; now it is considered sexy, sophisticated and more youthful.",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1064-s016",
+  "role": ":op1",
+  "value": "0",
+  "raw": "0",
+  "text": "Typically, the spill time for FLASH therapy requires reducing proton/ion extraction time in synchrotron from seconds to less than 100 milliseconds, which is the so-called rapid extraction.",
+  "graph_numbers": [
+   ":op1=0",
+   ":op1=100"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0451-s005",
+  "role": ":quant",
+  "value": "8",
+  "raw": "8",
+  "text": "He has lived in for five years and the for 16 of the last 24 years.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=16",
+   ":quant=24",
+   ":quant=8"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0392-s001",
+  "role": ":year",
+  "value": "1973",
+  "raw": "1973",
+  "text": "The 1973 24 Hours of Le Mans was the 41st Grand Prix of Endurance and took place on 9 and 10 June 1973.",
+  "graph_numbers": [
+   ":year=1973",
+   ":op1=24*",
+   ":value=41",
+   ":day=9",
+   ":year=1973",
+   ":day=10",
+   ":year=1973"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0493-s001",
+  "role": ":day",
+  "value": "3",
+  "raw": "3",
+  "text": "Stephen Lanza (born May 10, 1957) is a retired United States Army lieutenant general who served as commanding general, I Corps at Joint Base Lewis-McChord from February 6, 2014 to April 3, 2017, when he transferred authority to Lieutenant General Gary J. Volesky.",
+  "graph_numbers": [
+   ":day=10",
+   ":year=1957",
+   ":day=6",
+   ":year=2014",
+   ":day=3",
+   ":year=2017",
+   ":day=3",
+   ":year=2017"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0442-s016",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "The gallery expects that the renovation work will see visitor numbers double from before the 2009 closure to around 300,000 each year.",
+  "graph_numbers": [
+   ":value=300000",
+   ":year=2009",
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0263-s003",
+  "role": ":time",
+  "value": "T18:30",
+  "raw": "\"18:30\"",
+  "text": "With the grand finale of the cooking competition already scheduled for that time, and expected to attract around four million viewers, the decision has been made to move the debate forward to 1830 and shorten it to 60 minutes.",
+  "graph_numbers": [
+   ":time=18:30",
+   ":quant=60",
+   ":op1=4000000"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0718-s005",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "AU Mic is coeval with the archetypical debris disk system beta Pic, and the similarities between their two disks point to synchronous disk evolution.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0524-s030",
+  "role": ":day",
+  "value": "4",
+  "raw": "4",
+  "text": "His obituary in the New York Times (2/4/1867) stated: \"In 1864 an attack of paralysis obliged him to resign his seat on the Bench.",
+  "graph_numbers": [
+   ":year=1867",
+   ":day=4",
+   ":year=1864"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0604-s002",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "She loved to read books with her mom every night before bed.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0224-s008",
+  "role": ":op2",
+  "value": "0.5",
+  "raw": "0.5",
+  "text": "To his dismay, he discovered that the three bolts contained only ten and a half feet per yard, adding up to thirty-one and a half feet - just over ten yards short!",
+  "graph_numbers": [
+   ":quant=3",
+   ":op1=10",
+   ":op2=0.5",
+   ":op1=31",
+   ":op2=0.5",
+   ":quant=10"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0760-s007",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "It had a set of sleek drawers and doors, along with tapered legs that gave it an elegant yet playful appearance.",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0397-s017",
+  "role": ":value",
+  "value": "2",
+  "raw": "2",
+  "text": "In the 36th minute, was sent off, after he received a second yellow card in the match.",
+  "graph_numbers": [
+   ":value=2",
+   ":value=36"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0416-s001",
+  "role": ":value",
+  "value": "100",
+  "raw": "100",
+  "text": "In May, a study was published in journal Nature Astronomy, conducted by Massachusetts Institute of Technology professor Dr Sara Seager and other researchers, showing single-celled organisms like Escherichia coli (E. coli) and yeast can thrive in both 100% hydrogen gas and helium atmospheres.",
+  "graph_numbers": [
+   ":value=100",
+   ":value=100"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0653-s002",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "We consider two different theoretical approaches, on one hand the Continuum Random Phase Approximation (CRPA) which allows a description of giant resonances and quasielastic excitations, on the other hand the RPA-based calculations which are able to describe multinucleon emission and coherent and incoherent pion production as well as quasielastic excitations.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0577-s019",
+  "role": ":op2",
+  "value": "3",
+  "raw": "3",
+  "text": "Gradual Reintroduction: Slowly reacclimate the plant to normal growing conditions over several weeks after dormancy ends (typically February-March).",
+  "graph_numbers": [
+   ":op1=2",
+   ":op2=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1015-s006",
+  "role": ":quant",
+  "value": "0.903",
+  "raw": "0.903",
+  "text": "Cross-attention fusion achieves superior performance, with mean ROC-AUC scores of 0.903 (\u00b10.033) for AD vs. cognitively normal (CN) and 0.692 (\u00b10.061) for mild cognitive impairment (MCI) vs. CN.",
+  "graph_numbers": [
+   ":quant=0.903",
+   ":op1=0.903",
+   ":op2=0.936",
+   ":quant=0.692",
+   ":op1=0.692",
+   ":op2=0.753"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0533-s014",
+  "role": ":value",
+  "value": "2",
+  "raw": "2",
+  "text": "He constructed a second group of houses known as Loxley's Court.",
+  "graph_numbers": [
+   ":value=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0429-s001",
+  "role": ":year",
+  "value": "1990",
+  "raw": "1990",
+  "text": "In the 1980's and the 1990's there were multiple allegations of sexual abuse of children or non-consenting adults in the context of Satanic rituals that has come to be known as The Satanic Panic.",
+  "graph_numbers": [
+   ":year=1980",
+   ":year=1990",
+   ":year=1980",
+   ":year=1990"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0522-s007",
+  "role": ":quant",
+  "value": "1.5",
+  "raw": "1.5",
+  "text": "Member of a union of professional cartoonists, after the Spanish Civil War Escobar was relieved of his postal duties and imprisoned for a year and a half for these activities.",
+  "graph_numbers": [
+   ":quant=1.5"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0049-s009",
+  "role": ":op1",
+  "value": "50",
+  "raw": "50",
+  "text": "The solution should be about 50/50 water and alcohol.",
+  "graph_numbers": [
+   ":op1=50",
+   ":op1=50"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0403-s025",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "Section 8 includes the limitation \"Discrimination on one or more of the grounds listed in subsection (3) is unfair unless it is established that the discrimination is fair.\"",
+  "graph_numbers": [
+   ":value=3",
+   ":op1=1",
+   ":op1=1",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0657-s002",
+  "role": ":op1",
+  "value": "3",
+  "raw": "3",
+  "text": "When the seed set is 3 or larger Steiner minimal tree - min-weight acyclic connected subgraph (of the input graph) that contains all the seed vertices - is an attractive generalization of shortest weighted paths.",
+  "graph_numbers": [
+   ":op1=3",
+   ":op1=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1061-s025",
+  "role": ":op1",
+  "value": "0.6667",
+  "raw": "0.6667",
+  "text": "The study by gave empirical evidence that Cepheids with a positive period change rate constitute nearly two-thirds of the sample.",
+  "graph_numbers": [
+   ":op1=0.6667"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0524-s031",
+  "role": ":value",
+  "value": "2",
+  "raw": "2",
+  "text": "His mind, however, had remained unclouded until a second and fatal attack...\" He bequeathed a fund for the establishment of schools of high grade in Worcester.",
+  "graph_numbers": [
+   ":value=2"
+  ]
+ }
+]

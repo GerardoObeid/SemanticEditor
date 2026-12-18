@@ -1,0 +1,70 @@
+{
+ "ours (v2)": {
+  "documents": 30,
+  "sentences": 631,
+  "by_group": {
+   "Warning": 6240,
+   "Document": 2270,
+   "Sentence": 62,
+   "Format": 30
+  },
+  "by_tag": {
+   "Warning unaligned-token": 3972,
+   "Document missing-temporal": 2270,
+   "Warning sentence-level-modal-strength": 2266,
+   "Sentence cycle": 37,
+   "Format missing-empty-line": 30,
+   "Sentence unknown-node-id": 9,
+   "Sentence unexpected-value": 7,
+   "Sentence repeated-relation": 5,
+   "Sentence missing-attribute": 4,
+   "Warning wrong-incoming-name": 1,
+   "Warning missing-incoming-name": 1
+  },
+  "per_sentence": {
+   "Warning": 9.889,
+   "Document": 3.597,
+   "Sentence": 0.098,
+   "Format": 0.048
+  },
+  "docs_with_no_sentence_level_error": 11
+ },
+ "UMR release (layout-normalised)": {
+  "documents": 30,
+  "sentences": 2154,
+  "by_group": {
+   "Format": 5922,
+   "Alignment": 4892,
+   "Warning": 6755,
+   "Sentence": 1842,
+   "Document": 1475
+  },
+  "by_tag": {
+   "Warning unaligned-token": 6697,
+   "Alignment missing-alignment": 4892,
+   "Format too-few-blocks": 1665,
+   "Format extra-starting-line": 1643,
+   "Format misplaced-comment": 1639,
+   "Document missing-temporal": 1475,
+   "Sentence missing-attribute": 1418,
+   "Format trailing-whitespace": 975,
+   "Sentence unexpected-value": 336,
+   "Warning sentence-level-modal-strength": 56,
+   "Sentence cycle": 54,
+   "Sentence skipped-op-relation": 24,
+   "Sentence repeated-relation": 7,
+   "Sentence unexpected-attribute": 2,
+   "Warning wrong-outgoing-name": 1,
+   "Warning missing-incoming-name": 1,
+   "Sentence value-wrong-chars": 1
+  },
+  "per_sentence": {
+   "Format": 2.749,
+   "Alignment": 2.271,
+   "Warning": 3.136,
+   "Sentence": 0.855,
+   "Document": 0.685
+  },
+  "docs_with_no_sentence_level_error": 23
+ }
+}

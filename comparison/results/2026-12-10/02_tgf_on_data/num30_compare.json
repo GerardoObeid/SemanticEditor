@@ -1,0 +1,216 @@
+{
+ "v3": {
+  "sentences": 4362,
+  "1.1": {
+   "R": 0.804,
+   "S": 0.846,
+   "F": 0.824,
+   "counts": [
+    1632,
+    1312,
+    1551,
+    1312
+   ],
+   "ci": [
+    0.794,
+    0.849
+   ]
+  },
+  "3.0": {
+   "R": 0.976,
+   "S": 0.975,
+   "F": 0.976,
+   "counts": [
+    1216,
+    1187,
+    1731,
+    1688
+   ],
+   "ci": [
+    0.965,
+    0.984
+   ]
+  },
+  "audit_counts": {
+   "covered_by_alignment": 5,
+   "covered_by_value": 1793,
+   "excluded(anaphoric_number)": 2,
+   "excluded(compound_modifier)": 13,
+   "excluded(decade)": 15,
+   "excluded(dimensions)": 2,
+   "excluded(implicit_number)": 221,
+   "excluded(inside_citation)": 4,
+   "excluded(inside_name)": 45,
+   "excluded(lexical_number)": 23,
+   "excluded(math_notation)": 1,
+   "excluded(one_ambiguous)": 28,
+   "excluded(one_as_determiner)": 69,
+   "excluded(ordinal_or_fraction)": 133,
+   "excluded(parenthetical_conversion)": 6,
+   "excluded(phone_or_id)": 2,
+   "excluded(range_or_score)": 15,
+   "excluded(section_or_list_marker)": 13,
+   "excluded(timezone_offset)": 3,
+   "excluded(zero_ambiguous)": 1,
+   "missing": 11
+  },
+  "mentions": 2405
+ },
+ "expansion": {
+  "sentences": 15916,
+  "1.1": {
+   "R": 0.751,
+   "S": 0.789,
+   "F": 0.77,
+   "counts": [
+    4041,
+    3036,
+    3848,
+    3036
+   ],
+   "ci": [
+    0.741,
+    0.794
+   ]
+  },
+  "3.0": {
+   "R": 0.959,
+   "S": 0.951,
+   "F": 0.955,
+   "counts": [
+    2759,
+    2646,
+    4463,
+    4243
+   ],
+   "ci": [
+    0.946,
+    0.963
+   ]
+  },
+  "audit_counts": {
+   "covered_by_alignment": 28,
+   "covered_by_value": 4419,
+   "excluded(anaphoric_number)": 5,
+   "excluded(bracketed_fragment)": 1,
+   "excluded(compound_modifier)": 92,
+   "excluded(decade)": 105,
+   "excluded(dimensions)": 3,
+   "excluded(implicit_number)": 942,
+   "excluded(inside_citation)": 2,
+   "excluded(inside_name)": 197,
+   "excluded(lexical_number)": 29,
+   "excluded(math_notation)": 5,
+   "excluded(one_ambiguous)": 90,
+   "excluded(one_as_determiner)": 231,
+   "excluded(ordinal_or_fraction)": 436,
+   "excluded(parenthetical_conversion)": 10,
+   "excluded(plus_minus)": 2,
+   "excluded(range_or_score)": 11,
+   "excluded(repeated_value)": 1,
+   "excluded(scripture_or_ratio)": 45,
+   "excluded(section_or_list_marker)": 112,
+   "excluded(timezone_offset)": 2,
+   "excluded(vague_quantity)": 2,
+   "excluded(zero_ambiguous)": 8,
+   "missing": 49
+  },
+  "mentions": 6827
+ },
+ "release gold (dedup 414)": {
+  "sentences": 414,
+  "1.1": {
+   "R": 0.866,
+   "S": 0.84,
+   "F": 0.853,
+   "counts": [
+    127,
+    110,
+    131,
+    110
+   ],
+   "ci": [
+    0.768,
+    0.905
+   ]
+  },
+  "3.0": {
+   "R": 0.969,
+   "S": 0.93,
+   "F": 0.949,
+   "counts": [
+    98,
+    95,
+    143,
+    133
+   ],
+   "ci": [
+    0.906,
+    0.969
+   ]
+  },
+  "audit_counts": {
+   "covered_by_value": 134,
+   "excluded(compound_modifier)": 1,
+   "excluded(decade)": 4,
+   "excluded(implicit_number)": 5,
+   "excluded(inside_name)": 2,
+   "excluded(lexical_number)": 2,
+   "excluded(one_ambiguous)": 3,
+   "excluded(one_as_determiner)": 8,
+   "excluded(ordinal_or_fraction)": 5,
+   "excluded(parenthetical_conversion)": 1,
+   "excluded(section_or_list_marker)": 2,
+   "missing": 3
+  },
+  "mentions": 170
+ },
+ "release gold (627, duplicates kept)": {
+  "sentences": 627,
+  "1.1": {
+   "R": 0.898,
+   "S": 0.862,
+   "F": 0.88,
+   "counts": [
+    167,
+    150,
+    174,
+    150
+   ],
+   "ci": [
+    0.809,
+    0.923
+   ]
+  },
+  "3.0": {
+   "R": 0.969,
+   "S": 0.926,
+   "F": 0.947,
+   "counts": [
+    129,
+    125,
+    189,
+    175
+   ],
+   "ci": [
+    0.912,
+    0.964
+   ]
+  },
+  "audit_counts": {
+   "covered_by_value": 176,
+   "excluded(compound_modifier)": 1,
+   "excluded(decade)": 4,
+   "excluded(implicit_number)": 7,
+   "excluded(inside_name)": 2,
+   "excluded(lexical_number)": 2,
+   "excluded(one_ambiguous)": 3,
+   "excluded(one_as_determiner)": 8,
+   "excluded(ordinal_or_fraction)": 8,
+   "excluded(parenthetical_conversion)": 1,
+   "excluded(section_or_list_marker)": 2,
+   "missing": 4
+  },
+  "mentions": 218
+ }
+}

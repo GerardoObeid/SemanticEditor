@@ -1,0 +1,34 @@
+{
+ "model": "gemini-3.5-flash",
+ "cell": "ours-5",
+ "set": "T-ours/dev",
+ "sentences": 0,
+ "smatch": {
+  "plain": 0.0,
+  "role_agnostic": 0.0,
+  "unscored": 0,
+  "unreadable": 0
+ },
+ "date": [],
+ "template": [],
+ "TGF_core_gemini": 1.0,
+ "F_gemini": {
+  "NAME": 1.0,
+  "NUM": 1.0,
+  "NEG": 1.0,
+  "EVT": 1.0
+ },
+ "TGF_core_gold": 1.0,
+ "F_gold": {
+  "NAME": 1.0,
+  "NUM": 1.0,
+  "NEG": 1.0,
+  "EVT": 1.0
+ },
+ "sentence_level": [],
+ "tokens": {
+  "in": 0,
+  "out": 0,
+  "requests": 0
+ }
+}

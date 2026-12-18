@@ -1,0 +1,1377 @@
+{
+ "versions": {
+  "V1": {
+   "NAME": 0.141,
+   "NUM": 0.204,
+   "NEG": 0.312,
+   "EVT": 0.041,
+   "SAY": 0.302
+  },
+  "V1-equal": {
+   "NAME": 0.2,
+   "NUM": 0.2,
+   "NEG": 0.2,
+   "EVT": 0.2,
+   "SAY": 0.2
+  },
+  "V1-merged": {
+   "NAME": 0.2011,
+   "NUM": 0.2937,
+   "NEG": 0.4504,
+   "EVT": 0.0548,
+   "SAY": 0.0
+  },
+  "V1-merge-only": {
+   "NAME": 0.141,
+   "NUM": 0.204,
+   "NEG": 0.312,
+   "EVT": 0.343,
+   "SAY": 0.0
+  },
+  "V2": {
+   "NAME": 0.25,
+   "NUM": 0.25,
+   "NEG": 0.25,
+   "EVT": 0.25,
+   "SAY": 0.0
+  }
+ },
+ "regression_V1_vs_full_json": {
+  "release gold": [
+   0.803,
+   0.803
+  ],
+  "v1": [
+   0.823,
+   0.822
+  ],
+  "v2": [
+   0.884,
+   0.884
+  ]
+ },
+ "dataset_tgf": {
+  "V1": {
+   "release gold": 0.803,
+   "v1": 0.823,
+   "v2": 0.884
+  },
+  "V1-equal": {
+   "release gold": 0.813,
+   "v1": 0.827,
+   "v2": 0.881
+  },
+  "V1-merged": {
+   "release gold": 0.809,
+   "v1": 0.788,
+   "v2": 0.865
+  },
+  "V1-merge-only": {
+   "release gold": 0.816,
+   "v1": 0.818,
+   "v2": 0.878
+  },
+  "V2": {
+   "release gold": 0.818,
+   "v1": 0.808,
+   "v2": 0.869
+  }
+ },
+ "damage_T-ours_25pct": {
+  "V1": {
+   "per_operator": {
+    "NAME-del": {
+     "group": "TGF-visible",
+     "drop": 0.009,
+     "relative": 0.0102,
+     "ci": [
+      0.005,
+      0.012
+     ]
+    },
+    "NAME-chg": {
+     "group": "TGF-visible",
+     "drop": 0.017,
+     "relative": 0.0193,
+     "ci": [
+      0.012,
+      0.021
+     ]
+    },
+    "NUM-chg": {
+     "group": "TGF-visible",
+     "drop": 0.032,
+     "relative": 0.0364,
+     "ci": [
+      0.023,
+      0.047
+     ]
+    },
+    "NUM-del": {
+     "group": "TGF-visible",
+     "drop": 0.008,
+     "relative": 0.0091,
+     "ci": [
+      -0.003,
+      0.015
+     ]
+    },
+    "NEG-drop": {
+     "group": "TGF-visible",
+     "drop": 0.044,
+     "relative": 0.05,
+     "ci": [
+      0.014,
+      0.085
+     ]
+    },
+    "NEG-add": {
+     "group": "TGF-visible",
+     "drop": 0.198,
+     "relative": 0.225,
+     "ci": [
+      0.147,
+      0.274
+     ]
+    },
+    "EVT-rep": {
+     "group": "TGF-visible",
+     "drop": 0.019,
+     "relative": 0.0216,
+     "ci": [
+      0.003,
+      0.048
+     ]
+    },
+    "EVT-del": {
+     "group": "TGF-visible",
+     "drop": 0.007,
+     "relative": 0.008,
+     "ci": [
+      0.001,
+      0.016
+     ]
+    },
+    "SAY-del": {
+     "group": "TGF-visible",
+     "drop": 0.048,
+     "relative": 0.0545,
+     "ci": [
+      0.02,
+      0.084
+     ]
+    },
+    "SAY-add": {
+     "group": "TGF-visible",
+     "drop": 0.195,
+     "relative": 0.2216,
+     "ci": [
+      0.128,
+      0.277
+     ]
+    },
+    "INS-NAME": {
+     "group": "TGF-visible",
+     "drop": 0.012,
+     "relative": 0.0136,
+     "ci": [
+      0.008,
+      0.016
+     ]
+    },
+    "INS-EVT": {
+     "group": "TGF-visible",
+     "drop": 0.002,
+     "relative": 0.0023,
+     "ci": [
+      0.001,
+      0.002
+     ]
+    },
+    "INS-NUM": {
+     "group": "TGF-visible",
+     "drop": 0.045,
+     "relative": 0.0511,
+     "ci": [
+      0.027,
+      0.074
+     ]
+    },
+    "ROLE-swap": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "ASPECT-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "MODAL-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REWIRE": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "RENAME-vars": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REORDER": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "visible_with_ci_above_0": 12,
+   "visible_total": 13,
+   "blind_and_invariance_exactly_0": true,
+   "mean_relative_drop": 0.0556
+  },
+  "V1-equal": {
+   "per_operator": {
+    "NAME-del": {
+     "group": "TGF-visible",
+     "drop": 0.011,
+     "relative": 0.0125,
+     "ci": [
+      0.008,
+      0.016
+     ]
+    },
+    "NAME-chg": {
+     "group": "TGF-visible",
+     "drop": 0.023,
+     "relative": 0.0262,
+     "ci": [
+      0.017,
+      0.029
+     ]
+    },
+    "NUM-chg": {
+     "group": "TGF-visible",
+     "drop": 0.03,
+     "relative": 0.0342,
+     "ci": [
+      0.023,
+      0.046
+     ]
+    },
+    "NUM-del": {
+     "group": "TGF-visible",
+     "drop": 0.007,
+     "relative": 0.008,
+     "ci": [
+      -0.003,
+      0.014
+     ]
+    },
+    "NEG-drop": {
+     "group": "TGF-visible",
+     "drop": 0.028,
+     "relative": 0.0319,
+     "ci": [
+      0.009,
+      0.055
+     ]
+    },
+    "NEG-add": {
+     "group": "TGF-visible",
+     "drop": 0.132,
+     "relative": 0.1503,
+     "ci": [
+      0.097,
+      0.187
+     ]
+    },
+    "EVT-rep": {
+     "group": "TGF-visible",
+     "drop": 0.024,
+     "relative": 0.0273,
+     "ci": [
+      0.012,
+      0.046
+     ]
+    },
+    "EVT-del": {
+     "group": "TGF-visible",
+     "drop": 0.011,
+     "relative": 0.0125,
+     "ci": [
+      0.007,
+      0.018
+     ]
+    },
+    "SAY-del": {
+     "group": "TGF-visible",
+     "drop": 0.032,
+     "relative": 0.0364,
+     "ci": [
+      0.014,
+      0.057
+     ]
+    },
+    "SAY-add": {
+     "group": "TGF-visible",
+     "drop": 0.138,
+     "relative": 0.1572,
+     "ci": [
+      0.091,
+      0.199
+     ]
+    },
+    "INS-NAME": {
+     "group": "TGF-visible",
+     "drop": 0.016,
+     "relative": 0.0182,
+     "ci": [
+      0.012,
+      0.023
+     ]
+    },
+    "INS-EVT": {
+     "group": "TGF-visible",
+     "drop": 0.006,
+     "relative": 0.0068,
+     "ci": [
+      0.005,
+      0.008
+     ]
+    },
+    "INS-NUM": {
+     "group": "TGF-visible",
+     "drop": 0.043,
+     "relative": 0.049,
+     "ci": [
+      0.027,
+      0.074
+     ]
+    },
+    "ROLE-swap": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "ASPECT-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "MODAL-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REWIRE": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "RENAME-vars": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REORDER": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "visible_with_ci_above_0": 12,
+   "visible_total": 13,
+   "blind_and_invariance_exactly_0": true,
+   "mean_relative_drop": 0.0439
+  },
+  "V1-merged": {
+   "per_operator": {
+    "NAME-del": {
+     "group": "TGF-visible",
+     "drop": 0.011,
+     "relative": 0.0129,
+     "ci": [
+      0.007,
+      0.016
+     ]
+    },
+    "NAME-chg": {
+     "group": "TGF-visible",
+     "drop": 0.023,
+     "relative": 0.0271,
+     "ci": [
+      0.016,
+      0.028
+     ]
+    },
+    "NUM-chg": {
+     "group": "TGF-visible",
+     "drop": 0.043,
+     "relative": 0.0506,
+     "ci": [
+      0.032,
+      0.065
+     ]
+    },
+    "NUM-del": {
+     "group": "TGF-visible",
+     "drop": 0.01,
+     "relative": 0.0118,
+     "ci": [
+      -0.005,
+      0.02
+     ]
+    },
+    "NEG-drop": {
+     "group": "TGF-visible",
+     "drop": 0.06,
+     "relative": 0.0706,
+     "ci": [
+      0.02,
+      0.116
+     ]
+    },
+    "NEG-add": {
+     "group": "TGF-visible",
+     "drop": 0.261,
+     "relative": 0.3071,
+     "ci": [
+      0.196,
+      0.358
+     ]
+    },
+    "EVT-rep": {
+     "group": "TGF-visible",
+     "drop": 0.003,
+     "relative": 0.0035,
+     "ci": [
+      0.003,
+      0.005
+     ]
+    },
+    "EVT-del": {
+     "group": "TGF-visible",
+     "drop": 0.002,
+     "relative": 0.0024,
+     "ci": [
+      0.001,
+      0.003
+     ]
+    },
+    "SAY-del": {
+     "group": "TGF-visible",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.001
+     ]
+    },
+    "SAY-add": {
+     "group": "TGF-visible",
+     "drop": 0.001,
+     "relative": 0.0012,
+     "ci": [
+      0.001,
+      0.002
+     ]
+    },
+    "INS-NAME": {
+     "group": "TGF-visible",
+     "drop": 0.016,
+     "relative": 0.0188,
+     "ci": [
+      0.012,
+      0.022
+     ]
+    },
+    "INS-EVT": {
+     "group": "TGF-visible",
+     "drop": 0.001,
+     "relative": 0.0012,
+     "ci": [
+      0.001,
+      0.002
+     ]
+    },
+    "INS-NUM": {
+     "group": "TGF-visible",
+     "drop": 0.061,
+     "relative": 0.0718,
+     "ci": [
+      0.038,
+      0.102
+     ]
+    },
+    "ROLE-swap": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "ASPECT-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "MODAL-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REWIRE": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "RENAME-vars": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REORDER": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "visible_with_ci_above_0": 11,
+   "visible_total": 13,
+   "blind_and_invariance_exactly_0": true,
+   "mean_relative_drop": 0.0445
+  },
+  "V1-merge-only": {
+   "per_operator": {
+    "NAME-del": {
+     "group": "TGF-visible",
+     "drop": 0.008,
+     "relative": 0.0092,
+     "ci": [
+      0.005,
+      0.011
+     ]
+    },
+    "NAME-chg": {
+     "group": "TGF-visible",
+     "drop": 0.016,
+     "relative": 0.0185,
+     "ci": [
+      0.011,
+      0.02
+     ]
+    },
+    "NUM-chg": {
+     "group": "TGF-visible",
+     "drop": 0.031,
+     "relative": 0.0358,
+     "ci": [
+      0.023,
+      0.047
+     ]
+    },
+    "NUM-del": {
+     "group": "TGF-visible",
+     "drop": 0.007,
+     "relative": 0.0081,
+     "ci": [
+      -0.003,
+      0.014
+     ]
+    },
+    "NEG-drop": {
+     "group": "TGF-visible",
+     "drop": 0.043,
+     "relative": 0.0497,
+     "ci": [
+      0.014,
+      0.083
+     ]
+    },
+    "NEG-add": {
+     "group": "TGF-visible",
+     "drop": 0.194,
+     "relative": 0.224,
+     "ci": [
+      0.145,
+      0.27
+     ]
+    },
+    "EVT-rep": {
+     "group": "TGF-visible",
+     "drop": 0.023,
+     "relative": 0.0266,
+     "ci": [
+      0.017,
+      0.03
+     ]
+    },
+    "EVT-del": {
+     "group": "TGF-visible",
+     "drop": 0.013,
+     "relative": 0.015,
+     "ci": [
+      0.011,
+      0.017
+     ]
+    },
+    "SAY-del": {
+     "group": "TGF-visible",
+     "drop": 0.002,
+     "relative": 0.0023,
+     "ci": [
+      0.0,
+      0.004
+     ]
+    },
+    "SAY-add": {
+     "group": "TGF-visible",
+     "drop": 0.011,
+     "relative": 0.0127,
+     "ci": [
+      0.008,
+      0.014
+     ]
+    },
+    "INS-NAME": {
+     "group": "TGF-visible",
+     "drop": 0.011,
+     "relative": 0.0127,
+     "ci": [
+      0.008,
+      0.016
+     ]
+    },
+    "INS-EVT": {
+     "group": "TGF-visible",
+     "drop": 0.011,
+     "relative": 0.0127,
+     "ci": [
+      0.009,
+      0.013
+     ]
+    },
+    "INS-NUM": {
+     "group": "TGF-visible",
+     "drop": 0.043,
+     "relative": 0.0497,
+     "ci": [
+      0.027,
+      0.074
+     ]
+    },
+    "ROLE-swap": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "ASPECT-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "MODAL-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REWIRE": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "RENAME-vars": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REORDER": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "visible_with_ci_above_0": 11,
+   "visible_total": 13,
+   "blind_and_invariance_exactly_0": true,
+   "mean_relative_drop": 0.0367
+  },
+  "V2": {
+   "per_operator": {
+    "NAME-del": {
+     "group": "TGF-visible",
+     "drop": 0.014,
+     "relative": 0.0163,
+     "ci": [
+      0.009,
+      0.02
+     ]
+    },
+    "NAME-chg": {
+     "group": "TGF-visible",
+     "drop": 0.029,
+     "relative": 0.0337,
+     "ci": [
+      0.02,
+      0.036
+     ]
+    },
+    "NUM-chg": {
+     "group": "TGF-visible",
+     "drop": 0.037,
+     "relative": 0.043,
+     "ci": [
+      0.028,
+      0.056
+     ]
+    },
+    "NUM-del": {
+     "group": "TGF-visible",
+     "drop": 0.009,
+     "relative": 0.0105,
+     "ci": [
+      -0.004,
+      0.018
+     ]
+    },
+    "NEG-drop": {
+     "group": "TGF-visible",
+     "drop": 0.034,
+     "relative": 0.0395,
+     "ci": [
+      0.011,
+      0.067
+     ]
+    },
+    "NEG-add": {
+     "group": "TGF-visible",
+     "drop": 0.159,
+     "relative": 0.1847,
+     "ci": [
+      0.118,
+      0.223
+     ]
+    },
+    "EVT-rep": {
+     "group": "TGF-visible",
+     "drop": 0.017,
+     "relative": 0.0197,
+     "ci": [
+      0.012,
+      0.022
+     ]
+    },
+    "EVT-del": {
+     "group": "TGF-visible",
+     "drop": 0.01,
+     "relative": 0.0116,
+     "ci": [
+      0.008,
+      0.013
+     ]
+    },
+    "SAY-del": {
+     "group": "TGF-visible",
+     "drop": 0.001,
+     "relative": 0.0012,
+     "ci": [
+      0.0,
+      0.003
+     ]
+    },
+    "SAY-add": {
+     "group": "TGF-visible",
+     "drop": 0.008,
+     "relative": 0.0093,
+     "ci": [
+      0.006,
+      0.01
+     ]
+    },
+    "INS-NAME": {
+     "group": "TGF-visible",
+     "drop": 0.02,
+     "relative": 0.0232,
+     "ci": [
+      0.014,
+      0.028
+     ]
+    },
+    "INS-EVT": {
+     "group": "TGF-visible",
+     "drop": 0.008,
+     "relative": 0.0093,
+     "ci": [
+      0.007,
+      0.01
+     ]
+    },
+    "INS-NUM": {
+     "group": "TGF-visible",
+     "drop": 0.053,
+     "relative": 0.0616,
+     "ci": [
+      0.033,
+      0.089
+     ]
+    },
+    "ROLE-swap": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "ASPECT-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "MODAL-chg": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REWIRE": {
+     "group": "TGF-blind",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "RENAME-vars": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "REORDER": {
+     "group": "invariance",
+     "drop": 0.0,
+     "relative": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "visible_with_ci_above_0": 11,
+   "visible_total": 13,
+   "blind_and_invariance_exactly_0": true,
+   "mean_relative_drop": 0.0357
+  }
+ },
+ "ladder_195": {
+  "V1": {
+   "values": {
+    "release gold (195)": {
+     "TGF": 0.763,
+     "ci": [
+      0.711,
+      0.809
+     ]
+    },
+    "Orange (195)": {
+     "TGF": 0.742,
+     "ci": [
+      0.69,
+      0.784
+     ]
+    },
+    "Sema (195)": {
+     "TGF": 0.754,
+     "ci": [
+      0.687,
+      0.806
+     ]
+    },
+    "gold corrupted by 5 operators (195)": {
+     "TGF": 0.214,
+     "ci": [
+      0.006,
+      0.275
+     ]
+    },
+    "word-list, TGF's own tagger (195)": {
+     "TGF": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "word-list, cheap rules (195)": {
+     "TGF": 0.927,
+     "ci": [
+      0.897,
+      0.952
+     ]
+    },
+    "release train gold (287)": {
+     "TGF": 0.823,
+     "ci": [
+      0.782,
+      0.857
+     ]
+    },
+    "release train silver (1,502)": {
+     "TGF": 0.78,
+     "ci": [
+      0.758,
+      0.802
+     ]
+    }
+   },
+   "gold_minus_orange_ci": [
+    -0.027,
+    0.069
+   ],
+   "orange_minus_sema_ci": [
+    -0.066,
+    0.047
+   ],
+   "ladder_holds": false
+  },
+  "V1-equal": {
+   "values": {
+    "release gold (195)": {
+     "TGF": 0.769,
+     "ci": [
+      0.726,
+      0.805
+     ]
+    },
+    "Orange (195)": {
+     "TGF": 0.746,
+     "ci": [
+      0.705,
+      0.781
+     ]
+    },
+    "Sema (195)": {
+     "TGF": 0.769,
+     "ci": [
+      0.719,
+      0.809
+     ]
+    },
+    "gold corrupted by 5 operators (195)": {
+     "TGF": 0.283,
+     "ci": [
+      0.028,
+      0.333
+     ]
+    },
+    "word-list, TGF's own tagger (195)": {
+     "TGF": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "word-list, cheap rules (195)": {
+     "TGF": 0.93,
+     "ci": [
+      0.908,
+      0.949
+     ]
+    },
+    "release train gold (287)": {
+     "TGF": 0.834,
+     "ci": [
+      0.802,
+      0.86
+     ]
+    },
+    "release train silver (1,502)": {
+     "TGF": 0.778,
+     "ci": [
+      0.757,
+      0.798
+     ]
+    }
+   },
+   "gold_minus_orange_ci": [
+    -0.016,
+    0.06
+   ],
+   "orange_minus_sema_ci": [
+    -0.064,
+    0.022
+   ],
+   "ladder_holds": false
+  },
+  "V1-merged": {
+   "values": {
+    "release gold (195)": {
+     "TGF": 0.813,
+     "ci": [
+      0.755,
+      0.86
+     ]
+    },
+    "Orange (195)": {
+     "TGF": 0.698,
+     "ci": [
+      0.627,
+      0.752
+     ]
+    },
+    "Sema (195)": {
+     "TGF": 0.696,
+     "ci": [
+      0.61,
+      0.762
+     ]
+    },
+    "gold corrupted by 5 operators (195)": {
+     "TGF": 0.265,
+     "ci": [
+      0.14,
+      0.345
+     ]
+    },
+    "word-list, TGF's own tagger (195)": {
+     "TGF": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "word-list, cheap rules (195)": {
+     "TGF": 0.896,
+     "ci": [
+      0.856,
+      0.931
+     ]
+    },
+    "release train gold (287)": {
+     "TGF": 0.844,
+     "ci": [
+      0.804,
+      0.879
+     ]
+    },
+    "release train silver (1,502)": {
+     "TGF": 0.739,
+     "ci": [
+      0.709,
+      0.766
+     ]
+    }
+   },
+   "gold_minus_orange_ci": [
+    0.06,
+    0.173
+   ],
+   "orange_minus_sema_ci": [
+    -0.065,
+    0.078
+   ],
+   "ladder_holds": false
+  },
+  "V1-merge-only": {
+   "values": {
+    "release gold (195)": {
+     "TGF": 0.775,
+     "ci": [
+      0.728,
+      0.811
+     ]
+    },
+    "Orange (195)": {
+     "TGF": 0.74,
+     "ci": [
+      0.685,
+      0.781
+     ]
+    },
+    "Sema (195)": {
+     "TGF": 0.735,
+     "ci": [
+      0.669,
+      0.786
+     ]
+    },
+    "gold corrupted by 5 operators (195)": {
+     "TGF": 0.322,
+     "ci": [
+      0.204,
+      0.387
+     ]
+    },
+    "word-list, TGF's own tagger (195)": {
+     "TGF": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "word-list, cheap rules (195)": {
+     "TGF": 0.927,
+     "ci": [
+      0.897,
+      0.952
+     ]
+    },
+    "release train gold (287)": {
+     "TGF": 0.841,
+     "ci": [
+      0.812,
+      0.868
+     ]
+    },
+    "release train silver (1,502)": {
+     "TGF": 0.775,
+     "ci": [
+      0.754,
+      0.796
+     ]
+    }
+   },
+   "gold_minus_orange_ci": [
+    -0.012,
+    0.084
+   ],
+   "orange_minus_sema_ci": [
+    -0.046,
+    0.062
+   ],
+   "ladder_holds": false
+  },
+  "V2": {
+   "values": {
+    "release gold (195)": {
+     "TGF": 0.798,
+     "ci": [
+      0.756,
+      0.832
+     ]
+    },
+    "Orange (195)": {
+     "TGF": 0.721,
+     "ci": [
+      0.671,
+      0.762
+     ]
+    },
+    "Sema (195)": {
+     "TGF": 0.738,
+     "ci": [
+      0.68,
+      0.785
+     ]
+    },
+    "gold corrupted by 5 operators (195)": {
+     "TGF": 0.344,
+     "ci": [
+      0.238,
+      0.402
+     ]
+    },
+    "word-list, TGF's own tagger (195)": {
+     "TGF": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "word-list, cheap rules (195)": {
+     "TGF": 0.914,
+     "ci": [
+      0.887,
+      0.937
+     ]
+    },
+    "release train gold (287)": {
+     "TGF": 0.848,
+     "ci": [
+      0.819,
+      0.875
+     ]
+    },
+    "release train silver (1,502)": {
+     "TGF": 0.754,
+     "ci": [
+      0.728,
+      0.778
+     ]
+    }
+   },
+   "gold_minus_orange_ci": [
+    0.036,
+    0.119
+   ],
+   "orange_minus_sema_ci": [
+    -0.066,
+    0.035
+   ],
+   "ladder_holds": false
+  }
+ },
+ "acceptance": {
+  "V1": {
+   "A1 dataset order": true,
+   "A2 visible operators with CI above 0 >= 12 of 13": true,
+   "A3 blind and invariance exactly 0": true,
+   "A4 gold > Orange > Sema": false,
+   "A5 max weight <= 0.40": true,
+   "A6 mean relative drop >= 75% of V1": true,
+   "A7 V1 reproduces full.json": true,
+   "all": false
+  },
+  "V1-equal": {
+   "A1 dataset order": true,
+   "A2 visible operators with CI above 0 >= 12 of 13": true,
+   "A3 blind and invariance exactly 0": true,
+   "A4 gold > Orange > Sema": false,
+   "A5 max weight <= 0.40": true,
+   "A6 mean relative drop >= 75% of V1": true,
+   "A7 V1 reproduces full.json": true,
+   "all": false
+  },
+  "V1-merged": {
+   "A1 dataset order": false,
+   "A2 visible operators with CI above 0 >= 12 of 13": false,
+   "A3 blind and invariance exactly 0": true,
+   "A4 gold > Orange > Sema": false,
+   "A5 max weight <= 0.40": false,
+   "A6 mean relative drop >= 75% of V1": true,
+   "A7 V1 reproduces full.json": true,
+   "all": false
+  },
+  "V1-merge-only": {
+   "A1 dataset order": true,
+   "A2 visible operators with CI above 0 >= 12 of 13": false,
+   "A3 blind and invariance exactly 0": true,
+   "A4 gold > Orange > Sema": false,
+   "A5 max weight <= 0.40": true,
+   "A6 mean relative drop >= 75% of V1": false,
+   "A7 V1 reproduces full.json": true,
+   "all": false
+  },
+  "V2": {
+   "A1 dataset order": false,
+   "A2 visible operators with CI above 0 >= 12 of 13": false,
+   "A3 blind and invariance exactly 0": true,
+   "A4 gold > Orange > Sema": false,
+   "A5 max weight <= 0.40": true,
+   "A6 mean relative drop >= 75% of V1": false,
+   "A7 V1 reproduces full.json": true,
+   "all": false
+  }
+ },
+ "adopt_V2": false
+}

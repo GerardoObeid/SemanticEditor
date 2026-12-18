@@ -1,0 +1,9 @@
+{
+ "sentences": 311,
+ "missing_uids": 0,
+ "gold_identical_to_T-ours": 0,
+ "plain": 0.8016,
+ "role_agnostic": 0.8089,
+ "expected_plain": 0.8016,
+ "reproduced": true
+}

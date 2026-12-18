@@ -1,0 +1,4493 @@
+{
+ "weights": {
+  "NAME": 0.141,
+  "NUM": 0.204,
+  "NEG": 0.312,
+  "EVT": 0.041,
+  "SAY": 0.302
+ },
+ "baseline": {
+  "T-ours": {
+   "baseline_TGF": 0.88,
+   "baseline_F": {
+    "NAME": 0.9013,
+    "NUM": 0.7704,
+    "NEG": 0.8772,
+    "EVT": 0.9033,
+    "SAY": 0.9508
+   },
+   "baseline_smatch": {
+    "plain": 1.0,
+    "role_agnostic": 1.0,
+    "unscored": 0,
+    "unreadable": 0
+   }
+  },
+  "T-release": {
+   "baseline_TGF": 0.757,
+   "baseline_F": {
+    "NAME": 0.7432,
+    "NUM": 0.6111,
+    "NEG": 0.7692,
+    "EVT": 0.8201,
+    "SAY": 0.8571
+   },
+   "baseline_smatch": {
+    "plain": 1.0,
+    "role_agnostic": 1.0,
+    "unscored": 0,
+    "unreadable": 0
+   }
+  }
+ },
+ "cells": [
+  {
+   "set": "T-ours",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.05,
+   "eligible": 179,
+   "perturbed": 9,
+   "TGF": 0.878,
+   "dTGF": 0.002,
+   "dF": {
+    "NAME": 0.0106,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.003
+   ],
+   "dSmatch": 0.0014,
+   "dSmatch_agnostic": 0.0014
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.1,
+   "eligible": 179,
+   "perturbed": 18,
+   "TGF": 0.877,
+   "dTGF": 0.003,
+   "dF": {
+    "NAME": 0.0215,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.001,
+    0.005
+   ],
+   "dSmatch": 0.0027,
+   "dSmatch_agnostic": 0.0027
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.25,
+   "eligible": 179,
+   "perturbed": 45,
+   "TGF": 0.871,
+   "dTGF": 0.009,
+   "dF": {
+    "NAME": 0.0584,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.005,
+    0.012
+   ],
+   "dSmatch": 0.0068,
+   "dSmatch_agnostic": 0.0068
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.5,
+   "eligible": 179,
+   "perturbed": 90,
+   "TGF": 0.859,
+   "dTGF": 0.021,
+   "dF": {
+    "NAME": 0.1412,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.016,
+    0.027
+   ],
+   "dSmatch": 0.014,
+   "dSmatch_agnostic": 0.014
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.05,
+   "eligible": 179,
+   "perturbed": 9,
+   "TGF": 0.877,
+   "dTGF": 0.003,
+   "dF": {
+    "NAME": 0.0196,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.005
+   ],
+   "dSmatch": 0.0009,
+   "dSmatch_agnostic": 0.0009
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.1,
+   "eligible": 179,
+   "perturbed": 18,
+   "TGF": 0.874,
+   "dTGF": 0.006,
+   "dF": {
+    "NAME": 0.0424,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.002,
+    0.009
+   ],
+   "dSmatch": 0.0018,
+   "dSmatch_agnostic": 0.0018
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.25,
+   "eligible": 179,
+   "perturbed": 45,
+   "TGF": 0.863,
+   "dTGF": 0.017,
+   "dF": {
+    "NAME": 0.1148,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.012,
+    0.021
+   ],
+   "dSmatch": 0.0054,
+   "dSmatch_agnostic": 0.0054
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.5,
+   "eligible": 179,
+   "perturbed": 90,
+   "TGF": 0.845,
+   "dTGF": 0.035,
+   "dF": {
+    "NAME": 0.2233,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.025,
+    0.042
+   ],
+   "dSmatch": 0.0118,
+   "dSmatch_agnostic": 0.0118
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.05,
+   "eligible": 82,
+   "perturbed": 5,
+   "TGF": 0.873,
+   "dTGF": 0.007,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0296,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.002,
+    0.017
+   ],
+   "dSmatch": 0.0004,
+   "dSmatch_agnostic": 0.0004
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.1,
+   "eligible": 82,
+   "perturbed": 9,
+   "TGF": 0.867,
+   "dTGF": 0.013,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0519,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.005,
+    0.023
+   ],
+   "dSmatch": 0.0007,
+   "dSmatch_agnostic": 0.0007
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.25,
+   "eligible": 82,
+   "perturbed": 21,
+   "TGF": 0.848,
+   "dTGF": 0.032,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.1259,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.023,
+    0.047
+   ],
+   "dSmatch": 0.0017,
+   "dSmatch_agnostic": 0.0017
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.5,
+   "eligible": 82,
+   "perturbed": 41,
+   "TGF": 0.823,
+   "dTGF": 0.057,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.2148,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.039,
+    0.07
+   ],
+   "dSmatch": 0.0033,
+   "dSmatch_agnostic": 0.0033
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.05,
+   "eligible": 82,
+   "perturbed": 5,
+   "TGF": 0.878,
+   "dTGF": 0.002,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0081,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.003,
+    0.004
+   ],
+   "dSmatch": 0.0002,
+   "dSmatch_agnostic": 0.0002
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.1,
+   "eligible": 82,
+   "perturbed": 9,
+   "TGF": 0.877,
+   "dTGF": 0.003,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0117,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.006,
+    0.008
+   ],
+   "dSmatch": 0.0004,
+   "dSmatch_agnostic": 0.0004
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.25,
+   "eligible": 82,
+   "perturbed": 21,
+   "TGF": 0.872,
+   "dTGF": 0.008,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0314,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.003,
+    0.015
+   ],
+   "dSmatch": 0.0009,
+   "dSmatch_agnostic": 0.0009
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.5,
+   "eligible": 82,
+   "perturbed": 41,
+   "TGF": 0.856,
+   "dTGF": 0.024,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0979,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.012,
+    0.042
+   ],
+   "dSmatch": 0.0017,
+   "dSmatch_agnostic": 0.0017
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.05,
+   "eligible": 24,
+   "perturbed": 2,
+   "TGF": 0.867,
+   "dTGF": 0.013,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0408,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.026
+   ],
+   "dSmatch": 0.0001,
+   "dSmatch_agnostic": 0.0001
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.1,
+   "eligible": 24,
+   "perturbed": 3,
+   "TGF": 0.86,
+   "dTGF": 0.02,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0624,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.045
+   ],
+   "dSmatch": 0.0001,
+   "dSmatch_agnostic": 0.0001
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.25,
+   "eligible": 24,
+   "perturbed": 6,
+   "TGF": 0.836,
+   "dTGF": 0.044,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.1321,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.014,
+    0.085
+   ],
+   "dSmatch": 0.0002,
+   "dSmatch_agnostic": 0.0002
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.5,
+   "eligible": 24,
+   "perturbed": 12,
+   "TGF": 0.79,
+   "dTGF": 0.09,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.255,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.036,
+    0.147
+   ],
+   "dSmatch": 0.0005,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.05,
+   "eligible": 306,
+   "perturbed": 16,
+   "TGF": 0.814,
+   "dTGF": 0.066,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.1923,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.042,
+    0.108
+   ],
+   "dSmatch": 0.0006,
+   "dSmatch_agnostic": 0.0006
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.1,
+   "eligible": 306,
+   "perturbed": 31,
+   "TGF": 0.768,
+   "dTGF": 0.112,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.309,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.075,
+    0.171
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.25,
+   "eligible": 306,
+   "perturbed": 77,
+   "TGF": 0.682,
+   "dTGF": 0.198,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.4891,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.147,
+    0.274
+   ],
+   "dSmatch": 0.0031,
+   "dSmatch_agnostic": 0.0031
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.5,
+   "eligible": 306,
+   "perturbed": 153,
+   "TGF": 0.6,
+   "dTGF": 0.28,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.6201,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.216,
+    0.367
+   ],
+   "dSmatch": 0.0062,
+   "dSmatch_agnostic": 0.0062
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.05,
+   "eligible": 307,
+   "perturbed": 16,
+   "TGF": 0.879,
+   "dTGF": 0.001,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0129,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.001
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.1,
+   "eligible": 307,
+   "perturbed": 31,
+   "TGF": 0.874,
+   "dTGF": 0.006,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0276,
+    "SAY": 0.0175
+   },
+   "dTGF_ci": [
+    0.0,
+    0.021
+   ],
+   "dSmatch": 0.0025,
+   "dSmatch_agnostic": 0.0025
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.25,
+   "eligible": 307,
+   "perturbed": 77,
+   "TGF": 0.861,
+   "dTGF": 0.019,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0699,
+    "SAY": 0.0543
+   },
+   "dTGF_ci": [
+    0.003,
+    0.048
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0063
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.5,
+   "eligible": 307,
+   "perturbed": 154,
+   "TGF": 0.806,
+   "dTGF": 0.074,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.1406,
+    "SAY": 0.2235
+   },
+   "dTGF_ci": [
+    0.041,
+    0.129
+   ],
+   "dSmatch": 0.0125,
+   "dSmatch_agnostic": 0.0125
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.05,
+   "eligible": 307,
+   "perturbed": 16,
+   "TGF": 0.879,
+   "dTGF": 0.001,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0078,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.001
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.1,
+   "eligible": 307,
+   "perturbed": 31,
+   "TGF": 0.874,
+   "dTGF": 0.006,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0157,
+    "SAY": 0.0175
+   },
+   "dTGF_ci": [
+    0.0,
+    0.015
+   ],
+   "dSmatch": 0.0025,
+   "dSmatch_agnostic": 0.0025
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.25,
+   "eligible": 307,
+   "perturbed": 77,
+   "TGF": 0.873,
+   "dTGF": 0.007,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.041,
+    "SAY": 0.0175
+   },
+   "dTGF_ci": [
+    0.001,
+    0.016
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0063
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.5,
+   "eligible": 307,
+   "perturbed": 154,
+   "TGF": 0.855,
+   "dTGF": 0.025,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0829,
+    "SAY": 0.0736
+   },
+   "dTGF_ci": [
+    0.003,
+    0.054
+   ],
+   "dSmatch": 0.0125,
+   "dSmatch_agnostic": 0.0126
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.05,
+   "eligible": 30,
+   "perturbed": 2,
+   "TGF": 0.87,
+   "dTGF": 0.01,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0014,
+    "SAY": 0.0356
+   },
+   "dTGF_ci": [
+    0.0,
+    0.026
+   ],
+   "dSmatch": 0.0002,
+   "dSmatch_agnostic": 0.0002
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.1,
+   "eligible": 30,
+   "perturbed": 3,
+   "TGF": 0.864,
+   "dTGF": 0.016,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0021,
+    "SAY": 0.0543
+   },
+   "dTGF_ci": [
+    0.0,
+    0.036
+   ],
+   "dSmatch": 0.0002,
+   "dSmatch_agnostic": 0.0002
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.25,
+   "eligible": 30,
+   "perturbed": 8,
+   "TGF": 0.832,
+   "dTGF": 0.048,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0057,
+    "SAY": 0.1584
+   },
+   "dTGF_ci": [
+    0.02,
+    0.084
+   ],
+   "dSmatch": 0.0007,
+   "dSmatch_agnostic": 0.0007
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.5,
+   "eligible": 30,
+   "perturbed": 15,
+   "TGF": 0.785,
+   "dTGF": 0.095,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0101,
+    "SAY": 0.2986
+   },
+   "dTGF_ci": [
+    0.052,
+    0.154
+   ],
+   "dSmatch": 0.0012,
+   "dSmatch_agnostic": 0.0012
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.05,
+   "eligible": 311,
+   "perturbed": 16,
+   "TGF": 0.82,
+   "dTGF": 0.06,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.007,
+    "SAY": 0.1976
+   },
+   "dTGF_ci": [
+    0.033,
+    0.101
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.1,
+   "eligible": 311,
+   "perturbed": 32,
+   "TGF": 0.774,
+   "dTGF": 0.106,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0133,
+    "SAY": 0.3272
+   },
+   "dTGF_ci": [
+    0.066,
+    0.168
+   ],
+   "dSmatch": 0.0026,
+   "dSmatch_agnostic": 0.0026
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.25,
+   "eligible": 311,
+   "perturbed": 78,
+   "TGF": 0.685,
+   "dTGF": 0.195,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0324,
+    "SAY": 0.5336
+   },
+   "dTGF_ci": [
+    0.128,
+    0.277
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0063
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.5,
+   "eligible": 311,
+   "perturbed": 156,
+   "TGF": 0.598,
+   "dTGF": 0.282,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0621,
+    "SAY": 0.6835
+   },
+   "dTGF_ci": [
+    0.208,
+    0.366
+   ],
+   "dSmatch": 0.0125,
+   "dSmatch_agnostic": 0.0125
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.05,
+   "eligible": 311,
+   "perturbed": 16,
+   "TGF": 0.877,
+   "dTGF": 0.003,
+   "dF": {
+    "NAME": 0.018,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.001,
+    0.004
+   ],
+   "dSmatch": 0.0032,
+   "dSmatch_agnostic": 0.0033
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.1,
+   "eligible": 311,
+   "perturbed": 32,
+   "TGF": 0.875,
+   "dTGF": 0.005,
+   "dF": {
+    "NAME": 0.0353,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.003,
+    0.007
+   ],
+   "dSmatch": 0.0065,
+   "dSmatch_agnostic": 0.0065
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.25,
+   "eligible": 311,
+   "perturbed": 78,
+   "TGF": 0.868,
+   "dTGF": 0.012,
+   "dF": {
+    "NAME": 0.0814,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.008,
+    0.016
+   ],
+   "dSmatch": 0.0156,
+   "dSmatch_agnostic": 0.0157
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.5,
+   "eligible": 311,
+   "perturbed": 156,
+   "TGF": 0.858,
+   "dTGF": 0.022,
+   "dF": {
+    "NAME": 0.1493,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.017,
+    0.029
+   ],
+   "dSmatch": 0.0307,
+   "dSmatch_agnostic": 0.0308
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.05,
+   "eligible": 311,
+   "perturbed": 16,
+   "TGF": 0.879,
+   "dTGF": 0.001,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.007,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.001
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.1,
+   "eligible": 311,
+   "perturbed": 32,
+   "TGF": 0.879,
+   "dTGF": 0.001,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0138,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.001
+   ],
+   "dSmatch": 0.0026,
+   "dSmatch_agnostic": 0.0026
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.25,
+   "eligible": 311,
+   "perturbed": 78,
+   "TGF": 0.878,
+   "dTGF": 0.002,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0329,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.001,
+    0.002
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0063
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.5,
+   "eligible": 311,
+   "perturbed": 156,
+   "TGF": 0.877,
+   "dTGF": 0.003,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0635,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.002,
+    0.003
+   ],
+   "dSmatch": 0.0125,
+   "dSmatch_agnostic": 0.0125
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.05,
+   "eligible": 311,
+   "perturbed": 16,
+   "TGF": 0.869,
+   "dTGF": 0.011,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0431,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.005,
+    0.02
+   ],
+   "dSmatch": 0.0006,
+   "dSmatch_agnostic": 0.0006
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.1,
+   "eligible": 311,
+   "perturbed": 32,
+   "TGF": 0.86,
+   "dTGF": 0.02,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0816,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.011,
+    0.036
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.25,
+   "eligible": 311,
+   "perturbed": 78,
+   "TGF": 0.835,
+   "dTGF": 0.045,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.1727,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.027,
+    0.074
+   ],
+   "dSmatch": 0.0032,
+   "dSmatch_agnostic": 0.0032
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.5,
+   "eligible": 311,
+   "perturbed": 156,
+   "TGF": 0.802,
+   "dTGF": 0.078,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.2821,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.052,
+    0.125
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0064
+  },
+  {
+   "set": "T-ours",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 217,
+   "perturbed": 11,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0018,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-ours",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 217,
+   "perturbed": 22,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0036,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-ours",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 217,
+   "perturbed": 55,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0089,
+   "dSmatch_agnostic": 0.0001
+  },
+  {
+   "set": "T-ours",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 217,
+   "perturbed": 109,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0177,
+   "dSmatch_agnostic": 0.0001
+  },
+  {
+   "set": "T-ours",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 311,
+   "perturbed": 16,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 311,
+   "perturbed": 32,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0026,
+   "dSmatch_agnostic": 0.0026
+  },
+  {
+   "set": "T-ours",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 311,
+   "perturbed": 78,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0063
+  },
+  {
+   "set": "T-ours",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 311,
+   "perturbed": 156,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0127,
+   "dSmatch_agnostic": 0.0127
+  },
+  {
+   "set": "T-ours",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 310,
+   "perturbed": 16,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0013,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 310,
+   "perturbed": 31,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0025,
+   "dSmatch_agnostic": 0.0025
+  },
+  {
+   "set": "T-ours",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 310,
+   "perturbed": 78,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0063
+  },
+  {
+   "set": "T-ours",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 310,
+   "perturbed": 155,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0126,
+   "dSmatch_agnostic": 0.0126
+  },
+  {
+   "set": "T-ours",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 305,
+   "perturbed": 16,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0012,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 305,
+   "perturbed": 31,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0027,
+   "dSmatch_agnostic": 0.0027
+  },
+  {
+   "set": "T-ours",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 305,
+   "perturbed": 77,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0063,
+   "dSmatch_agnostic": 0.0064
+  },
+  {
+   "set": "T-ours",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 305,
+   "perturbed": 153,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0124,
+   "dSmatch_agnostic": 0.0125
+  },
+  {
+   "set": "T-ours",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 311,
+   "perturbed": 16,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-ours",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 311,
+   "perturbed": 32,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-ours",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 311,
+   "perturbed": 78,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-ours",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 311,
+   "perturbed": 156,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-ours",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 311,
+   "perturbed": 16,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-ours",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 311,
+   "perturbed": 32,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0013
+  },
+  {
+   "set": "T-ours",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 311,
+   "perturbed": 78,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0032
+  },
+  {
+   "set": "T-ours",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 311,
+   "perturbed": 156,
+   "TGF": 0.88,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0006,
+   "dSmatch_agnostic": 0.0063
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.05,
+   "eligible": 19,
+   "perturbed": 1,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0008,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.001
+   ],
+   "dSmatch": 0.0007,
+   "dSmatch_agnostic": 0.0007
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.1,
+   "eligible": 19,
+   "perturbed": 2,
+   "TGF": 0.752,
+   "dTGF": 0.005,
+   "dF": {
+    "NAME": 0.0318,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.02
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.25,
+   "eligible": 19,
+   "perturbed": 5,
+   "TGF": 0.747,
+   "dTGF": 0.01,
+   "dF": {
+    "NAME": 0.066,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.036
+   ],
+   "dSmatch": 0.0037,
+   "dSmatch_agnostic": 0.0037
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.5,
+   "eligible": 19,
+   "perturbed": 10,
+   "TGF": 0.736,
+   "dTGF": 0.021,
+   "dF": {
+    "NAME": 0.1307,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.002,
+    0.049
+   ],
+   "dSmatch": 0.0085,
+   "dSmatch_agnostic": 0.009
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.05,
+   "eligible": 19,
+   "perturbed": 1,
+   "TGF": 0.755,
+   "dTGF": 0.002,
+   "dF": {
+    "NAME": 0.0093,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.003
+   ],
+   "dSmatch": 0.0005,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.1,
+   "eligible": 19,
+   "perturbed": 2,
+   "TGF": 0.75,
+   "dTGF": 0.007,
+   "dF": {
+    "NAME": 0.0477,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.017
+   ],
+   "dSmatch": 0.001,
+   "dSmatch_agnostic": 0.001
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.25,
+   "eligible": 19,
+   "perturbed": 5,
+   "TGF": 0.736,
+   "dTGF": 0.021,
+   "dF": {
+    "NAME": 0.1345,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.002,
+    0.032
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.0035
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.5,
+   "eligible": 19,
+   "perturbed": 10,
+   "TGF": 0.716,
+   "dTGF": 0.041,
+   "dF": {
+    "NAME": 0.2389,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.01,
+    0.069
+   ],
+   "dSmatch": 0.0074,
+   "dSmatch_agnostic": 0.0079
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.05,
+   "eligible": 12,
+   "perturbed": 1,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0005,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.1,
+   "eligible": 12,
+   "perturbed": 2,
+   "TGF": 0.742,
+   "dTGF": 0.015,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0556,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.027
+   ],
+   "dSmatch": 0.001,
+   "dSmatch_agnostic": 0.001
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.25,
+   "eligible": 12,
+   "perturbed": 3,
+   "TGF": 0.742,
+   "dTGF": 0.015,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0556,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.027
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.5,
+   "eligible": 12,
+   "perturbed": 6,
+   "TGF": 0.726,
+   "dTGF": 0.031,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.1111,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.078
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.003
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.05,
+   "eligible": 12,
+   "perturbed": 1,
+   "TGF": 0.761,
+   "dTGF": -0.004,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": -0.0175,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.015,
+    0.0
+   ],
+   "dSmatch": 0.0002,
+   "dSmatch_agnostic": 0.0002
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.1,
+   "eligible": 12,
+   "perturbed": 2,
+   "TGF": 0.766,
+   "dTGF": -0.009,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": -0.0359,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.022,
+    0.0
+   ],
+   "dSmatch": 0.0005,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.25,
+   "eligible": 12,
+   "perturbed": 3,
+   "TGF": 0.77,
+   "dTGF": -0.013,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": -0.0556,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.031,
+    0.0
+   ],
+   "dSmatch": 0.0007,
+   "dSmatch_agnostic": 0.0007
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.5,
+   "eligible": 12,
+   "perturbed": 6,
+   "TGF": 0.77,
+   "dTGF": -0.013,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": -0.0556,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.047,
+    0.007
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.05,
+   "eligible": 17,
+   "perturbed": 1,
+   "TGF": 0.747,
+   "dTGF": 0.01,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0324,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.043
+   ],
+   "dSmatch": 0.0002,
+   "dSmatch_agnostic": 0.0002
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.1,
+   "eligible": 17,
+   "perturbed": 2,
+   "TGF": 0.753,
+   "dTGF": 0.004,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0125,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.017,
+    0.036
+   ],
+   "dSmatch": 0.0005,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.25,
+   "eligible": 17,
+   "perturbed": 5,
+   "TGF": 0.717,
+   "dTGF": 0.04,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.1222,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.122
+   ],
+   "dSmatch": 0.0012,
+   "dSmatch_agnostic": 0.0012
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.5,
+   "eligible": 17,
+   "perturbed": 9,
+   "TGF": 0.693,
+   "dTGF": 0.064,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.1886,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.008,
+    0.219
+   ],
+   "dSmatch": 0.002,
+   "dSmatch_agnostic": 0.002
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.05,
+   "eligible": 57,
+   "perturbed": 3,
+   "TGF": 0.739,
+   "dTGF": 0.018,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0549,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.034
+   ],
+   "dSmatch": 0.0007,
+   "dSmatch_agnostic": 0.0007
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.1,
+   "eligible": 57,
+   "perturbed": 6,
+   "TGF": 0.724,
+   "dTGF": 0.033,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.1026,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.01,
+    0.052
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.25,
+   "eligible": 57,
+   "perturbed": 15,
+   "TGF": 0.698,
+   "dTGF": 0.059,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.1766,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.007,
+    0.091
+   ],
+   "dSmatch": 0.0037,
+   "dSmatch_agnostic": 0.0037
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "expected": "NEG",
+   "severity": 0.5,
+   "eligible": 57,
+   "perturbed": 29,
+   "TGF": 0.649,
+   "dTGF": 0.108,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.2986,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.052,
+    0.143
+   ],
+   "dSmatch": 0.0071,
+   "dSmatch_agnostic": 0.0071
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.05,
+   "eligible": 57,
+   "perturbed": 3,
+   "TGF": 0.741,
+   "dTGF": 0.016,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0101,
+    "SAY": 0.0571
+   },
+   "dTGF_ci": [
+    0.0,
+    0.07
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.1,
+   "eligible": 57,
+   "perturbed": 6,
+   "TGF": 0.752,
+   "dTGF": 0.005,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0147,
+    "SAY": 0.015
+   },
+   "dTGF_ci": [
+    -0.036,
+    0.057
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.003
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.25,
+   "eligible": 57,
+   "perturbed": 15,
+   "TGF": 0.739,
+   "dTGF": 0.018,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0527,
+    "SAY": 0.0571
+   },
+   "dTGF_ci": [
+    -0.024,
+    0.072
+   ],
+   "dSmatch": 0.0074,
+   "dSmatch_agnostic": 0.0074
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.5,
+   "eligible": 57,
+   "perturbed": 29,
+   "TGF": 0.737,
+   "dTGF": 0.02,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0969,
+    "SAY": 0.0571
+   },
+   "dTGF_ci": [
+    -0.023,
+    0.074
+   ],
+   "dSmatch": 0.0144,
+   "dSmatch_agnostic": 0.0146
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.05,
+   "eligible": 57,
+   "perturbed": 3,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": -0.0013,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.001,
+    0.0
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.1,
+   "eligible": 57,
+   "perturbed": 6,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": -0.0027,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    -0.001,
+    0.0
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.003
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.25,
+   "eligible": 57,
+   "perturbed": 15,
+   "TGF": 0.741,
+   "dTGF": 0.016,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0148,
+    "SAY": 0.0571
+   },
+   "dTGF_ci": [
+    0.0,
+    0.048
+   ],
+   "dSmatch": 0.0074,
+   "dSmatch_agnostic": 0.0074
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.5,
+   "eligible": 57,
+   "perturbed": 29,
+   "TGF": 0.739,
+   "dTGF": 0.018,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0418,
+    "SAY": 0.0571
+   },
+   "dTGF_ci": [
+    0.0,
+    0.049
+   ],
+   "dSmatch": 0.0144,
+   "dSmatch_agnostic": 0.0146
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.05,
+   "eligible": 12,
+   "perturbed": 1,
+   "TGF": 0.741,
+   "dTGF": 0.016,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0058,
+    "SAY": 0.0571
+   },
+   "dTGF_ci": [
+    0.0,
+    0.069
+   ],
+   "dSmatch": 0.0005,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.1,
+   "eligible": 12,
+   "perturbed": 2,
+   "TGF": 0.752,
+   "dTGF": 0.005,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0039,
+    "SAY": 0.015
+   },
+   "dTGF_ci": [
+    -0.037,
+    0.057
+   ],
+   "dSmatch": 0.001,
+   "dSmatch_agnostic": 0.001
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.25,
+   "eligible": 12,
+   "perturbed": 3,
+   "TGF": 0.734,
+   "dTGF": 0.023,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0098,
+    "SAY": 0.0794
+   },
+   "dTGF_ci": [
+    -0.03,
+    0.116
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.5,
+   "eligible": 12,
+   "perturbed": 6,
+   "TGF": 0.701,
+   "dTGF": 0.056,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0199,
+    "SAY": 0.1905
+   },
+   "dTGF_ci": [
+    -0.031,
+    0.244
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.003
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.05,
+   "eligible": 61,
+   "perturbed": 4,
+   "TGF": 0.718,
+   "dTGF": 0.039,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0078,
+    "SAY": 0.1371
+   },
+   "dTGF_ci": [
+    0.003,
+    0.085
+   ],
+   "dSmatch": 0.002,
+   "dSmatch_agnostic": 0.0025
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.1,
+   "eligible": 61,
+   "perturbed": 7,
+   "TGF": 0.693,
+   "dTGF": 0.064,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0135,
+    "SAY": 0.2143
+   },
+   "dTGF_ci": [
+    0.019,
+    0.132
+   ],
+   "dSmatch": 0.0035,
+   "dSmatch_agnostic": 0.004
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.25,
+   "eligible": 61,
+   "perturbed": 16,
+   "TGF": 0.637,
+   "dTGF": 0.12,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.028,
+    "SAY": 0.3707
+   },
+   "dTGF_ci": [
+    0.051,
+    0.21
+   ],
+   "dSmatch": 0.0079,
+   "dSmatch_agnostic": 0.0084
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "expected": "SAY",
+   "severity": 0.5,
+   "eligible": 61,
+   "perturbed": 31,
+   "TGF": 0.574,
+   "dTGF": 0.183,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0544,
+    "SAY": 0.511
+   },
+   "dTGF_ci": [
+    0.094,
+    0.28
+   ],
+   "dSmatch": 0.0151,
+   "dSmatch_agnostic": 0.0159
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.05,
+   "eligible": 61,
+   "perturbed": 4,
+   "TGF": 0.752,
+   "dTGF": 0.005,
+   "dF": {
+    "NAME": 0.032,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.001,
+    0.01
+   ],
+   "dSmatch": 0.0049,
+   "dSmatch_agnostic": 0.0049
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.1,
+   "eligible": 61,
+   "perturbed": 7,
+   "TGF": 0.749,
+   "dTGF": 0.008,
+   "dF": {
+    "NAME": 0.0543,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.002,
+    0.016
+   ],
+   "dSmatch": 0.0086,
+   "dSmatch_agnostic": 0.0086
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.25,
+   "eligible": 61,
+   "perturbed": 16,
+   "TGF": 0.739,
+   "dTGF": 0.018,
+   "dF": {
+    "NAME": 0.1135,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.008,
+    0.03
+   ],
+   "dSmatch": 0.0194,
+   "dSmatch_agnostic": 0.0197
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "expected": "NAME",
+   "severity": 0.5,
+   "eligible": 61,
+   "perturbed": 31,
+   "TGF": 0.725,
+   "dTGF": 0.032,
+   "dF": {
+    "NAME": 0.1923,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.016,
+    0.049
+   ],
+   "dSmatch": 0.037,
+   "dSmatch_agnostic": 0.0372
+  },
+  {
+   "set": "T-release",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.05,
+   "eligible": 61,
+   "perturbed": 4,
+   "TGF": 0.756,
+   "dTGF": 0.001,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0078,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.001
+   ],
+   "dSmatch": 0.002,
+   "dSmatch_agnostic": 0.002
+  },
+  {
+   "set": "T-release",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.1,
+   "eligible": 61,
+   "perturbed": 7,
+   "TGF": 0.756,
+   "dTGF": 0.001,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0135,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.001
+   ],
+   "dSmatch": 0.0035,
+   "dSmatch_agnostic": 0.004
+  },
+  {
+   "set": "T-release",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.25,
+   "eligible": 61,
+   "perturbed": 16,
+   "TGF": 0.755,
+   "dTGF": 0.002,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0303,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.002
+   ],
+   "dSmatch": 0.0079,
+   "dSmatch_agnostic": 0.0084
+  },
+  {
+   "set": "T-release",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "expected": "EVT",
+   "severity": 0.5,
+   "eligible": 61,
+   "perturbed": 31,
+   "TGF": 0.754,
+   "dTGF": 0.003,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0567,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.001,
+    0.003
+   ],
+   "dSmatch": 0.0151,
+   "dSmatch_agnostic": 0.0159
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.05,
+   "eligible": 61,
+   "perturbed": 4,
+   "TGF": 0.741,
+   "dTGF": 0.016,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0611,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.044
+   ],
+   "dSmatch": 0.001,
+   "dSmatch_agnostic": 0.001
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.1,
+   "eligible": 61,
+   "perturbed": 7,
+   "TGF": 0.73,
+   "dTGF": 0.027,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0995,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.004,
+    0.066
+   ],
+   "dSmatch": 0.0017,
+   "dSmatch_agnostic": 0.0017
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.25,
+   "eligible": 61,
+   "perturbed": 16,
+   "TGF": 0.702,
+   "dTGF": 0.055,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.188,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.021,
+    0.1
+   ],
+   "dSmatch": 0.0039,
+   "dSmatch_agnostic": 0.0044
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "expected": "NUM",
+   "severity": 0.5,
+   "eligible": 61,
+   "perturbed": 31,
+   "TGF": 0.667,
+   "dTGF": 0.09,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.2828,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0509,
+    0.134
+   ],
+   "dSmatch": 0.0076,
+   "dSmatch_agnostic": 0.0081
+  },
+  {
+   "set": "T-release",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 29,
+   "perturbed": 2,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.002,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-release",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 29,
+   "perturbed": 3,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-release",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 29,
+   "perturbed": 8,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0079,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-release",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 29,
+   "perturbed": 15,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0149,
+   "dSmatch_agnostic": 0.0
+  },
+  {
+   "set": "T-release",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 57,
+   "perturbed": 3,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 57,
+   "perturbed": 6,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.003
+  },
+  {
+   "set": "T-release",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 57,
+   "perturbed": 15,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0074,
+   "dSmatch_agnostic": 0.0074
+  },
+  {
+   "set": "T-release",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 57,
+   "perturbed": 29,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0144,
+   "dSmatch_agnostic": 0.0149
+  },
+  {
+   "set": "T-release",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 56,
+   "perturbed": 3,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 56,
+   "perturbed": 6,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.0032
+  },
+  {
+   "set": "T-release",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 56,
+   "perturbed": 14,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0069,
+   "dSmatch_agnostic": 0.0072
+  },
+  {
+   "set": "T-release",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 56,
+   "perturbed": 28,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0139,
+   "dSmatch_agnostic": 0.0141
+  },
+  {
+   "set": "T-release",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 60,
+   "perturbed": 3,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0015,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 60,
+   "perturbed": 6,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.003,
+   "dSmatch_agnostic": 0.003
+  },
+  {
+   "set": "T-release",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 60,
+   "perturbed": 15,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0069,
+   "dSmatch_agnostic": 0.0072
+  },
+  {
+   "set": "T-release",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 60,
+   "perturbed": 30,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0144,
+   "dSmatch_agnostic": 0.0146
+  },
+  {
+   "set": "T-release",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 61,
+   "perturbed": 4,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 61,
+   "perturbed": 7,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 61,
+   "perturbed": 16,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0005
+  },
+  {
+   "set": "T-release",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 61,
+   "perturbed": 31,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0007
+  },
+  {
+   "set": "T-release",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.05,
+   "eligible": 61,
+   "perturbed": 4,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0015
+  },
+  {
+   "set": "T-release",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.1,
+   "eligible": 61,
+   "perturbed": 7,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0017
+  },
+  {
+   "set": "T-release",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.25,
+   "eligible": 61,
+   "perturbed": 16,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0,
+   "dSmatch_agnostic": 0.0047
+  },
+  {
+   "set": "T-release",
+   "op": "REORDER",
+   "group": "invariance",
+   "expected": "",
+   "severity": 0.5,
+   "eligible": 61,
+   "perturbed": 31,
+   "TGF": 0.757,
+   "dTGF": 0.0,
+   "dF": {
+    "NAME": 0.0,
+    "NUM": 0.0,
+    "NEG": 0.0,
+    "EVT": 0.0,
+    "SAY": 0.0
+   },
+   "dTGF_ci": [
+    0.0,
+    0.0
+   ],
+   "dSmatch": 0.0005,
+   "dSmatch_agnostic": 0.0102
+  }
+ ],
+ "judged": [
+  {
+   "set": "T-ours",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "eligible": 311,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0127,
+   "dSmatchAgn@50": 0.0127,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "eligible": 307,
+   "dTGF": [
+    0.001,
+    0.006,
+    0.007,
+    0.025
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0125,
+   "dSmatchAgn@50": 0.0126,
+   "dTGF_ci@50": [
+    0.003,
+    0.054
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "eligible": 307,
+   "dTGF": [
+    0.001,
+    0.006,
+    0.019,
+    0.074
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0125,
+   "dSmatchAgn@50": 0.0125,
+   "dTGF_ci@50": [
+    0.041,
+    0.129
+   ],
+   "verdict": "largest drop in SAY"
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "eligible": 311,
+   "dTGF": [
+    0.001,
+    0.001,
+    0.002,
+    0.003
+   ],
+   "spearman": 0.949,
+   "never_above_original": true,
+   "dSmatch@50": 0.0125,
+   "dSmatchAgn@50": 0.0125,
+   "dTGF_ci@50": [
+    0.002,
+    0.003
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "eligible": 311,
+   "dTGF": [
+    0.003,
+    0.005,
+    0.012,
+    0.022
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0307,
+   "dSmatchAgn@50": 0.0308,
+   "dTGF_ci@50": [
+    0.017,
+    0.029
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "eligible": 311,
+   "dTGF": [
+    0.011,
+    0.02,
+    0.045,
+    0.078
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0063,
+   "dSmatchAgn@50": 0.0064,
+   "dTGF_ci@50": [
+    0.052,
+    0.125
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "eligible": 310,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0126,
+   "dSmatchAgn@50": 0.0126,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "eligible": 179,
+   "dTGF": [
+    0.003,
+    0.006,
+    0.017,
+    0.035
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0118,
+   "dSmatchAgn@50": 0.0118,
+   "dTGF_ci@50": [
+    0.025,
+    0.042
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "eligible": 179,
+   "dTGF": [
+    0.002,
+    0.003,
+    0.009,
+    0.021
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.014,
+   "dSmatchAgn@50": 0.014,
+   "dTGF_ci@50": [
+    0.016,
+    0.027
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "eligible": 306,
+   "dTGF": [
+    0.066,
+    0.112,
+    0.198,
+    0.28
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0062,
+   "dSmatchAgn@50": 0.0062,
+   "dTGF_ci@50": [
+    0.216,
+    0.367
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "eligible": 24,
+   "dTGF": [
+    0.013,
+    0.02,
+    0.044,
+    0.09
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0005,
+   "dSmatchAgn@50": 0.0005,
+   "dTGF_ci@50": [
+    0.036,
+    0.147
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "eligible": 82,
+   "dTGF": [
+    0.007,
+    0.013,
+    0.032,
+    0.057
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0033,
+   "dSmatchAgn@50": 0.0033,
+   "dTGF_ci@50": [
+    0.039,
+    0.07
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "eligible": 82,
+   "dTGF": [
+    0.002,
+    0.003,
+    0.008,
+    0.024
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0017,
+   "dSmatchAgn@50": 0.0017,
+   "dTGF_ci@50": [
+    0.012,
+    0.042
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "eligible": 311,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0,
+   "dSmatchAgn@50": 0.0,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "invariant (TGF exactly 0)"
+  },
+  {
+   "set": "T-ours",
+   "op": "REORDER",
+   "group": "invariance",
+   "eligible": 311,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0006,
+   "dSmatchAgn@50": 0.0063,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "invariant (TGF exactly 0); Smatch search noise 0.0006/0.0063"
+  },
+  {
+   "set": "T-ours",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "eligible": 305,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0124,
+   "dSmatchAgn@50": 0.0125,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-ours",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "eligible": 217,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0177,
+   "dSmatchAgn@50": 0.0001,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "eligible": 311,
+   "dTGF": [
+    0.06,
+    0.106,
+    0.195,
+    0.282
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0125,
+   "dSmatchAgn@50": 0.0125,
+   "dTGF_ci@50": [
+    0.208,
+    0.366
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-ours",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "eligible": 30,
+   "dTGF": [
+    0.01,
+    0.016,
+    0.048,
+    0.095
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0012,
+   "dSmatchAgn@50": 0.0012,
+   "dTGF_ci@50": [
+    0.052,
+    0.154
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "ASPECT-chg",
+   "group": "TGF-blind",
+   "eligible": 57,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0144,
+   "dSmatchAgn@50": 0.0149,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-del",
+   "group": "TGF-visible",
+   "eligible": 57,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.016,
+    0.018
+   ],
+   "spearman": 0.949,
+   "never_above_original": true,
+   "dSmatch@50": 0.0144,
+   "dSmatchAgn@50": 0.0146,
+   "dTGF_ci@50": [
+    0.0,
+    0.049
+   ],
+   "verdict": "largest drop in SAY"
+  },
+  {
+   "set": "T-release",
+   "op": "EVT-rep",
+   "group": "TGF-visible",
+   "eligible": 57,
+   "dTGF": [
+    0.016,
+    0.005,
+    0.018,
+    0.02
+   ],
+   "spearman": 0.8,
+   "never_above_original": true,
+   "dSmatch@50": 0.0144,
+   "dSmatchAgn@50": 0.0146,
+   "dTGF_ci@50": [
+    -0.023,
+    0.074
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "INS-EVT",
+   "group": "TGF-visible",
+   "eligible": 61,
+   "dTGF": [
+    0.001,
+    0.001,
+    0.002,
+    0.003
+   ],
+   "spearman": 0.949,
+   "never_above_original": true,
+   "dSmatch@50": 0.0151,
+   "dSmatchAgn@50": 0.0159,
+   "dTGF_ci@50": [
+    0.001,
+    0.003
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NAME",
+   "group": "TGF-visible",
+   "eligible": 61,
+   "dTGF": [
+    0.005,
+    0.008,
+    0.018,
+    0.032
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.037,
+   "dSmatchAgn@50": 0.0372,
+   "dTGF_ci@50": [
+    0.016,
+    0.049
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "INS-NUM",
+   "group": "TGF-visible",
+   "eligible": 61,
+   "dTGF": [
+    0.016,
+    0.027,
+    0.055,
+    0.09
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0076,
+   "dSmatchAgn@50": 0.0081,
+   "dTGF_ci@50": [
+    0.0509,
+    0.134
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "MODAL-chg",
+   "group": "TGF-blind",
+   "eligible": 56,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0139,
+   "dSmatchAgn@50": 0.0141,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-chg",
+   "group": "TGF-visible",
+   "eligible": 19,
+   "dTGF": [
+    0.002,
+    0.007,
+    0.021,
+    0.041
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0074,
+   "dSmatchAgn@50": 0.0079,
+   "dTGF_ci@50": [
+    0.01,
+    0.069
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "NAME-del",
+   "group": "TGF-visible",
+   "eligible": 19,
+   "dTGF": [
+    0.0,
+    0.005,
+    0.01,
+    0.021
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0085,
+   "dSmatchAgn@50": 0.009,
+   "dTGF_ci@50": [
+    0.002,
+    0.049
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-add",
+   "group": "TGF-visible",
+   "eligible": 57,
+   "dTGF": [
+    0.018,
+    0.033,
+    0.059,
+    0.108
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0071,
+   "dSmatchAgn@50": 0.0071,
+   "dTGF_ci@50": [
+    0.052,
+    0.143
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "NEG-drop",
+   "group": "TGF-visible",
+   "eligible": 17,
+   "dTGF": [
+    0.01,
+    0.004,
+    0.04,
+    0.064
+   ],
+   "spearman": 0.8,
+   "never_above_original": true,
+   "dSmatch@50": 0.002,
+   "dSmatchAgn@50": 0.002,
+   "dTGF_ci@50": [
+    0.008,
+    0.219
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-chg",
+   "group": "TGF-visible",
+   "eligible": 12,
+   "dTGF": [
+    0.0,
+    0.015,
+    0.015,
+    0.031
+   ],
+   "spearman": 0.949,
+   "never_above_original": true,
+   "dSmatch@50": 0.003,
+   "dSmatchAgn@50": 0.003,
+   "dTGF_ci@50": [
+    0.0,
+    0.078
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "NUM-del",
+   "group": "TGF-visible",
+   "eligible": 12,
+   "dTGF": [
+    -0.004,
+    -0.009,
+    -0.013,
+    -0.013
+   ],
+   "spearman": -0.949,
+   "never_above_original": false,
+   "dSmatch@50": 0.0015,
+   "dSmatchAgn@50": 0.0015,
+   "dTGF_ci@50": [
+    -0.047,
+    0.007
+   ],
+   "verdict": "largest drop in NAME"
+  },
+  {
+   "set": "T-release",
+   "op": "RENAME-vars",
+   "group": "invariance",
+   "eligible": 61,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0,
+   "dSmatchAgn@50": 0.0007,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "invariant (TGF exactly 0); Smatch search noise 0.0/0.0007"
+  },
+  {
+   "set": "T-release",
+   "op": "REORDER",
+   "group": "invariance",
+   "eligible": 61,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0005,
+   "dSmatchAgn@50": 0.0102,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "invariant (TGF exactly 0); Smatch search noise 0.0005/0.0102"
+  },
+  {
+   "set": "T-release",
+   "op": "REWIRE",
+   "group": "TGF-blind",
+   "eligible": 60,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0144,
+   "dSmatchAgn@50": 0.0146,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-release",
+   "op": "ROLE-swap",
+   "group": "TGF-blind",
+   "eligible": 29,
+   "dTGF": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spearman": null,
+   "never_above_original": true,
+   "dSmatch@50": 0.0149,
+   "dSmatchAgn@50": 0.0,
+   "dTGF_ci@50": [
+    0.0,
+    0.0
+   ],
+   "verdict": "blind as designed"
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-add",
+   "group": "TGF-visible",
+   "eligible": 61,
+   "dTGF": [
+    0.039,
+    0.064,
+    0.12,
+    0.183
+   ],
+   "spearman": 1.0,
+   "never_above_original": true,
+   "dSmatch@50": 0.0151,
+   "dSmatchAgn@50": 0.0159,
+   "dTGF_ci@50": [
+    0.094,
+    0.28
+   ],
+   "verdict": "intended category moves most"
+  },
+  {
+   "set": "T-release",
+   "op": "SAY-del",
+   "group": "TGF-visible",
+   "eligible": 12,
+   "dTGF": [
+    0.016,
+    0.005,
+    0.023,
+    0.056
+   ],
+   "spearman": 0.8,
+   "never_above_original": true,
+   "dSmatch@50": 0.003,
+   "dSmatchAgn@50": 0.003,
+   "dTGF_ci@50": [
+    -0.031,
+    0.244
+   ],
+   "verdict": "intended category moves most"
+  }
+ ]
+}

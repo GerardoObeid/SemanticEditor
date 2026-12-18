@@ -1,0 +1,181 @@
+{
+ "v3": {
+  "sentences": 4362,
+  "1.1": {
+   "R": 0.804,
+   "S": 0.846,
+   "F": 0.824,
+   "counts": [
+    1632,
+    1312,
+    1551,
+    1312
+   ],
+   "ci": [
+    0.794,
+    0.849
+   ]
+  },
+  "3.0": {
+   "R": 0.911,
+   "S": 0.921,
+   "F": 0.916,
+   "counts": [
+    1437,
+    1309,
+    1731,
+    1595
+   ],
+   "ci": [
+    0.898,
+    0.932
+   ]
+  },
+  "audit_counts": {
+   "covered_by_alignment": 21,
+   "covered_by_value": 1699,
+   "excluded(compound_modifier)": 13,
+   "excluded(decade)": 8,
+   "excluded(inside_citation)": 1,
+   "excluded(inside_name)": 41,
+   "excluded(lexical_number)": 22,
+   "excluded(one_as_determiner)": 66,
+   "excluded(ordinal_or_fraction)": 132,
+   "excluded(section_or_list_marker)": 11,
+   "missing": 82
+  },
+  "mentions": 2096
+ },
+ "expansion": {
+  "sentences": 15919,
+  "1.1": {
+   "R": 0.747,
+   "S": 0.789,
+   "F": 0.767,
+   "counts": [
+    4049,
+    3023,
+    3830,
+    3023
+   ],
+   "ci": [
+    0.739,
+    0.792
+   ]
+  },
+  "3.0": {
+   "R": 0.886,
+   "S": 0.9,
+   "F": 0.893,
+   "counts": [
+    3505,
+    3104,
+    4432,
+    3991
+   ],
+   "ci": [
+    0.875,
+    0.907
+   ]
+  },
+  "audit_counts": {
+   "covered_by_alignment": 61,
+   "covered_by_value": 4183,
+   "excluded(compound_modifier)": 93,
+   "excluded(decade)": 31,
+   "excluded(inside_name)": 192,
+   "excluded(lexical_number)": 29,
+   "excluded(one_as_determiner)": 221,
+   "excluded(ordinal_or_fraction)": 427,
+   "excluded(section_or_list_marker)": 95,
+   "missing": 297
+  },
+  "mentions": 5629
+ },
+ "release gold (dedup 414)": {
+  "sentences": 414,
+  "1.1": {
+   "R": 0.866,
+   "S": 0.84,
+   "F": 0.853,
+   "counts": [
+    127,
+    110,
+    131,
+    110
+   ],
+   "ci": [
+    0.768,
+    0.905
+   ]
+  },
+  "3.0": {
+   "R": 0.906,
+   "S": 0.888,
+   "F": 0.897,
+   "counts": [
+    117,
+    106,
+    143,
+    127
+   ],
+   "ci": [
+    0.825,
+    0.932
+   ]
+  },
+  "audit_counts": {
+   "covered_by_value": 128,
+   "excluded(decade)": 2,
+   "excluded(inside_name)": 1,
+   "excluded(lexical_number)": 2,
+   "excluded(one_as_determiner)": 8,
+   "excluded(ordinal_or_fraction)": 5,
+   "missing": 11
+  },
+  "mentions": 157
+ },
+ "release gold (627, duplicates kept)": {
+  "sentences": 627,
+  "1.1": {
+   "R": 0.898,
+   "S": 0.862,
+   "F": 0.88,
+   "counts": [
+    167,
+    150,
+    174,
+    150
+   ],
+   "ci": [
+    0.809,
+    0.923
+   ]
+  },
+  "3.0": {
+   "R": 0.921,
+   "S": 0.894,
+   "F": 0.907,
+   "counts": [
+    152,
+    140,
+    189,
+    169
+   ],
+   "ci": [
+    0.854,
+    0.936
+   ]
+  },
+  "audit_counts": {
+   "covered_by_value": 170,
+   "excluded(decade)": 2,
+   "excluded(inside_name)": 1,
+   "excluded(lexical_number)": 2,
+   "excluded(one_as_determiner)": 8,
+   "excluded(ordinal_or_fraction)": 8,
+   "missing": 12
+  },
+  "mentions": 203
+ }
+}

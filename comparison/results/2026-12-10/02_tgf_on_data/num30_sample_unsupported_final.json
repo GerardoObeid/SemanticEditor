@@ -1,0 +1,781 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0271-s012",
+  "role": ":quant",
+  "value": "0.25",
+  "raw": "0.25",
+  "text": "He is a quarter Mexican and a faithful Christian.",
+  "graph_numbers": [
+   ":quant=0.25"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s005",
+  "role": ":op1",
+  "value": "1000",
+  "raw": "1000",
+  "text": "In 1709 and 1710, thousands of Germans from the Electorate of the Palatinate, which had been invaded by French forces and suffered a severe winter, also migrated to England.",
+  "graph_numbers": [
+   ":op1=1000",
+   ":year=1709",
+   ":year=1710"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0202-s023",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Peter Boockvar an equity strategist for Miller Tabak, commented: \"The market is now realizing that Greece is going to go through a depression over the next couple of years.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s013",
+  "role": ":op1",
+  "value": "1000000",
+  "raw": "1000000",
+  "text": "Millions of Iranians stay connected on social media despite the government's restrictions by using proxies or virtual private networks (VPNs).",
+  "graph_numbers": [
+   ":op1=1000000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0140-s035",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "Periodically pour boiling water down the drain weekly to melt away greasy deposits.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0266-s011",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Armed with a pair of binoculars and a field guide, I started spending countless hours peeking through windows and stepping outside at odd hours to observe these fascinating creatures.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s039",
+  "role": ":value",
+  "value": "7",
+  "raw": "7",
+  "text": "Fibers run down the total length of the spinal cord and terminate at the interneurons of laminae VII and VIII.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s019",
+  "role": ":year",
+  "value": "1935",
+  "raw": "1935",
+  "text": "The leading theologian and anti-Nazi activist Dietrich Bonhoeffer was also associated with the work of St George's when Bonhoeffer was pastor at the nearby St Paul's church between 1933 and 1935.",
+  "graph_numbers": [
+   ":year=1933",
+   ":year=1935",
+   ":year=1933",
+   ":year=1935"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0165-s010",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "There are six Associate Editors from four different geographic regions: Lesley Steyn (UK), Bernard Reith (Europe), Bruce Reis (North America), Beatriz de Le\u00f3n de Bernardi (Latin America), Georg Bruns and Sara Boffito; an Executive Editor, Catherine Humble (London); and Editors of specific sections, such as Education, The Analyst at Work, Psychoanalytic Controversies, Book Reviews, Psychoanalysis in the Community and Film Essays.",
+  "graph_numbers": [
+   ":quant=4",
+   ":quant=6",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s068",
+  "role": ":op1",
+  "value": "1000000",
+  "raw": "1000000",
+  "text": "In March 2009, Amoo Pourang (Uncle Pourang), an Iranian children's television show watched by millions of Iranian children three times a week on state TV, was pulled off after a child appearing on the program called his pet monkey \"Mahmoud Ahmadinejad,\" live on air.",
+  "graph_numbers": [
+   ":op1=1000000",
+   ":quant=3",
+   ":year=2009"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0223-s001",
+  "role": ":op1",
+  "value": "300000",
+  "raw": "300000",
+  "text": "In what may possibly be the largest Gay Pride parade in the world, hundreds of thousands of people marched along the streets of S\u00e3o Paulo, Brazil today in the Parada do Orgulho GLBT de S\u00e3o Paulo.",
+  "graph_numbers": [
+   ":op1=300000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0089-s001",
+  "role": ":op1",
+  "value": "10000",
+  "raw": "10000",
+  "text": "On the fourth anniversary of Baghdad's fall to United States forces, tens if not hundreds of thousands of Iraqis marched peacefully in protest of the continued occupation.",
+  "graph_numbers": [
+   ":op1=10000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s012",
+  "role": ":year",
+  "value": "1917",
+  "raw": "1917",
+  "text": "The British Royal Family retained the German surname Saxe-Coburg-Gotha until 1917, when, in response to anti-German sentiment during the First World War, it legally changed it to the English-sounding Windsor.",
+  "graph_numbers": [
+   ":year=1917",
+   ":year=1917"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0180-s025",
+  "role": ":year",
+  "value": "2019",
+  "raw": "2019",
+  "text": "Before the 2019 season, Walter was supposed to be the car chief for Ty Gibbs' No. 17 team in the K&N East Series for DGR-Crosley, but ahead of the season, he was given another hefty suspension, this time for illegally testing in January of that year.",
+  "graph_numbers": [
+   ":op2=17*",
+   ":year=2019",
+   ":year=2019",
+   ":year=2019"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0321-s004",
+  "role": ":time",
+  "value": "T21:00",
+  "raw": "\"21:00\"",
+  "text": "The show started between 9:00 and 10:00 Sunday night.",
+  "graph_numbers": [
+   ":time=21:00",
+   ":time=22:00"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s045",
+  "role": ":value",
+  "value": "8",
+  "raw": "8",
+  "text": "Fibers run down to the anterior funiculus to the cervical spinal cord segments and terminate on neurons of laminae VII and VIII.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0343-s002",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "Tommy, a curious little boy, received lots of letters in his mailbox every day.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0347-s001",
+  "role": ":op1",
+  "value": "200000000",
+  "raw": "200000000",
+  "text": "Mars's rocky, subterranean layer once, for some hundreds of millions of years, had enough water and reductants to support some of the same kinds of microbial communities seen on Earth.",
+  "graph_numbers": [
+   ":op1=200000000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0149-s009",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "The flames continue to rage in Northern Minnesota as the fire expands by the hour, now engulfing more than 6,000 acres of the Boundary Waters Canoe Area, as reported by the Minneapolis Star Tribune today.",
+  "graph_numbers": [
+   ":quant=1",
+   ":op1=6000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0294-s028",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Stand tall with your feet hip-width apart, holding a dumbbell in each hand at shoulder height, palms facing forward.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s045",
+  "role": ":value",
+  "value": "7",
+  "raw": "7",
+  "text": "Fibers run down to the anterior funiculus to the cervical spinal cord segments and terminate on neurons of laminae VII and VIII.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s015",
+  "role": ":value",
+  "value": "1763",
+  "raw": "1763",
+  "text": "In terms of religion, St Georges, a Lutheran Church dating from 1762/63, is the oldest German church in the UK.",
+  "graph_numbers": [
+   ":value=1762",
+   ":value=1763"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0053-s014",
+  "role": ":time",
+  "value": "T02:19",
+  "raw": "\"2:19\"",
+  "text": "The Popemobile entered the stadium at 2:19 p.m. EDT (UTC-4) and drove around the baseball field in front of the crowd of over 57,000.",
+  "graph_numbers": [
+   ":time=2:19",
+   ":op1=57000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s020",
+  "role": ":op3",
+  "value": "0.521",
+  "raw": "0.521",
+  "text": "On May 8, he was optioned back to Durham, for whom for the season he batted .312/.384/.521.",
+  "graph_numbers": [
+   ":day=8",
+   ":op1=0.312",
+   ":op2=0.384",
+   ":op3=0.521"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0277-s006",
+  "role": ":year",
+  "value": "2014",
+  "raw": "2014",
+  "text": "In addition, Gregory Cohen the founder of World Yo-Yo Contest (WYYC) tried to promote Pan American International Yo-Yo Contest as the American Continental contest on June 30, July 1 & 2 2014 but it was also cancelled.",
+  "graph_numbers": [
+   ":year=2014",
+   ":day=30",
+   ":year=2014",
+   ":day=1",
+   ":year=2014",
+   ":day=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0357-s013",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Craig Power, prosecutor, has claimed that the speed Sergeant Smith was driving at was dangerous because he was driving in a residential zone, school zone, 50km/h speed limit and the school buses and the sidewalks are busy at 8:43 a.m. (NZDT), the time the speed camera caught him.",
+  "graph_numbers": [
+   ":quant=50",
+   ":quant=1",
+   ":time=08:43"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s015",
+  "role": ":value",
+  "value": "1762",
+  "raw": "1762",
+  "text": "In terms of religion, St Georges, a Lutheran Church dating from 1762/63, is the oldest German church in the UK.",
+  "graph_numbers": [
+   ":value=1762",
+   ":value=1763"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s071",
+  "role": ":year",
+  "value": "2001",
+  "raw": "2001",
+  "text": "In the first decade of the 21st century, Iran experienced a great surge in Internet usage.",
+  "graph_numbers": [
+   ":year=2001",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0244-s003",
+  "role": ":quant",
+  "value": "209.34",
+  "raw": "209.34",
+  "text": "In addition to Phelps, Aaron Piersol, Brendan Hansen, and Jason Lezak were in the winning Olympic team, which had a time of 3:29.34, which was a new world record.",
+  "graph_numbers": [
+   ":quant=209.34"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0180-s025",
+  "role": ":year",
+  "value": "2019",
+  "raw": "2019",
+  "text": "Before the 2019 season, Walter was supposed to be the car chief for Ty Gibbs' No. 17 team in the K&N East Series for DGR-Crosley, but ahead of the season, he was given another hefty suspension, this time for illegally testing in January of that year.",
+  "graph_numbers": [
+   ":op2=17*",
+   ":year=2019",
+   ":year=2019",
+   ":year=2019"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0391-s012",
+  "role": ":year",
+  "value": "1965",
+  "raw": "1965",
+  "text": "Marine Corps records show on 28 September 1965, Garwood was absent at the 23:00 bed check.",
+  "graph_numbers": [
+   ":day=28",
+   ":year=1965",
+   ":time=23:00",
+   ":day=28",
+   ":year=1965"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0138-s006",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "\"Well,\" pondered Peter aloud, \"one third of my birds are ducks, so the remaining two thirds must be chickens.\"",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1015-s006",
+  "role": ":quant",
+  "value": "0.692",
+  "raw": "0.692",
+  "text": "Cross-attention fusion achieves superior performance, with mean ROC-AUC scores of 0.903 (\u00b10.033) for AD vs. cognitively normal (CN) and 0.692 (\u00b10.061) for mild cognitive impairment (MCI) vs. CN.",
+  "graph_numbers": [
+   ":quant=0.903",
+   ":op1=0.903",
+   ":op2=0.936",
+   ":quant=0.692",
+   ":op1=0.692",
+   ":op2=0.753"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0427-s003",
+  "role": ":year",
+  "value": "2009",
+  "raw": "2009",
+  "text": "MNS won 13 assembly seats (out of 288) in the 2009 assembly elections, which was the first Maharashtra Legislative Assembly election that the party contested.",
+  "graph_numbers": [
+   ":quant=13",
+   ":quant=288",
+   ":year=2009",
+   ":quant=288",
+   ":year=2009"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0431-s012",
+  "role": ":quant",
+  "value": "20",
+  "raw": "20",
+  "text": "Serving as a Soldier and Officer of the Republic for the last 20 years at home and on four deployments with honor, award and distinction.",
+  "graph_numbers": [
+   ":quant=20",
+   ":ARG1=4",
+   ":quant=20"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1038-s003",
+  "role": ":day",
+  "value": "31",
+  "raw": "31",
+  "text": "The model is rigorously calibrated using a comprehensive dataset of daily U.S. Treasury yield curves from the Federal Reserve Economic Data (FRED) database, covering the period from January 1990 to December 2022 across tenors of 1, 2, 3, 5, 7, 10, 20, and 30 years, with the most recent yields ranging from 1.22% (1-year) to 2.36% (30-year).",
+  "graph_numbers": [
+   ":day=1",
+   ":year=1990",
+   ":day=31",
+   ":year=2022",
+   ":quant=1",
+   ":quant=2",
+   ":quant=3",
+   ":quant=5",
+   ":quant=7",
+   ":quant=10",
+   ":quant=20",
+   ":quant=30",
+   ":value=1.22",
+   ":value=2.36"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0397-s003",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "On day fourteen of the tournament, Wednesday, Serbia lost 0-2 against Brazil, Switzerland and Costa Rica shared the spoils with a 2-2 draw, South Korea scored two goals against Germany, sending the defending champions home, and Mexico lost 3-0 against Sweden.",
+  "graph_numbers": [
+   ":quant=2",
+   ":day=14",
+   ":op1=0",
+   ":op2=2",
+   ":op1=2",
+   ":op2=2",
+   ":quant=2",
+   ":quant=3",
+   ":op1=3",
+   ":op2=0"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0515-s042",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "This was only standardized years later as part of USB On-The-Go system.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0416-s015",
+  "role": ":op2",
+  "value": "20",
+  "raw": "20",
+  "text": "E. coli in an 80%-20% N2-CO2 environment had slower growth rate as CO2 dissolves and makes the liquid medium acidic.",
+  "graph_numbers": [
+   ":op1=80",
+   ":op2=20"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0517-s017",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "She continued to teach for another decade, however, retiring in December 1999.",
+  "graph_numbers": [
+   ":quant=1",
+   ":year=1999"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0657-s002",
+  "role": ":op1",
+  "value": "3",
+  "raw": "3",
+  "text": "When the seed set is 3 or larger Steiner minimal tree - min-weight acyclic connected subgraph (of the input graph) that contains all the seed vertices - is an attractive generalization of shortest weighted paths.",
+  "graph_numbers": [
+   ":op1=3",
+   ":op1=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0960-s010",
+  "role": ":value",
+  "value": "3",
+  "raw": "3",
+  "text": "In Section 3.1, we adopt the classical Ostrowski theorem on manifold to analyze the local convergence of deterministic simultaneous algorithms to a fixed point.",
+  "graph_numbers": [
+   ":value=3",
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0604-s002",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "She loved to read books with her mom every night before bed.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0224-s008",
+  "role": ":op2",
+  "value": "0.5",
+  "raw": "0.5",
+  "text": "To his dismay, he discovered that the three bolts contained only ten and a half feet per yard, adding up to thirty-one and a half feet - just over ten yards short!",
+  "graph_numbers": [
+   ":quant=3",
+   ":op1=10",
+   ":op2=0.5",
+   ":op1=31",
+   ":op2=0.5",
+   ":quant=10"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0739-s005",
+  "role": ":quant",
+  "value": "5",
+  "raw": "5",
+  "text": "It says minus five sixths, then minus four ninths, followed by plus thirty-two forty-fifths,\" said Ratio excitedly, scratching his head.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=4",
+   ":quant=32"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0418-s018",
+  "role": ":year",
+  "value": "1945",
+  "raw": "1945",
+  "text": "On 6-7 April 1945, Suzutsuki escorted the battleship from the Inland Sea on her attack mission against the Allied forces fighting on Okinawa.",
+  "graph_numbers": [
+   ":day=6",
+   ":year=1945",
+   ":day=7",
+   ":year=1945"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0417-s019",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "The Colombian Radio Caracol says that, according to a research done by the Colombian government, the FARC invests next to 476 million pesos per years in activities in foreign countries.",
+  "graph_numbers": [
+   ":op1=476000000",
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0718-s005",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "AU Mic is coeval with the archetypical debris disk system beta Pic, and the similarities between their two disks point to synchronous disk evolution.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0131-s023",
+  "role": ":op1",
+  "value": "6",
+  "raw": "6",
+  "text": "In addition to being an oil storage depot, it is a major hub on the UK oil pipeline network with pipelines to Killingholme Lindsey Oil Refinery (LOR), Humberside (10 inch), Merseyside (10 and 12 inch), Coryton on the Thames Estuary (14 inch) and Heathrow (6 and 8 inch) and Gatwick airports radiating from it.",
+  "graph_numbers": [
+   ":op1=6",
+   ":op2=8",
+   ":op1=6",
+   ":op2=8",
+   ":quant=10",
+   ":op1=10",
+   ":op2=12",
+   ":quant=14"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0993-s038",
+  "role": ":value",
+  "value": "3",
+  "raw": "3",
+  "text": "Subsection III-A will provide performance analyses of KODE and Subsection III-B will discuss how properties of the LGDS promote exploration in KODE.",
+  "graph_numbers": [
+   ":value=3",
+   ":value=3",
+   ":value=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0933-s004",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "One day a three year old baby came and saw the wrap.",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0414-s010",
+  "role": ":century",
+  "value": "16",
+  "raw": "16",
+  "text": "The spring was designated by the VOC (Dutch East India Company, Dutch: Vereenigde Oostindische Compagnie) in the mid-1600s to be used as a water replenishment station for travelers on their way from Cape Town to the interior of southern Africa.",
+  "graph_numbers": [
+   ":century=16"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0493-s001",
+  "role": ":year",
+  "value": "2017",
+  "raw": "2017",
+  "text": "Stephen Lanza (born May 10, 1957) is a retired United States Army lieutenant general who served as commanding general, I Corps at Joint Base Lewis-McChord from February 6, 2014 to April 3, 2017, when he transferred authority to Lieutenant General Gary J. Volesky.",
+  "graph_numbers": [
+   ":day=10",
+   ":year=1957",
+   ":day=6",
+   ":year=2014",
+   ":day=3",
+   ":year=2017",
+   ":day=3",
+   ":year=2017"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0564-s009",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Use recent photos (preferably taken within the last year) displaying various aspects of your life - hobbies, work, family, friends, etc.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s033",
+  "role": ":time",
+  "value": "T16:30",
+  "raw": "\"16:30\"",
+  "text": "And St\u00e9phanie De Muru (4:306p.m.).",
+  "graph_numbers": [
+   ":time=16:30"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0138-s006",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "\"Well,\" pondered Peter aloud, \"one third of my birds are ducks, so the remaining two thirds must be chickens.\"",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1038-s021",
+  "role": ":quant",
+  "value": "10",
+  "raw": "10",
+  "text": "A Fourier Transform (FT) analysis of the yield data reveals dominant periodicities of approximately 3.7, 5.5, 11, and 22 years, with the 22-year cycle being the most consistent across all tenors.",
+  "graph_numbers": [
+   ":op1=3.7",
+   ":op1=5.5",
+   ":quant=11",
+   ":quant=22",
+   ":quant=22",
+   ":quant=10"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0960-s010",
+  "role": ":value",
+  "value": "1",
+  "raw": "1",
+  "text": "In Section 3.1, we adopt the classical Ostrowski theorem on manifold to analyze the local convergence of deterministic simultaneous algorithms to a fixed point.",
+  "graph_numbers": [
+   ":value=3",
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1043-s013",
+  "role": ":year",
+  "value": "2001",
+  "raw": "2001",
+  "text": "Some studies, such as Skogan and MacDonald, 2001b, seek to understand the factors that lead a victim of a crime to report or not a crime to the police.",
+  "graph_numbers": [
+   ":year=2001",
+   ":year=2001"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0751-s015",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Days turned into weeks, and every day, Ethan would call or visit, anxiously enquiring about the progress.",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=1"
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "input": "dataset/data/expansion/model_output/sentences.jsonl",
+ "sentences": 16010,
+ "documents": 719,
+ "unreadable_graphs": 0,
+ "TGF_core": 0.872,
+ "doc_bootstrap_95": [
+  0.864,
+  0.879
+ ],
+ "F": {
+  "NAME": 0.912,
+  "NUM": 0.772,
+  "NEG": 0.912,
+  "EVT": 0.901
+ },
+ "anchors_text_graph": {
+  "NAME": [
+   9537,
+   12170
+  ],
+  "NUM": [
+   4118,
+   3934
+  ],
+  "NEG": [
+   1697,
+   1604
+  ],
+  "EVT": [
+   39785,
+   49024
+  ]
+ },
+ "sentences_with_missing_quantity_or_time": 585,
+ "sentences_with_unmatched_verb": 4520
+}

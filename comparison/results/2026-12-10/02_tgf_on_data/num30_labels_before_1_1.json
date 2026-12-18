@@ -1,0 +1,22 @@
+{
+ "round": "1.1 baseline (old extractor), sample drawn with seed 1 on the round-2 snapshot",
+ "labelled_by": "one reader (the evaluation session)",
+ "n": 60,
+ "unclear_excluded": 1,
+ "real": 4,
+ "precision": {
+  "v3": 0.133,
+  "expansion": 0.0,
+  "pooled": 0.068
+ },
+ "real_indices": [
+  4,
+  11,
+  17,
+  26
+ ],
+ "unclear_indices": [
+  33
+ ],
+ "main_error_classes": "one as pronoun/determiner (17), numbers in names/codes/standards (10), list and credit markers (6), compound modifiers (3), parser/range bugs of rules 1.1: 'twenty-nine' read as 20 and 9, '1954-55' (3), clock times (2), ordinals/section numbers (4)"
+}

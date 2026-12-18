@@ -1,0 +1,153 @@
+{
+ "v2": {
+  "describe": {
+   "sentences": 4362,
+   "words mean/median": [
+    17.9,
+    16.0
+   ],
+   "nodes mean/median": [
+    12.6,
+    12.0
+   ],
+   "depth mean/median": [
+    5.4,
+    5.0
+   ],
+   "events mean/median": [
+    3.6,
+    3.0
+   ],
+   "bin shares": [
+    0.11,
+    0.342,
+    0.381,
+    0.167
+   ]
+  },
+  "TGF_by_bin": {
+   "<=8": [
+    481,
+    0.908
+   ],
+   "9-15": [
+    1491,
+    0.911
+   ],
+   "16-25": [
+    1661,
+    0.898
+   ],
+   ">25": [
+    729,
+    0.885
+   ]
+  }
+ },
+ "release deduplicated": {
+  "describe": {
+   "sentences": 414,
+   "words mean/median": [
+    17.6,
+    14.0
+   ],
+   "nodes mean/median": [
+    11.0,
+    8.0
+   ],
+   "depth mean/median": [
+    5.1,
+    5.0
+   ],
+   "events mean/median": [
+    4.3,
+    3.0
+   ],
+   "bin shares": [
+    0.287,
+    0.261,
+    0.237,
+    0.215
+   ]
+  },
+  "TGF_by_bin": {
+   "<=8": [
+    119,
+    0.846
+   ],
+   "9-15": [
+    108,
+    0.796
+   ],
+   "16-25": [
+    98,
+    0.848
+   ],
+   ">25": [
+    89,
+    0.854
+   ]
+  }
+ },
+ "release with duplicates": {
+  "describe": {
+   "sentences": 627,
+   "words mean/median": [
+    15.8,
+    12
+   ],
+   "nodes mean/median": [
+    10.0,
+    7
+   ],
+   "depth mean/median": [
+    4.7,
+    4
+   ],
+   "events mean/median": [
+    3.9,
+    3
+   ],
+   "bin shares": [
+    0.349,
+    0.268,
+    0.207,
+    0.175
+   ]
+  },
+  "TGF_by_bin": {
+   "<=8": [
+    219,
+    0.896
+   ],
+   "9-15": [
+    168,
+    0.816
+   ],
+   "16-25": [
+    130,
+    0.861
+   ],
+   ">25": [
+    110,
+    0.866
+   ]
+  }
+ },
+ "v2 standardised to release deduplicated lengths": {
+  "v2_tgf": 0.897,
+  "release_tgf": 0.844,
+  "diff_95": [
+   0.024,
+   0.102
+  ]
+ },
+ "v2 standardised to release with duplicates lengths": {
+  "v2_tgf": 0.898,
+  "release_tgf": 0.86,
+  "diff_95": [
+   0.014,
+   0.072
+  ]
+ }
+}

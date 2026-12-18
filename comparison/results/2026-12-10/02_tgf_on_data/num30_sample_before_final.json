@@ -1,0 +1,615 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0276-s005",
+  "value": "1",
+  "text": "\"There is one man who knows and understands that this is a time for bold leadership...there is one man who knows in his heart that it is time to create one America, not two - and that man is Barack Obama.\"",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=1",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0275-s008",
+  "value": "3",
+  "text": "Nick Knupffer, a spokesperson for Intel, claimed that Intel will release related technical specifications on USB 3.0 for the Information Technology industry to prevent unnecessary conflicts on standards and specifications.",
+  "graph_numbers": [
+   ":op1=3.0*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s008",
+  "value": "1",
+  "text": "Three Canadian artists reached number one during 1998: Bryan Adams, Celine Dion, and Alanis Morissette.",
+  "graph_numbers": [
+   ":quant=3",
+   ":value=1",
+   ":year=1998"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0376-s002",
+  "value": "75",
+  "text": "The National Weather Service is predicting as much as 24 to 30 inches (60 to 75 cm) of snow for the Washington, D.C. region by late Saturday.",
+  "graph_numbers": [
+   ":quant=24",
+   ":quant=30"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0282-s008",
+  "value": "9002",
+  "text": "BLO Umpar Adiong, was certified as ISO 9002 and considered as having a world class management system.",
+  "graph_numbers": [
+   ":op2=9002*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s052",
+  "value": "2254",
+  "text": "The government contends that, because the end result of Hill's suit is to challenge a death sentence, the claim must be filed under the 28 U.S.C. 2254 habeas statute, under which such challenges are supposed to be filed.",
+  "graph_numbers": [
+   ":op1=28*",
+   ":op3=2254*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s040",
+  "value": "3",
+  "text": "Article 3 of The Press Law states: \"The press have the right to publish the opinions, constructive criticisms, suggestions and explanations of individuals and government officials for public information while duly observing the Islamic teachings and the best interest of the community.\"",
+  "graph_numbers": [
+   ":value=3"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0111-s008",
+  "value": "1",
+  "text": "One ran into the other as they headed towards Upper Egypt.\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0467-s067",
+  "value": "1",
+  "text": "Ian stops Liam from telling Carol or the police and buys Liam and Cindy a one-way ticket each to Devon so the truth does not come out.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0361-s006",
+  "value": "9",
+  "text": "Several world-class experts judged the nominated products, in order to select the final twenty-nine based on four critical factors including R&D, design, quality, and marketing.",
+  "graph_numbers": [
+   ":quant=4",
+   ":quant=29"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0193-s030",
+  "value": "7.3",
+  "text": "There will be a public meeting about the heritage and mural project at 7.30 pm tomorrow (Tuesday), at the Neighbourhood Centre, 39 Tottenham Street.",
+  "graph_numbers": [
+   ":time=19:30",
+   ":quant=39"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0328-s001",
+  "value": "1",
+  "text": "The Fourth Doctor is one of the most iconic incarnations of the time-traveling alien known as The Doctor from the British television series Doctor Who.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s009",
+  "value": "1",
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph_numbers": [
+   ":day=17",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0238-s001",
+  "value": "87",
+  "text": "For the 1986-87 season, Norwich City F.C. competed in Football League Division One, following their promotion from Division Two the previous season.",
+  "graph_numbers": [
+   ":op4=One*",
+   ":year=1986",
+   ":year=1987",
+   ":op2=Two*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s002",
+  "value": "1",
+  "text": "In 1998, fifteen songs peaked at number one on the magazine's chart.",
+  "graph_numbers": [
+   ":quant=15",
+   ":year=1998"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0180-s029",
+  "value": "24",
+  "text": "In 2021, GMS switched Walter and their No. 24 crew chief Charles Denike, with Walter becoming the crew chief of the No. 24, now driven by Rapha\u00ebl Lessard, and Denike becoming the crew chief for the No. 26 of Ankrum.",
+  "graph_numbers": [
+   ":op2=24*",
+   ":op2=26*",
+   ":year=2021"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0238-s001",
+  "value": "1",
+  "text": "For the 1986-87 season, Norwich City F.C. competed in Football League Division One, following their promotion from Division Two the previous season.",
+  "graph_numbers": [
+   ":op4=One*",
+   ":year=1986",
+   ":year=1987",
+   ":op2=Two*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s073",
+  "value": "104.7",
+  "text": "The next year, the company acquired KTXC (104.7 FM), a station in Lamesa airing a Regional Mexican format, to add to its Hispanic media portfolio.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0247-s011",
+  "value": "2",
+  "text": "However, when President Yushchenko was sworn in during the Orange Revolution last year, the two countries gradually improved ties, especially since B\u0103sescu focussed more on the Black Sea region than his predecessor, Ion Illiescu, and said that Romania and Ukraine would try to reach an agreement on their problems without going to international courts.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0034-s006",
+  "value": "3",
+  "text": "C-RED 3 is a 640x512 SWIR camera running at 600FPS full frame and has the legacy of all the developments of astronomical infrared fast wavefront sensors on top of specific features for FSO (Low SWaP, Low Cost).",
+  "graph_numbers": [
+   ":op2=3*",
+   ":quant=600"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0294-s033",
+  "value": "10",
+  "text": "*Repeat steps 9 & 10 for required number of reps.*",
+  "graph_numbers": [
+   ":value=9",
+   ":value=10"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s025",
+  "value": "28",
+  "text": "Under Robinson v. Crosby and In re Provenzano, the District Court held that Hill's claim was the same as a petition for habeas corpus, and, as a result, was required to be dismissed because Hill had not filed a habeas petition under 28 U.S.C. 2244(b).",
+  "graph_numbers": [
+   ":op1=28*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0240-s005",
+  "value": "59",
+  "text": "In US, he worked at Rensselaer Polytechnic Institute as a graduate teaching assistant (1956-58), at EBSCO Information Services as a junior engineer (1957), at IBM and as Engineer (1958-59), at University of Michigan as a research engineer (1959-63), at Litton Industries as a senior engineer (1963-66) and also had a short stint at University of California Extension Service as a part-time teacher.",
+  "graph_numbers": [
+   ":year=1956",
+   ":year=1958",
+   ":year=1957",
+   ":year=1958",
+   ":year=1959",
+   ":year=1959",
+   ":year=1963",
+   ":year=1963",
+   ":year=1966"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0045-s010",
+  "value": "2",
+  "text": "As of 2023, Cruise has appeared in six more films in the Mission: Impossible franchise: Mission: Impossible 2 (2000), Mission: Impossible III (2006), Mission: Impossible - Ghost Protocol (2011), Mission: Impossible - Rogue Nation (2015), Mission: Impossible - Fallout (2018), and Mission: Impossible - Dead Reckoning Part One (2023).",
+  "graph_numbers": [
+   ":op3=2*",
+   ":year=2000",
+   ":year=2006",
+   ":year=2011",
+   ":year=2015",
+   ":year=2018",
+   ":op6=One*",
+   ":year=2023",
+   ":quant=6",
+   ":year=2023"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0467-s020",
+  "value": "1",
+  "text": "Despite having attracted the attention of Liam Butcher (James Forde), she has a one-night stand with TJ Spraggan (George Sargeant).",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s050",
+  "value": "42",
+  "text": "By invoking 42 U.S.C. 1983, Hill argues that the procedures for carrying out lethal injection as prescribed by the Florida Department of Corrections are intended to violate his Eighth Amendment right against cruel and unusual punishment.",
+  "graph_numbers": [
+   ":value=8",
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0150-s024",
+  "value": "1",
+  "text": "Key Tip: Chew thoroughly and take note of how individual ingredients interact with one another within your mouth.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0067-s013",
+  "value": "1",
+  "text": "The one that receives sunlight first will warm up and begin to bloom.\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0244-s010",
+  "value": "1",
+  "text": "\"I was able to be a part of three relays and we were able to put up a solid team effort and we came together as one unit.",
+  "graph_numbers": [
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0345-s032",
+  "value": "1",
+  "text": "Self-Consciousness: Feeling self-conscious or overanalyzing interactions might imply that both parties care about one another's perceptions.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0541-s002",
+  "value": "3000",
+  "text": "ISAE 3000 is issued by the International Auditing and Assurance Standards Board (IAASB).",
+  "graph_numbers": [
+   ":op2=3000*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0824-s010",
+  "value": "1",
+  "text": "Then, something surprising happened - one of Qubit Innovation's competitors approached me privately during a conference.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0394-s030",
+  "value": "75",
+  "text": "Some historians have assumed that the presence of resistant blood groups in the local population helped them resist infection, but the regions were touched by the second plague outbreak in 1360-1363 (the \"little mortality\") and later during the numerous resurgences of the plague (in 1366-1369, 1374-75, 1400, 1407 etc.).",
+  "graph_numbers": [
+   ":value=2",
+   ":year=1360",
+   ":year=1363",
+   ":value=2",
+   ":year=1360",
+   ":year=1363",
+   ":year=1366",
+   ":year=1369",
+   ":year=1374",
+   ":year=1375",
+   ":year=1400",
+   ":year=1407"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0990-s018",
+  "value": "1",
+  "text": "This is exemplified in Figure 1 where we investigate the impact of missing data on neural posterior estimation (NPE, Papamakarios and Murray )-a popular SBI method-on a population genetics model.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0438-s011",
+  "value": "1",
+  "text": "\"Netanyahu and Livni complement one another.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "7",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0475-s010",
+  "value": "1",
+  "text": "We can all agree that no one wants to see another sick child in Santa Ana.\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1039-s004",
+  "value": "-3.9",
+  "text": "Although the indicator-enhanced models achieved superior risk-adjusted metrics, with Rachev ratios between 0.919 and 0.961, they consistently underperformed a simple buy-and-hold strategy, generating returns ranging from -2.4% to -3.9%.",
+  "graph_numbers": [
+   ":quant=0.919",
+   ":quant=0.961",
+   ":value=2.4",
+   ":value=3.9"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0303-s008",
+  "value": "1",
+  "text": "Then, the optimal time allocation is found by a one-dimension search to maximize the minimum rate of all users.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0963-s025",
+  "value": "4",
+  "text": "Experiments ( 3 ) presents and analyzes the results, and Discussion and Conclusion ( 4 ) interprets the results, discusses the limitations, and concludes some future directions for this study.",
+  "graph_numbers": [
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0667-s002",
+  "value": "2",
+  "text": "To predict free energy differences with high accuracy, Molecular Dynamics (MD) and other methods based on atomistic Hamiltonians conduct sampling simulations in intermediate thermodynamic states that bridge the configuration space densities between two states of interest ('alchemical transformations').",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0389-s039",
+  "value": "1",
+  "text": "One difference between his French shows and his English shows is that his English shows include no riffing, everything is scripted.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0821-s021",
+  "value": "1",
+  "text": "Even though they knew that mistakes happened sometimes, they wished for a perfect solution where no one ever got hurt.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0367-s006",
+  "value": "1",
+  "text": "Furthermore, given the characteristics of SED, the audio query branch and a one-to-many matching strategy for fine-tuning the model are added to 1D-DETR to form Sound Event Detection Transformer (SEDT).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0465-s004",
+  "value": "52",
+  "text": "The events of the missing year were depicted in real time in the weekly comic book series 52.",
+  "graph_numbers": [
+   ":op1=52*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0518-s002",
+  "value": "1",
+  "text": "Although often considered one of the most important photorealist painters, Cottingham rejects the label of being a photorealist.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s004",
+  "value": "10",
+  "text": "Marc Cohn - lead vocals, acoustic guitar (1, 2, 3, 8, 11), percussion (1, 10), acoustic piano (4, 6, 7), backing vocals (4), tack piano (5), guitars (5), slide guitar (9)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=8",
+   ":value=11",
+   ":value=1",
+   ":value=10",
+   ":value=4",
+   ":value=6",
+   ":value=7",
+   ":value=4",
+   ":value=5",
+   ":value=5",
+   ":value=9"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0975-s027",
+  "value": 0,
+  "text": "As demonstrated in Fig. 1, this innovation transcends traditional reference-based approaches to zero-shot TTS.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1003-s025",
+  "value": "1",
+  "text": "One potential reason that the AVIS task is rarely studied is the absence of a high-quality dataset.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s017",
+  "value": "1",
+  "text": "Rick Depofi - tenor saxophone (1, 6), marimba (3), handclaps (5)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=6",
+   ":value=3",
+   ":value=5"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0999-s024",
+  "value": "1",
+  "text": "Specifically, some approaches fuse segmented and raw images into a single input and then feed it into an encoder for classification, as shown in Figure 1 (c), while others process segmented and raw images through separate encoders to extract features for disease classification, as shown in Figure 1 (d).",
+  "graph_numbers": [
+   ":op1=1*",
+   ":op1=1*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1034-s015",
+  "value": "1",
+  "text": "Election misinformation and concerns about election integrity can threaten the orderly transfer of power from one party to another.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s033",
+  "value": "7",
+  "text": "Mark Plati - engineer (1-4, 6, 7), recording (5, 8), additional recording (6), mixing (8)",
+  "graph_numbers": [
+   ":op1=1",
+   ":op2=4"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0592-s013",
+  "value": "2",
+  "text": "Section 2: Defining Features (Key Tip: Focus on accurate placement and size variations)",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0525-s010",
+  "value": "2",
+  "text": "Most interesting thing about sindhanur is that there is Bengali camp (RH Colony NO 2 3 4 5) famous village where all are Bengali speaking Hindus they celebrate Durga Pooja during ever year October month.",
+  "graph_numbers": [
+   ":op4=2*",
+   ":op5=3*",
+   ":op6=4*",
+   ":op7=5*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0600-s009",
+  "value": "1.2",
+  "text": "1.2 Oval: Place an oval horizontally across the lower part of the circle to represent Kanna's torso.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s030",
+  "value": "7",
+  "text": "John Leventhal - producer (1-8, 10), engineer (1-3, 7, 10), additional recording (4), recording (5), mixing (6, 11), additional production (11), additional recording (11)",
+  "graph_numbers": [
+   ":op1=1",
+   ":op2=8",
+   ":op1=1",
+   ":op2=3",
+   ":quant=4",
+   ":quant=5",
+   ":quant=11",
+   ":quant=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0487-s008",
+  "value": "1",
+  "text": "How do you feel being able to promote this fairly new ideal of explicit beauty and sex appeal in one's 30s through your contract with L'Or\u00e9al in the Ukraine?",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0403-s022",
+  "value": "3",
+  "text": "Section 8 again not only indicates negative responsibilities, in that the State is not allowed to discriminate but also positive responsibilities in that it provides that \"No person may unfairly discriminate directly or indirectly against anyone on one or more grounds in terms of subsection (3).",
+  "graph_numbers": [
+   ":value=8",
+   ":op1=1",
+   ":value=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0974-s017",
+  "value": "1",
+  "text": "Here is a notable example in Figure 1.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ }
+]

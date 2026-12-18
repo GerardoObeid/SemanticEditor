@@ -1,0 +1,612 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0158-s021",
+  "value": "50",
+  "text": "\"There is a problem having a seventy-two room hotel and fifty-five parking spaces.",
+  "graph_numbers": [
+   ":quant=72",
+   ":quant=55"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0067-s013",
+  "value": "1",
+  "text": "The one that receives sunlight first will warm up and begin to bloom.\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0311-s006",
+  "value": "353",
+  "text": "The Jet Propulsion Laboratory (JPL) reported Juno was confirmed in Jupiter's orbit at 0353 UTC.",
+  "graph_numbers": [
+   ":time=03:53"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s011",
+  "value": "9",
+  "text": "The fire and subsequent explosions started sometime after 9 p.m. EST Thursday, October 5.",
+  "graph_numbers": [
+   ":day=5",
+   ":time=21:00"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0067-s001",
+  "value": "2",
+  "text": "In a faraway land called Europe, there were two best friends named Louis and Philip.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0275-s001",
+  "value": "3",
+  "text": "Even though the USB 3.0 standard, with transmission speeds nearing 5Gbit/s (600MB/s), has not yet matured and is not expected until 2009 or 2010, technology leaders Intel, AMD, and nVidia are battling to take the lead on the USB 3.0 specifications.",
+  "graph_numbers": [
+   ":op1=3.0*",
+   ":op1=5",
+   ":op1=3.0*",
+   ":year=2009",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0267-s005",
+  "value": "1",
+  "text": "One morning, Sarah wanted to try and escape from her mom.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s009",
+  "value": "1822",
+  "text": "Like other flintlocks, many of the Model 1822 muskets were converted to percussion lock in the 1840s and 1850s, as percussion caps were more reliable and weather resistant than flintlocks.",
+  "graph_numbers": [
+   ":op2=1822*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0163-s014",
+  "value": "1",
+  "text": "Live, Der Blutharsch started as a one-man electronic music show.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s005",
+  "value": "919",
+  "text": "Area residents are being advised to call 919-856-7044 for general information as 911 lines are overloaded.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0081-s006",
+  "value": "1",
+  "text": "He was together with Team CSC's Ivan Basso the favorite winner in Tour de France, and the Spaniards Oscar Sevilla was one of Ullrich's most important helpers.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0117-s008",
+  "value": "1",
+  "text": "According to Google Scholar, it has been cited more than 20,000 times, making it one of the most cited articles in the field of economics.",
+  "graph_numbers": [
+   ":op1=20000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s020",
+  "value": "2001",
+  "text": "The 2001 UK Census recorded 266,136 people born in Germany, making them the fourth-largest foreign-born group after Irish, Indians and Pakistanis.",
+  "graph_numbers": [
+   ":op1=2001*",
+   ":value=4",
+   ":quant=266136"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0053-s032",
+  "value": "1",
+  "text": "Benedict XVI waved goodbye from the doorway of his Alitalia \"Shepherd One\" at 8:40 p.m. EDT.",
+  "graph_numbers": [
+   ":time=20:40",
+   ":op2=One*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0045-s010",
+  "value": "2",
+  "text": "As of 2023, Cruise has appeared in six more films in the Mission: Impossible franchise: Mission: Impossible 2 (2000), Mission: Impossible III (2006), Mission: Impossible - Ghost Protocol (2011), Mission: Impossible - Rogue Nation (2015), Mission: Impossible - Fallout (2018), and Mission: Impossible - Dead Reckoning Part One (2023).",
+  "graph_numbers": [
+   ":op3=2*",
+   ":year=2000",
+   ":year=2006",
+   ":year=2011",
+   ":year=2015",
+   ":year=2018",
+   ":op6=One*",
+   ":year=2023",
+   ":quant=6",
+   ":year=2023"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0275-s007",
+  "value": "3",
+  "text": "As of this issue, we [the Federal Trade Commission] decided to investigate Intel on monopolizing the specification of USB 3.0 and hope this conflict can be smoothly solved.\" said the Federal Trade Commission in a statement.",
+  "graph_numbers": [
+   ":op2=3.0*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0180-s027",
+  "value": "17",
+  "text": "It is unclear when exactly he was reinstated by NASCAR, but after returning, he served as the engineer for Tyler Ankrum's No. 17 team in the Truck Series.",
+  "graph_numbers": [
+   ":op2=17*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0127-s009",
+  "value": "1905",
+  "text": "The third one took place in Dadar at 1905 local time (1405 UTC), where a taxi was rigged for the purpose.",
+  "graph_numbers": [
+   ":value=3",
+   ":time=19:05",
+   ":time=14:05"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s002",
+  "value": "1816",
+  "text": "The Model 1822 was an improvement to the Springfield Model 1816.",
+  "graph_numbers": [
+   ":op2=1822*",
+   ":op3=1816*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s009",
+  "value": "605",
+  "text": "The properties 605 and 607 Forest Avenue could also be included in the proposal according to Hassett.",
+  "graph_numbers": [
+   ":op1=605*",
+   ":op1=607*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0376-s009",
+  "value": "81",
+  "text": "The largest amount of snowfall recorded so far has been in Elkridge, Maryland, reporting 32 inches (81 cm).",
+  "graph_numbers": [
+   ":quant=32"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0007-s015",
+  "value": "4",
+  "text": "Her notes pointed out a repeating four-note motif throughout the song, representing the words \"a love supreme\"-but there was another pattern hidden within them.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0282-s008",
+  "value": "9002",
+  "text": "BLO Umpar Adiong, was certified as ISO 9002 and considered as having a world class management system.",
+  "graph_numbers": [
+   ":op2=9002*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s050",
+  "value": "42",
+  "text": "By invoking 42 U.S.C. 1983, Hill argues that the procedures for carrying out lethal injection as prescribed by the Florida Department of Corrections are intended to violate his Eighth Amendment right against cruel and unusual punishment.",
+  "graph_numbers": [
+   ":value=8",
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0055-s013",
+  "value": "1",
+  "text": "\"Do you want one?\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0163-s009",
+  "value": "1",
+  "text": "Instead of a one-man project, promotional material showcased the project as a fleshed out group.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0154-s014",
+  "value": "581",
+  "text": "The same team of astronomers were made famous when they discovered the first \"earth-like planet\" Gliese 581 c in April.",
+  "graph_numbers": [
+   ":value=1",
+   ":op2=581*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0051-s011",
+  "value": "5",
+  "text": "Political TV channel, Kanal 5, reports that the village closest to the accident, Ozhidovo, is still requesting volunteers to send medicines and water, as they do not have any.",
+  "graph_numbers": [
+   ":op2=5*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0007-s028",
+  "value": "1",
+  "text": "This journey led me down an unexpected path-one filled with revelations about ourselves and our relationship.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0257-s011",
+  "value": "1955",
+  "text": "A statement on Apple's website, the homepage of which currently displays a black and white photograph and the text \"Steve Jobs 1955-2011\", states: \"Apple has lost a visionary and creative genius, and the world has lost an amazing human being.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0412-s002",
+  "value": "1",
+  "text": "The highway is numbered AH150 in the Asian Highway Network and as Federal Route 1 in Sarawak.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0962-s033",
+  "value": "1",
+  "text": "Figure 1 illustrates the conceptual process of TRAMA by enumerating key functionalities on integrating the trajectory-class information in decision-making.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0975-s027",
+  "value": "1",
+  "text": "As demonstrated in Fig. 1, this innovation transcends traditional reference-based approaches to zero-shot TTS.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0417-s008",
+  "value": "1",
+  "text": "The meeting lasted about 6 hours, there were approximately 30 persons, among them the father Oliv\u00e9rio Medina, one of the representatives of the FARC in Brazil, and members of PT.",
+  "graph_numbers": [
+   ":op1=6",
+   ":op1=30"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0424-s032",
+  "value": "1",
+  "text": "One of the venues which has been significantly affected by the licensing laws is the Phoenix Bar, on Broughton Street.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0772-s024",
+  "value": "1",
+  "text": "At one particularly tense meeting, disagreements escalated regarding proposed cuts to specific therapy programs viewed vital by many attendees.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "10",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0491-s045",
+  "value": "1",
+  "text": "The general theme of a man becoming wild, evident in the Prince's transformations, is likewise an old one: it dates back to the eleventh century, with twelfth-century figures such as Merlin, Tristan, Renaud de Montauban, and Orson also undergoing such a temporary transformation.",
+  "graph_numbers": [
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1039-s004",
+  "value": "-2.4",
+  "text": "Although the indicator-enhanced models achieved superior risk-adjusted metrics, with Rachev ratios between 0.919 and 0.961, they consistently underperformed a simple buy-and-hold strategy, generating returns ranging from -2.4% to -3.9%.",
+  "graph_numbers": [
+   ":quant=0.919",
+   ":quant=0.961",
+   ":value=2.4",
+   ":value=3.9"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0687-s004",
+  "value": "2",
+  "text": "We also report nuclear magnetic resonance studies on AAQST of (i) a two- qubit input register using a one-qubit ancilla in an isotropic liquid-state system and (ii) a three-qubit input register using a two-qubit ancilla register in a partially oriented system.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s025",
+  "value": "4",
+  "text": "Frank Floyd - backing vocals (4)",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1031-s025",
+  "value": "1",
+  "text": "Earlier models with role-alternating frameworks suggest that what is learned through the repeated interactions might also translate to one-shot UG settings.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1042-s025",
+  "value": 0,
+  "text": "Except at skew level zero, this Markov chain evolves in the same way as a simple random walk with unit jumps.",
+  "graph_numbers": [
+   ":value=0"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0384-s024",
+  "value": "64",
+  "text": "Kurtzer also said Rocky Linux will run on both x86-64 and ARM-based processors, and CentOS users would be able to convert their OS to Rocky Linux just by running a single command.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1008-s026",
+  "value": "5",
+  "text": "The paper concludes with final remarks in Section 5.",
+  "graph_numbers": [
+   ":value=5"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0454-s022",
+  "value": "1",
+  "text": "One entity whose members challenged Obama's citizenship and now do likewise with Harris, the American Independent Party, nominated a ticket of Alliance Party presidential nominee Rocky De La Fuente for president and rapper Kanye West for vice president.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0695-s003",
+  "value": "51",
+  "text": "51, 1415 (1983) and J. Phys.",
+  "graph_numbers": [
+   ":op1=51*",
+   ":op2=1415*",
+   ":year=1983"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0458-s005",
+  "value": "1",
+  "text": "Weill was asked by the 1927 Baden-Baden music festival committee to write a one-act chamber opera for the festival.",
+  "graph_numbers": [
+   ":year=1927"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "2",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0432-s017",
+  "value": "1",
+  "text": "Twenty-one are dead; it is believed more bodies remain in the tunnel, which is one of the deepest on the Underground network.",
+  "graph_numbers": [
+   ":quant=21"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0847-s009",
+  "value": "1",
+  "text": "Mittens kept looking and finally found another blue sock that matched the first one.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s026",
+  "value": "11",
+  "text": "Between 11:30pm and 6am, there was nothing live except the 11pm newscast in a looped format.",
+  "graph_numbers": [
+   ":time=23:00",
+   ":time=23:30",
+   ":time=06:00"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1022-s029",
+  "value": "4.4",
+  "text": "We discuss this connection further in Section 4.4.",
+  "graph_numbers": [
+   ":value=4",
+   ":op1=4.4*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0272-s004",
+  "value": "12",
+  "text": "The reports also indicate that two dozen people are still in a criticial condition in hospital.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0008-s001",
+  "value": "1",
+  "text": "Developing a passion for learning is one of the most valuable investments you can make in yourself.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1007-s015",
+  "value": "1",
+  "text": "Moreover, as shown in Figure 1, it benefits healthy individuals by allowing neural control of digital devices, such as embodied AIs or prosthetic limbs, allowing for more intuitive and precise movements.",
+  "graph_numbers": [
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0440-s016",
+  "value": "2",
+  "text": "Whereas Parts One and Two are clearly Wagnerian in conception and execution, Part Three features the pared-down orchestral textures and kaleidoscopic shifts between small groups of instruments favoured by Mahler in his later symphonies.",
+  "graph_numbers": [
+   ":op2=One*",
+   ":op2=Two*",
+   ":op2=Three*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0131-s022",
+  "value": "96",
+  "text": "The police have issued a contact number 0800 096 0095 and asked that people do not call the emergency services in Hertfordshire directly unless it is an emergency.",
+  "graph_numbers": [
+   ":op1=0800*",
+   ":op2=096*",
+   ":op3=0095*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0775-s033",
+  "value": "1",
+  "text": "Though initially rooted in humor, my curiosity about flamingo mating habits evolved into a deep connection with these remarkable beings, ultimately guiding me through one of the most rewarding moments of my career as a zookeeper.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1017-s018",
+  "value": "1",
+  "text": "Embedding these rules into a representation of self-position permits deep inferences: having stepped north, then east, then south, an agent can infer that stepping west will lead home, having never taken that path - a zero-shot inference (Figure 1 A).",
+  "graph_numbers": [
+   ":op1=1*"
+  ]
+ }
+]

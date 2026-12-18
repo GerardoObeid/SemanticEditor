@@ -1,0 +1,53 @@
+{
+ "sentences": 17,
+ "documents": 2,
+ "our model (v2 adapter)": {
+  "smatch": 0.7512,
+  "smatch_role_agnostic": 0.7554,
+  "unreadable": 1,
+  "TGF_core": 0.853,
+  "F": {
+   "NAME": 0.921,
+   "NUM": 0.759,
+   "NEG": 1.0,
+   "EVT": 0.887
+  },
+  "anchors_text": {
+   "NAME": 18,
+   "NUM": 14,
+   "NEG": 0,
+   "EVT": 36
+  },
+  "validity": {
+   "senses": 0.949,
+   "roles": 1.0
+  }
+ },
+ "Gemini 3.6 flash, G-ours + 5 shots": {
+  "smatch": 0.6909,
+  "smatch_role_agnostic": 0.6954,
+  "unreadable": 3,
+  "TGF_core": 0.024,
+  "F": {
+   "NAME": 0.82,
+   "NUM": 0.545,
+   "NEG": 0.0,
+   "EVT": 0.777
+  },
+  "anchors_text": {
+   "NAME": 18,
+   "NUM": 14,
+   "NEG": 0,
+   "EVT": 36
+  },
+  "validity": {
+   "senses": 0.97,
+   "roles": 1.0
+  }
+ },
+ "both_readable": {
+  "sentences": 14,
+  "our model (v2 adapter)": 0.7819,
+  "Gemini 3.6 flash, G-ours + 5 shots": 0.7776
+ }
+}

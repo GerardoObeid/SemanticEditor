@@ -1,0 +1,650 @@
+{
+ "v2 | rules 1.1, TGF-core": {
+  "TGF": 0.898,
+  "F": {
+   "NAME": 0.929,
+   "NUM": 0.827,
+   "NEG": 0.934,
+   "EVT": 0.908,
+   "SAY": 0.93
+  },
+  "anchors": {
+   "NAME": [
+    3793,
+    4879
+   ],
+   "NUM": [
+    1632,
+    1556
+   ],
+   "NEG": [
+    469,
+    465
+   ],
+   "EVT": [
+    10824,
+    13502
+   ],
+   "SAY": [
+    574,
+    630
+   ]
+  },
+  "doc_ci": [
+   0.887,
+   0.908
+  ]
+ },
+ "v2 | rules 2.0, 4 categories": {
+  "TGF": 0.885,
+  "F": {
+   "NAME": 0.929,
+   "NUM": 0.778,
+   "NEG": 0.934,
+   "EVT": 0.908,
+   "SAY": 0.93,
+   "TIME": 0.942
+  },
+  "anchors": {
+   "NAME": [
+    3793,
+    4879
+   ],
+   "NUM": [
+    831,
+    899
+   ],
+   "NEG": [
+    469,
+    465
+   ],
+   "EVT": [
+    10824,
+    13502
+   ],
+   "SAY": [
+    574,
+    630
+   ],
+   "TIME": [
+    958,
+    972
+   ]
+  },
+  "doc_ci": [
+   0.873,
+   0.894
+  ]
+ },
+ "v2 | rules 2.0, TGF-core+T": {
+  "TGF": 0.896,
+  "F": {
+   "NAME": 0.929,
+   "NUM": 0.778,
+   "NEG": 0.934,
+   "EVT": 0.908,
+   "SAY": 0.93,
+   "TIME": 0.942
+  },
+  "anchors": {
+   "NAME": [
+    3793,
+    4879
+   ],
+   "NUM": [
+    831,
+    899
+   ],
+   "NEG": [
+    469,
+    465
+   ],
+   "EVT": [
+    10824,
+    13502
+   ],
+   "SAY": [
+    574,
+    630
+   ],
+   "TIME": [
+    958,
+    972
+   ]
+  },
+  "doc_ci": [
+   0.885,
+   0.905
+  ]
+ },
+ "release gold | rules 1.1, TGF-core": {
+  "TGF": 0.844,
+  "F": {
+   "NAME": 0.88,
+   "NUM": 0.853,
+   "NEG": 0.813,
+   "EVT": 0.834,
+   "SAY": 0.791
+  },
+  "anchors": {
+   "NAME": [
+    194,
+    251
+   ],
+   "NUM": [
+    127,
+    131
+   ],
+   "NEG": [
+    91,
+    96
+   ],
+   "EVT": [
+    754,
+    1341
+   ],
+   "SAY": [
+    69,
+    103
+   ]
+  },
+  "doc_ci": [
+   0.799,
+   0.869
+  ]
+ },
+ "release gold | rules 2.0, 4 categories": {
+  "TGF": 0.839,
+  "F": {
+   "NAME": 0.88,
+   "NUM": 0.83,
+   "NEG": 0.813,
+   "EVT": 0.834,
+   "SAY": 0.791,
+   "TIME": 0.923
+  },
+  "anchors": {
+   "NAME": [
+    194,
+    251
+   ],
+   "NUM": [
+    102,
+    122
+   ],
+   "NEG": [
+    91,
+    96
+   ],
+   "EVT": [
+    754,
+    1341
+   ],
+   "SAY": [
+    69,
+    103
+   ],
+   "TIME": [
+    19,
+    20
+   ]
+  },
+  "doc_ci": [
+   0.796,
+   0.865
+  ]
+ },
+ "release gold | rules 2.0, TGF-core+T": {
+  "TGF": 0.855,
+  "F": {
+   "NAME": 0.88,
+   "NUM": 0.83,
+   "NEG": 0.813,
+   "EVT": 0.834,
+   "SAY": 0.791,
+   "TIME": 0.923
+  },
+  "anchors": {
+   "NAME": [
+    194,
+    251
+   ],
+   "NUM": [
+    102,
+    122
+   ],
+   "NEG": [
+    91,
+    96
+   ],
+   "EVT": [
+    754,
+    1341
+   ],
+   "SAY": [
+    69,
+    103
+   ],
+   "TIME": [
+    19,
+    20
+   ]
+  },
+  "doc_ci": [
+   0.805,
+   0.885
+  ]
+ },
+ "v2 minus release | rules 2.0, 4 categories": [
+  0.016,
+  0.089
+ ],
+ "v2 minus release | rules 2.0, TGF-core+T": [
+  0.008,
+  0.095
+ ],
+ "sample of 30 v2 TIME misses (seed 0)": [
+  {
+   "id": "d0459-s049",
+   "text": "Whether a complaint brought under 42 U.S.C. § 1983 by a death-sentenced state prisoner, who seeks to stay his execution in order to pursue a challenge to the chemicals utilized for carrying out the ex",
+   "missing_in_graph": [
+    "Y:1983"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1983"
+   ]
+  },
+  {
+   "id": "d0156-s002",
+   "text": "The Model 1822 was an improvement to the Springfield Model 1816.",
+   "missing_in_graph": [
+    "Y:1822"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1822"
+   ]
+  },
+  {
+   "id": "d0455-s089",
+   "text": "In 2007, after student newspapers at Amirkabir University of Technology published articles suggesting that no human being-including Muhammad-could be infallible, eight student leaders were arrested an",
+   "missing_in_graph": [
+    "Y:2007"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:2007"
+   ]
+  },
+  {
+   "id": "d0036-s024",
+   "text": "The state challenged the case where it was certified by the Supreme Court as Dobbs v. Jackson Women's Health Organization in May 2021, to be heard in the 2021-22 term.",
+   "missing_in_graph": [
+    "Y:2022"
+   ],
+   "graph_time": [
+    "M:5",
+    "Y:2021",
+    "Y:2021"
+   ],
+   "text_time": [
+    "M:5",
+    "Y:2021",
+    "Y:2021",
+    "Y:2022"
+   ]
+  },
+  {
+   "id": "d0459-s050",
+   "text": "By invoking 42 U.S.C. 1983, Hill argues that the procedures for carrying out lethal injection as prescribed by the Florida Department of Corrections are intended to violate his Eighth Amendment right ",
+   "missing_in_graph": [
+    "Y:1983"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1983"
+   ]
+  },
+  {
+   "id": "d0158-s050",
+   "text": "There is such thing as eminent domain, which could be of greater interest to the community, to seize the property at its lowest assessed value\", said Nancy Pollina, co-owner of Don Apparel with Patty ",
+   "missing_in_graph": [
+    "Y:1119"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1119"
+   ]
+  },
+  {
+   "id": "d0156-s007",
+   "text": "In addition to the Springfield and Harpers Ferry armories, the Model 1822 was produced by numerous other independent contractors.",
+   "missing_in_graph": [
+    "Y:1822"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1822"
+   ]
+  },
+  {
+   "id": "d0076-s015",
+   "text": "(2016) Fluffy Strikes Back (2016) Over-scheduled Andrew (2017) The Thing Lou Couldn't Do (2017) Fairy Science (2019)",
+   "missing_in_graph": [
+    "Y:2016"
+   ],
+   "graph_time": [
+    "Y:2016",
+    "Y:2017",
+    "Y:2017",
+    "Y:2019"
+   ],
+   "text_time": [
+    "Y:2016",
+    "Y:2016",
+    "Y:2017",
+    "Y:2017",
+    "Y:2019"
+   ]
+  },
+  {
+   "id": "d0158-s010",
+   "text": "\"We would use a Special Development Plan to rezone 1119-1121 Elmwood and 605 Forest to a C-2 zoning category,\" stated Hassett.",
+   "missing_in_graph": [
+    "Y:1119",
+    "Y:1121"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1119",
+    "Y:1121"
+   ]
+  },
+  {
+   "id": "d0158-s058",
+   "text": "To date, none of the business owners or residents of 1119-1121 Elmwood have received an eviction notice.",
+   "missing_in_graph": [
+    "Y:1119",
+    "Y:1121"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1119",
+    "Y:1121"
+   ]
+  },
+  {
+   "id": "d0156-s003",
+   "text": "Some documents refer to the Model 1822 as its own separate model, but other documents refer to it as a variant of the Model 1816 designated as the Type II.",
+   "missing_in_graph": [
+    "Y:1822",
+    "Y:1816"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1822",
+    "Y:1816"
+   ]
+  },
+  {
+   "id": "d0076-s010",
+   "text": "Spires's 2014 book, The Most Magnificent Thing, earned a starred review from Kirkus and was listed among the ALA Notable Books for Children 2015.",
+   "missing_in_graph": [
+    "Y:2015"
+   ],
+   "graph_time": [
+    "Y:2014"
+   ],
+   "text_time": [
+    "Y:2014",
+    "Y:2015"
+   ]
+  },
+  {
+   "id": "d0073-s023",
+   "text": "The 2011 UK Census recorded 262,356 Germany-born residents in England, 11,208 in Wales, 22,274 in Scotland, and 3,908 in Northern Ireland.",
+   "missing_in_graph": [
+    "Y:2011"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:2011"
+   ]
+  },
+  {
+   "id": "d0045-s006",
+   "text": "His next role was as anti-war activist Ron Kovic in the film adaptation of Kovic's memoir of the same name, Born on the Fourth of July (1989), for which he received the Golden Globe Award for Best Act",
+   "missing_in_graph": [
+    "M:7"
+   ],
+   "graph_time": [
+    "Y:1989"
+   ],
+   "text_time": [
+    "M:7",
+    "Y:1989"
+   ]
+  },
+  {
+   "id": "d0159-s004",
+   "text": "After the arrival of new coach Ferdinand Daučík before the start of 1954-55, several veterans began being gradually replaced, and Arieta succeeded Zarra as team top scorer, netting 20 times in 28 matc",
+   "missing_in_graph": [
+    "Y:1955"
+   ],
+   "graph_time": [
+    "Y:1954"
+   ],
+   "text_time": [
+    "Y:1954",
+    "Y:1955"
+   ]
+  },
+  {
+   "id": "d0156-s008",
+   "text": "It was eventually replaced by the Springfield Model 1835, which is also considered by many to be a continuation of the Model 1816 designated as the Type III.",
+   "missing_in_graph": [
+    "Y:1816"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1816"
+   ]
+  },
+  {
+   "id": "d0127-s009",
+   "text": "The third one took place in Dadar at 1905 local time (1405 UTC), where a taxi was rigged for the purpose.",
+   "missing_in_graph": [
+    "Y:1905",
+    "T:14:05"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1905",
+    "T:14:05"
+   ]
+  },
+  {
+   "id": "d0459-s056",
+   "text": "Whether, under this Court's decision in Nelson, a challenge to a particular protocol the State plans to use during the execution process constitutes a cognizable claim under 42 U.S.C. § 1983.",
+   "missing_in_graph": [
+    "Y:1983"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1983"
+   ]
+  },
+  {
+   "id": "d0459-s021",
+   "text": "Three days later, on January 20, Hill filed suit in the U.S. District Court for the Middle District of Florida under 42 U.S.C. 1983, challenging that Florida's lethal injection death penalty would cau",
+   "missing_in_graph": [
+    "Y:1983"
+   ],
+   "graph_time": [
+    "D:20",
+    "M:1"
+   ],
+   "text_time": [
+    "M:1",
+    "D:20",
+    "Y:1983"
+   ]
+  },
+  {
+   "id": "d0360-s015",
+   "text": "After finishing third on his first appearance as a three-year-old, Crystal Palace easily defeated Montcontour (who went on to win the Prix Hocquart) in the Prix de Courcelles at Longchamp Racecourse o",
+   "missing_in_graph": [
+    "Y:2000"
+   ],
+   "graph_time": [
+    "M:4"
+   ],
+   "text_time": [
+    "Y:2000",
+    "M:4"
+   ]
+  },
+  {
+   "id": "d0332-s007",
+   "text": "Two other songs also interrupted a single's reign at number one: \"3 AM\" by Matchbox Twenty kept Bryan Adams' \"Back to You\" off number one for two weeks, and \"Iris\" by Goo Goo Dolls lost the number-one",
+   "missing_in_graph": [
+    "T:03:00"
+   ],
+   "graph_time": [
+    "D:17",
+    "M:8"
+   ],
+   "text_time": [
+    "T:03:00",
+    "D:17",
+    "M:8"
+   ]
+  },
+  {
+   "id": "d0459-s058",
+   "text": "The government challenges Hill's reading of Nelson, contending that claims under 42 U.S.C. 1983 are only cognizable if a habeas challenge has been entertained.",
+   "missing_in_graph": [
+    "Y:1983"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1983"
+   ]
+  },
+  {
+   "id": "d0158-s004",
+   "text": "To make way for the project, at least five buildings located at 1109 to 1121 Elmwood Ave would be demolished.",
+   "missing_in_graph": [
+    "Y:1109",
+    "Y:1121"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1109",
+    "Y:1121"
+   ]
+  },
+  {
+   "id": "d0082-s001",
+   "text": "Mirnadir Mirali oghli Zeynalov (, 12 November 1942 - 10 March 2021) was an Azerbaijani painter, People's Artist of Azerbaijan (2006).",
+   "missing_in_graph": [
+    "Y:2010"
+   ],
+   "graph_time": [
+    "Y:2006",
+    "D:12",
+    "M:11",
+    "Y:1942",
+    "D:10",
+    "M:3",
+    "Y:2021"
+   ],
+   "text_time": [
+    "D:12",
+    "M:11",
+    "Y:1942",
+    "Y:2010",
+    "M:3",
+    "Y:2021",
+    "Y:2006"
+   ]
+  },
+  {
+   "id": "d0459-s002",
+   "text": "The Court ruled unanimously that a challenge to the method of execution as violating the Eighth Amendment to the United States Constitution properly raised a claim under 42 U.S.C. § 1983, which provid",
+   "missing_in_graph": [
+    "Y:1983"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1983"
+   ]
+  },
+  {
+   "id": "d0053-s032",
+   "text": "Benedict XVI waved goodbye from the doorway of his Alitalia \"Shepherd One\" at 8:40 p.m. EDT.",
+   "missing_in_graph": [
+    "T:20:40"
+   ],
+   "graph_time": [
+    "T:08:40"
+   ],
+   "text_time": [
+    "T:20:40"
+   ]
+  },
+  {
+   "id": "d0459-s060",
+   "text": "Hill rebuts the government by saying that Nelson controls so long as a claim under 42 U.S.C. 1983 is specific to the method of the execution and not the sentence itself.",
+   "missing_in_graph": [
+    "Y:1983"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1983"
+   ]
+  },
+  {
+   "id": "d0360-s016",
+   "text": "The colt was then moved up in class for the Group One Prix Lupin over 2100m at the same course on 15 May and started 7/4 favourite against ten opponents.",
+   "missing_in_graph": [
+    "Y:2100"
+   ],
+   "graph_time": [
+    "D:15",
+    "M:5"
+   ],
+   "text_time": [
+    "Y:2100",
+    "D:15",
+    "M:5"
+   ]
+  },
+  {
+   "id": "d0127-s004",
+   "text": "The first blast took place in South Mumbai's Zaveri Bazar at 1854 local time (1324 UTC), in which several were injured.",
+   "missing_in_graph": [
+    "Y:1854",
+    "T:13:24"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:1854",
+    "T:13:24"
+   ]
+  },
+  {
+   "id": "d0073-s020",
+   "text": "The 2001 UK Census recorded 266,136 people born in Germany, making them the fourth-largest foreign-born group after Irish, Indians and Pakistanis.",
+   "missing_in_graph": [
+    "Y:2001"
+   ],
+   "graph_time": [],
+   "text_time": [
+    "Y:2001"
+   ]
+  }
+ ],
+ "n_v2_sentences_with_TIME_misses": 42
+}

@@ -1,0 +1,126 @@
+{
+ "v2 adapter (2026-12-11)": {
+  "TGF_C": 0.842,
+  "F": {
+   "NAME": 0.844,
+   "NUM": 0.846,
+   "NEG": 0.787,
+   "EVT": 0.893
+  },
+  "unreadable_graphs": 3,
+  "TGF_C_95": [
+   0.791,
+   0.878
+  ],
+  "Smatch_unmapped": 0.8016,
+  "Smatch": 0.7938,
+  "NUM_F_rules_3.0": 0.959
+ },
+ "adapter 2026-12-05": {
+  "TGF_C": 0.843,
+  "F": {
+   "NAME": 0.87,
+   "NUM": 0.862,
+   "NEG": 0.759,
+   "EVT": 0.887
+  },
+  "unreadable_graphs": 1,
+  "TGF_C_95": [
+   0.802,
+   0.879
+  ],
+  "Smatch_unmapped": 0.7677,
+  "Smatch": 0.7677,
+  "NUM_F_rules_3.0": 0.954
+ },
+ "first adapter 2026-11-28": {
+  "TGF_C": 0.836,
+  "F": {
+   "NAME": 0.861,
+   "NUM": 0.836,
+   "NEG": 0.772,
+   "EVT": 0.881
+  },
+  "unreadable_graphs": 5,
+  "TGF_C_95": [
+   0.765,
+   0.879
+  ],
+  "Smatch_unmapped": 0.724,
+  "Smatch": 0.724,
+  "NUM_F_rules_3.0": 0.919
+ },
+ "Model_UMR (UMR release data, 2026-12-14)": {
+  "TGF_C": 0.794,
+  "F": {
+   "NAME": 0.763,
+   "NUM": 0.854,
+   "NEG": 0.704,
+   "EVT": 0.865
+  },
+  "unreadable_graphs": 5,
+  "TGF_C_95": [
+   0.756,
+   0.82
+  ],
+  "Smatch_unmapped": 0.5396,
+  "Smatch": 0.5355,
+  "NUM_F_rules_3.0": 0.922
+ },
+ "gold (reference, not a system)": {
+  "TGF_C": 0.888,
+  "F": {
+   "NAME": 0.901,
+   "NUM": 0.87,
+   "NEG": 0.877,
+   "EVT": 0.903
+  },
+  "unreadable_graphs": 0,
+  "TGF_C_95": [
+   0.842,
+   0.917
+  ],
+  "NUM_F_rules_3.0": 0.986
+ },
+ "TGF-C difference v2 adapter (2026-12-11) minus adapter 2026-12-05": [
+  -0.032,
+  0.021
+ ],
+ "TGF-C difference v2 adapter (2026-12-11) minus first adapter 2026-11-28": [
+  -0.024,
+  0.053
+ ],
+ "TGF-C difference v2 adapter (2026-12-11) minus Model_UMR (UMR release data, 2026-12-14)": [
+  0.007,
+  0.093
+ ],
+ "TGF-C difference adapter 2026-12-05 minus first adapter 2026-11-28": [
+  -0.03,
+  0.065
+ ],
+ "TGF-C difference adapter 2026-12-05 minus Model_UMR (UMR release data, 2026-12-14)": [
+  0.015,
+  0.097
+ ],
+ "TGF-C difference first adapter 2026-11-28 minus Model_UMR (UMR release data, 2026-12-14)": [
+  -0.015,
+  0.089
+ ],
+ "order by Smatch": [
+  "v2 adapter (2026-12-11)",
+  "adapter 2026-12-05",
+  "first adapter 2026-11-28",
+  "Model_UMR (UMR release data, 2026-12-14)"
+ ],
+ "order by TGF-C": [
+  "adapter 2026-12-05",
+  "v2 adapter (2026-12-11)",
+  "first adapter 2026-11-28",
+  "Model_UMR (UMR release data, 2026-12-14)"
+ ],
+ "per-sentence Spearman (minus mismatches vs Smatch), pooled over the systems": 0.312,
+ "per-sentence Spearman, v2 adapter (2026-12-11)": 0.245,
+ "per-sentence Spearman, adapter 2026-12-05": 0.215,
+ "per-sentence Spearman, first adapter 2026-11-28": 0.284,
+ "per-sentence Spearman, Model_UMR (UMR release data, 2026-12-14)": 0.239
+}

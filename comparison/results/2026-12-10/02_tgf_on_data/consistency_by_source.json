@@ -1,0 +1,186 @@
+{
+ "v3_reviewed": {
+  "Fumika/Wikinews-multilingual": {
+   "sentences": 650,
+   "documents": 44,
+   "TGF_C": 0.941,
+   "ci": [
+    0.932,
+    0.948
+   ],
+   "F": {
+    "NAME": 0.917,
+    "NUM": 0.98,
+    "NEG": 0.976,
+    "EVT": 0.892
+   }
+  },
+  "HuggingFaceTB/cosmopedia": {
+   "sentences": 1664,
+   "documents": 56,
+   "TGF_C": 0.919,
+   "ci": [
+    0.897,
+    0.936
+   ],
+   "F": {
+    "NAME": 0.929,
+    "NUM": 0.927,
+    "NEG": 0.902,
+    "EVT": 0.918
+   }
+  },
+  "UniverseTBD/arxiv-abstracts-large": {
+   "sentences": 44,
+   "documents": 8,
+   "TGF_C": 0.853,
+   "ci": [
+    0.426,
+    0.97
+   ],
+   "F": {
+    "NAME": 0.667,
+    "NUM": 0.909,
+    "NEG": 1.0,
+    "EVT": 0.874
+   }
+  },
+  "kernelmachine/open-license-corpus": {
+   "sentences": 465,
+   "documents": 29,
+   "TGF_C": 0.926,
+   "ci": [
+    0.908,
+    0.945
+   ],
+   "F": {
+    "NAME": 0.921,
+    "NUM": 0.945,
+    "NEG": 0.949,
+    "EVT": 0.889
+   }
+  },
+  "roneneldan/TinyStories": {
+   "sentences": 381,
+   "documents": 23,
+   "TGF_C": 0.949,
+   "ci": [
+    0.923,
+    0.966
+   ],
+   "F": {
+    "NAME": 0.918,
+    "NUM": 1.0,
+    "NEG": 0.951,
+    "EVT": 0.927
+   }
+  },
+  "wikimedia/wikipedia": {
+   "sentences": 1158,
+   "documents": 40,
+   "TGF_C": 0.927,
+   "ci": [
+    0.904,
+    0.941
+   ],
+   "F": {
+    "NAME": 0.928,
+    "NUM": 0.976,
+    "NEG": 0.93,
+    "EVT": 0.876
+   }
+  }
+ },
+ "expansion_unrevised": {
+  "TinyStories": {
+   "sentences": 3018,
+   "documents": 176,
+   "TGF_C": 0.922,
+   "ci": [
+    0.885,
+    0.941
+   ],
+   "F": {
+    "NAME": 0.912,
+    "NUM": 0.883,
+    "NEG": 0.965,
+    "EVT": 0.93
+   }
+  },
+  "arxiv-abstracts-large": {
+   "sentences": 3312,
+   "documents": 176,
+   "TGF_C": 0.893,
+   "ci": [
+    0.876,
+    0.907
+   ],
+   "F": {
+    "NAME": 0.851,
+    "NUM": 0.916,
+    "NEG": 0.93,
+    "EVT": 0.877
+   }
+  },
+  "cosmopedia:stories": {
+   "sentences": 2708,
+   "documents": 111,
+   "TGF_C": 0.906,
+   "ci": [
+    0.89,
+    0.918
+   ],
+   "F": {
+    "NAME": 0.95,
+    "NUM": 0.874,
+    "NEG": 0.883,
+    "EVT": 0.917
+   }
+  },
+  "cosmopedia:wikihow": {
+   "sentences": 2382,
+   "documents": 72,
+   "TGF_C": 0.915,
+   "ci": [
+    0.88,
+    0.933
+   ],
+   "F": {
+    "NAME": 0.891,
+    "NUM": 0.916,
+    "NEG": 0.923,
+    "EVT": 0.928
+   }
+  },
+  "news": {
+   "sentences": 2251,
+   "documents": 85,
+   "TGF_C": 0.928,
+   "ci": [
+    0.919,
+    0.935
+   ],
+   "F": {
+    "NAME": 0.928,
+    "NUM": 0.962,
+    "NEG": 0.927,
+    "EVT": 0.895
+   }
+  },
+  "wikipedia": {
+   "sentences": 2202,
+   "documents": 99,
+   "TGF_C": 0.921,
+   "ci": [
+    0.908,
+    0.931
+   ],
+   "F": {
+    "NAME": 0.916,
+    "NUM": 0.962,
+    "NEG": 0.926,
+    "EVT": 0.881
+   }
+  }
+ }
+}

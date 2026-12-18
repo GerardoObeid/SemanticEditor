@@ -1,0 +1,446 @@
+{
+ "gold on T-ours": {
+  "cause": {
+   "cues_in_text": 6,
+   "matched": 6,
+   "relations_in_graph": 24,
+   "recall": 1.0,
+   "recall_95": [
+    0.61,
+    1.0
+   ],
+   "support": 0.25
+  },
+  "condition": {
+   "cues_in_text": 12,
+   "matched": 10,
+   "relations_in_graph": 10,
+   "recall": 0.833,
+   "recall_95": [
+    0.552,
+    0.953
+   ],
+   "support": 1.0
+  },
+  "concession": {
+   "cues_in_text": 4,
+   "matched": 4,
+   "relations_in_graph": 5,
+   "recall": 1.0,
+   "recall_95": [
+    0.51,
+    1.0
+   ],
+   "support": 0.8
+  },
+  "purpose": {
+   "cues_in_text": 26,
+   "matched": 24,
+   "relations_in_graph": 44,
+   "recall": 0.923,
+   "recall_95": [
+    0.759,
+    0.979
+   ],
+   "support": 0.545
+  },
+  "temporal": {
+   "cues_in_text": 47,
+   "matched": 44,
+   "relations_in_graph": 174,
+   "recall": 0.936,
+   "recall_95": [
+    0.828,
+    0.978
+   ],
+   "support": 0.253
+  }
+ },
+ "v2_adapter_3876_not_in_comparison on T-ours": {
+  "cause": {
+   "cues_in_text": 6,
+   "matched": 6,
+   "relations_in_graph": 24,
+   "recall": 1.0,
+   "recall_95": [
+    0.61,
+    1.0
+   ],
+   "support": 0.25
+  },
+  "condition": {
+   "cues_in_text": 12,
+   "matched": 9,
+   "relations_in_graph": 13,
+   "recall": 0.75,
+   "recall_95": [
+    0.468,
+    0.911
+   ],
+   "support": 0.692
+  },
+  "concession": {
+   "cues_in_text": 4,
+   "matched": 3,
+   "relations_in_graph": 3,
+   "recall": 0.75,
+   "recall_95": [
+    0.301,
+    0.954
+   ],
+   "support": 1.0
+  },
+  "purpose": {
+   "cues_in_text": 26,
+   "matched": 23,
+   "relations_in_graph": 49,
+   "recall": 0.885,
+   "recall_95": [
+    0.71,
+    0.96
+   ],
+   "support": 0.469
+  },
+  "temporal": {
+   "cues_in_text": 47,
+   "matched": 42,
+   "relations_in_graph": 162,
+   "recall": 0.894,
+   "recall_95": [
+    0.774,
+    0.954
+   ],
+   "support": 0.259
+  }
+ },
+ "Model_UMR on T-ours": {
+  "cause": {
+   "cues_in_text": 6,
+   "matched": 0,
+   "relations_in_graph": 2,
+   "recall": 0.0,
+   "recall_95": [
+    0.0,
+    0.39
+   ],
+   "support": 0.0
+  },
+  "condition": {
+   "cues_in_text": 12,
+   "matched": 8,
+   "relations_in_graph": 11,
+   "recall": 0.667,
+   "recall_95": [
+    0.391,
+    0.862
+   ],
+   "support": 0.727
+  },
+  "concession": {
+   "cues_in_text": 4,
+   "matched": 2,
+   "relations_in_graph": 4,
+   "recall": 0.5,
+   "recall_95": [
+    0.15,
+    0.85
+   ],
+   "support": 0.5
+  },
+  "purpose": {
+   "cues_in_text": 26,
+   "matched": 19,
+   "relations_in_graph": 37,
+   "recall": 0.731,
+   "recall_95": [
+    0.539,
+    0.863
+   ],
+   "support": 0.514
+  },
+  "temporal": {
+   "cues_in_text": 47,
+   "matched": 37,
+   "relations_in_graph": 178,
+   "recall": 0.787,
+   "recall_95": [
+    0.651,
+    0.88
+   ],
+   "support": 0.208
+  }
+ },
+ "Model_Our_UMR on T-ours": {
+  "cause": {
+   "cues_in_text": 6,
+   "matched": 6,
+   "relations_in_graph": 27,
+   "recall": 1.0,
+   "recall_95": [
+    0.61,
+    1.0
+   ],
+   "support": 0.222
+  },
+  "condition": {
+   "cues_in_text": 12,
+   "matched": 10,
+   "relations_in_graph": 11,
+   "recall": 0.833,
+   "recall_95": [
+    0.552,
+    0.953
+   ],
+   "support": 0.909
+  },
+  "concession": {
+   "cues_in_text": 4,
+   "matched": 2,
+   "relations_in_graph": 4,
+   "recall": 0.5,
+   "recall_95": [
+    0.15,
+    0.85
+   ],
+   "support": 0.5
+  },
+  "purpose": {
+   "cues_in_text": 26,
+   "matched": 23,
+   "relations_in_graph": 49,
+   "recall": 0.885,
+   "recall_95": [
+    0.71,
+    0.96
+   ],
+   "support": 0.469
+  },
+  "temporal": {
+   "cues_in_text": 47,
+   "matched": 45,
+   "relations_in_graph": 185,
+   "recall": 0.957,
+   "recall_95": [
+    0.858,
+    0.988
+   ],
+   "support": 0.243
+  }
+ },
+ "gold on T-release": {
+  "cause": {
+   "cues_in_text": 0,
+   "matched": 0,
+   "relations_in_graph": 3,
+   "recall": null,
+   "recall_95": null,
+   "support": 0.0
+  },
+  "condition": {
+   "cues_in_text": 4,
+   "matched": 3,
+   "relations_in_graph": 5,
+   "recall": 0.75,
+   "recall_95": [
+    0.301,
+    0.954
+   ],
+   "support": 0.6
+  },
+  "concession": {
+   "cues_in_text": 1,
+   "matched": 0,
+   "relations_in_graph": 2,
+   "recall": 0.0,
+   "recall_95": [
+    0.0,
+    0.793
+   ],
+   "support": 0.0
+  },
+  "purpose": {
+   "cues_in_text": 3,
+   "matched": 2,
+   "relations_in_graph": 3,
+   "recall": 0.667,
+   "recall_95": [
+    0.208,
+    0.939
+   ],
+   "support": 0.667
+  },
+  "temporal": {
+   "cues_in_text": 5,
+   "matched": 5,
+   "relations_in_graph": 16,
+   "recall": 1.0,
+   "recall_95": [
+    0.566,
+    1.0
+   ],
+   "support": 0.312
+  }
+ },
+ "v2_adapter_3876_not_in_comparison on T-release": {
+  "cause": {
+   "cues_in_text": 0,
+   "matched": 0,
+   "relations_in_graph": 1,
+   "recall": null,
+   "recall_95": null,
+   "support": 0.0
+  },
+  "condition": {
+   "cues_in_text": 4,
+   "matched": 1,
+   "relations_in_graph": 1,
+   "recall": 0.25,
+   "recall_95": [
+    0.046,
+    0.699
+   ],
+   "support": 1.0
+  },
+  "concession": {
+   "cues_in_text": 1,
+   "matched": 0,
+   "relations_in_graph": 1,
+   "recall": 0.0,
+   "recall_95": [
+    0.0,
+    0.793
+   ],
+   "support": 0.0
+  },
+  "purpose": {
+   "cues_in_text": 3,
+   "matched": 2,
+   "relations_in_graph": 4,
+   "recall": 0.667,
+   "recall_95": [
+    0.208,
+    0.939
+   ],
+   "support": 0.5
+  },
+  "temporal": {
+   "cues_in_text": 5,
+   "matched": 5,
+   "relations_in_graph": 13,
+   "recall": 1.0,
+   "recall_95": [
+    0.566,
+    1.0
+   ],
+   "support": 0.385
+  }
+ },
+ "Model_UMR on T-release": {
+  "cause": {
+   "cues_in_text": 0,
+   "matched": 0,
+   "relations_in_graph": 0,
+   "recall": null,
+   "recall_95": null,
+   "support": null
+  },
+  "condition": {
+   "cues_in_text": 4,
+   "matched": 1,
+   "relations_in_graph": 1,
+   "recall": 0.25,
+   "recall_95": [
+    0.046,
+    0.699
+   ],
+   "support": 1.0
+  },
+  "concession": {
+   "cues_in_text": 1,
+   "matched": 1,
+   "relations_in_graph": 1,
+   "recall": 1.0,
+   "recall_95": [
+    0.207,
+    1.0
+   ],
+   "support": 1.0
+  },
+  "purpose": {
+   "cues_in_text": 3,
+   "matched": 0,
+   "relations_in_graph": 0,
+   "recall": 0.0,
+   "recall_95": [
+    0.0,
+    0.562
+   ],
+   "support": null
+  },
+  "temporal": {
+   "cues_in_text": 5,
+   "matched": 5,
+   "relations_in_graph": 13,
+   "recall": 1.0,
+   "recall_95": [
+    0.566,
+    1.0
+   ],
+   "support": 0.385
+  }
+ },
+ "Model_Our_UMR on T-release": {
+  "cause": {
+   "cues_in_text": 0,
+   "matched": 0,
+   "relations_in_graph": 3,
+   "recall": null,
+   "recall_95": null,
+   "support": 0.0
+  },
+  "condition": {
+   "cues_in_text": 4,
+   "matched": 2,
+   "relations_in_graph": 3,
+   "recall": 0.5,
+   "recall_95": [
+    0.15,
+    0.85
+   ],
+   "support": 0.667
+  },
+  "concession": {
+   "cues_in_text": 1,
+   "matched": 0,
+   "relations_in_graph": 0,
+   "recall": 0.0,
+   "recall_95": [
+    0.0,
+    0.793
+   ],
+   "support": null
+  },
+  "purpose": {
+   "cues_in_text": 3,
+   "matched": 2,
+   "relations_in_graph": 3,
+   "recall": 0.667,
+   "recall_95": [
+    0.208,
+    0.939
+   ],
+   "support": 0.667
+  },
+  "temporal": {
+   "cues_in_text": 5,
+   "matched": 5,
+   "relations_in_graph": 12,
+   "recall": 1.0,
+   "recall_95": [
+    0.566,
+    1.0
+   ],
+   "support": 0.417
+  }
+ }
+}

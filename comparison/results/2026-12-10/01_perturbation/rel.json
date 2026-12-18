@@ -1,0 +1,491 @@
+{
+ "rule": "README 01g",
+ "T-ours": {
+  "sentences": 311,
+  "gold": {
+   "link": {
+    "R": 0.629,
+    "S": 0.72,
+    "F": 0.672,
+    "present": true
+   },
+   "role": 0.987
+  },
+  "damage": {
+   "ROLE-swap": {
+    "eligible": 217,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0848,
+     "role_ci": [
+      0.0563,
+      0.1293
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      -0.001,
+      0.0
+     ],
+     "role_drop": 0.1697,
+     "role_ci": [
+      0.1244,
+      0.2256
+     ]
+    }
+   },
+   "REWIRE": {
+    "eligible": 305,
+    "0.25": {
+     "link_drop": 0.01,
+     "link_ci": [
+      0.005,
+      0.016
+     ],
+     "role_drop": 0.0005,
+     "role_ci": [
+      -0.0064,
+      0.0085
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.021,
+     "link_ci": [
+      0.013,
+      0.03
+     ],
+     "role_drop": 0.0009,
+     "role_ci": [
+      -0.0062,
+      0.0092
+     ]
+    }
+   },
+   "RENAME-vars": {
+    "eligible": 311,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      -0.001,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      -0.001,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "REORDER": {
+    "eligible": 311,
+    "0.25": {
+     "link_drop": 0.001,
+     "link_ci": [
+      -0.001,
+      0.004
+     ],
+     "role_drop": 0.0025,
+     "role_ci": [
+      -0.0002,
+      0.0088
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.002,
+     "link_ci": [
+      -0.004,
+      0.009
+     ],
+     "role_drop": 0.005,
+     "role_ci": [
+      -0.0002,
+      0.0128
+     ]
+    }
+   },
+   "EVT-del": {
+    "eligible": 307,
+    "0.25": {
+     "link_drop": 0.029,
+     "link_ci": [
+      0.024,
+      0.035
+     ],
+     "role_drop": 0.004,
+     "role_ci": [
+      0.0,
+      0.0093
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.057,
+     "link_ci": [
+      0.05,
+      0.063
+     ],
+     "role_drop": 0.006,
+     "role_ci": [
+      0.0,
+      0.012
+     ]
+    }
+   },
+   "NAME-del": {
+    "eligible": 179,
+    "0.25": {
+     "link_drop": 0.006,
+     "link_ci": [
+      0.001,
+      0.01
+     ],
+     "role_drop": 0.0004,
+     "role_ci": [
+      0.0,
+      0.0007
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.012,
+     "link_ci": [
+      0.005,
+      0.023
+     ],
+     "role_drop": 0.0006,
+     "role_ci": [
+      0.0,
+      0.001
+     ]
+    }
+   },
+   "NEG-drop": {
+    "eligible": 24,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "ASPECT-chg": {
+    "eligible": 311,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      -0.001,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "wordlist_cheap": {
+   "link": {
+    "R": 0.194,
+    "S": 0.352,
+    "F": 0.25,
+    "present": true
+   },
+   "role": null
+  },
+  "v2_adapter": {
+   "link": {
+    "R": 0.624,
+    "S": 0.718,
+    "F": 0.668,
+    "present": true
+   },
+   "role": 0.99
+  },
+  "R5_spearman_link_vs_smatch_per_sentence": 0.175
+ },
+ "T-release": {
+  "sentences": 61,
+  "gold": {
+   "link": {
+    "R": 0.512,
+    "S": 0.699,
+    "F": 0.591,
+    "present": true
+   },
+   "role": 0.946
+  },
+  "damage": {
+   "ROLE-swap": {
+    "eligible": 29,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0541,
+     "role_ci": [
+      0.0,
+      0.1515
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0811,
+     "role_ci": [
+      0.0,
+      0.1819
+     ]
+    }
+   },
+   "REWIRE": {
+    "eligible": 60,
+    "0.25": {
+     "link_drop": 0.009,
+     "link_ci": [
+      0.002,
+      0.019
+     ],
+     "role_drop": 0.0015,
+     "role_ci": [
+      0.0,
+      0.0058
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.022,
+     "link_ci": [
+      0.009,
+      0.036
+     ],
+     "role_drop": 0.0015,
+     "role_ci": [
+      0.0,
+      0.0058
+     ]
+    }
+   },
+   "RENAME-vars": {
+    "eligible": 61,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "REORDER": {
+    "eligible": 61,
+    "0.25": {
+     "link_drop": 0.002,
+     "link_ci": [
+      -0.003,
+      0.008
+     ],
+     "role_drop": 0.0015,
+     "role_ci": [
+      0.0,
+      0.0067
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.013,
+     "link_ci": [
+      -0.008,
+      0.037
+     ],
+     "role_drop": -0.0263,
+     "role_ci": [
+      -0.0645,
+      0.0
+     ]
+    }
+   },
+   "EVT-del": {
+    "eligible": 57,
+    "0.25": {
+     "link_drop": 0.027,
+     "link_ci": [
+      0.012,
+      0.049
+     ],
+     "role_drop": 0.0015,
+     "role_ci": [
+      0.0,
+      0.0069
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.047,
+     "link_ci": [
+      0.021,
+      0.088
+     ],
+     "role_drop": 0.0084,
+     "role_ci": [
+      0.0,
+      0.026
+     ]
+    }
+   },
+   "NAME-del": {
+    "eligible": 19,
+    "0.25": {
+     "link_drop": 0.013,
+     "link_ci": [
+      0.0,
+      0.034
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.02,
+     "link_ci": [
+      0.0,
+      0.042
+     ],
+     "role_drop": 0.0015,
+     "role_ci": [
+      0.0,
+      0.006
+     ]
+    }
+   },
+   "NEG-drop": {
+    "eligible": 17,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "ASPECT-chg": {
+    "eligible": 57,
+    "0.25": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "0.5": {
+     "link_drop": 0.0,
+     "link_ci": [
+      0.0,
+      0.0
+     ],
+     "role_drop": 0.0,
+     "role_ci": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "wordlist_cheap": {
+   "link": {
+    "R": 0.177,
+    "S": 0.434,
+    "F": 0.252,
+    "present": true
+   },
+   "role": null
+  }
+ }
+}

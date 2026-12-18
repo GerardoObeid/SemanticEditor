@@ -1,0 +1,855 @@
+{
+ "pool": 4362,
+ "candidates": 14,
+ "sentences": 14,
+ "anchors": {
+  "NAME": [
+   31,
+   31,
+   38,
+   38
+  ],
+  "NUM": [
+   18,
+   18,
+   24,
+   24
+  ],
+  "NEG": [
+   14,
+   14,
+   14,
+   14
+  ],
+  "EVT": [
+   46,
+   46,
+   58,
+   58
+  ]
+ },
+ "start": {
+  "TGF": 1.0,
+  "F_link": 0.663,
+  "rho": 0.8966,
+  "cue_recall": 0.9
+ },
+ "ops": {
+  "NAME-del": {
+   "by_f": {
+    "0.25": {
+     "edits": 8,
+     "target": 8,
+     "sentences_damaged": 3,
+     "TGF": 0.961,
+     "smatch": 0.9841,
+     "F_link": 0.627,
+     "rho": 0.92,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 16,
+     "target": 16,
+     "sentences_damaged": 8,
+     "TGF": 0.917,
+     "smatch": 0.9639,
+     "F_link": 0.608,
+     "rho": 0.92,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 31,
+     "target": 31,
+     "sentences_damaged": 14,
+     "TGF": 0.691,
+     "smatch": 0.9292,
+     "F_link": 0.576,
+     "rho": 0.9474,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "NAME-chg": {
+   "by_f": {
+    "0.25": {
+     "edits": 8,
+     "target": 8,
+     "sentences_damaged": 4,
+     "TGF": 0.938,
+     "smatch": 0.988,
+     "F_link": 0.655,
+     "rho": 0.88,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 16,
+     "target": 16,
+     "sentences_damaged": 12,
+     "TGF": 0.858,
+     "smatch": 0.9748,
+     "F_link": 0.642,
+     "rho": 0.9048,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 20,
+     "target": 31,
+     "sentences_damaged": 14,
+     "TGF": 0.8,
+     "smatch": 0.97,
+     "F_link": 0.64,
+     "rho": 0.9048,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "NUM-chg": {
+   "by_f": {
+    "0.25": {
+     "edits": 5,
+     "target": 5,
+     "sentences_damaged": 3,
+     "TGF": 0.954,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 9,
+     "target": 9,
+     "sentences_damaged": 6,
+     "TGF": 0.91,
+     "smatch": 0.9904,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 18,
+     "target": 18,
+     "sentences_damaged": 11,
+     "TGF": 0.695,
+     "smatch": 0.9808,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "NUM-del": {
+   "by_f": {
+    "0.25": {
+     "edits": 5,
+     "target": 5,
+     "sentences_damaged": 2,
+     "TGF": 0.976,
+     "smatch": 0.997,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 9,
+     "target": 9,
+     "sentences_damaged": 5,
+     "TGF": 0.946,
+     "smatch": 0.9946,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 18,
+     "target": 18,
+     "sentences_damaged": 11,
+     "TGF": 0.812,
+     "smatch": 0.9891,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "NEG-drop": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 0.955,
+     "smatch": 0.9976,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 0.904,
+     "smatch": 0.9958,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 0.473,
+     "smatch": 0.9915,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "NEG-add": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 2,
+     "TGF": 0.955,
+     "smatch": 0.9976,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 2,
+     "TGF": 0.904,
+     "smatch": 0.9958,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 4,
+     "TGF": 0.473,
+     "smatch": 0.9917,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "EVT-rep": {
+   "by_f": {
+    "0.25": {
+     "edits": 12,
+     "target": 12,
+     "sentences_damaged": 4,
+     "TGF": 0.969,
+     "smatch": 0.9904,
+     "F_link": 0.613,
+     "rho": 0.9231,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 23,
+     "target": 23,
+     "sentences_damaged": 7,
+     "TGF": 0.937,
+     "smatch": 0.982,
+     "F_link": 0.567,
+     "rho": 0.913,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 46,
+     "target": 46,
+     "sentences_damaged": 14,
+     "TGF": 0.825,
+     "smatch": 0.9639,
+     "F_link": 0.452,
+     "rho": 0.9444,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "EVT-del": {
+   "by_f": {
+    "0.25": {
+     "edits": 12,
+     "target": 12,
+     "sentences_damaged": 4,
+     "TGF": 0.964,
+     "smatch": 0.9856,
+     "F_link": 0.569,
+     "rho": 0.8571,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 23,
+     "target": 23,
+     "sentences_damaged": 7,
+     "TGF": 0.927,
+     "smatch": 0.9724,
+     "F_link": 0.5,
+     "rho": 0.875,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 46,
+     "target": 46,
+     "sentences_damaged": 14,
+     "TGF": 0.693,
+     "smatch": 0.9447,
+     "F_link": 0.299,
+     "rho": 1.0,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "INS-NAME": {
+   "by_f": {
+    "0.25": {
+     "edits": 8,
+     "target": 8,
+     "sentences_damaged": 2,
+     "TGF": 0.961,
+     "smatch": 0.9765,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 16,
+     "target": 16,
+     "sentences_damaged": 4,
+     "TGF": 0.899,
+     "smatch": 0.9541,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 31,
+     "target": 31,
+     "sentences_damaged": 7,
+     "TGF": 0.473,
+     "smatch": 0.9148,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "INS-EVT": {
+   "by_f": {
+    "0.25": {
+     "edits": 12,
+     "target": 12,
+     "sentences_damaged": 3,
+     "TGF": 0.96,
+     "smatch": 0.9858,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 23,
+     "target": 23,
+     "sentences_damaged": 5,
+     "TGF": 0.904,
+     "smatch": 0.9731,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 46,
+     "target": 46,
+     "sentences_damaged": 10,
+     "TGF": 0.473,
+     "smatch": 0.9476,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "INS-NUM": {
+   "by_f": {
+    "0.25": {
+     "edits": 5,
+     "target": 5,
+     "sentences_damaged": 1,
+     "TGF": 0.957,
+     "smatch": 0.997,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 9,
+     "target": 9,
+     "sentences_damaged": 2,
+     "TGF": 0.904,
+     "smatch": 0.9946,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 18,
+     "target": 18,
+     "sentences_damaged": 4,
+     "TGF": 0.473,
+     "smatch": 0.9893,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "ROLE-swap": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9904,
+     "F_link": 0.663,
+     "rho": 0.7586,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9832,
+     "F_link": 0.663,
+     "rho": 0.6552,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 13,
+     "target": 14,
+     "sentences_damaged": 13,
+     "TGF": 1.0,
+     "smatch": 0.9688,
+     "F_link": 0.663,
+     "rho": 0.5172,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "ASPECT-chg": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9916,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 1.0,
+     "smatch": 0.9832,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "MODAL-chg": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9916,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 1.0,
+     "smatch": 0.9832,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "REWIRE": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.655,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9916,
+     "F_link": 0.653,
+     "rho": 0.8929,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 1.0,
+     "smatch": 0.9832,
+     "F_link": 0.641,
+     "rho": 0.8929,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "CUE-relabel": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9916,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.8
+    },
+    "1.0": {
+     "edits": 11,
+     "target": 14,
+     "sentences_damaged": 11,
+     "TGF": 1.0,
+     "smatch": 0.9868,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.7
+    }
+   }
+  },
+  "SENSE-chg": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9916,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 1.0,
+     "smatch": 0.9832,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "NAME-swap": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9904,
+     "F_link": 0.633,
+     "rho": 0.92,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9832,
+     "F_link": 0.62,
+     "rho": 0.92,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 8,
+     "target": 14,
+     "sentences_damaged": 8,
+     "TGF": 1.0,
+     "smatch": 0.9808,
+     "F_link": 0.612,
+     "rho": 0.92,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "NEG-move": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9916,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 11,
+     "target": 14,
+     "sentences_damaged": 11,
+     "TGF": 1.0,
+     "smatch": 0.9868,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "ARG-del": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 0.996,
+     "smatch": 0.9952,
+     "F_link": 0.66,
+     "rho": 0.8929,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 0.984,
+     "smatch": 0.9798,
+     "F_link": 0.645,
+     "rho": 0.8929,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 0.955,
+     "smatch": 0.911,
+     "F_link": 0.592,
+     "rho": 0.875,
+     "cue_recall": 0.8
+    }
+   }
+  },
+  "COREF-break": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9928,
+     "F_link": 0.662,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9874,
+     "F_link": 0.644,
+     "rho": 0.8889,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 13,
+     "target": 14,
+     "sentences_damaged": 13,
+     "TGF": 1.0,
+     "smatch": 0.9767,
+     "F_link": 0.659,
+     "rho": 0.8889,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "ARG-chg": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9916,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 1.0,
+     "smatch": 0.9832,
+     "F_link": 0.663,
+     "rho": 0.8276,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "INS-CONCEPT": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9952,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9917,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 1.0,
+     "smatch": 0.9835,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  },
+  "INS-EDGE": {
+   "by_f": {
+    "0.25": {
+     "edits": 4,
+     "target": 4,
+     "sentences_damaged": 4,
+     "TGF": 1.0,
+     "smatch": 0.9976,
+     "F_link": 0.663,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "0.5": {
+     "edits": 7,
+     "target": 7,
+     "sentences_damaged": 7,
+     "TGF": 1.0,
+     "smatch": 0.9958,
+     "F_link": 0.658,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    },
+    "1.0": {
+     "edits": 14,
+     "target": 14,
+     "sentences_damaged": 14,
+     "TGF": 1.0,
+     "smatch": 0.9917,
+     "F_link": 0.662,
+     "rho": 0.8966,
+     "cue_recall": 0.9
+    }
+   }
+  }
+ }
+}

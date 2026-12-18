@@ -1,0 +1,87 @@
+{
+ "v2 | 1.1": {
+  "TGF_core": 0.898,
+  "NUM_F": 0.827,
+  "NUM_R": 0.808,
+  "NUM_S": 0.847,
+  "text_numbers": 1632,
+  "graph_numbers": 1556,
+  "doc_ci": [
+   0.887,
+   0.908
+  ]
+ },
+ "v2 | 1.3": {
+  "TGF_core": 0.904,
+  "NUM_F": 0.849,
+  "NUM_R": 0.867,
+  "NUM_S": 0.832,
+  "text_numbers": 1493,
+  "graph_numbers": 1556,
+  "doc_ci": [
+   0.895,
+   0.913
+  ]
+ },
+ "release gold | 1.1": {
+  "TGF_core": 0.844,
+  "NUM_F": 0.853,
+  "NUM_R": 0.866,
+  "NUM_S": 0.84,
+  "text_numbers": 127,
+  "graph_numbers": 131,
+  "doc_ci": [
+   0.799,
+   0.869
+  ]
+ },
+ "release gold | 1.3": {
+  "TGF_core": 0.843,
+  "NUM_F": 0.846,
+  "NUM_R": 0.927,
+  "NUM_S": 0.779,
+  "text_numbers": 110,
+  "graph_numbers": 131,
+  "doc_ci": [
+   0.799,
+   0.869
+  ]
+ },
+ "v2 minus release | 1.1": [
+  0.026,
+  0.103
+ ],
+ "v2 minus release | 1.3": [
+  0.032,
+  0.108
+ ],
+ "NUM-del on T-ours under 1.3": {
+  "group": "TGF-visible",
+  "eligible": 82,
+  "drops": [
+   0.004,
+   0.004,
+   0.01,
+   0.029
+  ],
+  "ci": [
+   [
+    0.0,
+    0.006
+   ],
+   [
+    -0.006,
+    0.01
+   ],
+   [
+    0.0,
+    0.018
+   ],
+   [
+    0.017,
+    0.047
+   ]
+  ],
+  "spearman": 0.949
+ }
+}

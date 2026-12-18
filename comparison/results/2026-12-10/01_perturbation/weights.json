@@ -1,0 +1,861 @@
+{
+ "rule": {
+  "max_weight_deviation": 0.05,
+  "min_operator_rank_spearman": 0.9,
+  "decided_by": [
+   "v2",
+   "v1",
+   "release gold",
+   "release without file 0004",
+   "T-ours",
+   "200 document halves"
+  ]
+ },
+ "frozen_weights": {
+  "NAME": 0.141,
+  "NUM": 0.204,
+  "NEG": 0.312,
+  "EVT": 0.041,
+  "SAY": 0.302
+ },
+ "weights": {
+  "pooled (release+v1+v2)": {
+   "NAME": 0.141,
+   "NUM": 0.2045,
+   "NEG": 0.312,
+   "EVT": 0.0406,
+   "SAY": 0.302
+  },
+  "v2": {
+   "NAME": 0.1339,
+   "NUM": 0.2064,
+   "NEG": 0.318,
+   "EVT": 0.0414,
+   "SAY": 0.3002
+  },
+  "v1": {
+   "NAME": 0.1492,
+   "NUM": 0.1966,
+   "NEG": 0.3108,
+   "EVT": 0.0374,
+   "SAY": 0.3061
+  },
+  "release gold": {
+   "NAME": 0.1841,
+   "NUM": 0.2208,
+   "NEG": 0.2591,
+   "EVT": 0.0495,
+   "SAY": 0.2866
+  },
+  "release without file 0004": {
+   "NAME": 0.1706,
+   "NUM": 0.2183,
+   "NEG": 0.2736,
+   "EVT": 0.0564,
+   "SAY": 0.2811
+  },
+  "T-ours": {
+   "NAME": 0.1285,
+   "NUM": 0.1991,
+   "NEG": 0.3186,
+   "EVT": 0.038,
+   "SAY": 0.3158
+  },
+  "T-release": {
+   "NAME": 0.1935,
+   "NUM": 0.2407,
+   "NEG": 0.2224,
+   "EVT": 0.0513,
+   "SAY": 0.292
+  },
+  "pooled, negation sentences x2": {
+   "NAME": 0.1463,
+   "NUM": 0.2151,
+   "NEG": 0.2872,
+   "EVT": 0.0427,
+   "SAY": 0.3086
+  },
+  "pooled, negation sentences x0.5": {
+   "NAME": 0.1369,
+   "NUM": 0.1971,
+   "NEG": 0.3304,
+   "EVT": 0.0392,
+   "SAY": 0.2963
+  }
+ },
+ "halves": {
+  "NAME": {
+   "mean": 0.1413,
+   "sd": 0.0057,
+   "min": 0.1269,
+   "max": 0.1566
+  },
+  "NUM": {
+   "mean": 0.2045,
+   "sd": 0.0066,
+   "min": 0.187,
+   "max": 0.2219
+  },
+  "NEG": {
+   "mean": 0.3118,
+   "sd": 0.0056,
+   "min": 0.2983,
+   "max": 0.326
+  },
+  "EVT": {
+   "mean": 0.0404,
+   "sd": 0.0028,
+   "min": 0.0334,
+   "max": 0.0486
+  },
+  "SAY": {
+   "mean": 0.3019,
+   "sd": 0.0048,
+   "min": 0.2911,
+   "max": 0.3147
+  }
+ },
+ "max_deviation_from_frozen": {
+  "pooled (release+v1+v2)": 0.0005,
+  "v2": 0.0071,
+  "v1": 0.0082,
+  "release gold": 0.0529,
+  "release without file 0004": 0.0384,
+  "T-ours": 0.0138,
+  "T-release": 0.0896,
+  "pooled, negation sentences x2": 0.0248,
+  "pooled, negation sentences x0.5": 0.0184
+ },
+ "max_deviation_halves": 0.0179,
+ "pooled_reproduces_frozen_max_abs_diff": 0.0005,
+ "dataset_tgf_under_weights": {
+  "pooled (release+v1+v2)": {
+   "release": 0.803,
+   "v1": 0.822,
+   "v2": 0.884
+  },
+  "v2": {
+   "release": 0.803,
+   "v1": 0.822,
+   "v2": 0.884
+  },
+  "v1": {
+   "release": 0.804,
+   "v1": 0.825,
+   "v2": 0.886
+  },
+  "release gold": {
+   "release": 0.805,
+   "v1": 0.82,
+   "v2": 0.88
+  },
+  "release without file 0004": {
+   "release": 0.805,
+   "v1": 0.82,
+   "v2": 0.881
+  },
+  "T-ours": {
+   "release": 0.802,
+   "v1": 0.824,
+   "v2": 0.885
+  },
+  "T-release": {
+   "release": 0.805,
+   "v1": 0.817,
+   "v2": 0.876
+  },
+  "pooled, negation sentences x2": {
+   "release": 0.803,
+   "v1": 0.821,
+   "v2": 0.882
+  },
+  "pooled, negation sentences x0.5": {
+   "release": 0.804,
+   "v1": 0.823,
+   "v2": 0.886
+  },
+  "frozen (full.json)": {
+   "release": 0.803,
+   "v1": 0.823,
+   "v2": 0.884
+  },
+  "equal": {
+   "release": 0.813,
+   "v1": 0.827,
+   "v2": 0.881
+  }
+ },
+ "dataset_order_release<v1<v2": {
+  "pooled (release+v1+v2)": true,
+  "v2": true,
+  "v1": true,
+  "release gold": true,
+  "release without file 0004": true,
+  "T-ours": true,
+  "T-release": true,
+  "pooled, negation sentences x2": true,
+  "pooled, negation sentences x0.5": true,
+  "frozen (full.json)": true,
+  "equal": true
+ },
+ "operator_drop_at_25pct_under_weights": {
+  "pooled (release+v1+v2)": {
+   "NAME-del": 0.009,
+   "NAME-chg": 0.017,
+   "NUM-chg": 0.032,
+   "NUM-del": 0.008,
+   "NEG-drop": 0.044,
+   "NEG-add": 0.198,
+   "EVT-rep": 0.019,
+   "EVT-del": 0.007,
+   "SAY-del": 0.048,
+   "SAY-add": 0.195,
+   "INS-NAME": 0.012,
+   "INS-EVT": 0.002,
+   "INS-NUM": 0.045
+  },
+  "v2": {
+   "NAME-del": 0.008,
+   "NAME-chg": 0.016,
+   "NUM-chg": 0.032,
+   "NUM-del": 0.007,
+   "NEG-drop": 0.044,
+   "NEG-add": 0.201,
+   "EVT-rep": 0.018,
+   "EVT-del": 0.006,
+   "SAY-del": 0.047,
+   "SAY-add": 0.193,
+   "INS-NAME": 0.011,
+   "INS-EVT": 0.001,
+   "INS-NUM": 0.045
+  },
+  "v1": {
+   "NAME-del": 0.009,
+   "NAME-chg": 0.018,
+   "NUM-chg": 0.03,
+   "NUM-del": 0.007,
+   "NEG-drop": 0.044,
+   "NEG-add": 0.197,
+   "EVT-rep": 0.018,
+   "EVT-del": 0.007,
+   "SAY-del": 0.048,
+   "SAY-add": 0.197,
+   "INS-NAME": 0.012,
+   "INS-EVT": 0.001,
+   "INS-NUM": 0.043
+  },
+  "release gold": {
+   "NAME-del": 0.011,
+   "NAME-chg": 0.022,
+   "NUM-chg": 0.034,
+   "NUM-del": 0.008,
+   "NEG-drop": 0.036,
+   "NEG-add": 0.167,
+   "EVT-rep": 0.018,
+   "EVT-del": 0.007,
+   "SAY-del": 0.045,
+   "SAY-add": 0.186,
+   "INS-NAME": 0.015,
+   "INS-EVT": 0.002,
+   "INS-NUM": 0.048
+  },
+  "release without file 0004": {
+   "NAME-del": 0.01,
+   "NAME-chg": 0.02,
+   "NUM-chg": 0.034,
+   "NUM-del": 0.008,
+   "NEG-drop": 0.039,
+   "NEG-add": 0.176,
+   "EVT-rep": 0.019,
+   "EVT-del": 0.007,
+   "SAY-del": 0.044,
+   "SAY-add": 0.183,
+   "INS-NAME": 0.014,
+   "INS-EVT": 0.002,
+   "INS-NUM": 0.048
+  },
+  "T-ours": {
+   "NAME-del": 0.008,
+   "NAME-chg": 0.015,
+   "NUM-chg": 0.031,
+   "NUM-del": 0.007,
+   "NEG-drop": 0.045,
+   "NEG-add": 0.202,
+   "EVT-rep": 0.019,
+   "EVT-del": 0.007,
+   "SAY-del": 0.05,
+   "SAY-add": 0.203,
+   "INS-NAME": 0.011,
+   "INS-EVT": 0.001,
+   "INS-NUM": 0.044
+  },
+  "T-release": {
+   "NAME-del": 0.011,
+   "NAME-chg": 0.022,
+   "NUM-chg": 0.037,
+   "NUM-del": 0.008,
+   "NEG-drop": 0.031,
+   "NEG-add": 0.145,
+   "EVT-rep": 0.018,
+   "EVT-del": 0.006,
+   "SAY-del": 0.045,
+   "SAY-add": 0.188,
+   "INS-NAME": 0.016,
+   "INS-EVT": 0.001,
+   "INS-NUM": 0.052
+  },
+  "pooled, negation sentences x2": {
+   "NAME-del": 0.008,
+   "NAME-chg": 0.017,
+   "NUM-chg": 0.033,
+   "NUM-del": 0.008,
+   "NEG-drop": 0.04,
+   "NEG-add": 0.184,
+   "EVT-rep": 0.019,
+   "EVT-del": 0.007,
+   "SAY-del": 0.048,
+   "SAY-add": 0.198,
+   "INS-NAME": 0.012,
+   "INS-EVT": 0.001,
+   "INS-NUM": 0.047
+  },
+  "pooled, negation sentences x0.5": {
+   "NAME-del": 0.008,
+   "NAME-chg": 0.016,
+   "NUM-chg": 0.03,
+   "NUM-del": 0.007,
+   "NEG-drop": 0.046,
+   "NEG-add": 0.208,
+   "EVT-rep": 0.018,
+   "EVT-del": 0.006,
+   "SAY-del": 0.046,
+   "SAY-add": 0.192,
+   "INS-NAME": 0.011,
+   "INS-EVT": 0.001,
+   "INS-NUM": 0.043
+  },
+  "frozen (full.json)": {
+   "NAME-del": 0.009,
+   "NAME-chg": 0.017,
+   "NUM-chg": 0.032,
+   "NUM-del": 0.008,
+   "NEG-drop": 0.044,
+   "NEG-add": 0.198,
+   "EVT-rep": 0.019,
+   "EVT-del": 0.007,
+   "SAY-del": 0.048,
+   "SAY-add": 0.195,
+   "INS-NAME": 0.012,
+   "INS-EVT": 0.002,
+   "INS-NUM": 0.045
+  },
+  "equal": {
+   "NAME-del": 0.011,
+   "NAME-chg": 0.023,
+   "NUM-chg": 0.03,
+   "NUM-del": 0.007,
+   "NEG-drop": 0.028,
+   "NEG-add": 0.132,
+   "EVT-rep": 0.024,
+   "EVT-del": 0.011,
+   "SAY-del": 0.032,
+   "SAY-add": 0.138,
+   "INS-NAME": 0.016,
+   "INS-EVT": 0.006,
+   "INS-NUM": 0.043
+  }
+ },
+ "operator_rank_spearman_vs_frozen": {
+  "pooled (release+v1+v2)": 1.0,
+  "v2": 1.0,
+  "v1": 0.99,
+  "release gold": 0.984,
+  "release without file 0004": 0.984,
+  "T-ours": 0.988,
+  "T-release": 0.978,
+  "pooled, negation sentences x2": 0.993,
+  "pooled, negation sentences x0.5": 0.99,
+  "frozen (full.json)": 1.0,
+  "equal": 0.974
+ },
+ "adaptive_vs_fixed_vs_equal": {
+  "adaptive (T-ours text anchors)": {
+   "weights": {
+    "NAME": 0.128,
+    "NUM": 0.199,
+    "NEG": 0.319,
+    "EVT": 0.038,
+    "SAY": 0.316
+   },
+   "per_operator": {
+    "NAME-del": {
+     "drop": 0.008,
+     "relative_drop": 0.0091,
+     "drop_over_sd": 5.23,
+     "ci": [
+      0.005,
+      0.011
+     ]
+    },
+    "NAME-chg": {
+     "drop": 0.015,
+     "relative_drop": 0.017,
+     "drop_over_sd": 7.35,
+     "ci": [
+      0.011,
+      0.019
+     ]
+    },
+    "NUM-chg": {
+     "drop": 0.031,
+     "relative_drop": 0.0352,
+     "drop_over_sd": 5.28,
+     "ci": [
+      0.023,
+      0.046
+     ]
+    },
+    "NUM-del": {
+     "drop": 0.007,
+     "relative_drop": 0.0079,
+     "drop_over_sd": 1.61,
+     "ci": [
+      -0.003,
+      0.014
+     ]
+    },
+    "NEG-drop": {
+     "drop": 0.045,
+     "relative_drop": 0.0511,
+     "drop_over_sd": 2.42,
+     "ci": [
+      0.014,
+      0.087
+     ]
+    },
+    "NEG-add": {
+     "drop": 0.202,
+     "relative_drop": 0.2293,
+     "drop_over_sd": 6.09,
+     "ci": [
+      0.15,
+      0.28
+     ]
+    },
+    "EVT-rep": {
+     "drop": 0.019,
+     "relative_drop": 0.0216,
+     "drop_over_sd": 1.58,
+     "ci": [
+      0.003,
+      0.05
+     ]
+    },
+    "EVT-del": {
+     "drop": 0.007,
+     "relative_drop": 0.0079,
+     "drop_over_sd": 1.72,
+     "ci": [
+      0.001,
+      0.017
+     ]
+    },
+    "SAY-del": {
+     "drop": 0.05,
+     "relative_drop": 0.0568,
+     "drop_over_sd": 2.97,
+     "ci": [
+      0.021,
+      0.087
+     ]
+    },
+    "SAY-add": {
+     "drop": 0.203,
+     "relative_drop": 0.2304,
+     "drop_over_sd": 5.13,
+     "ci": [
+      0.133,
+      0.288
+     ]
+    },
+    "INS-NAME": {
+     "drop": 0.011,
+     "relative_drop": 0.0125,
+     "drop_over_sd": 6.16,
+     "ci": [
+      0.008,
+      0.015
+     ]
+    },
+    "INS-EVT": {
+     "drop": 0.001,
+     "relative_drop": 0.0011,
+     "drop_over_sd": 3.92,
+     "ci": [
+      0.001,
+      0.002
+     ]
+    },
+    "INS-NUM": {
+     "drop": 0.044,
+     "relative_drop": 0.0499,
+     "drop_over_sd": 3.75,
+     "ci": [
+      0.027,
+      0.073
+     ]
+    }
+   },
+   "mean_relative_drop": 0.0561,
+   "operators_with_ci_above_0": 12
+  },
+  "fixed (frozen)": {
+   "weights": {
+    "NAME": 0.141,
+    "NUM": 0.204,
+    "NEG": 0.312,
+    "EVT": 0.041,
+    "SAY": 0.302
+   },
+   "per_operator": {
+    "NAME-del": {
+     "drop": 0.009,
+     "relative_drop": 0.0102,
+     "drop_over_sd": 5.04,
+     "ci": [
+      0.005,
+      0.012
+     ]
+    },
+    "NAME-chg": {
+     "drop": 0.017,
+     "relative_drop": 0.0193,
+     "drop_over_sd": 7.4,
+     "ci": [
+      0.012,
+      0.021
+     ]
+    },
+    "NUM-chg": {
+     "drop": 0.032,
+     "relative_drop": 0.0364,
+     "drop_over_sd": 5.23,
+     "ci": [
+      0.023,
+      0.047
+     ]
+    },
+    "NUM-del": {
+     "drop": 0.008,
+     "relative_drop": 0.0091,
+     "drop_over_sd": 1.74,
+     "ci": [
+      -0.003,
+      0.015
+     ]
+    },
+    "NEG-drop": {
+     "drop": 0.044,
+     "relative_drop": 0.05,
+     "drop_over_sd": 2.43,
+     "ci": [
+      0.014,
+      0.085
+     ]
+    },
+    "NEG-add": {
+     "drop": 0.198,
+     "relative_drop": 0.225,
+     "drop_over_sd": 6.11,
+     "ci": [
+      0.147,
+      0.274
+     ]
+    },
+    "EVT-rep": {
+     "drop": 0.019,
+     "relative_drop": 0.0216,
+     "drop_over_sd": 1.66,
+     "ci": [
+      0.003,
+      0.048
+     ]
+    },
+    "EVT-del": {
+     "drop": 0.007,
+     "relative_drop": 0.008,
+     "drop_over_sd": 1.83,
+     "ci": [
+      0.001,
+      0.016
+     ]
+    },
+    "SAY-del": {
+     "drop": 0.048,
+     "relative_drop": 0.0545,
+     "drop_over_sd": 2.94,
+     "ci": [
+      0.02,
+      0.084
+     ]
+    },
+    "SAY-add": {
+     "drop": 0.195,
+     "relative_drop": 0.2216,
+     "drop_over_sd": 5.13,
+     "ci": [
+      0.128,
+      0.277
+     ]
+    },
+    "INS-NAME": {
+     "drop": 0.012,
+     "relative_drop": 0.0136,
+     "drop_over_sd": 5.88,
+     "ci": [
+      0.008,
+      0.016
+     ]
+    },
+    "INS-EVT": {
+     "drop": 0.002,
+     "relative_drop": 0.0023,
+     "drop_over_sd": 7.84,
+     "ci": [
+      0.001,
+      0.002
+     ]
+    },
+    "INS-NUM": {
+     "drop": 0.045,
+     "relative_drop": 0.0511,
+     "drop_over_sd": 3.75,
+     "ci": [
+      0.027,
+      0.074
+     ]
+    }
+   },
+   "mean_relative_drop": 0.0556,
+   "operators_with_ci_above_0": 12
+  },
+  "equal": {
+   "weights": {
+    "NAME": 0.2,
+    "NUM": 0.2,
+    "NEG": 0.2,
+    "EVT": 0.2,
+    "SAY": 0.2
+   },
+   "per_operator": {
+    "NAME-del": {
+     "drop": 0.011,
+     "relative_drop": 0.0125,
+     "drop_over_sd": 5.39,
+     "ci": [
+      0.008,
+      0.016
+     ]
+    },
+    "NAME-chg": {
+     "drop": 0.023,
+     "relative_drop": 0.0262,
+     "drop_over_sd": 7.51,
+     "ci": [
+      0.017,
+      0.029
+     ]
+    },
+    "NUM-chg": {
+     "drop": 0.03,
+     "relative_drop": 0.0342,
+     "drop_over_sd": 5.11,
+     "ci": [
+      0.023,
+      0.046
+     ]
+    },
+    "NUM-del": {
+     "drop": 0.007,
+     "relative_drop": 0.008,
+     "drop_over_sd": 1.61,
+     "ci": [
+      -0.003,
+      0.014
+     ]
+    },
+    "NEG-drop": {
+     "drop": 0.028,
+     "relative_drop": 0.0319,
+     "drop_over_sd": 2.39,
+     "ci": [
+      0.009,
+      0.055
+     ]
+    },
+    "NEG-add": {
+     "drop": 0.132,
+     "relative_drop": 0.1503,
+     "drop_over_sd": 5.75,
+     "ci": [
+      0.097,
+      0.187
+     ]
+    },
+    "EVT-rep": {
+     "drop": 0.024,
+     "relative_drop": 0.0273,
+     "drop_over_sd": 2.77,
+     "ci": [
+      0.012,
+      0.046
+     ]
+    },
+    "EVT-del": {
+     "drop": 0.011,
+     "relative_drop": 0.0125,
+     "drop_over_sd": 3.92,
+     "ci": [
+      0.007,
+      0.018
+     ]
+    },
+    "SAY-del": {
+     "drop": 0.032,
+     "relative_drop": 0.0364,
+     "drop_over_sd": 2.92,
+     "ci": [
+      0.014,
+      0.057
+     ]
+    },
+    "SAY-add": {
+     "drop": 0.138,
+     "relative_drop": 0.1572,
+     "drop_over_sd": 5.01,
+     "ci": [
+      0.091,
+      0.199
+     ]
+    },
+    "INS-NAME": {
+     "drop": 0.016,
+     "relative_drop": 0.0182,
+     "drop_over_sd": 5.7,
+     "ci": [
+      0.012,
+      0.023
+     ]
+    },
+    "INS-EVT": {
+     "drop": 0.006,
+     "relative_drop": 0.0068,
+     "drop_over_sd": 7.84,
+     "ci": [
+      0.005,
+      0.008
+     ]
+    },
+    "INS-NUM": {
+     "drop": 0.043,
+     "relative_drop": 0.049,
+     "drop_over_sd": 3.59,
+     "ci": [
+      0.027,
+      0.074
+     ]
+    }
+   },
+   "mean_relative_drop": 0.0439,
+   "operators_with_ci_above_0": 12
+  }
+ },
+ "category_wiped_out": {
+  "NEG-drop": {
+   "category": "NEG",
+   "original": {
+    "geometric": 0.88,
+    "arithmetic": 0.8821
+   },
+   "all_removed": {
+    "geometric": 0.589,
+    "arithmetic": 0.6841,
+    "F_of_category": 0.2424
+   }
+  },
+  "NAME-del": {
+   "category": "NAME",
+   "original": {
+    "geometric": 0.88,
+    "arithmetic": 0.8821
+   },
+   "all_removed": {
+    "geometric": 0.83,
+    "arithmetic": 0.8393,
+    "F_of_category": 0.5977
+   }
+  },
+  "SAY-del": {
+   "category": "SAY",
+   "original": {
+    "geometric": 0.88,
+    "arithmetic": 0.8821
+   },
+   "all_removed": {
+    "geometric": 0.39,
+    "arithmetic": 0.6137,
+    "F_of_category": 0.0645
+   }
+  },
+  "NUM-del": {
+   "category": "NUM",
+   "original": {
+    "geometric": 0.88,
+    "arithmetic": 0.8821
+   },
+   "all_removed": {
+    "geometric": 0.805,
+    "arithmetic": 0.8269,
+    "F_of_category": 0.5
+   }
+  }
+ },
+ "subset_spread_v2": {
+  "25": {
+   "sd": 0.1488,
+   "half_width_95": 0.2916,
+   "mean_neg_anchors": 2.7
+  },
+  "50": {
+   "sd": 0.0524,
+   "half_width_95": 0.1026,
+   "mean_neg_anchors": 5.1
+  },
+  "100": {
+   "sd": 0.0294,
+   "half_width_95": 0.0576,
+   "mean_neg_anchors": 10.8
+  },
+  "200": {
+   "sd": 0.0194,
+   "half_width_95": 0.038,
+   "mean_neg_anchors": 21.6
+  },
+  "500": {
+   "sd": 0.0119,
+   "half_width_95": 0.0233,
+   "mean_neg_anchors": 53.4
+  },
+  "1000": {
+   "sd": 0.0072,
+   "half_width_95": 0.0141,
+   "mean_neg_anchors": 107.9
+  }
+ },
+ "min_sentences_for_half_width_0.02": 1000,
+ "verdict": {
+  "weights_stable": false,
+  "operator_ranking_stable": true,
+  "result": "only for comparisons inside one study (weights from the compared sets); report per-category F"
+ }
+}

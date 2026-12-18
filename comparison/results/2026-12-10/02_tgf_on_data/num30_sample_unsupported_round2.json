@@ -1,0 +1,806 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0140-s011",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "> **Key Tip**: If possible, perform this step regularly - ideally once per week - as preventive maintenance against gradual build-up within the pipes.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0309-s013",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Submerge both feet into the prepared solution and allow them to soak for approximately 15-20 minutes.",
+  "graph_numbers": [
+   ":quant=2",
+   ":op1=15",
+   ":op2=20"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0320-s008",
+  "role": ":year",
+  "value": "1969",
+  "raw": "1969",
+  "text": "The ETA organization is blamed by authorities for the deaths of 820 people since it began campaigning for a separate Basque state in the 1960s.",
+  "graph_numbers": [
+   ":quant=820",
+   ":year=1960",
+   ":year=1969"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s015",
+  "role": ":value",
+  "value": "0.398",
+  "raw": "0.398",
+  "text": "In 2010, playing for the Chicago Cubs Tennessee Smokies affiliate in the Southern League, he was second in the league in batting (.344), third in doubles (39) and slugging percentage (.588), tied for seventh in steals (30), and ninth in OBP (.398).",
+  "graph_numbers": [
+   ":value=2",
+   ":value=0.344",
+   ":quant=39",
+   ":value=3",
+   ":value=3",
+   ":value=0.588",
+   ":quant=30",
+   ":value=7",
+   ":value=9",
+   ":value=0.398",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s001",
+  "role": ":day",
+  "value": "27",
+  "raw": "27",
+  "text": "Eneko Arieta-Araunabe\u00f1a Piedra (21 August 1933 - 27 December 2004), known as Arieta, was a Spanish footballer who played as a forward.",
+  "graph_numbers": [
+   ":day=21",
+   ":year=1933",
+   ":day=27",
+   ":year=2004"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0281-s003",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "To amortize reading time, we collect five summaries per document, with the first giving an overview and the subsequent four addressing specific questions.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=1",
+   ":value=1",
+   ":quant=4"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0181-s014",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "Guideline: Consider using smart bulbs that gradually dim lights around an hour before bedtime, mimicking sunset and promoting melatonin production - a hormone responsible for controlling sleep-wake cycles.",
+  "graph_numbers": [
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0073-s019",
+  "role": ":year",
+  "value": "1933",
+  "raw": "1933",
+  "text": "The leading theologian and anti-Nazi activist Dietrich Bonhoeffer was also associated with the work of St George's when Bonhoeffer was pastor at the nearby St Paul's church between 1933 and 1935.",
+  "graph_numbers": [
+   ":year=1933",
+   ":year=1935",
+   ":year=1933",
+   ":year=1935"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0343-s002",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "Tommy, a curious little boy, received lots of letters in his mailbox every day.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s015",
+  "role": ":value",
+  "value": "3",
+  "raw": "3",
+  "text": "In 2010, playing for the Chicago Cubs Tennessee Smokies affiliate in the Southern League, he was second in the league in batting (.344), third in doubles (39) and slugging percentage (.588), tied for seventh in steals (30), and ninth in OBP (.398).",
+  "graph_numbers": [
+   ":value=2",
+   ":value=0.344",
+   ":quant=39",
+   ":value=3",
+   ":value=3",
+   ":value=0.588",
+   ":quant=30",
+   ":value=7",
+   ":value=9",
+   ":value=0.398",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0184-s046",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "Most females of the Asian swallowtail butterfly mate more than once in their life.",
+  "graph_numbers": [
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0350-s033",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Land on both wheels evenly to preserve stability post-trick.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0151-s016",
+  "role": ":year",
+  "value": "2012",
+  "raw": "2012",
+  "text": "They survey was conducted from August 2011 to March 2012, with the exceptions of Canada where data was collected from November 2011 to June 2012, and France from September to November 2012.",
+  "graph_numbers": [
+   ":year=2011",
+   ":year=2012",
+   ":year=2011",
+   ":year=2012",
+   ":year=2012",
+   ":year=2012"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0140-s035",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Periodically pour boiling water down the drain weekly to melt away greasy deposits.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0180-s025",
+  "role": ":year",
+  "value": "2019",
+  "raw": "2019",
+  "text": "Before the 2019 season, Walter was supposed to be the car chief for Ty Gibbs' No. 17 team in the K&N East Series for DGR-Crosley, but ahead of the season, he was given another hefty suspension, this time for illegally testing in January of that year.",
+  "graph_numbers": [
+   ":op2=17*",
+   ":year=2019",
+   ":year=2019",
+   ":year=2019"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s071",
+  "role": ":year",
+  "value": "2001",
+  "raw": "2001",
+  "text": "In the first decade of the 21st century, Iran experienced a great surge in Internet usage.",
+  "graph_numbers": [
+   ":year=2001",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0058-s010",
+  "role": ":time",
+  "value": "T18:00",
+  "raw": "\"18:00\"",
+  "text": "The session is set to begin at 8 p.m. local time (1800 UTC), and will include the presentation of a final report by Slovakian diplomat Franti\u0161ek Lipka, who is the head of the referendum's commission.",
+  "graph_numbers": [
+   ":time=20:00",
+   ":time=18:00"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0170-s017",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "News of this explosion came as a chemical plant explosion in Story City, Iowa happened just a day before and three similar explosions in Texas occurred July 28.",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=3",
+   ":day=28"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0059-s009",
+  "role": ":op2",
+  "value": "1989",
+  "raw": "1989",
+  "text": "Taylor had to overcome an addiction to alcohol and drugs in the 80s through admissions to the Betty Ford Clinic in California, and had been for a number of days admitted to a Los Angeles hospital for heart failure.",
+  "graph_numbers": [
+   ":op1=1980",
+   ":op2=1989"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0127-s004",
+  "role": ":time",
+  "value": "T18:54",
+  "raw": "\"18:54\"",
+  "text": "The first blast took place in South Mumbai's Zaveri Bazar at 1854 local time (1324 UTC), in which several were injured.",
+  "graph_numbers": [
+   ":value=1",
+   ":time=18:54",
+   ":time=13:24"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0294-s004",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Here's an all-inclusive guide on how to perform both versions effectively and safely.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0355-s005",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Everyone agreed, and within an hour, they found a suitable time for their virtual hangout.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0265-s008",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Von Rundstedt's plan called for a two-pronged attack instead of a single thrust, but in both plans the area of operations remained east of the Meuse.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0232-s008",
+  "role": ":op1",
+  "value": "0.33",
+  "raw": "0.33",
+  "text": "The coalition came to Iraq to fight ISIS after the group took over about a third of the country.",
+  "graph_numbers": [
+   ":op1=0.33"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0223-s001",
+  "role": ":op1",
+  "value": "300000",
+  "raw": "300000",
+  "text": "In what may possibly be the largest Gay Pride parade in the world, hundreds of thousands of people marched along the streets of S\u00e3o Paulo, Brazil today in the Parada do Orgulho GLBT de S\u00e3o Paulo.",
+  "graph_numbers": [
+   ":op1=300000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s029",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Starting the joint-second-favourite at odds of 8/1 he was positioned prominently throughout the race and made steady progress in the straight without ever looking likely to win and finished third of the twenty-six runners behind Alleged and Balmerino.",
+  "graph_numbers": [
+   ":ARG1=8",
+   ":quant=1",
+   ":value=3",
+   ":quant=26"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0277-s006",
+  "role": ":year",
+  "value": "2014",
+  "raw": "2014",
+  "text": "In addition, Gregory Cohen the founder of World Yo-Yo Contest (WYYC) tried to promote Pan American International Yo-Yo Contest as the American Continental contest on June 30, July 1 & 2 2014 but it was also cancelled.",
+  "graph_numbers": [
+   ":year=2014",
+   ":day=30",
+   ":year=2014",
+   ":day=1",
+   ":year=2014",
+   ":day=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s015",
+  "role": ":value",
+  "value": "0.588",
+  "raw": "0.588",
+  "text": "In 2010, playing for the Chicago Cubs Tennessee Smokies affiliate in the Southern League, he was second in the league in batting (.344), third in doubles (39) and slugging percentage (.588), tied for seventh in steals (30), and ninth in OBP (.398).",
+  "graph_numbers": [
+   ":value=2",
+   ":value=0.344",
+   ":quant=39",
+   ":value=3",
+   ":value=3",
+   ":value=0.588",
+   ":quant=30",
+   ":value=7",
+   ":value=9",
+   ":value=0.398",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0347-s001",
+  "role": ":op1",
+  "value": "200000000",
+  "raw": "200000000",
+  "text": "Mars's rocky, subterranean layer once, for some hundreds of millions of years, had enough water and reductants to support some of the same kinds of microbial communities seen on Earth.",
+  "graph_numbers": [
+   ":op1=200000000"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0181-s005",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Aim to go to bed at the same time every night, even on weekends.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0375-s007",
+  "role": ":op2",
+  "value": "14",
+  "raw": "14",
+  "text": "Two boys under the age of five and fourteen women were among the casualties, according to Kratie's governor Kham Phoeun.",
+  "graph_numbers": [
+   ":op1=5",
+   ":op2=14",
+   ":quant=2",
+   ":quant=14"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0607-s003",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Every day she asked her mom if she could get one, but her mom was always busy.",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0394-s024",
+  "role": ":op1",
+  "value": "0.666",
+  "raw": "0.666",
+  "text": "In some regions, two thirds of the population was annihilated.",
+  "graph_numbers": [
+   ":op1=0.666"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0550-s029",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Schedule dedicated practice sessions consistently, whether daily or several times per week.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":op1=1",
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0451-s005",
+  "role": ":quant",
+  "value": "8",
+  "raw": "8",
+  "text": "He has lived in for five years and the for 16 of the last 24 years.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=16",
+   ":quant=24",
+   ":quant=8"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0400-s006",
+  "role": ":quant",
+  "value": "6",
+  "raw": "6",
+  "text": "By the time there was 6:42 left in the first quarter, ONCE had pulled ahead with an 8-5 lead. native Carlos Medina kept his team in it, scoring two points with 5:10 left in the first.",
+  "graph_numbers": [
+   ":op1=8",
+   ":op2=5",
+   ":value=1",
+   ":quant=6",
+   ":quant=42",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0042-s002",
+  "role": ":op1",
+  "value": "46.3",
+  "raw": "46.3",
+  "text": "He gained about 53,7% of votes, while his rival, Donald Tusk gained 46,3% in the run-off Polish presidential election.",
+  "graph_numbers": [
+   ":op1=53.7",
+   ":op1=46.3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1065-s033",
+  "role": ":value",
+  "value": "4",
+  "raw": "4",
+  "text": "Section IV demonstrates the application of compressed sensing to process single-shot experimental data.",
+  "graph_numbers": [
+   ":value=4"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0438-s010",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Another possible political scenario would be a power-sharing government between Ms. Livni and Mr. Netanyahu, in which each leader would serve as prime minister for two years, rotating midway through the four year term.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2",
+   ":quant=4"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0960-s010",
+  "role": ":value",
+  "value": "3",
+  "raw": "3",
+  "text": "In Section 3.1, we adopt the classical Ostrowski theorem on manifold to analyze the local convergence of deterministic simultaneous algorithms to a fixed point.",
+  "graph_numbers": [
+   ":value=3",
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0400-s030",
+  "role": ":op1",
+  "value": "47",
+  "raw": "47",
+  "text": "With 2:47 left, Getafe made another substitution, taking international Maurice Amacher out.",
+  "graph_numbers": [
+   ":quant=2",
+   ":op1=47"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1001-s034",
+  "role": ":value",
+  "value": "3",
+  "raw": "3",
+  "text": "Section III formulates an attack scenario and introduces the security definition of encrypted control systems.",
+  "graph_numbers": [
+   ":value=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1022-s029",
+  "role": ":value",
+  "value": "4",
+  "raw": "4",
+  "text": "We discuss this connection further in Section 4.4.",
+  "graph_numbers": [
+   ":value=4",
+   ":op1=4.4*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0499-s018",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "In a Coptic tradition, Sebennytos was part of the route of the Holy Family during the flight into Egypt narrated in the Gospel of Matthew (2:13-23).",
+  "graph_numbers": [
+   ":quant=2",
+   ":op1=13",
+   ":quant=2",
+   ":op1=23"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0414-s031",
+  "role": ":century",
+  "value": "1",
+  "raw": "1",
+  "text": "At the turn of the century, it employed more than 200 men, which just about accounted for the entire village.",
+  "graph_numbers": [
+   ":op1=200",
+   ":century=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0397-s003",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "On day fourteen of the tournament, Wednesday, Serbia lost 0-2 against Brazil, Switzerland and Costa Rica shared the spoils with a 2-2 draw, South Korea scored two goals against Germany, sending the defending champions home, and Mexico lost 3-0 against Sweden.",
+  "graph_numbers": [
+   ":quant=2",
+   ":day=14",
+   ":op1=0",
+   ":op2=2",
+   ":op1=2",
+   ":op2=2",
+   ":quant=2",
+   ":quant=3",
+   ":op1=3",
+   ":op2=0"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0422-s001",
+  "role": ":year",
+  "value": "1928",
+  "raw": "1928",
+  "text": "Major General Sir John Gellibrand, (5 December 1872 - 3 June 1945) was a senior Australian Army officer in the First World War, Chief Commissioner of the Victoria Police from 1920 to 1922, and a member of the Australian House of Representatives, representing the Tasmanian Division of Denison for the Nationalist Party from 1925 to 1928.",
+  "graph_numbers": [
+   ":day=5",
+   ":year=1872",
+   ":day=3",
+   ":year=1945",
+   ":year=1920",
+   ":year=1922",
+   ":year=1925",
+   ":year=1928",
+   ":year=1925",
+   ":year=1928"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0312-s003",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Lily loved to play with the ball every day.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1050-s027",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "This temporal association between these two types of emissions has been studied both for individual events and multiple events.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0394-s030",
+  "role": ":year",
+  "value": "1375",
+  "raw": "1375",
+  "text": "Some historians have assumed that the presence of resistant blood groups in the local population helped them resist infection, but the regions were touched by the second plague outbreak in 1360-1363 (the \"little mortality\") and later during the numerous resurgences of the plague (in 1366-1369, 1374-75, 1400, 1407 etc.).",
+  "graph_numbers": [
+   ":value=2",
+   ":year=1360",
+   ":year=1363",
+   ":value=2",
+   ":year=1360",
+   ":year=1363",
+   ":year=1366",
+   ":year=1369",
+   ":year=1374",
+   ":year=1375",
+   ":year=1400",
+   ":year=1407"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0440-s038",
+  "role": ":quant",
+  "value": "33.33",
+  "raw": "33.33",
+  "text": "Bell Laboratories had been experimentally recording the Philadelphia Orchestra in high fidelity and stereophonic sound; RCA Victor reportedly used the new technology to record the performances on 33 1/3 rpm masters.",
+  "graph_numbers": [
+   ":quant=33.33"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0410-s024",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "Theophrastus discussed amber in the 4th century BCE, as did Pytheas, whose work \"On the Ocean\" is lost, but was referenced by Pliny, according to whose Natural History:",
+  "graph_numbers": [
+   ":century=4",
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0438-s001",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "The centrist Kadima Party won a plurality of the seats in Knesset, the Israel parliament, in Tuesday's election beating out the right-wing Likud Party by a single seat.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0412-s004",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "The highway is a joint project between both governments which started as soon as the formation of Malaysia in 1963 which comprised Malaya, Sabah, Sarawak and Singapore.",
+  "graph_numbers": [
+   ":year=1963",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0762-s003",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "We all knew it was futile since they were both on opposite ends of the spectrum, but hey, sometimes math can bring people together!",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0421-s017",
+  "role": ":quant",
+  "value": "6",
+  "raw": "6",
+  "text": "Six rescuers, including a miner and a paramedic, descended to the miners' shelter using the F\u00e9nix 3 capsule which was specially constructed for the rescue.",
+  "graph_numbers": [
+   ":quant=6",
+   ":quant=6",
+   ":op2=3*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0394-s030",
+  "role": ":value",
+  "value": "2",
+  "raw": "2",
+  "text": "Some historians have assumed that the presence of resistant blood groups in the local population helped them resist infection, but the regions were touched by the second plague outbreak in 1360-1363 (the \"little mortality\") and later during the numerous resurgences of the plague (in 1366-1369, 1374-75, 1400, 1407 etc.).",
+  "graph_numbers": [
+   ":value=2",
+   ":year=1360",
+   ":year=1363",
+   ":value=2",
+   ":year=1360",
+   ":year=1363",
+   ":year=1366",
+   ":year=1369",
+   ":year=1374",
+   ":year=1375",
+   ":year=1400",
+   ":year=1407"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0400-s025",
+  "role": ":quant",
+  "value": "17",
+  "raw": "17",
+  "text": "With 5:17 left in the second, ONCE forced a turn over, and made a substitution with Spanish international Paul Zarzuela coming out.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=17"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0572-s026",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Starting small provides room for adjustment without overwhelming either party.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1015-s007",
+  "role": ":quant",
+  "value": "63000000",
+  "raw": "63000000",
+  "text": "Despite its strong performance, our model remains highly efficient, with only 1.56 million parameters-over 40 times fewer than ResNet-34 (63M) and Swin UNETR (61.98M).",
+  "graph_numbers": [
+   ":op1=1560000",
+   ":quant=63000000",
+   ":quant=61980000",
+   ":op1=40"
+  ]
+ }
+]

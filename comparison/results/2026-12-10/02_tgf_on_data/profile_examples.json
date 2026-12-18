@@ -1,0 +1,131 @@
+{
+ "ours d0295, gold (36 sentences)": {
+  "C": 0.941,
+  "categories": {
+   "NAME": {
+    "text": 5,
+    "graph": 14,
+    "R": 0.8,
+    "S": 1.0,
+    "F": 0.889
+   },
+   "NUM": {
+    "text": 2,
+    "graph": 2,
+    "R": 1.0,
+    "S": 1.0,
+    "F": 1.0
+   },
+   "NEG": {
+    "text": 7,
+    "graph": 8,
+    "R": 1.0,
+    "S": 0.875,
+    "F": 0.933
+   },
+   "EVT": {
+    "text": 112,
+    "graph": 131,
+    "R": 0.92,
+    "S": 0.969,
+    "F": 0.944
+   }
+  },
+  "A_role_agreement": 0.961,
+  "A_checked": 51,
+  "L_edge_support": 0.672,
+  "edges_judged": 341,
+  "link_recall": 0.693,
+  "text_pairs": 231,
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  }
+ },
+ "ours d0295, v2 adapter parse": {
+  "C": 0.915,
+  "categories": {
+   "NAME": {
+    "text": 5,
+    "graph": 7,
+    "R": 1.0,
+    "S": 1.0,
+    "F": 1.0
+   },
+   "NUM": {
+    "text": 2,
+    "graph": 2,
+    "R": 1.0,
+    "S": 1.0,
+    "F": 1.0
+   },
+   "NEG": {
+    "text": 7,
+    "graph": 11,
+    "R": 1.0,
+    "S": 0.636,
+    "F": 0.778
+   },
+   "EVT": {
+    "text": 112,
+    "graph": 115,
+    "R": 0.857,
+    "S": 0.948,
+    "F": 0.9
+   }
+  },
+  "A_role_agreement": 0.979,
+  "A_checked": 48,
+  "L_edge_support": 0.675,
+  "edges_judged": 338,
+  "link_recall": 0.693,
+  "text_pairs": 231,
+  "validity": {
+   "senses": 0.965,
+   "roles": 0.994
+  }
+ },
+ "release english_umr-0578.umr, gold (30 sentences)": {
+  "C": 0.869,
+  "categories": {
+   "NAME": {
+    "text": 31,
+    "graph": 43,
+    "R": 0.903,
+    "S": 0.953,
+    "F": 0.928
+   },
+   "NUM": {
+    "text": 17,
+    "graph": 19,
+    "R": 0.941,
+    "S": 0.842,
+    "F": 0.889
+   },
+   "NEG": {
+    "text": 7,
+    "graph": 5,
+    "R": 0.714,
+    "S": 1.0,
+    "F": 0.833
+   },
+   "EVT": {
+    "text": 86,
+    "graph": 148,
+    "R": 0.849,
+    "S": 0.811,
+    "F": 0.829
+   }
+  },
+  "A_role_agreement": 1.0,
+  "A_checked": 29,
+  "L_edge_support": 0.761,
+  "edges_judged": 205,
+  "link_recall": 0.538,
+  "text_pairs": 251,
+  "validity": {
+   "senses": 0.986,
+   "roles": 1.0
+  }
+ }
+}

@@ -1,0 +1,790 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0294-s003",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Both variations offer unique benefits and challenges, making them suitable for different fitness goals and preferences.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s026",
+  "role": ":ARG1",
+  "value": "7",
+  "raw": "7",
+  "text": "Crystal Palace next appeared on 11 September, when he started 7/10 favourite for the Prix Niel at Longchamp, a trial race for the Prix de l'Arc de Triomphe.",
+  "graph_numbers": [
+   ":day=11",
+   ":ARG1=7",
+   ":quant=10"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s045",
+  "role": ":value",
+  "value": "8",
+  "raw": "8",
+  "text": "Fibers run down to the anterior funiculus to the cervical spinal cord segments and terminate on neurons of laminae VII and VIII.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s001",
+  "role": ":day",
+  "value": "27",
+  "raw": "27",
+  "text": "Eneko Arieta-Araunabe\u00f1a Piedra (21 August 1933 - 27 December 2004), known as Arieta, was a Spanish footballer who played as a forward.",
+  "graph_numbers": [
+   ":day=21",
+   ":year=1933",
+   ":day=27",
+   ":year=2004"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s035",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "However, when the station filed to move its main studio in 1972, KOSA-TV objected, and the station had the proposal dismissed after nearly a year.",
+  "graph_numbers": [
+   ":year=1972",
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0127-s009",
+  "role": ":time",
+  "value": "T19:05",
+  "raw": "\"19:05\"",
+  "text": "The third one took place in Dadar at 1905 local time (1405 UTC), where a taxi was rigged for the purpose.",
+  "graph_numbers": [
+   ":value=3",
+   ":time=19:05",
+   ":time=14:05"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0350-s010",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Use both feet to push downward forcefully onto the deck, launching yourself into the air.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s071",
+  "role": ":year",
+  "value": "2010",
+  "raw": "2010",
+  "text": "In the first decade of the 21st century, Iran experienced a great surge in Internet usage.",
+  "graph_numbers": [
+   ":year=2001",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0350-s027",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Riding at a moderate speed, execute a firm bunny hop followed by quickly releasing the grips with both hands.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s015",
+  "role": ":value",
+  "value": "0.588",
+  "raw": "0.588",
+  "text": "In 2010, playing for the Chicago Cubs Tennessee Smokies affiliate in the Southern League, he was second in the league in batting (.344), third in doubles (39) and slugging percentage (.588), tied for seventh in steals (30), and ninth in OBP (.398).",
+  "graph_numbers": [
+   ":value=2",
+   ":value=0.344",
+   ":quant=39",
+   ":value=3",
+   ":value=3",
+   ":value=0.588",
+   ":quant=30",
+   ":value=7",
+   ":value=9",
+   ":value=0.398",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s016",
+  "role": ":ARG1",
+  "value": "7",
+  "raw": "7",
+  "text": "The colt was then moved up in class for the Group One Prix Lupin over 2100m at the same course on 15 May and started 7/4 favourite against ten opponents.",
+  "graph_numbers": [
+   ":day=15",
+   ":quant=2100",
+   ":quant=10",
+   ":ARG1=7",
+   ":quant=4"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s071",
+  "role": ":year",
+  "value": "2001",
+  "raw": "2001",
+  "text": "In the first decade of the 21st century, Iran experienced a great surge in Internet usage.",
+  "graph_numbers": [
+   ":year=2001",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0265-s008",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Von Rundstedt's plan called for a two-pronged attack instead of a single thrust, but in both plans the area of operations remained east of the Meuse.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0096-s033",
+  "role": ":op2",
+  "value": "0.3",
+  "raw": "0.300",
+  "text": "In 2018, Guyer batted .206/.300/.371 in 194 at bats.",
+  "graph_numbers": [
+   ":op1=0.206",
+   ":op2=0.300",
+   ":op3=0.371",
+   ":year=2018",
+   ":quant=194"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0321-s005",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Sightings grew more frequent until the peak just before sunrise when as many as 80 meteors per minute could be seen in clear skies.",
+  "graph_numbers": [
+   ":op1=80",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0171-s005",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Our work reopens a decade-long debate about the complexity-stability relationship in ecological communities, and highlights the role of the relative structures of different interaction types.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0127-s004",
+  "role": ":time",
+  "value": "T18:54",
+  "raw": "\"18:54\"",
+  "text": "The first blast took place in South Mumbai's Zaveri Bazar at 1854 local time (1324 UTC), in which several were injured.",
+  "graph_numbers": [
+   ":value=1",
+   ":time=18:54",
+   ":time=13:24"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0116-s001",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "A day after being released to house arrest, Paris Hilton was brought back into court today in handcuffs, and ordered to serve out her sentence in jail.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0345-s009",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Both could indicate interest.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0294-s004",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Here's an all-inclusive guide on how to perform both versions effectively and safely.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s039",
+  "role": ":value",
+  "value": "8",
+  "raw": "8",
+  "text": "Fibers run down the total length of the spinal cord and terminate at the interneurons of laminae VII and VIII.",
+  "graph_numbers": [
+   ":value=7",
+   ":value=8"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0181-s005",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Aim to go to bed at the same time every night, even on weekends.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0202-s023",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Peter Boockvar an equity strategist for Miller Tabak, commented: \"The market is now realizing that Greece is going to go through a depression over the next couple of years.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0184-s046",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "Most females of the Asian swallowtail butterfly mate more than once in their life.",
+  "graph_numbers": [
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0357-s001",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "New Zealand policeman, Sergeant Gregory Arthur Smith has been caught by a speed camera going 115 kilometres per hour (km/h) in a 50km/h zone.",
+  "graph_numbers": [
+   ":quant=115",
+   ":quant=1",
+   ":quant=50",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0277-s006",
+  "role": ":year",
+  "value": "2014",
+  "raw": "2014",
+  "text": "In addition, Gregory Cohen the founder of World Yo-Yo Contest (WYYC) tried to promote Pan American International Yo-Yo Contest as the American Continental contest on June 30, July 1 & 2 2014 but it was also cancelled.",
+  "graph_numbers": [
+   ":year=2014",
+   ":day=30",
+   ":year=2014",
+   ":day=1",
+   ":year=2014",
+   ":day=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s029",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Starting the joint-second-favourite at odds of 8/1 he was positioned prominently throughout the race and made steady progress in the straight without ever looking likely to win and finished third of the twenty-six runners behind Alleged and Balmerino.",
+  "graph_numbers": [
+   ":ARG1=8",
+   ":quant=1",
+   ":value=3",
+   ":quant=26"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0232-s008",
+  "role": ":op1",
+  "value": "0.33",
+  "raw": "0.33",
+  "text": "The coalition came to Iraq to fight ISIS after the group took over about a third of the country.",
+  "graph_numbers": [
+   ":op1=0.33"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s012",
+  "role": ":quant",
+  "value": "0.69",
+  "raw": "0.69",
+  "text": "However, the increase in breech pressure created by the new expanding bullet was too much for the conversion process and older musket barrels to contain and rifled Model 1822 muskets were issued instead with standard .69 caliber round balls.",
+  "graph_numbers": [
+   ":op2=1822*",
+   ":quant=0.69"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0360-s018",
+  "role": ":ARG1",
+  "value": "6",
+  "raw": "6",
+  "text": "On 5 June, ridden as usual by Gerard Dubroeucq, started 6/4 favourite for the Prix du Jockey Club over 2400m at Chantilly Racecourse.",
+  "graph_numbers": [
+   ":ARG1=6",
+   ":quant=4",
+   ":day=5",
+   ":quant=2400"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s022",
+  "role": ":op1",
+  "value": "9",
+  "raw": "9",
+  "text": "The Book of Esther consists of an introduction (or exposition) in chapters 1 and 2; the main action (complication and resolution) in chapters 3 to 9:19; and a conclusion in 9:20-10:3.",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":op1=3",
+   ":op2=9",
+   ":op3=19",
+   ":op1=9",
+   ":op2=10",
+   ":op3=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0597-s021",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Recognize that delivering bad news is difficult, yet essential for both parties involved.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0791-s009",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "A week before the next Cosmo's Moon, Sarah finally put up 'Ensemble Delight' for rental.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0421-s017",
+  "role": ":quant",
+  "value": "6",
+  "raw": "6",
+  "text": "Six rescuers, including a miner and a paramedic, descended to the miners' shelter using the F\u00e9nix 3 capsule which was specially constructed for the rescue.",
+  "graph_numbers": [
+   ":quant=6",
+   ":quant=6",
+   ":op2=3*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1038-s019",
+  "role": ":day",
+  "value": "1",
+  "raw": "1",
+  "text": "The proposed model is calibrated to a comprehensive dataset of daily U.S. Treasury yield curves from the FRED database, spanning January 1990 to December 2022.",
+  "graph_numbers": [
+   ":day=1",
+   ":year=1990",
+   ":day=31",
+   ":year=2022"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s023",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Between 6pm and 11:30pm, during BFM Soir, BFMTV carried a newscast every half-hour with Ruth Elkrief (6pm/7pm), Olivier Mazerolle (8pm), Florence Duprat (7:30pm/9pm/11pm) and Jean-Alexandre Baril (6:30pm/9pm/10pm).",
+  "graph_numbers": [
+   ":time=18:00",
+   ":time=23:30",
+   ":ARG1=0.5",
+   ":quant=1",
+   ":time=18:00",
+   ":time=19:00",
+   ":time=19:00",
+   ":time=20:00",
+   ":time=19:30",
+   ":time=21:00",
+   ":time=23:00",
+   ":time=18:30",
+   ":time=21:00",
+   ":time=22:00"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0489-s021",
+  "role": ":century",
+  "value": "19",
+  "raw": "19",
+  "text": "Nancy Many: I was a college student, just starting out in the early 70's.",
+  "graph_numbers": [
+   ":century=19"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0224-s008",
+  "role": ":op2",
+  "value": "0.5",
+  "raw": "0.5",
+  "text": "To his dismay, he discovered that the three bolts contained only ten and a half feet per yard, adding up to thirty-one and a half feet - just over ten yards short!",
+  "graph_numbers": [
+   ":quant=3",
+   ":op1=10",
+   ":op2=0.5",
+   ":op1=31",
+   ":op2=0.5",
+   ":quant=10"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0436-s011",
+  "role": ":year",
+  "value": "1991",
+  "raw": "1991",
+  "text": "The first organized attacks were organized following the events of 11-13 January 1991 in Vilnius when 14 civilians were killed near the Vilnius TV Tower.",
+  "graph_numbers": [
+   ":day=11",
+   ":year=1991",
+   ":day=13",
+   ":year=1991",
+   ":quant=14"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0465-s040",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Oliver Queen is the mayor of Star City and has not appeared in public as Green Arrow for a year.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0960-s010",
+  "role": ":value",
+  "value": "3",
+  "raw": "3",
+  "text": "In Section 3.1, we adopt the classical Ostrowski theorem on manifold to analyze the local convergence of deterministic simultaneous algorithms to a fixed point.",
+  "graph_numbers": [
+   ":value=3",
+   ":value=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s022",
+  "role": ":op1",
+  "value": "3",
+  "raw": "3",
+  "text": "The Book of Esther consists of an introduction (or exposition) in chapters 1 and 2; the main action (complication and resolution) in chapters 3 to 9:19; and a conclusion in 9:20-10:3.",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":op1=3",
+   ":op2=9",
+   ":op3=19",
+   ":op1=9",
+   ":op2=10",
+   ":op3=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0604-s002",
+  "role": ":ARG1",
+  "value": "1",
+  "raw": "1",
+  "text": "She loved to read books with her mom every night before bed.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0465-s007",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Heroes known to have been gone for the missing year were Aquaman, Batman, Blue Beetle, Green Arrow, Hawkman, Martian Manhunter, Nightwing, Robin, Superman and Wonder Woman.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0583-s013",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Focus on one quadrant of your mouth at a time (upper right, upper left, lower right, lower left), spending about 30 seconds on each section.",
+  "graph_numbers": [
+   ":quant=1",
+   ":op1=30",
+   ":ARG1=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0458-s034",
+  "role": ":year",
+  "value": "2021",
+  "raw": "2021",
+  "text": "This production was streamed through the Met Opera on Demand platform on December 12, 2020 and July 3-4, 2021.",
+  "graph_numbers": [
+   ":day=12",
+   ":year=2020",
+   ":day=3",
+   ":year=2021",
+   ":day=4",
+   ":year=2021"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0753-s008",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "Feeling a connection to both communities through these objects, I decided to bring them along on our travels throughout the Holy Land.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0138-s021",
+  "role": ":value",
+  "value": "2",
+  "raw": "2",
+  "text": "Let's say I solved forty problems yesterday; if each of us solves thrice and twice as many problems respectively, then combined, we'd have solved four times forty plus six times forty problems!\"",
+  "graph_numbers": [
+   ":quant=40",
+   ":value=4",
+   ":value=40",
+   ":value=6",
+   ":value=40",
+   ":value=3",
+   ":value=40",
+   ":value=2",
+   ":value=40"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0400-s032",
+  "role": ":quant",
+  "value": "29",
+  "raw": "29",
+  "text": "With 2:29 left in the second, Zarzuela needed a wheel change.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=29",
+   ":value=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0414-s031",
+  "role": ":century",
+  "value": "1",
+  "raw": "1",
+  "text": "At the turn of the century, it employed more than 200 men, which just about accounted for the entire village.",
+  "graph_numbers": [
+   ":op1=200",
+   ":century=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0138-s006",
+  "role": ":quant",
+  "value": "2",
+  "raw": "2",
+  "text": "\"Well,\" pondered Peter aloud, \"one third of my birds are ducks, so the remaining two thirds must be chickens.\"",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0520-s007",
+  "role": ":quant",
+  "value": "2500",
+  "raw": "2500",
+  "text": "As of 2011, FDNT provides help for 2500 pupils and students.",
+  "graph_numbers": [
+   ":quant=2500",
+   ":quant=2500",
+   ":year=2011"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0424-s005",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "Currently, the licensing policy allows licensing standards officers to order a venue to cease live music on any particular night, based on a single noise complaint from the public.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0375-s007",
+  "role": ":op2",
+  "value": "14",
+  "raw": "14",
+  "text": "Two boys under the age of five and fourteen women were among the casualties, according to Kratie's governor Kham Phoeun.",
+  "graph_numbers": [
+   ":op1=5",
+   ":op2=14",
+   ":quant=2",
+   ":quant=14"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s015",
+  "role": ":time",
+  "value": "T20:00",
+  "raw": "\"20:00\"",
+  "text": "It also carries 3 magazines: After Foot (daily 10pmmidnight), Le Grand Week-end Sport (weekends 9amnoon) and 60 Minutes Sport (SundayFriday 78pm).",
+  "graph_numbers": [
+   ":quant=3",
+   ":time=22:00",
+   ":time=00:00",
+   ":quant=1",
+   ":quant=9",
+   ":op1=60*",
+   ":time=19:00",
+   ":time=20:00"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0494-s007",
+  "role": ":century",
+  "value": "18",
+  "raw": "18",
+  "text": "She continued exhibiting at provincial and national exhibitions through the 1880s.",
+  "graph_numbers": [
+   ":century=18"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0408-s033",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "DS: People don't go to mass every day, typically.",
+  "graph_numbers": [
+   ":ARG1=1",
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0780-s015",
+  "role": ":op1",
+  "value": "1",
+  "raw": "1",
+  "text": "We were almost out of juice, and the nearest charging station was still over an hour away.",
+  "graph_numbers": [
+   ":op1=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0499-s018",
+  "role": ":op1",
+  "value": "23",
+  "raw": "23",
+  "text": "In a Coptic tradition, Sebennytos was part of the route of the Holy Family during the flight into Egypt narrated in the Gospel of Matthew (2:13-23).",
+  "graph_numbers": [
+   ":quant=2",
+   ":op1=13",
+   ":quant=2",
+   ":op1=23"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0517-s017",
+  "role": ":quant",
+  "value": "1",
+  "raw": "1",
+  "text": "She continued to teach for another decade, however, retiring in December 1999.",
+  "graph_numbers": [
+   ":quant=1",
+   ":year=1999"
+  ]
+ }
+]

@@ -1,0 +1,406 @@
+{
+ "v2": {
+  "text_numbers": 1632,
+  "found": 1318,
+  "missed": 314,
+  "graph_numbers": 1556,
+  "graph_numbers_not_in_text": 238,
+  "missed_by_kind": {
+   "number word (one, two, ...)": 158,
+   "other number": 41,
+   "time or date part": 38,
+   "inside a name or title": 27,
+   "small integer (<=10)": 21,
+   "year": 19,
+   "money / percent / quantity": 9,
+   "after joining scale words": 1
+  },
+  "missed_and_digits_absent_from_graph": {
+   "number word (one, two, ...)": 113,
+   "time or date part": 18,
+   "other number": 7,
+   "small integer (<=10)": 6,
+   "money / percent / quantity": 6,
+   "year": 2,
+   "after joining scale words": 1,
+   "inside a name or title": 1
+  },
+  "missed_by_kind_and_where_the_graph_has_it": {
+   "number word (one, two, ...) | NOWHERE": 113,
+   "other number | inside a quoted string (name)": 33,
+   "number word (one, two, ...) | as a concept": 26,
+   "inside a name or title | inside a quoted string (name)": 23,
+   "time or date part | inside a quoted string (name)": 20,
+   "time or date part | NOWHERE": 18,
+   "year | inside a quoted string (name)": 16,
+   "number word (one, two, ...) | attribute :value": 15,
+   "small integer (<=10) | inside a quoted string (name)": 11,
+   "other number | NOWHERE": 7,
+   "small integer (<=10) | NOWHERE": 6,
+   "money / percent / quantity | NOWHERE": 6,
+   "money / percent / quantity | inside a quoted string (name)": 3,
+   "number word (one, two, ...) | attribute :quant": 3,
+   "inside a name or title | attribute :value": 3,
+   "year | NOWHERE": 2,
+   "other number | as a concept": 1,
+   "year | attribute :year": 1,
+   "after joining scale words | NOWHERE": 1,
+   "small integer (<=10) | attribute :value": 1,
+   "small integer (<=10) | attribute :quant": 1,
+   "small integer (<=10) | attribute :month": 1,
+   "small integer (<=10) | attribute :ARG4": 1,
+   "number word (one, two, ...) | attribute :op1": 1,
+   "inside a name or title | NOWHERE": 1
+  },
+  "samples_absent": {
+   "number word (one, two, ...)": [
+    [
+     "Her notes pointed out a repeating four-note motif throughout the song, representing the words \"a love supreme\"-but there was another pattern hidden within them.",
+     "4"
+    ],
+    [
+     "Memories flooded back, reminding me how we used to dance together late at night, lost in the rhythms and melodies of albums like this one.",
+     "1"
+    ],
+    [
+     "This journey led me down an unexpected path-one filled with revelations about ourselves and our relationship.",
+     "1"
+    ],
+    [
+     "However these links have to face several issues, and the most important one is the beam scintillation due to the propagation through a turbulent media, the atmo",
+     "1"
+    ],
+    [
+     "It was the only abortion clinic in Mississippi since the other one closed in 2006.",
+     "1"
+    ],
+    [
+     "This is the first impression others will have of you, so make sure it's a good one!",
+     "1"
+    ]
+   ],
+   "time or date part": [
+    [
+     "The state challenged the case where it was certified by the Supreme Court as Dobbs v. Jackson Women's Health Organization in May 2021, to be heard in the 2021-2",
+     "22"
+    ],
+    [
+     "The fire and subsequent explosions started sometime after 9 p.m. EST Thursday, October 5.",
+     "9"
+    ],
+    [
+     "The session is set to begin at 8 p.m. local time (1800 UTC), and will include the presentation of a final report by Slovakian diplomat František Lipka, who is t",
+     "8"
+    ],
+    [
+     "The session is set to begin at 8 p.m. local time (1800 UTC), and will include the presentation of a final report by Slovakian diplomat František Lipka, who is t",
+     "1800"
+    ],
+    [
+     "After the arrival of new coach Ferdinand Daučík before the start of 1954-55, several veterans began being gradually replaced, and Arieta succeeded Zarra as team",
+     "55"
+    ],
+    [
+     "There will be a public meeting about the heritage and mural project at 7.30 pm tomorrow (Tuesday), at the Neighbourhood Centre, 39 Tottenham Street.",
+     "7.3"
+    ]
+   ],
+   "after joining scale words": [
+    [
+     "It circles Gliese 436 every 2.6 days at a small fraction of the distance between the Sun and Earth, or 4.1 million kilometers (2.6 million miles).",
+     "4099999.9999999995"
+    ]
+   ],
+   "small integer (<=10)": [
+    [
+     "Barred by the likes of Agustín Gaínza, Rafael Iriondo, José Luis Panizo, Venancio and Telmo Zarra, he appeared in only two La Liga games in his first two season",
+     "4"
+    ],
+    [
+     "On 29 June 1958, Arieta opened the scoring in the Spanish Cup final, helping defeat hosts Real Madrid 2-0 and winning the second of his third trophies in the to",
+     "0"
+    ],
+    [
+     "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 lo",
+     "1"
+    ],
+    [
+     "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 lo",
+     "0"
+    ],
+    [
+     "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 lo",
+     "4"
+    ]
+   ],
+   "money / percent / quantity": [
+    [
+     "Keep the room temperature between 60 and 67 degrees Fahrenheit (15-19 degrees Celsius) for optimal comfort.",
+     "15"
+    ],
+    [
+     "Keep the room temperature between 60 and 67 degrees Fahrenheit (15-19 degrees Celsius) for optimal comfort.",
+     "19"
+    ],
+    [
+     "The Reuters news agency reports that, at their height, the losses cause equity values to lose $1 trillion.",
+     "1"
+    ],
+    [
+     "A major winter storm, which has been nicknamed by some as \"Snowmageddon\", has pummeled parts of the U.S. Middle Atlantic region, dumping up to 19 inches (50 cen",
+     "50"
+    ],
+    [
+     "The largest amount of snowfall recorded so far has been in Elkridge, Maryland, reporting 32 inches (81 cm).",
+     "81"
+    ],
+    [
+     "Snowfall in that storm measured 28 inches (71 cm).",
+     "71"
+    ]
+   ],
+   "year": [
+    [
+     "We use this protocol to collect SQuALITY, a dataset of question-focused summaries built on the same public-domain short stories as the multiple-choice dataset Q",
+     "2021"
+    ],
+    [
+     "In 2007, after student newspapers at Amirkabir University of Technology published articles suggesting that no human being-including Muhammad-could be infallible",
+     "2007"
+    ]
+   ],
+   "other number": [
+    [
+     "The Jet Propulsion Laboratory (JPL) reported Juno was confirmed in Jupiter's orbit at 0353 UTC.",
+     "353"
+    ],
+    [
+     "The National Weather Service is predicting as much as 24 to 30 inches (60 to 75 cm) of snow for the Washington, D.C. region by late Saturday.",
+     "60"
+    ],
+    [
+     "The National Weather Service is predicting as much as 24 to 30 inches (60 to 75 cm) of snow for the Washington, D.C. region by late Saturday.",
+     "75"
+    ],
+    [
+     "Midland Telecasting Company, which operated the short-lived KDCD-TV (channel 18) in Midland, filed a petition to deny the renewal with the FCC.",
+     "18"
+    ],
+    [
+     "The next year, the company acquired KTXC (104.7 FM), a station in Lamesa airing a Regional Mexican format, to add to its Hispanic media portfolio.",
+     "104.7"
+    ],
+    [
+     "Hill v. McDonough, 547 U.S. 573 (2006), was a United States Supreme Court case challenging the use of lethal injection as a form of execution in the state of Fl",
+     "547"
+    ]
+   ],
+   "inside a name or title": [
+    [
+     "The station was owned by Grayson Enterprises in the 1970s under the KMOM-TV call sign; allegations of falsified program logs and other violations, as well as th",
+     "4"
+    ]
+   ]
+  },
+  "unsupported_graph_number_samples": [
+   [
+    "One day, about six months after she left, I stumbled upon that old copy of \"A Love Supreme.\"",
+    [
+     "6",
+     "1"
+    ]
+   ],
+   [
+    "According to opinion polls, the Papandreou Panhellenic Socialist Movement (PASOK) appears to hold a lead over the conser",
+    [
+     "5.5"
+    ]
+   ],
+   [
+    "Dr. Jayant Patel, an Indian-born U.S. citizen, is being linked to at least 87 deaths over the course of two years.",
+    [
+     "2"
+    ]
+   ],
+   [
+    "The Queensland state inquiry has recommended Dr. Patel be charged with the murder of James Edward Phillips, a cancer pat",
+    [
+     "5"
+    ]
+   ],
+   [
+    "One day, something unexpected happened.",
+    [
+     "1"
+    ]
+   ],
+   [
+    "C-RED 3 is a 640x512 SWIR camera running at 600FPS full frame and has the legacy of all the developments of astronomical",
+    [
+     "600"
+    ]
+   ],
+   [
+    "In 2013, Derzis told ABC News that both of JWHO's doctors lived out-of-state and flew in every week to work there.",
+    [
+     "1"
+    ]
+   ],
+   [
+    "The state challenged the case where it was certified by the Supreme Court as Dobbs v. Jackson Women's Health Organizatio",
+    [
+     "2022"
+    ]
+   ],
+   [
+    "Johnny thought for a minute and said, \"No!",
+    [
+     "1"
+    ]
+   ],
+   [
+    "But one day, something unexpected happened.",
+    [
+     "1"
+    ]
+   ]
+  ]
+ },
+ "release deduplicated": {
+  "text_numbers": 127,
+  "found": 110,
+  "missed": 17,
+  "graph_numbers": 131,
+  "graph_numbers_not_in_text": 21,
+  "missed_by_kind": {
+   "number word (one, two, ...)": 11,
+   "other number": 3,
+   "time or date part": 2,
+   "money / percent / quantity": 1
+  },
+  "missed_and_digits_absent_from_graph": {
+   "number word (one, two, ...)": 10,
+   "time or date part": 1,
+   "money / percent / quantity": 1,
+   "other number": 1
+  },
+  "missed_by_kind_and_where_the_graph_has_it": {
+   "number word (one, two, ...) | NOWHERE": 10,
+   "other number | attribute :value": 2,
+   "time or date part | NOWHERE": 1,
+   "money / percent / quantity | NOWHERE": 1,
+   "other number | NOWHERE": 1,
+   "number word (one, two, ...) | attribute :value": 1,
+   "time or date part | attribute :quant": 1
+  },
+  "samples_absent": {
+   "time or date part": [
+    [
+     "I 'm 18 , a full - time sixth former at a high pressure private school ( on a 95 % bursary ) and I 'm at breaking point .",
+     "18"
+    ]
+   ],
+   "number word (one, two, ...)": [
+    [
+     "The government stopping the recognition of a spouse will have a huge impact - one that I do n't see you gaining a lot of support from heterosexuals for .",
+     "1"
+    ],
+    [
+     "They say the hardest job in the military is being a military spouse and my wife was one for most of my military career .",
+     "1"
+    ],
+    [
+     "It is a southern swamp , one of many along the Atlantic Ocean 's coast which includes the Everglades and the Big Cypress Swamp in Florida , the Okefenokee Swamp",
+     "1"
+    ],
+    [
+     "It is a southern swamp , one of many along the Atlantic Ocean 's coast which includes the Everglades and the Big Cypress Swamp in Florida , the Okefenokee Swamp",
+     "4"
+    ],
+    [
+     "The on - going spectacle of Michael 's increasingly bizarre conduct is his confession to the world that he is one spectacularly psychologically - challenged dud",
+     "1"
+    ],
+    [
+     "I knew very well that in addition to the great planets -- such as the Earth , Jupiter , Mars , Venus -- to which we have given names , there are also hundreds o",
+     "1"
+    ]
+   ],
+   "money / percent / quantity": [
+    [
+     "Greed is Wall Street destroying the world economy with a $ 516 trillion dollar derivatives Ponzi scheme .",
+     "516"
+    ]
+   ],
+   "other number": [
+    [
+     "Lake Drummond , a 3,100 acre ( 13 km² ) natural lake , is located in the heart of the swamp .",
+     "13"
+    ]
+   ]
+  },
+  "unsupported_graph_number_samples": [
+   [
+    "\" It was like mud running down the mountain and it covered the village in seconds , \" she said , quoting survivors .",
+    [
+     "1"
+    ]
+   ],
+   [
+    "Experts blamed deforestation for the tragedy , which came after days of rainfall that was five times higher than usual .",
+    [
+     "1"
+    ]
+   ],
+   [
+    "I think he he picks up the b—asket of pears ,",
+    [
+     "1"
+    ]
+   ],
+   [
+    "I ca n't live 8 people in a 2 bedroom house , I ca n't use the ER as a clinic , I ca n't give a false or stolen Social S",
+    [
+     "1"
+    ]
+   ],
+   [
+    "I just do n't think that once people think beyond the platitude of it and start to examine closely what it means in term",
+    [
+     "100"
+    ]
+   ],
+   [
+    "Greed is Wall Street destroying the world economy with a $ 516 trillion dollar derivatives Ponzi scheme .",
+    [
+     "516000000000000"
+    ]
+   ],
+   [
+    "\" The second time , eleven years ago , I was disturbed by an attack of rheumatism . \"",
+    [
+     "11"
+    ]
+   ],
+   [
+    "I knew very well that in addition to the great planets -- such as the Earth , Jupiter , Mars , Venus -- to which we have",
+    [
+     "100"
+    ]
+   ],
+   [
+    "< Architect > it 's a filled in slab 4x3",
+    [
+     "4",
+     "3"
+    ]
+   ],
+   [
+    "The asbestos fiber , crocidolite , is unusually resilient once it enters the lungs , with even brief exposures to it cau",
+    [
+     "1"
+    ]
+   ]
+  ]
+ }
+}

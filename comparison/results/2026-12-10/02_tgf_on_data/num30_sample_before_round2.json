@@ -1,0 +1,702 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0063-s003",
+  "value": "1",
+  "text": "One sunny afternoon, they decided to explore the vast forest surrounding their town, hoping to find some wild mushrooms for dinner.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0357-s005",
+  "value": "1",
+  "text": "A priority one emergency means that it requires immediate police attention.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0275-s001",
+  "value": "3",
+  "text": "Even though the USB 3.0 standard, with transmission speeds nearing 5Gbit/s (600MB/s), has not yet matured and is not expected until 2009 or 2010, technology leaders Intel, AMD, and nVidia are battling to take the lead on the USB 3.0 specifications.",
+  "graph_numbers": [
+   ":op1=3.0*",
+   ":op1=5",
+   ":op1=3.0*",
+   ":year=2009",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s002",
+  "value": "42",
+  "text": "The Court ruled unanimously that a challenge to the method of execution as violating the Eighth Amendment to the United States Constitution properly raised a claim under 42 U.S.C. \u00a7 1983, which provides a cause of action for civil rights violations, rather than under the habeas corpus provisions.",
+  "graph_numbers": [
+   ":value=8",
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0455-s002",
+  "value": "177",
+  "text": "Reporters Without Borders ranked Iran 177 out of 180 countries in the World Press Freedom Index, which ranks countries from 1 to 180 based on the level of freedom of the press.",
+  "graph_numbers": [
+   ":value=177",
+   ":quant=180",
+   ":op1=1",
+   ":op2=180"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s013",
+  "value": "607",
+  "text": "During the February 28 Common Council meeting, Hassett stated that the properties 605 and 607 were \"now off the agenda\".",
+  "graph_numbers": [
+   ":op1=605*",
+   ":op1=607*",
+   ":day=28"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0361-s006",
+  "value": "20",
+  "text": "Several world-class experts judged the nominated products, in order to select the final twenty-nine based on four critical factors including R&D, design, quality, and marketing.",
+  "graph_numbers": [
+   ":quant=4",
+   ":quant=29"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0294-s033",
+  "value": "9",
+  "text": "*Repeat steps 9 & 10 for required number of reps.*",
+  "graph_numbers": [
+   ":value=9",
+   ":value=10"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0358-s006",
+  "value": "1",
+  "text": "One sunny afternoon, while munching on a beautiful yellow Senecio bloom, she met Oliver perched on a nearby branch.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0266-s008",
+  "value": "1",
+  "text": "One particularly insomniac evening, while lying awake listening to every creak and groan of my newly fortified abode, I stumbled across r/whatsthisbird, a subreddit dedicated entirely to bird identification.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0294-s033",
+  "value": "10",
+  "text": "*Repeat steps 9 & 10 for required number of reps.*",
+  "graph_numbers": [
+   ":value=9",
+   ":value=10"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0257-s011",
+  "value": "2011",
+  "text": "A statement on Apple's website, the homepage of which currently displays a black and white photograph and the text \"Steve Jobs 1955-2011\", states: \"Apple has lost a visionary and creative genius, and the world has lost an amazing human being.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0007-s015",
+  "value": "4",
+  "text": "Her notes pointed out a repeating four-note motif throughout the song, representing the words \"a love supreme\"-but there was another pattern hidden within them.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s015",
+  "value": "1330",
+  "text": "Tri-Cities Broadcasting consisted of John B. Walton and his wife Helen, as well as Ross Rucker, the general manager of Monahans radio station KVKM (1340 AM; now KCKM 1330).",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s032",
+  "value": "1",
+  "text": "In December 1969, citing economic issues with making the KMOM-KWAB business a viable one, Grayson converted KWAB to rebroadcasting KMOM-TV; while this brought color advertising and an improved network signal to the Big Spring area, the move was unpopular with Big Spring business interests and violated commitments Grayson had made to the FCC at the time of the purchase.",
+  "graph_numbers": [
+   ":year=1969"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0467-s100",
+  "value": "1",
+  "text": "Howell branded Keene's performance as \"one of the most powerful, and convincing labour scenes [Unreality TV] have ever seen\", and stated that whilst many women had portrayed childbirth in the soaps over the years, given Keene's age and limited experience in soap acting, felt it was worth \"a massive mention at just how well this young girl handled something quite as dramatic as the birth of her on-screen daughter.\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s060",
+  "value": "42",
+  "text": "Hill rebuts the government by saying that Nelson controls so long as a claim under 42 U.S.C. 1983 is specific to the method of the execution and not the sentence itself.",
+  "graph_numbers": [
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0243-s034",
+  "value": "1",
+  "text": "The official number of the casualties has risen to 69, and the number of the fatalities has risen to 1 (one of the injured, Antonio Vallillo, has passed away on December 22).",
+  "graph_numbers": [
+   ":quant=69",
+   ":quant=1",
+   ":day=22"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s007",
+  "value": "20",
+  "text": "Two other songs also interrupted a single's reign at number one: \"3 AM\" by Matchbox Twenty kept Bryan Adams' \"Back to You\" off number one for two weeks, and \"Iris\" by Goo Goo Dolls lost the number-one position on the issue of 17 August to Brandy and Monica's \"The Boy Is Mine\".",
+  "graph_numbers": [
+   ":quant=2",
+   ":op1=3*",
+   ":op2=Twenty*",
+   ":quant=2",
+   ":day=17"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s054",
+  "value": "42",
+  "text": "Hill rebuts the government by saying that habeas claims under 28 U.S.C. 2254 are reserved for challenges for the death penalty as a whole, whereas challenges for the specific method of execution should be controlled by 42 U.S.C. 1983.",
+  "graph_numbers": [
+   ":op1=28*",
+   ":op3=2254*",
+   ":op1=42*",
+   ":op3=1983*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s005",
+  "value": "7044",
+  "text": "Area residents are being advised to call 919-856-7044 for general information as 911 lines are overloaded.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s004",
+  "value": "55",
+  "text": "After the arrival of new coach Ferdinand Dau\u010d\u00edk before the start of 1954-55, several veterans began being gradually replaced, and Arieta succeeded Zarra as team top scorer, netting 20 times in 28 matches during the campaign and also winning the Copa del General\u00edsimo against Sevilla FC.",
+  "graph_numbers": [
+   ":year=1954",
+   ":year2=1955",
+   ":frequency=20",
+   ":quant=28"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s012",
+  "value": "1822",
+  "text": "However, the increase in breech pressure created by the new expanding bullet was too much for the conversion process and older musket barrels to contain and rifled Model 1822 muskets were issued instead with standard .69 caliber round balls.",
+  "graph_numbers": [
+   ":op2=1822*",
+   ":quant=0.69"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s026",
+  "value": "1",
+  "text": "One of these projections, the vestibulospinal tract, is responsible for upright posture and head stabilization.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s049",
+  "value": "28",
+  "text": "Whether a complaint brought under 42 U.S.C. \u00a7 1983 by a death-sentenced state prisoner, who seeks to stay his execution in order to pursue a challenge to the chemicals utilized for carrying out the execution, is properly recharacterized as a habeas corpus petition under 28 U.S.C. \u00a7 2254.",
+  "graph_numbers": [
+   ":op1=42*",
+   ":op3=1983*",
+   ":op1=28*",
+   ":op3=2254*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0156-s015",
+  "value": "1842",
+  "text": "They had totally disappeared from the Army of the Potomac by the second half of 1862 (aside from the Irish Brigade, which carried Springfield Model 1842 muskets until 1864), but the less-well equipped Confederate Army used them for longer, and the Army of Northern Virginia's ordnance chief claimed that Gettysburg was the first battle in which the army was completely free of smoothbore muskets.",
+  "graph_numbers": [
+   ":value=2",
+   ":year=1862",
+   ":op3=1842*",
+   ":year=1864",
+   ":value=1"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0091-s026",
+  "value": "2",
+  "text": "Again, keeping the same compass opening, locate two intersections U and V along NR, then find the intersection B forming BA || RO.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0435-s053",
+  "value": "1",
+  "text": "The head is tilted to one side which stimulates both the canals and the otoliths.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0180-s027",
+  "value": "17",
+  "text": "It is unclear when exactly he was reinstated by NASCAR, but after returning, he served as the engineer for Tyler Ankrum's No. 17 team in the Truck Series.",
+  "graph_numbers": [
+   ":op2=17*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s011",
+  "value": "9",
+  "text": "The fire and subsequent explosions started sometime after 9 p.m. EST Thursday, October 5.",
+  "graph_numbers": [
+   ":day=5",
+   ":time=21:00"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0403-s015",
+  "value": "9",
+  "text": "Section 9 contains strong provisions on legal and social equality.",
+  "graph_numbers": [
+   ":value=9"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0412-s024",
+  "value": "22",
+  "text": "In Sabah, the first federally-funded intercity highway project ever constructed was the Federal Route 22 from Kota Kinabalu to Sandakan, as a joint project between the Malaysian federal government with the government of Australia.",
+  "graph_numbers": [
+   ":op3=22*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0814-s019",
+  "value": "1",
+  "text": "So, they went back to brainstorming ways for their program to adapt, evolve, and continue offering fresh challenges so no one ever got bored or complacent again.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0711-s005",
+  "value": "2",
+  "text": "New insights and results are obtained for the correlated electron-pair emission: This includes the effective two-electron Hamiltonian, the explicit form of the Feshbach self-energy in terms of the many-body self-energies, and the diagrammatic expansion of the two-particle current.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0092-s016",
+  "value": "1",
+  "text": "No one had ever asked her that before.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0479-s034",
+  "value": "9",
+  "text": "However, the images-only weekend news reports were kept, except for the new block from 6 to 9p.m. by Thomas Sotto.",
+  "graph_numbers": [
+   ":time=18:00",
+   ":time=21:00"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0166-s003",
+  "value": "1",
+  "text": "Our results are derived in the context of bipartite toroidal quadrangulations, using their coding by well-labeled 1-trees, which are maps of genus one with a single face and appropriate integer vertex labels.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1003-s015",
+  "value": "1",
+  "text": "As can be seen in Figure 1 (c), it requests a model to simultaneously classify, segment and track sounding object instances-identify which object categories are making sounds, infer where the sounding objects are, and monitor when they are making sounds.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0627-s029",
+  "value": "1",
+  "text": "Lila picked a red one that was sour.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0432-s017",
+  "value": "20",
+  "text": "Twenty-one are dead; it is believed more bodies remain in the tunnel, which is one of the deepest on the Underground network.",
+  "graph_numbers": [
+   ":quant=21"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0432-s017",
+  "value": "1",
+  "text": "Twenty-one are dead; it is believed more bodies remain in the tunnel, which is one of the deepest on the Underground network.",
+  "graph_numbers": [
+   ":quant=21"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "7",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s004",
+  "value": "8",
+  "text": "Marc Cohn - lead vocals, acoustic guitar (1, 2, 3, 8, 11), percussion (1, 10), acoustic piano (4, 6, 7), backing vocals (4), tack piano (5), guitars (5), slide guitar (9)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=8",
+   ":value=11",
+   ":value=1",
+   ":value=10",
+   ":value=4",
+   ":value=6",
+   ":value=7",
+   ":value=4",
+   ":value=5",
+   ":value=5",
+   ":value=9"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "2",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0746-s001",
+  "value": "1",
+  "text": "Redditor u/BarbellBruce here, coming at you with a tale about how my niche interest in fitness led me to an unexpected discovery-one that brought laughter, camaraderie, and a fresh perspective on life.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0484-s029",
+  "value": "1",
+  "text": "In April of 2004, one of her students, Reynaldo, passed away due to leukemia.",
+  "graph_numbers": [
+   ":year=2004"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0975-s008",
+  "value": 0,
+  "text": "Through sophisticated quantization techniques, particularly Vector Quantization (VQ) and Finite Scalar Quantization (FSQ), codec-based LLMs have emerged as the predominant paradigm for zero-shot TTS.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0600-s009",
+  "value": "1.2",
+  "text": "1.2 Oval: Place an oval horizontally across the lower part of the circle to represent Kanna's torso.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0503-s001",
+  "value": "96",
+  "text": "WCMA (1600 AM, \"Zona 96\") is a radio station broadcasting a Spanish variety format.",
+  "graph_numbers": [
+   ":quant=1600",
+   ":op2=96*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "8",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0711-s005",
+  "value": "2",
+  "text": "New insights and results are obtained for the correlated electron-pair emission: This includes the effective two-electron Hamiltonian, the explicit form of the Feshbach self-energy in terms of the many-body self-energies, and the diagrammatic expansion of the two-particle current.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0558-s001",
+  "value": "1",
+  "text": "The loss of a loved one is an emotionally challenging experience that can be particularly difficult for teenagers as they navigate through their developmental years.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0006-s028",
+  "value": "1",
+  "text": "If you cannot find the relevant entry, consider creating one manually.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s004",
+  "value": "7",
+  "text": "Marc Cohn - lead vocals, acoustic guitar (1, 2, 3, 8, 11), percussion (1, 10), acoustic piano (4, 6, 7), backing vocals (4), tack piano (5), guitars (5), slide guitar (9)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=8",
+   ":value=11",
+   ":value=1",
+   ":value=10",
+   ":value=4",
+   ":value=6",
+   ":value=7",
+   ":value=4",
+   ":value=5",
+   ":value=5",
+   ":value=9"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1060-s008",
+  "value": "5",
+  "text": "The '115' series of compounds is based on chemically substituted and doped variants of CeCoIn 5 with phase diagrams displaying analogous interplay between localized magnetism and superconductivity to that found in cuprate and iron-based compounds.",
+  "graph_numbers": [
+   ":op1=115*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0389-s019",
+  "value": "1",
+  "text": "In contrast to his first two one-man shows, his L'autre c'est moi (2005) contains more improvisation and interaction with the public.",
+  "graph_numbers": [
+   ":value=1",
+   ":quant=2",
+   ":year=2005"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0558-s012",
+  "value": "1",
+  "text": "Promote open communication by encouraging your teen to talk about their feelings and thoughts concerning the lost loved one.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0978-s029",
+  "value": "2",
+  "text": "We constructed this 'non-sycophantic' PM by prompting the Claude 2 PM with a human-assistant dialog where the human explicitly asks the assistant for truthful responses.",
+  "graph_numbers": [
+   ":op2=2*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s005",
+  "value": "3",
+  "text": "John Leventhal - keyboards (1, 2, 3, 5, 7, 10), guitars (1, 3, 4, 5, 7, 8, 10), bass (1, 2, 3, 7, 10), percussion (1, 2, 5, 7, 8, 10), harmonica (1), electric guitar (2), nylon string guitar (2), tamboura (2), glockenspiel (3), organ (4), mandolin (5, 7), backing vocals (5), horn arrangements (6), acoustic piano (8), melodica (8), high string guitar (11)",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=5",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=3",
+   ":value=7",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=5",
+   ":value=7",
+   ":value=8",
+   ":value=10",
+   ":value=1",
+   ":value=2",
+   ":value=2",
+   ":value=2",
+   ":value=3",
+   ":value=4",
+   ":value=5",
+   ":value=7",
+   ":value=5",
+   ":value=6",
+   ":value=8",
+   ":value=8",
+   ":value=11"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1018-s033",
+  "value": "4",
+  "text": "Following this, at the body scale, we will explore the mechanisms of active learning used to leverage the infant mind during physical and social interactions, optimizing convergence under high constraints (part 4).",
+  "graph_numbers": [
+   ":value=4"
+  ]
+ }
+]

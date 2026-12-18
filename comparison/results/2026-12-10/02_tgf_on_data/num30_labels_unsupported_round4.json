@@ -1,0 +1,99 @@
+{
+ "round": 4,
+ "side": "S: graph values nothing in the text accounts for, 30 v3 + 30 expansion (seed 3), BEFORE the 4b fixes",
+ "labelled_by": "one reader",
+ "graph_side_share": [
+  27,
+  60
+ ],
+ "classes": {
+  "metric_gap_leading_dot_decimal": [
+   2,
+   3,
+   7,
+   8,
+   10,
+   17,
+   20,
+   23
+  ],
+  "metric_gap_ratio_or_odds": [
+   15,
+   26,
+   55
+  ],
+  "metric_gap_slash_year": [
+   16
+  ],
+  "metric_gap_numeric_date": [
+   43
+  ],
+  "metric_bug_a_second": [
+   47,
+   52,
+   59
+  ],
+  "metric_gap_a_year_and_a_half": [
+   54
+  ],
+  "metric_gap_fraction_rounding": [
+   58
+  ],
+  "metric_gap_time_in_seconds": [
+   0
+  ],
+  "metric_gap_split_half": [
+   45
+  ],
+  "lexical_number_not_read(thousands,a mile,by the hour,a bowl,a spoonful,a set,half-hour)": [
+   1,
+   4,
+   12,
+   21,
+   22,
+   28,
+   34,
+   46
+  ],
+  "roman_numeral": [
+   5,
+   24
+  ],
+  "each_noun_pair_or_fraction_words": [
+   18,
+   32,
+   25
+  ],
+  "graph_side(repeated value, derived value, value inferred from context)": [
+   6,
+   9,
+   11,
+   13,
+   14,
+   19,
+   27,
+   29,
+   30,
+   31,
+   33,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   44,
+   48,
+   49,
+   50,
+   51,
+   53,
+   56,
+   57
+  ]
+ },
+ "unclear": [],
+ "reading": "about 45% of the unsupported values are graph-side (the graph repeats or derives a value the text states once); about 55% are things the metric can read (fixed in 4b: leading-dot decimals, ratios, numeric dates, 'a second' bug, 'a year and a half')"
+}

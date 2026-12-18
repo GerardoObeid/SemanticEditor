@@ -1,0 +1,40 @@
+{
+ "R_big": {
+  "train_sentences": 3310,
+  "train_docs": 216,
+  "dev_sentences": 62,
+  "train_sha256": "db475242c72492e0d44c8a6c9145f562aabc412dccf0c2f1f3d7ca9283e1c9b5",
+  "tiers": {
+   "gold": 287,
+   "silver": 3023
+  }
+ },
+ "R_clean": {
+  "train_sentences": 2712,
+  "train_docs": 199,
+  "dev_sentences": 62,
+  "train_sha256": "d2a008f3acb1c56387a8634efa6def9087ff3cda8d3caf8e97d6c7da985ad176",
+  "tiers": {
+   "gold": 287,
+   "silver": 2425
+  }
+ },
+ "Our_UMR_v2_2712": {
+  "train_sentences": 2712,
+  "train_docs": 173,
+  "dev_sentences": 175,
+  "train_sha256": "205234bb9daabdfbe9d4b48fa7817417c4a02f073950a44926dff04cee6eafcf",
+  "tiers": {
+   "ours_v2": 2712
+  }
+ },
+ "Our_UMR_v3_2712": {
+  "train_sentences": 2712,
+  "train_docs": 173,
+  "dev_sentences": 175,
+  "train_sha256": "a8d918bd038fe95a9762c450051d6a69f1a5c44b9da1bbe784fdf1e3a122c3c8",
+  "tiers": {
+   "ours_v3": 2712
+  }
+ }
+}

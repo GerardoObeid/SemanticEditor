@@ -1,0 +1,56 @@
+{
+ "v2": {
+  "1.1": {
+   "text": 469,
+   "recalled": 436,
+   "graph": 465,
+   "supported": 436,
+   "unsupported_share": 0.062,
+   "text_recall": 0.93
+  },
+  "1.2": {
+   "text": 579,
+   "recalled": 451,
+   "graph": 465,
+   "supported": 451,
+   "unsupported_share": 0.03,
+   "text_recall": 0.779
+  }
+ },
+ "release gold": {
+  "1.1": {
+   "text": 91,
+   "recalled": 76,
+   "graph": 96,
+   "supported": 76,
+   "unsupported_share": 0.208,
+   "text_recall": 0.835
+  },
+  "1.2": {
+   "text": 106,
+   "recalled": 79,
+   "graph": 96,
+   "supported": 79,
+   "unsupported_share": 0.177,
+   "text_recall": 0.745
+  }
+ },
+ "shared-task gold (195, held out)": {
+  "1.1": {
+   "text": 45,
+   "recalled": 38,
+   "graph": 50,
+   "supported": 38,
+   "unsupported_share": 0.24,
+   "text_recall": 0.844
+  },
+  "1.2": {
+   "text": 49,
+   "recalled": 40,
+   "graph": 50,
+   "supported": 40,
+   "unsupported_share": 0.2,
+   "text_recall": 0.816
+  }
+ }
+}

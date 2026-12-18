@@ -1,0 +1,381 @@
+{
+ "release_gold": {
+  "TGF_C": 0.843,
+  "ci": [
+   0.778,
+   0.865
+  ],
+  "cats": {
+   "NAME": {
+    "text": 194,
+    "graph": 251,
+    "R": 0.814,
+    "S": 0.943,
+    "F": 0.874
+   },
+   "NUM": {
+    "text": 98,
+    "graph": 143,
+    "R": 0.969,
+    "S": 0.898,
+    "F": 0.932
+   },
+   "NEG": {
+    "text": 91,
+    "graph": 96,
+    "R": 0.835,
+    "S": 0.78,
+    "F": 0.807
+   },
+   "EVT": {
+    "text": 754,
+    "graph": 1341,
+    "R": 0.826,
+    "S": 0.718,
+    "F": 0.768
+   }
+  },
+  "validity": {
+   "senses": 0.934,
+   "roles": 0.996
+  },
+  "completeness": {
+   "aspect": 0.574,
+   "modal": 0.283
+  },
+  "SAY": {
+   "text": 69,
+   "graph": 103,
+   "R": 0.986,
+   "S": 0.493,
+   "F": 0.657
+  }
+ },
+ "release_without_narrative": {
+  "sentences": 275,
+  "TGF_C": 0.828,
+  "ci": [
+   0.759,
+   0.857
+  ],
+  "cats": {
+   "NAME": {
+    "text": 194,
+    "graph": 250,
+    "R": 0.814,
+    "S": 0.943,
+    "F": 0.874
+   },
+   "NUM": {
+    "text": 92,
+    "graph": 129,
+    "R": 0.967,
+    "S": 0.902,
+    "F": 0.934
+   },
+   "NEG": {
+    "text": 70,
+    "graph": 80,
+    "R": 0.857,
+    "S": 0.714,
+    "F": 0.779
+   },
+   "EVT": {
+    "text": 601,
+    "graph": 1189,
+    "R": 0.84,
+    "S": 0.662,
+    "F": 0.741
+   }
+  },
+  "validity": {
+   "senses": 0.934,
+   "roles": 0.996
+  },
+  "completeness": {
+   "aspect": 0.574,
+   "modal": 0.283
+  }
+ },
+ "ours_v1": {
+  "TGF_C": 0.864,
+  "ci": [
+   0.845,
+   0.884
+  ],
+  "cats": {
+   "NAME": {
+    "text": 1605,
+    "graph": 2150,
+    "R": 0.847,
+    "S": 0.901,
+    "F": 0.873
+   },
+   "NUM": {
+    "text": 589,
+    "graph": 800,
+    "R": 0.854,
+    "S": 0.864,
+    "F": 0.859
+   },
+   "NEG": {
+    "text": 254,
+    "graph": 246,
+    "R": 0.827,
+    "S": 0.858,
+    "F": 0.842
+   },
+   "EVT": {
+    "text": 5756,
+    "graph": 6965,
+    "R": 0.844,
+    "S": 0.927,
+    "F": 0.884
+   }
+  },
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.987,
+   "modal": 0.933
+  },
+  "SAY": {
+   "text": 268,
+   "graph": 288,
+   "R": 0.94,
+   "S": 0.866,
+   "F": 0.901
+  }
+ },
+ "ours_v2": {
+  "TGF_C": 0.931,
+  "ci": [
+   0.922,
+   0.938
+  ],
+  "cats": {
+   "NAME": {
+    "text": 3793,
+    "graph": 4879,
+    "R": 0.897,
+    "S": 0.953,
+    "F": 0.924
+   },
+   "NUM": {
+    "text": 1216,
+    "graph": 1723,
+    "R": 0.97,
+    "S": 0.96,
+    "F": 0.965
+   },
+   "NEG": {
+    "text": 469,
+    "graph": 465,
+    "R": 0.93,
+    "S": 0.938,
+    "F": 0.934
+   },
+   "EVT": {
+    "text": 10824,
+    "graph": 13502,
+    "R": 0.873,
+    "S": 0.931,
+    "F": 0.901
+   }
+  },
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.984,
+   "modal": 0.984
+  },
+  "SAY": {
+   "text": 574,
+   "graph": 630,
+   "R": 0.976,
+   "S": 0.878,
+   "F": 0.924
+  }
+ },
+ "amr_converted": {
+  "TGF_C": 0.824,
+  "ci": [
+   0.801,
+   0.834
+  ],
+  "cats": {
+   "NAME": {
+    "text": 1259,
+    "graph": 1336,
+    "R": 0.664,
+    "S": 0.902,
+    "F": 0.765
+   },
+   "NUM": {
+    "text": 809,
+    "graph": 1121,
+    "R": 0.937,
+    "S": 0.858,
+    "F": 0.896
+   },
+   "NEG": {
+    "text": 957,
+    "graph": 996,
+    "R": 0.867,
+    "S": 0.827,
+    "F": 0.846
+   },
+   "EVT": {
+    "text": 6758,
+    "graph": 11463,
+    "R": 0.899,
+    "S": 0.711,
+    "F": 0.794
+   }
+  },
+  "validity": {
+   "senses": 0.954,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.015,
+   "modal": 0.026
+  }
+ },
+ "ours_v3_reviewed": {
+  "TGF_C": 0.932,
+  "ci": [
+   0.924,
+   0.939
+  ],
+  "cats": {
+   "NAME": {
+    "text": 3793,
+    "graph": 4881,
+    "R": 0.897,
+    "S": 0.953,
+    "F": 0.924
+   },
+   "NUM": {
+    "text": 1216,
+    "graph": 1731,
+    "R": 0.975,
+    "S": 0.964,
+    "F": 0.97
+   },
+   "NEG": {
+    "text": 469,
+    "graph": 462,
+    "R": 0.928,
+    "S": 0.942,
+    "F": 0.935
+   },
+   "EVT": {
+    "text": 10824,
+    "graph": 13490,
+    "R": 0.874,
+    "S": 0.929,
+    "F": 0.901
+   }
+  },
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.984,
+   "modal": 0.984
+  }
+ },
+ "ours_v2_on_documents_shared_with_v1": {
+  "sentences": 2303,
+  "documents": 98,
+  "TGF_C": 0.932,
+  "ci": [
+   0.917,
+   0.943
+  ],
+  "cats": {
+   "NAME": {
+    "text": 1592,
+    "graph": 2203,
+    "R": 0.91,
+    "S": 0.93,
+    "F": 0.92
+   },
+   "NUM": {
+    "text": 581,
+    "graph": 892,
+    "R": 0.981,
+    "S": 0.959,
+    "F": 0.97
+   },
+   "NEG": {
+    "text": 245,
+    "graph": 244,
+    "R": 0.935,
+    "S": 0.939,
+    "F": 0.937
+   },
+   "EVT": {
+    "text": 5773,
+    "graph": 7192,
+    "R": 0.875,
+    "S": 0.93,
+    "F": 0.901
+   }
+  },
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.984,
+   "modal": 0.984
+  }
+ },
+ "differences": {
+  "v2 minus v1, same documents (paired)": {
+   "documents": 98,
+   "ci": [
+    0.054,
+    0.087
+   ]
+  },
+  "v3 minus v2, same documents (paired)": {
+   "documents": 200,
+   "ci": [
+    0.0,
+    0.003
+   ]
+  },
+  "v2 minus release gold (independent)": {
+   "ci": [
+    0.063,
+    0.153
+   ]
+  },
+  "v1 minus release gold (independent)": {
+   "ci": [
+    -0.009,
+    0.087
+   ]
+  },
+  "release gold minus AMR converted (independent)": {
+   "ci": [
+    -0.039,
+    0.051
+   ]
+  },
+  "v1 minus AMR converted (independent)": {
+   "ci": [
+    0.019,
+    0.073
+   ]
+  }
+ }
+}

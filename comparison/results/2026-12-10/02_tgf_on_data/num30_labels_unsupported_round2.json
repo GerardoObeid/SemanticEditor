@@ -1,0 +1,102 @@
+{
+ "round": 2,
+ "side": "S (graph values nothing in the text accounts for), 30 v3 + 30 expansion, seed 1",
+ "labelled_by": "one reader",
+ "classes": {
+  "implicit_word_number(both/once/a|an unit/every unit/daily/single/either)": [
+   0,
+   1,
+   5,
+   6,
+   8,
+   10,
+   11,
+   13,
+   17,
+   20,
+   21,
+   22,
+   29,
+   31,
+   33,
+   47,
+   48,
+   52,
+   53,
+   54,
+   58
+  ],
+  "decade_or_century_expansion": [
+   2,
+   15,
+   18,
+   44,
+   51
+  ],
+  "third_or_fraction_value": [
+   23,
+   32
+  ],
+  "hundreds_of_thousands": [
+   24,
+   28
+  ],
+  "military_time_not_parsed": [
+   16,
+   19
+  ],
+  "game_clock_split": [
+   35,
+   40,
+   57
+  ],
+  "decimal_comma": [
+   36
+  ],
+  "roman_numeral_section": [
+   37,
+   41
+  ],
+  "section_number_split": [
+   39,
+   42
+  ],
+  "verse_parts": [
+   43
+  ],
+  "ratio_or_odds_split": [
+   25
+  ],
+  "suffix_M": [
+   59
+  ],
+  "mixed_fraction": [
+   50
+  ],
+  "spaced_hyphen_range_bug": [
+   4,
+   46
+  ],
+  "graph_repeats_value": [
+   14,
+   26,
+   30,
+   38,
+   45,
+   55,
+   12
+  ],
+  "derived_value_in_graph": [
+   34
+  ],
+  "truncated_text_unclear": [
+   3,
+   7,
+   9,
+   27,
+   49,
+   56
+  ]
+ },
+ "reading": "most unsupported graph values are legitimate encodings of words the metric did not read (implicit numbers, decades, clock forms); few are graph errors"
+}

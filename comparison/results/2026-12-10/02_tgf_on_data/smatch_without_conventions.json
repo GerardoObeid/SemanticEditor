@@ -1,0 +1,38 @@
+{
+ "T-ours": {
+  "full": {
+   "Model_Our_UMR": 0.7793,
+   "Model_UMR": 0.5496
+  },
+  "C": {
+   "Model_Our_UMR": 0.7743,
+   "Model_UMR": 0.5466
+  },
+  "D": {
+   "Model_Our_UMR": 0.7743,
+   "Model_UMR": 0.5466
+  },
+  "E": {
+   "Model_Our_UMR": 0.7743,
+   "Model_UMR": 0.5466
+  }
+ },
+ "T-release": {
+  "full": {
+   "Model_Our_UMR": 0.5205,
+   "Model_UMR": 0.4821
+  },
+  "C": {
+   "Model_Our_UMR": 0.4931,
+   "Model_UMR": 0.4649
+  },
+  "D": {
+   "Model_Our_UMR": 0.5107,
+   "Model_UMR": 0.4772
+  },
+  "E": {
+   "Model_Our_UMR": 0.5099,
+   "Model_UMR": 0.4772
+  }
+ }
+}

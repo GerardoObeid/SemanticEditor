@@ -1,0 +1,1197 @@
+{
+ "expansion arXiv (rules read here)": {
+  "sentences": 3312,
+  "documents": 176,
+  "variants": {
+   "NAME|4.1 base": {
+    "TGF_C": 0.907,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.875,
+    "d_F": 0.0,
+    "text_anchors": 586,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.01
+   },
+   "NAME|O1a et al. trimmed": {
+    "TGF_C": 0.912,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     0.002,
+     0.009
+    ],
+    "F_NAME": 0.897,
+    "d_F": 0.022,
+    "text_anchors": 586,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.029,
+    "sec_per_20k": 0.17
+   },
+   "NAME|O1b generic det+common / plural acronym": {
+    "TGF_C": 0.91,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     0.002,
+     0.0065
+    ],
+    "F_NAME": 0.89,
+    "d_F": 0.015,
+    "text_anchors": 568,
+    "removed": 18,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.085,
+    "sec_per_20k": 0.51
+   },
+   "NAME|O1 = a + b": {
+    "TGF_C": 0.918,
+    "d_TGF_C": 0.011,
+    "d_ci": [
+     0.006,
+     0.0185
+    ],
+    "F_NAME": 0.922,
+    "d_F": 0.047,
+    "text_anchors": 556,
+    "removed": 30,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.108,
+    "sec_per_20k": 0.65
+   },
+   "NAME|O2a drop if root is a common noun": {
+    "TGF_C": 0.915,
+    "d_TGF_C": 0.008,
+    "d_ci": [
+     0.005,
+     0.013
+    ],
+    "F_NAME": 0.909,
+    "d_F": 0.034,
+    "text_anchors": 522,
+    "removed": 64,
+    "removed_but_covered": 20,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O2b drop if root is a common noun and no PROPN": {
+    "TGF_C": 0.913,
+    "d_TGF_C": 0.006,
+    "d_ci": [
+     0.003,
+     0.01
+    ],
+    "F_NAME": 0.899,
+    "d_F": 0.024,
+    "text_anchors": 541,
+    "removed": 45,
+    "removed_but_covered": 13,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.01
+   },
+   "NAME|O2c keep only PROPN roots": {
+    "TGF_C": 0.915,
+    "d_TGF_C": 0.008,
+    "d_ci": [
+     0.005,
+     0.013
+    ],
+    "F_NAME": 0.909,
+    "d_F": 0.034,
+    "text_anchors": 505,
+    "removed": 81,
+    "removed_but_covered": 34,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O3a threshold 0.80": {
+    "TGF_C": 0.91,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     -0.001,
+     0.007
+    ],
+    "F_NAME": 0.887,
+    "d_F": 0.012,
+    "text_anchors": 421,
+    "removed": 165,
+    "removed_but_covered": 120,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O3b threshold 0.90": {
+    "TGF_C": 0.918,
+    "d_TGF_C": 0.011,
+    "d_ci": [
+     0.005,
+     0.018
+    ],
+    "F_NAME": 0.919,
+    "d_F": 0.044,
+    "text_anchors": 230,
+    "removed": 356,
+    "removed_but_covered": 258,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O3c labels person/location/country/city (no organization)": {
+    "TGF_C": 0.908,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     -0.007,
+     0.008
+    ],
+    "F_NAME": 0.88,
+    "d_F": 0.005,
+    "text_anchors": 309,
+    "removed": 277,
+    "removed_but_covered": 213,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O3d threshold 0.85 + no organization": {
+    "TGF_C": 0.912,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     -0.005,
+     0.012
+    ],
+    "F_NAME": 0.895,
+    "d_F": 0.02,
+    "text_anchors": 217,
+    "removed": 369,
+    "removed_but_covered": 279,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.03
+   },
+   "NEG|4.1 base": {
+    "TGF_C": 0.907,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NEG": 0.937,
+    "d_F": 0.0,
+    "text_anchors": 240,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O1 patterns (not only/just/to mention, no matter, no-X)": {
+    "TGF_C": 0.915,
+    "d_TGF_C": 0.008,
+    "d_ci": [
+     0.005,
+     0.0125
+    ],
+    "F_NEG": 0.973,
+    "d_F": 0.036,
+    "text_anchors": 222,
+    "removed": 18,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.036,
+    "sec_per_20k": 0.22
+   },
+   "NEG|O2a head is not an adverb/conjunction (not only)": {
+    "TGF_C": 0.907,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     -0.001,
+     0.001
+    ],
+    "F_NEG": 0.938,
+    "d_F": 0.001,
+    "text_anchors": 235,
+    "removed": 5,
+    "removed_but_covered": 4,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O2b = a + 'no matter' by head": {
+    "TGF_C": 0.907,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     -0.001,
+     0.001
+    ],
+    "F_NEG": 0.938,
+    "d_F": 0.001,
+    "text_anchors": 235,
+    "removed": 5,
+    "removed_but_covered": 4,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.01
+   }
+  },
+  "base": {
+   "TGF_C": 0.907,
+   "NAME": 0.875,
+   "NUM": 0.94,
+   "NEG": 0.937,
+   "EVT": 0.877
+  },
+  "base_seconds_total": 312.5
+ },
+ "expansion other sources (2,000 sample)": {
+  "sentences": 2000,
+  "documents": 495,
+  "variants": {
+   "NAME|4.1 base": {
+    "TGF_C": 0.925,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.929,
+    "d_F": 0.0,
+    "text_anchors": 1424,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O1a et al. trimmed": {
+    "TGF_C": 0.925,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.929,
+    "d_F": 0.0,
+    "text_anchors": 1424,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.014,
+    "sec_per_20k": 0.14
+   },
+   "NAME|O1b generic det+common / plural acronym": {
+    "TGF_C": 0.927,
+    "d_TGF_C": 0.002,
+    "d_ci": [
+     0.001,
+     0.003
+    ],
+    "F_NAME": 0.938,
+    "d_F": 0.009,
+    "text_anchors": 1397,
+    "removed": 27,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.035,
+    "sec_per_20k": 0.35
+   },
+   "NAME|O1 = a + b": {
+    "TGF_C": 0.927,
+    "d_TGF_C": 0.002,
+    "d_ci": [
+     0.001,
+     0.003
+    ],
+    "F_NAME": 0.938,
+    "d_F": 0.009,
+    "text_anchors": 1397,
+    "removed": 27,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.045,
+    "sec_per_20k": 0.45
+   },
+   "NAME|O2a drop if root is a common noun": {
+    "TGF_C": 0.93,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     0.003,
+     0.006
+    ],
+    "F_NAME": 0.948,
+    "d_F": 0.019,
+    "text_anchors": 1321,
+    "removed": 103,
+    "removed_but_covered": 43,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O2b drop if root is a common noun and no PROPN": {
+    "TGF_C": 0.93,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     0.003,
+     0.006
+    ],
+    "F_NAME": 0.947,
+    "d_F": 0.018,
+    "text_anchors": 1345,
+    "removed": 79,
+    "removed_but_covered": 23,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O2c keep only PROPN roots": {
+    "TGF_C": 0.931,
+    "d_TGF_C": 0.006,
+    "d_ci": [
+     0.004,
+     0.007
+    ],
+    "F_NAME": 0.951,
+    "d_F": 0.022,
+    "text_anchors": 1299,
+    "removed": 125,
+    "removed_but_covered": 53,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O3a threshold 0.80": {
+    "TGF_C": 0.929,
+    "d_TGF_C": 0.004,
+    "d_ci": [
+     0.002,
+     0.005
+    ],
+    "F_NAME": 0.944,
+    "d_F": 0.015,
+    "text_anchors": 1248,
+    "removed": 176,
+    "removed_but_covered": 118,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.04
+   },
+   "NAME|O3b threshold 0.90": {
+    "TGF_C": 0.931,
+    "d_TGF_C": 0.006,
+    "d_ci": [
+     0.003,
+     0.008
+    ],
+    "F_NAME": 0.951,
+    "d_F": 0.022,
+    "text_anchors": 914,
+    "removed": 510,
+    "removed_but_covered": 401,
+    "seconds_filter_only": 0.005,
+    "sec_per_20k": 0.05
+   },
+   "NAME|O3c labels person/location/country/city (no organization)": {
+    "TGF_C": 0.928,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     0.001,
+     0.005
+    ],
+    "F_NAME": 0.94,
+    "d_F": 0.011,
+    "text_anchors": 1120,
+    "removed": 304,
+    "removed_but_covered": 239,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.04
+   },
+   "NAME|O3d threshold 0.85 + no organization": {
+    "TGF_C": 0.93,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     0.002,
+     0.007
+    ],
+    "F_NAME": 0.947,
+    "d_F": 0.018,
+    "text_anchors": 918,
+    "removed": 506,
+    "removed_but_covered": 405,
+    "seconds_filter_only": 0.005,
+    "sec_per_20k": 0.05
+   },
+   "NEG|4.1 base": {
+    "TGF_C": 0.925,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NEG": 0.914,
+    "d_F": 0.0,
+    "text_anchors": 215,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O1 patterns (not only/just/to mention, no matter, no-X)": {
+    "TGF_C": 0.93,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     0.002,
+     0.009
+    ],
+    "F_NEG": 0.934,
+    "d_F": 0.02,
+    "text_anchors": 205,
+    "removed": 10,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.017,
+    "sec_per_20k": 0.17
+   },
+   "NEG|O2a head is not an adverb/conjunction (not only)": {
+    "TGF_C": 0.925,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     -0.001,
+     0.001
+    ],
+    "F_NEG": 0.914,
+    "d_F": 0.0,
+    "text_anchors": 209,
+    "removed": 6,
+    "removed_but_covered": 5,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O2b = a + 'no matter' by head": {
+    "TGF_C": 0.926,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     -0.001,
+     0.002
+    ],
+    "F_NEG": 0.916,
+    "d_F": 0.002,
+    "text_anchors": 208,
+    "removed": 7,
+    "removed_but_covered": 5,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.01
+   }
+  },
+  "base": {
+   "TGF_C": 0.925,
+   "NAME": 0.929,
+   "NUM": 0.947,
+   "NEG": 0.914,
+   "EVT": 0.911
+  },
+  "base_seconds_total": 181.8
+ },
+ "v3 reviewed": {
+  "sentences": 4362,
+  "documents": 200,
+  "variants": {
+   "NAME|4.1 base": {
+    "TGF_C": 0.932,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.924,
+    "d_F": 0.0,
+    "text_anchors": 3793,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O1a et al. trimmed": {
+    "TGF_C": 0.932,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.001
+    ],
+    "F_NAME": 0.924,
+    "d_F": 0.0,
+    "text_anchors": 3793,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.035,
+    "sec_per_20k": 0.16
+   },
+   "NAME|O1b generic det+common / plural acronym": {
+    "TGF_C": 0.933,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     0.001,
+     0.002
+    ],
+    "F_NAME": 0.93,
+    "d_F": 0.006,
+    "text_anchors": 3749,
+    "removed": 44,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.084,
+    "sec_per_20k": 0.39
+   },
+   "NAME|O1 = a + b": {
+    "TGF_C": 0.933,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     0.001,
+     0.002
+    ],
+    "F_NAME": 0.93,
+    "d_F": 0.006,
+    "text_anchors": 3749,
+    "removed": 44,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.11,
+    "sec_per_20k": 0.51
+   },
+   "NAME|O2a drop if root is a common noun": {
+    "TGF_C": 0.936,
+    "d_TGF_C": 0.004,
+    "d_ci": [
+     0.003,
+     0.006
+    ],
+    "F_NAME": 0.942,
+    "d_F": 0.018,
+    "text_anchors": 3497,
+    "removed": 296,
+    "removed_but_covered": 134,
+    "seconds_filter_only": 0.008,
+    "sec_per_20k": 0.04
+   },
+   "NAME|O2b drop if root is a common noun and no PROPN": {
+    "TGF_C": 0.936,
+    "d_TGF_C": 0.004,
+    "d_ci": [
+     0.003,
+     0.005
+    ],
+    "F_NAME": 0.94,
+    "d_F": 0.016,
+    "text_anchors": 3599,
+    "removed": 194,
+    "removed_but_covered": 58,
+    "seconds_filter_only": 0.006,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O2c keep only PROPN roots": {
+    "TGF_C": 0.937,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     0.004,
+     0.007
+    ],
+    "F_NAME": 0.945,
+    "d_F": 0.021,
+    "text_anchors": 3449,
+    "removed": 344,
+    "removed_but_covered": 154,
+    "seconds_filter_only": 0.008,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O3a threshold 0.80": {
+    "TGF_C": 0.935,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     0.0015,
+     0.004
+    ],
+    "F_NAME": 0.934,
+    "d_F": 0.01,
+    "text_anchors": 3291,
+    "removed": 502,
+    "removed_but_covered": 365,
+    "seconds_filter_only": 0.009,
+    "sec_per_20k": 0.04
+   },
+   "NAME|O3b threshold 0.90": {
+    "TGF_C": 0.937,
+    "d_TGF_C": 0.005,
+    "d_ci": [
+     0.002,
+     0.007
+    ],
+    "F_NAME": 0.944,
+    "d_F": 0.02,
+    "text_anchors": 2298,
+    "removed": 1495,
+    "removed_but_covered": 1181,
+    "seconds_filter_only": 0.013,
+    "sec_per_20k": 0.06
+   },
+   "NAME|O3c labels person/location/country/city (no organization)": {
+    "TGF_C": 0.933,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     -0.001,
+     0.003
+    ],
+    "F_NAME": 0.928,
+    "d_F": 0.004,
+    "text_anchors": 2749,
+    "removed": 1044,
+    "removed_but_covered": 873,
+    "seconds_filter_only": 0.012,
+    "sec_per_20k": 0.05
+   },
+   "NAME|O3d threshold 0.85 + no organization": {
+    "TGF_C": 0.935,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     0.0,
+     0.005
+    ],
+    "F_NAME": 0.936,
+    "d_F": 0.012,
+    "text_anchors": 2191,
+    "removed": 1602,
+    "removed_but_covered": 1315,
+    "seconds_filter_only": 0.014,
+    "sec_per_20k": 0.07
+   },
+   "NEG|4.1 base": {
+    "TGF_C": 0.932,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NEG": 0.935,
+    "d_F": 0.0,
+    "text_anchors": 469,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O1 patterns (not only/just/to mention, no matter, no-X)": {
+    "TGF_C": 0.935,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     0.001,
+     0.005
+    ],
+    "F_NEG": 0.947,
+    "d_F": 0.012,
+    "text_anchors": 454,
+    "removed": 15,
+    "removed_but_covered": 2,
+    "seconds_filter_only": 0.039,
+    "sec_per_20k": 0.18
+   },
+   "NEG|O2a head is not an adverb/conjunction (not only)": {
+    "TGF_C": 0.933,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     0.0,
+     0.0015
+    ],
+    "F_NEG": 0.937,
+    "d_F": 0.002,
+    "text_anchors": 460,
+    "removed": 9,
+    "removed_but_covered": 6,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.02
+   },
+   "NEG|O2b = a + 'no matter' by head": {
+    "TGF_C": 0.933,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     0.0,
+     0.0015
+    ],
+    "F_NEG": 0.937,
+    "d_F": 0.002,
+    "text_anchors": 460,
+    "removed": 9,
+    "removed_but_covered": 6,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.01
+   }
+  },
+  "base": {
+   "TGF_C": 0.932,
+   "NAME": 0.924,
+   "NUM": 0.97,
+   "NEG": 0.935,
+   "EVT": 0.901
+  },
+  "base_seconds_total": 384.1
+ },
+ "release gold (not used)": {
+  "sentences": 414,
+  "documents": 88,
+  "variants": {
+   "NAME|4.1 base": {
+    "TGF_C": 0.843,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.874,
+    "d_F": 0.0,
+    "text_anchors": 194,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.0,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O1a et al. trimmed": {
+    "TGF_C": 0.843,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.874,
+    "d_F": 0.0,
+    "text_anchors": 194,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.12
+   },
+   "NAME|O1b generic det+common / plural acronym": {
+    "TGF_C": 0.846,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     0.001,
+     0.0065
+    ],
+    "F_NAME": 0.886,
+    "d_F": 0.012,
+    "text_anchors": 189,
+    "removed": 5,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.007,
+    "sec_per_20k": 0.35
+   },
+   "NAME|O1 = a + b": {
+    "TGF_C": 0.846,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     0.001,
+     0.0065
+    ],
+    "F_NAME": 0.886,
+    "d_F": 0.012,
+    "text_anchors": 189,
+    "removed": 5,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.009,
+    "sec_per_20k": 0.42
+   },
+   "NAME|O2a drop if root is a common noun": {
+    "TGF_C": 0.858,
+    "d_TGF_C": 0.015,
+    "d_ci": [
+     0.01,
+     0.027
+    ],
+    "F_NAME": 0.938,
+    "d_F": 0.064,
+    "text_anchors": 161,
+    "removed": 33,
+    "removed_but_covered": 6,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O2b drop if root is a common noun and no PROPN": {
+    "TGF_C": 0.858,
+    "d_TGF_C": 0.015,
+    "d_ci": [
+     0.009,
+     0.0265
+    ],
+    "F_NAME": 0.936,
+    "d_F": 0.062,
+    "text_anchors": 164,
+    "removed": 30,
+    "removed_but_covered": 4,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O2c keep only PROPN roots": {
+    "TGF_C": 0.858,
+    "d_TGF_C": 0.015,
+    "d_ci": [
+     0.0095,
+     0.026
+    ],
+    "F_NAME": 0.937,
+    "d_F": 0.063,
+    "text_anchors": 159,
+    "removed": 35,
+    "removed_but_covered": 8,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O3a threshold 0.80": {
+    "TGF_C": 0.844,
+    "d_TGF_C": 0.001,
+    "d_ci": [
+     -0.004,
+     0.004
+    ],
+    "F_NAME": 0.877,
+    "d_F": 0.003,
+    "text_anchors": 171,
+    "removed": 23,
+    "removed_but_covered": 17,
+    "seconds_filter_only": 0.0,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O3b threshold 0.90": {
+    "TGF_C": 0.846,
+    "d_TGF_C": 0.003,
+    "d_ci": [
+     -0.005,
+     0.009
+    ],
+    "F_NAME": 0.885,
+    "d_F": 0.011,
+    "text_anchors": 127,
+    "removed": 67,
+    "removed_but_covered": 49,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O3c labels person/location/country/city (no organization)": {
+    "TGF_C": 0.841,
+    "d_TGF_C": -0.002,
+    "d_ci": [
+     -0.014,
+     0.004
+    ],
+    "F_NAME": 0.867,
+    "d_F": -0.007,
+    "text_anchors": 138,
+    "removed": 56,
+    "removed_but_covered": 45,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O3d threshold 0.85 + no organization": {
+    "TGF_C": 0.84,
+    "d_TGF_C": -0.003,
+    "d_ci": [
+     -0.0221,
+     0.005
+    ],
+    "F_NAME": 0.862,
+    "d_F": -0.012,
+    "text_anchors": 114,
+    "removed": 80,
+    "removed_but_covered": 64,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.04
+   },
+   "NEG|4.1 base": {
+    "TGF_C": 0.843,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NEG": 0.807,
+    "d_F": 0.0,
+    "text_anchors": 91,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.0,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O1 patterns (not only/just/to mention, no matter, no-X)": {
+    "TGF_C": 0.842,
+    "d_TGF_C": -0.001,
+    "d_ci": [
+     -0.005,
+     0.0
+    ],
+    "F_NEG": 0.802,
+    "d_F": -0.005,
+    "text_anchors": 89,
+    "removed": 2,
+    "removed_but_covered": 2,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.16
+   },
+   "NEG|O2a head is not an adverb/conjunction (not only)": {
+    "TGF_C": 0.84,
+    "d_TGF_C": -0.003,
+    "d_ci": [
+     -0.0115,
+     0.0
+    ],
+    "F_NEG": 0.795,
+    "d_F": -0.012,
+    "text_anchors": 86,
+    "removed": 5,
+    "removed_but_covered": 5,
+    "seconds_filter_only": 0.0,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O2b = a + 'no matter' by head": {
+    "TGF_C": 0.84,
+    "d_TGF_C": -0.003,
+    "d_ci": [
+     -0.0115,
+     0.0
+    ],
+    "F_NEG": 0.795,
+    "d_F": -0.012,
+    "text_anchors": 86,
+    "removed": 5,
+    "removed_but_covered": 5,
+    "seconds_filter_only": 0.0,
+    "sec_per_20k": 0.01
+   }
+  },
+  "base": {
+   "TGF_C": 0.843,
+   "NAME": 0.874,
+   "NUM": 0.932,
+   "NEG": 0.807,
+   "EVT": 0.768
+  },
+  "base_seconds_total": 43.3
+ },
+ "AMR-converted release (not used)": {
+  "sentences": 3704,
+  "documents": 224,
+  "variants": {
+   "NAME|4.1 base": {
+    "TGF_C": 0.824,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.765,
+    "d_F": 0.0,
+    "text_anchors": 1259,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.003,
+    "sec_per_20k": 0.01
+   },
+   "NAME|O1a et al. trimmed": {
+    "TGF_C": 0.824,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NAME": 0.765,
+    "d_F": 0.0,
+    "text_anchors": 1259,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.021,
+    "sec_per_20k": 0.11
+   },
+   "NAME|O1b generic det+common / plural acronym": {
+    "TGF_C": 0.83,
+    "d_TGF_C": 0.006,
+    "d_ci": [
+     0.003,
+     0.01
+    ],
+    "F_NAME": 0.787,
+    "d_F": 0.022,
+    "text_anchors": 1193,
+    "removed": 66,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.057,
+    "sec_per_20k": 0.31
+   },
+   "NAME|O1 = a + b": {
+    "TGF_C": 0.83,
+    "d_TGF_C": 0.006,
+    "d_ci": [
+     0.003,
+     0.01
+    ],
+    "F_NAME": 0.787,
+    "d_F": 0.022,
+    "text_anchors": 1192,
+    "removed": 67,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.073,
+    "sec_per_20k": 0.4
+   },
+   "NAME|O2a drop if root is a common noun": {
+    "TGF_C": 0.849,
+    "d_TGF_C": 0.025,
+    "d_ci": [
+     0.011,
+     0.047
+    ],
+    "F_NAME": 0.864,
+    "d_F": 0.099,
+    "text_anchors": 936,
+    "removed": 323,
+    "removed_but_covered": 32,
+    "seconds_filter_only": 0.005,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O2b drop if root is a common noun and no PROPN": {
+    "TGF_C": 0.849,
+    "d_TGF_C": 0.025,
+    "d_ci": [
+     0.012,
+     0.047
+    ],
+    "F_NAME": 0.864,
+    "d_F": 0.099,
+    "text_anchors": 966,
+    "removed": 293,
+    "removed_but_covered": 10,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O2c keep only PROPN roots": {
+    "TGF_C": 0.85,
+    "d_TGF_C": 0.026,
+    "d_ci": [
+     0.013,
+     0.0485
+    ],
+    "F_NAME": 0.869,
+    "d_F": 0.104,
+    "text_anchors": 919,
+    "removed": 340,
+    "removed_but_covered": 34,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O3a threshold 0.80": {
+    "TGF_C": 0.834,
+    "d_TGF_C": 0.01,
+    "d_ci": [
+     0.004,
+     0.019
+    ],
+    "F_NAME": 0.805,
+    "d_F": 0.04,
+    "text_anchors": 1025,
+    "removed": 234,
+    "removed_but_covered": 75,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O3b threshold 0.90": {
+    "TGF_C": 0.842,
+    "d_TGF_C": 0.018,
+    "d_ci": [
+     0.0065,
+     0.035
+    ],
+    "F_NAME": 0.835,
+    "d_F": 0.07,
+    "text_anchors": 680,
+    "removed": 579,
+    "removed_but_covered": 257,
+    "seconds_filter_only": 0.006,
+    "sec_per_20k": 0.03
+   },
+   "NAME|O3c labels person/location/country/city (no organization)": {
+    "TGF_C": 0.822,
+    "d_TGF_C": -0.002,
+    "d_ci": [
+     -0.01,
+     0.003
+    ],
+    "F_NAME": 0.759,
+    "d_F": -0.006,
+    "text_anchors": 946,
+    "removed": 313,
+    "removed_but_covered": 199,
+    "seconds_filter_only": 0.004,
+    "sec_per_20k": 0.02
+   },
+   "NAME|O3d threshold 0.85 + no organization": {
+    "TGF_C": 0.835,
+    "d_TGF_C": 0.011,
+    "d_ci": [
+     0.0005,
+     0.021
+    ],
+    "F_NAME": 0.808,
+    "d_F": 0.043,
+    "text_anchors": 676,
+    "removed": 583,
+    "removed_but_covered": 297,
+    "seconds_filter_only": 0.005,
+    "sec_per_20k": 0.03
+   },
+   "NEG|4.1 base": {
+    "TGF_C": 0.824,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.0
+    ],
+    "F_NEG": 0.846,
+    "d_F": 0.0,
+    "text_anchors": 957,
+    "removed": 0,
+    "removed_but_covered": 0,
+    "seconds_filter_only": 0.001,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O1 patterns (not only/just/to mention, no matter, no-X)": {
+    "TGF_C": 0.824,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.001
+    ],
+    "F_NEG": 0.849,
+    "d_F": 0.003,
+    "text_anchors": 938,
+    "removed": 19,
+    "removed_but_covered": 8,
+    "seconds_filter_only": 0.027,
+    "sec_per_20k": 0.14
+   },
+   "NEG|O2a head is not an adverb/conjunction (not only)": {
+    "TGF_C": 0.824,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.002
+    ],
+    "F_NEG": 0.849,
+    "d_F": 0.003,
+    "text_anchors": 929,
+    "removed": 28,
+    "removed_but_covered": 13,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.01
+   },
+   "NEG|O2b = a + 'no matter' by head": {
+    "TGF_C": 0.824,
+    "d_TGF_C": 0.0,
+    "d_ci": [
+     0.0,
+     0.002
+    ],
+    "F_NEG": 0.849,
+    "d_F": 0.003,
+    "text_anchors": 929,
+    "removed": 28,
+    "removed_but_covered": 13,
+    "seconds_filter_only": 0.002,
+    "sec_per_20k": 0.01
+   }
+  },
+  "base": {
+   "TGF_C": 0.824,
+   "NAME": 0.765,
+   "NUM": 0.896,
+   "NEG": 0.846,
+   "EVT": 0.794
+  },
+  "base_seconds_total": 314.3
+ }
+}

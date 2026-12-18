@@ -1,0 +1,720 @@
+[
+ {
+  "uid": "d0007-s015",
+  "doc": "d0007",
+  "number": "4",
+  "token": [
+   "four"
+  ],
+  "text": "Her notes pointed out a repeating four-note motif throughout the song, representing the words \"a love supreme\"-but there was another pattern hidden within them.",
+  "graph": "(s15b / but-91\n    :ARG1 (s15p / point_out-02\n        :ARG0 (s15n / note\n            :possessor (s15p2 / person\n                :refer-person 3rd\n                :refer-number singular)\n            :refer-number plural)\n        :ARG1 (s15m / motif\n            :ARG0-of (s15r / represent-01\n                :ARG1 (s15w / word\n                    :mod (s15l / love)\n                    :mod (s15s / supreme)\n                    :refer-number plural)\n                :aspect state\n                :modal-strength full-affirmative)\n            :ARG1-of (s15r2 / repeat-01\n                :aspect activity\n                :modal-strength full-affirmative)\n            :mod (s15f / four-note))\n        :place (s15t / throughout\n            :op1 (s15s2 / song))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :ARG2 (s15e / exist-91\n        :ARG2 (s15p3 / pattern\n            :ARG1-of (s15h / hide-01\n                :place (s15w2 / within\n                    :op1 s15n)\n                :aspect state\n                :modal-strength full-affirmative)\n            :mod (s15a / another))\n        :aspect state\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0036-s024",
+  "doc": "d0036",
+  "number": "22",
+  "token": [
+   "22"
+  ],
+  "text": "The state challenged the case where it was certified by the Supreme Court as Dobbs v. Jackson Women's Health Organization in May 2021, to be heard in the 2021-22 term.",
+  "graph": "(s24c / challenge-01\n    :ARG0 (s24s / state)\n    :ARG1 (s24c2 / court-decision\n        :ARG1-of (s24c3 / certify-01\n            :ARG0 (s24g / government-organization\n                :name (s24n / name\n                    :op1 \"Supreme\"\n                    :op2 \"Court\"))\n            :temporal (s24d / date-entity\n                :month 5\n                :year 2021)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :ARG1-of (s24h / hear-01\n            :temporal (s24t / term\n                :mod (s24d2 / date-entity\n                    :year 2021\n                    :year2 2022))\n            :aspect performance\n            :modal-strength full-affirmative)\n        :name (s24n2 / name\n            :op1 \"Dobbs\"\n            :op2 \"v.\"\n            :op3 \"Jackson\"\n            :op4 \"Women's\"\n            :op5 \"Health\"\n            :op6 \"Organization\"))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0045-s010",
+  "doc": "d0045",
+  "number": "1",
+  "token": [
+   "One"
+  ],
+  "text": "As of 2023, Cruise has appeared in six more films in the Mission: Impossible franchise: Mission: Impossible 2 (2000), Mission: Impossible III (2006), Mission: Impossible - Ghost Protocol (2011), Mission: Impossible - Rogue Nation (2015), Mission: Impossible - Fallout (2018), and Mission: Impossible - Dead Reckoning Part One (2023).",
+  "graph": "(s10a / appear-01\n    :ARG1 (s10p / person\n        :name (s10n / name\n            :op1 \"Cruise\"))\n    :place (s10a2 / and\n        :part (s10f / franchise\n            :name (s10n2 / name\n                :op1 \"Mission\"\n                :op2 \"Impossible\"))\n        :op1 (s10f2 / film\n            :name (s10n3 / name\n                :op1 \"Mission\"\n                :op2 \"Impossible\"\n                :op3 \"2\")\n            :temporal (s10d / date-entity\n                :year 2000))\n        :op2 (s10f3 / film\n            :name (s10n4 / name\n                :op1 \"Mission\"\n                :op2 \"Impossible\"\n                :op3 \"III\")\n            :temporal (s10d2 / date-entity\n                :year 2006))\n        :op3 (s10f4 / film\n            :name (s10n5 / name\n                :op1 \"Mission\"\n                :op2 \"Impossible\"\n                :op3 \"Ghost\"\n                :op4 \"Protocol\")\n            :temporal (s10d3 / date-entity\n                :year 2011))\n        :op4 (s10f5 / film\n            :name (s10n6 / name\n                :op1 \"Mission\"\n                :op2 \"Impossible\"\n                :op3 \"Rogue\"\n                :op4 \"Nation\")\n            :temporal (s10d4 / date-entity\n                :year 2015))\n        :op5 (s10f6 / film\n            :name (s10n7 / name\n                :op1 \"Mission\"\n                :op2 \"Impossible\"\n                :op3 \"Fallout\")\n            :temporal (s10d5 / date-entity\n                :year 2018))\n        :op6 (s10f7 / film\n            :name (s10n8 / name\n                :op1 \"Mission\"\n                :op2 \"Impossible\"\n                :op3 \"Dead\"\n                :op4 \"Reckoning\"\n                :op5 \"Part\"\n                :op6 \"One\")\n            :temporal (s10d6 / date-entity\n                :year 2023))\n        :quant 6)\n    :temporal (s10d7 / date-entity\n        :year 2023)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0046-s011",
+  "doc": "d0046",
+  "number": "9",
+  "token": [
+   "9"
+  ],
+  "text": "The fire and subsequent explosions started sometime after 9 p.m. EST Thursday, October 5.",
+  "graph": "(s11s / start-01\n    :ARG1 (s11a / and\n        :op1 (s11f / fire-05\n            :aspect process\n            :modal-strength full-affirmative)\n        :op2 (s11e / explode-01\n            :mod (s11s2 / subsequent)\n            :refer-number plural\n            :aspect process\n            :modal-strength full-affirmative))\n    :temporal (s11a2 / after\n        :op1 (s11d / date-entity\n            :day 5\n            :month 10\n            :weekday (s11t / thursday)\n            :timezone (s11e2 / est)\n            :time \"21:00\"))\n    :temporal (s11s3 / sometime)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0058-s010",
+  "doc": "d0058",
+  "number": "8",
+  "token": [
+   "8"
+  ],
+  "text": "The session is set to begin at 8 p.m. local time (1800 UTC), and will include the presentation of a final report by Slovakian diplomat Franti\u0161ek Lipka, who is the head of the referendum's commission.",
+  "graph": "(s10a / and\n    :op1 (s10s / set-08\n        :ARG1 (s10s2 / session)\n        :ARG2 (s10b / begin-01\n            :ARG1 s10s2\n            :temporal (s10d / date-entity\n                :time \"20:00\")\n            :temporal (s10d2 / date-entity\n                :time \"18:00\"\n                :timezone (s10u / utc))\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect state\n        :modal-strength full-affirmative)\n    :op2 (s10i / include-01\n        :ARG1 (s10p / present-01\n            :ARG0 (s10p2 / person\n                :name (s10n / name\n                    :op1 \"Franti\u0161ek\"\n                    :op2 \"Lipka\")\n                :mod (s10c / country\n                    :name (s10n2 / name\n                        :op1 \"Slovakia\"))\n                :ARG1-of (s10h / have-role-91\n                    :ARG3 (s10d3 / diplomat)\n                    :aspect state\n                    :modal-strength full-affirmative)\n                :ARG1-of (s10h2 / have-org-role-92\n                    :ARG2 (s10c2 / commission\n                        :part-of (s10r / referendum))\n                    :ARG3 (s10h3 / head)\n                    :aspect state\n                    :modal-strength full-affirmative))\n            :ARG1 (s10r2 / report\n                :mod (s10f / final))\n            :aspect process\n            :modal-strength full-affirmative)\n        :ARG2 s10s2\n        :aspect state\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0059-s007",
+  "doc": "d0059",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "\"I like the connection with fans and people who have been supportive of me, [...] [a]nd I love the idea of real feedback and a two-way street, which is very, very modern.",
+  "graph": "(s7a / and\n    :op1 (s7l / like-01\n        :ARG0 (s7p / person\n            :refer-person 1st\n            :refer-number singular)\n        :ARG1 (s7c / connect-01\n            :ARG1 s7p\n            :ARG2 (s7a2 / and\n                :op1 (s7f / fan\n                    :refer-number plural)\n                :op2 (s7p2 / person\n                    :ARG1-of (s7s / support-01\n                        :ARG0 s7p2\n                        :ARG1 s7p\n                        :aspect performance\n                        :modal-strength full-affirmative)\n                    :refer-number plural))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect state\n        :modal-strength full-affirmative)\n    :op2 (s7l2 / love-01\n        :ARG0 s7p\n        :ARG1 (s7i / idea\n            :topic (s7a3 / and\n                :op1 (s7f2 / feedback\n                    :mod (s7r / real))\n                :op2 (s7s2 / street\n                    :mod (s7t / two-way)\n                    :ARG1-of (s7m / modern-02\n                        :degree intensifier\n                        :aspect state\n                        :modal-strength full-affirmative))))\n        :aspect state\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0067-s001",
+  "doc": "d0067",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "In a faraway land called Europe, there were two best friends named Louis and Philip.",
+  "graph": "(s1e / exist-91\n    :ARG1 (s1l / land\n        :ARG1-of (s1c / call-01\n            :ARG2 (s1n / name\n                :op1 \"Europe\")\n            :aspect state\n            :modal-strength full-affirmative)\n        :mod (s1f / faraway))\n    :ARG2 (s1a / and\n        :op1 (s1f2 / friend\n            :ARG1-of (s1h / have-degree-91\n                :ARG2 (s1g / good)\n                :ARG3 (s1m / most)\n                :aspect state\n                :modal-strength full-affirmative)\n            :name (s1n2 / name\n                :op1 \"Louis\"))\n        :op2 (s1f3 / friend\n            :ARG1-of (s1h2 / have-degree-91\n                :ARG2 (s1g2 / good)\n                :ARG3 (s1m2 / most)\n                :aspect state\n                :modal-strength full-affirmative)\n            :name (s1n3 / name\n                :op1 \"Philip\")))\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0073-s033",
+  "doc": "d0073",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "In 1818 Johann Heinrich Schr\u00f6der founded with his brother, the London-based firm Schroders, today one of the world's largest investment banks.",
+  "graph": "(s33f / found-04\n    :ARG0 (s33p / person\n        :name (s33n / name\n            :op1 \"Johann\"\n            :op2 \"Heinrich\"\n            :op3 \"Schr\u00f6der\"))\n    :ARG1 (s33c / company\n        :name (s33n2 / name\n            :op1 \"Schroders\")\n        :ARG1-of (s33b / base-01\n            :place (s33h / human-settlement\n                :name (s33n3 / name\n                    :op1 \"London\"))\n            :aspect state\n            :modal-strength full-affirmative)\n        :ARG1-of (s33i / include-91\n            :ARG2 (s33b2 / bank\n                :mod (s33i2 / investment)\n                :ARG1-of (s33h2 / have-degree-91\n                    :ARG2 (s33l / large)\n                    :ARG3 (s33m / most)\n                    :ARG5 (s33w / world)\n                    :aspect state\n                    :modal-strength full-affirmative)\n                :refer-number plural)\n            :temporal (s33t / today)\n            :aspect state\n            :modal-strength full-affirmative))\n    :companion (s33p2 / person\n        :ARG1-of (s33h3 / have-rel-role-92\n            :ARG2 s33p\n            :ARG3 (s33b3 / brother)\n            :aspect state\n            :modal-strength full-affirmative))\n    :temporal (s33d / date-entity\n        :year 1818)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0091-s026",
+  "doc": "d0091",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "Again, keeping the same compass opening, locate two intersections U and V along NR, then find the intersection B forming BA || RO.",
+  "graph": "(s26a / and\n    :op1 (s26l / locate-02\n        :ARG0 (s26p / person\n            :refer-person 2nd\n            :refer-number singular)\n        :ARG1 (s26a2 / and\n            :op1 (s26i / intersection\n                :ARG1-of (s26a3 / along\n                    :op1 (s26t / thing\n                        :name (s26n / name\n                            :op1 \"NR\")))\n                :name (s26n2 / name\n                    :op1 \"U\"))\n            :op2 (s26i2 / intersection\n                :ARG1-of s26a3\n                :name (s26n3 / name\n                    :op1 \"V\")))\n        :manner (s26k / keep-01\n            :ARG0 s26p\n            :ARG1 (s26o / opening\n                :mod (s26s / same)\n                :part-of (s26c / compass))\n            :aspect activity\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength partial-affirmative\n        :mode imperative)\n    :op2 (s26f / find-01\n        :ARG0 s26p\n        :ARG1 (s26i3 / intersection\n            :ARG0-of (s26f2 / form-01\n                :ARG1 (s26s2 / segment\n                    :ARG0-of (s26p2 / parallel-01\n                        :ARG1 (s26s3 / segment\n                            :name (s26n4 / name\n                                :op1 \"RO\"))\n                        :aspect state\n                        :modal-strength full-affirmative)\n                    :name (s26n5 / name\n                        :op1 \"BA\"))\n                :aspect state\n                :modal-strength full-affirmative)\n            :name (s26n6 / name\n                :op1 \"B\"))\n        :aspect performance\n        :modal-strength partial-affirmative\n        :mode imperative))"
+ },
+ {
+  "uid": "d0107-s004",
+  "doc": "d0107",
+  "number": "5",
+  "token": [
+   "five"
+  ],
+  "text": "The terrorists attacked the five-star Serena Hotel with AK-47 assault rifles, suicide vests, and grenades.",
+  "graph": "(s4a / attack-01\n    :ARG0 (s4t / terrorist\n        :refer-number plural)\n    :ARG1 (s4h / hotel\n        :name (s4n / name\n            :op1 \"Serena\"\n            :op2 \"Hotel\")\n        :mod (s4f / five-star))\n    :instrument (s4a2 / and\n        :op1 (s4r / rifle\n            :mod (s4a3 / assault)\n            :name (s4n2 / name\n                :op1 \"AK-47\")\n            :refer-number plural)\n        :op2 (s4v / vest\n            :mod (s4s / suicide)\n            :refer-number plural)\n        :op3 (s4g / grenade\n            :refer-number plural))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0113-s015",
+  "doc": "d0113",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "Its chair Norbert R\u00f6ttgen said that the in secret sitting committee, controlled by government parties, concluded with two-third majority that there are no indications that the agents aided the U.S. in selecting targets.",
+  "graph": "(s15s / say-01\n    :ARG0 (s15p / person\n        :ARG1-of (s15h / have-org-role-92\n            :ARG2 (s15c / committee\n                :mod (s15s2 / secret)\n                :ARG1-of (s15c2 / control-01\n                    :ARG0 (s15p2 / political-organization\n                        :mod (s15g / government)\n                        :refer-number plural)\n                    :aspect state\n                    :modal-strength full-affirmative))\n            :ARG3 (s15c3 / chair)\n            :aspect state\n            :modal-strength full-affirmative)\n        :name (s15n / name\n            :op1 \"Norbert\"\n            :op2 \"R\u00f6ttgen\"))\n    :ARG1 (s15c4 / conclude-01\n        :ARG0 s15c\n        :ARG1 (s15i / indicate-01\n            :ARG1 (s15a / aid-01\n                :ARG0 (s15a2 / agent\n                    :refer-number plural)\n                :ARG1 (s15s3 / select-01\n                    :ARG0 s15a2\n                    :ARG1 (s15t / target\n                        :refer-number plural)\n                    :aspect performance\n                    :modal-strength neutral-affirmative)\n                :ARG2 (s15c5 / country\n                    :name (s15n2 / name\n                        :op1 \"U.S.\"))\n                :aspect performance\n                :modal-strength neutral-affirmative)\n            :polarity -\n            :aspect process\n            :modal-strength full-negative)\n        :manner (s15m / majority\n            :mod (s15t2 / two-third))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0125-s002",
+  "doc": "d0125",
+  "number": "10",
+  "token": [
+   "ten"
+  ],
+  "text": "They had to come from a goal down to triumph against ten-man Arsenal.",
+  "graph": "(s2c / come-01\n    :ARG1 (s2p / person\n        :refer-person 3rd\n        :refer-number plural)\n    :ARG2 (s2g / goal)\n    :direction (s2d / down)\n    :purpose (s2t / triumph-01\n        :ARG0 s2p\n        :ARG1 (s2o / organization\n            :name (s2n / name\n                :op1 \"Arsenal\")\n            :mod (s2t2 / ten-man))\n        :aspect performance\n        :modal-strength partial-affirmative)\n    :aspect performance\n    :modal-strength partial-affirmative)"
+ },
+ {
+  "uid": "d0154-s009",
+  "doc": "d0154",
+  "number": "4099999.9999999995",
+  "token": [],
+  "text": "It circles Gliese 436 every 2.6 days at a small fraction of the distance between the Sun and Earth, or 4.1 million kilometers (2.6 million miles).",
+  "graph": "(s9o / orbit-01\n    :ARG0 (s9t / thing\n        :refer-person 3rd\n        :refer-number singular)\n    :ARG1 (s9s / star\n        :name (s9n / name\n            :op1 \"Gliese\"\n            :op2 \"436\"))\n    :frequency (s9t2 / temporal-quantity\n        :quant 2.6\n        :unit (s9d / day))\n    :extent (s9o2 / or\n        :op1 (s9d2 / distance-quantity\n            :quant 4100000\n            :unit (s9k / kilometer))\n        :op2 (s9d3 / distance-quantity\n            :quant 2600000\n            :unit (s9m / mile))\n        :mod (s9f / fraction\n            :mod (s9s2 / small)\n            :part-of (s9d4 / distance\n                :source (s9s3 / star\n                    :name (s9n2 / name\n                        :op1 \"Sun\"))\n                :goal (s9p / planet\n                    :name (s9n3 / name\n                        :op1 \"Earth\")))))\n    :aspect habitual\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0159-s003",
+  "doc": "d0159",
+  "number": "4",
+  "token": [
+   "4"
+  ],
+  "text": "Barred by the likes of Agust\u00edn Ga\u00ednza, Rafael Iriondo, Jos\u00e9 Luis Panizo, Venancio and Telmo Zarra, he appeared in only two La Liga games in his first two seasons, but scored in his debut on 9 September 1951, a 4-2 home win against Sporting de Gij\u00f3n.",
+  "graph": "(s3b / but-91\n    :ARG1 (s3a / appear-01\n        :ARG1 (s3p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :medium (s3g / game\n            :mod (s3l / la-liga)\n            :refer-number plural\n            :quant 2)\n        :temporal (s3s / season\n            :possessor s3p\n            :mod (s3f / first)\n            :refer-number plural\n            :quant 2)\n        :cause (s3b2 / bar-01\n            :ARG0 (s3a2 / and\n                :op1 (s3p2 / person\n                    :name (s3n / name\n                        :op1 \"Agust\u00edn\"\n                        :op2 \"Ga\u00ednza\"))\n                :op2 (s3p3 / person\n                    :name (s3n2 / name\n                        :op1 \"Rafael\"\n                        :op2 \"Iriondo\"))\n                :op3 (s3p4 / person\n                    :name (s3n3 / name\n                        :op1 \"Jos\u00e9\"\n                        :op2 \"Luis\"\n                        :op3 \"Panizo\"))\n                :op4 (s3p5 / person\n                    :name (s3n4 / name\n                        :op1 \"Venancio\"))\n                :op5 (s3p6 / person\n                    :name (s3n5 / name\n                        :op1 \"Telmo\"\n                        :op2 \"Zarra\")))\n            :ARG1 s3p\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :ARG2 (s3s2 / score-01\n        :ARG1 s3p\n        :temporal (s3d / debut-01\n            :ARG1 s3p\n            :temporal (s3d2 / date-entity\n                :day 9\n                :month 9\n                :year 1951)\n            :ARG1-of (s3i / identity-91\n                :ARG2 (s3w / win-01\n                    :ARG4 (s3t / team\n                        :name (s3n6 / name\n                            :op1 \"Sporting\"\n                            :op2 \"de\"\n                            :op3 \"Gij\u00f3n\"))\n                    :mod (s3h / home)\n                    :aspect process\n                    :modal-strength full-affirmative)\n                :aspect state\n                :modal-strength full-affirmative)\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0159-s004",
+  "doc": "d0159",
+  "number": "55",
+  "token": [
+   "55"
+  ],
+  "text": "After the arrival of new coach Ferdinand Dau\u010d\u00edk before the start of 1954-55, several veterans began being gradually replaced, and Arieta succeeded Zarra as team top scorer, netting 20 times in 28 matches during the campaign and also winning the Copa del General\u00edsimo against Sevilla FC.",
+  "graph": "(s4a / and\n    :op1 (s4b / begin-02\n        :ARG1 (s4r / replace-01\n            :ARG1 (s4v / veteran\n                :refer-number plural\n                :quant (s4s / several))\n            :manner (s4g / gradual)\n            :aspect process\n            :modal-strength full-affirmative)\n        :temporal (s4a2 / after\n            :op1 (s4a3 / arrive-01\n                :ARG1 (s4p / person\n                    :ARG1-of (s4h / have-org-role-92\n                        :ARG2 (s4t / team)\n                        :ARG3 (s4c / coach)\n                        :aspect state\n                        :modal-strength full-affirmative)\n                    :name (s4n / name\n                        :op1 \"Ferdinand\"\n                        :op2 \"Dau\u010d\u00edk\")\n                    :mod (s4n2 / new))\n                :temporal (s4b2 / before\n                    :op1 (s4s2 / start-01\n                        :ARG1 (s4d / date-entity\n                            :year 1954)\n                        :aspect performance\n                        :modal-strength full-affirmative))\n                :aspect performance\n                :modal-strength full-affirmative))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s4s3 / succeed-02\n        :ARG0 (s4p2 / person\n            :name (s4n3 / name\n                :op1 \"Arieta\"))\n        :ARG1 (s4p3 / person\n            :name (s4n4 / name\n                :op1 \"Zarra\"))\n        :ARG2 (s4s4 / scorer\n            :mod (s4t2 / top)\n            :part-of (s4t3 / team))\n        :manner (s4s5 / score-01\n            :ARG1 s4p2\n            :frequency 20\n            :place (s4m / match\n                :refer-number plural\n                :quant 28)\n            :temporal (s4c2 / campaign)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :manner (s4w / win-01\n            :ARG0 s4p2\n            :ARG1 (s4c3 / competition\n                :name (s4n5 / name\n                    :op1 \"Copa\"\n                    :op2 \"del\"\n                    :op3 \"General\u00edsimo\"))\n            :ARG4 (s4o / organization\n                :name (s4n6 / name\n                    :op1 \"Sevilla\"\n                    :op2 \"FC\"))\n            :mod (s4a4 / also)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0159-s006",
+  "doc": "d0159",
+  "number": "0",
+  "token": [
+   "0"
+  ],
+  "text": "On 29 June 1958, Arieta opened the scoring in the Spanish Cup final, helping defeat hosts Real Madrid 2-0 and winning the second of his third trophies in the tournament.",
+  "graph": "(s6a / and\n    :op1 (s6o / open-02\n        :ARG0 (s6p / person\n            :name (s6n / name\n                :op1 \"Arieta\"))\n        :ARG1 (s6s / score-01\n            :aspect process\n            :modal-strength full-affirmative)\n        :temporal (s6d / date-entity\n            :day 29\n            :month 6\n            :year 1958)\n        :place (s6f / final\n            :mod (s6c / cup\n                :mod (s6c2 / country\n                    :name (s6n2 / name\n                        :op1 \"Spain\"))))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s6h / help-01\n        :ARG0 s6p\n        :ARG1 (s6d2 / defeat-01\n            :ARG0 s6p\n            :ARG1 (s6o2 / organization\n                :name (s6n3 / name\n                    :op1 \"Real\"\n                    :op2 \"Madrid\")\n                :mod (s6h2 / host))\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op3 (s6w / win-01\n        :ARG0 s6p\n        :ARG1 (s6t / trophy\n            :ord (s6o3 / ordinal-entity\n                :value 2)\n            :part-of (s6t2 / trophy\n                :possessor s6p\n                :refer-number plural\n                :quant 3))\n        :place s6c\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0159-s009",
+  "doc": "d0159",
+  "number": "1",
+  "token": [
+   "1"
+  ],
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph": "(s9a / and\n    :op1 (s9d / debut-01\n        :ARG1 (s9p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :temporal (s9d2 / date-entity\n            :day 17\n            :month 3)\n        :manner (s9d3 / defeat-01\n            :ARG0 (s9c / country\n                :name (s9n / name\n                    :op1 \"France\"))\n            :ARG1 s9p\n            :place (s9h / human-settlement\n                :name (s9n2 / name\n                    :op1 \"Madrid\"))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect process\n        :modal-strength full-affirmative)\n    :op2 (s9s / score-01\n        :ARG1 s9p\n        :temporal (s9a2 / appear-01\n            :ARG1 s9p\n            :mod (s9f / following)\n            :refer-number plural\n            :quant 2\n            :aspect process\n            :modal-strength full-affirmative)\n        :place (s9a3 / and\n            :op1 (s9c2 / country\n                :name (s9n3 / name\n                    :op1 \"Switzerland\"))\n            :op2 (s9c3 / country\n                :name (s9n4 / name\n                    :op1 \"England\")))\n        :place (s9s2 / stadium\n            :name (s9n5 / name\n                :op1 \"Wembley\"\n                :op2 \"Stadium\"))\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0159-s009",
+  "doc": "d0159",
+  "number": "0",
+  "token": [
+   "0"
+  ],
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph": "(s9a / and\n    :op1 (s9d / debut-01\n        :ARG1 (s9p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :temporal (s9d2 / date-entity\n            :day 17\n            :month 3)\n        :manner (s9d3 / defeat-01\n            :ARG0 (s9c / country\n                :name (s9n / name\n                    :op1 \"France\"))\n            :ARG1 s9p\n            :place (s9h / human-settlement\n                :name (s9n2 / name\n                    :op1 \"Madrid\"))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect process\n        :modal-strength full-affirmative)\n    :op2 (s9s / score-01\n        :ARG1 s9p\n        :temporal (s9a2 / appear-01\n            :ARG1 s9p\n            :mod (s9f / following)\n            :refer-number plural\n            :quant 2\n            :aspect process\n            :modal-strength full-affirmative)\n        :place (s9a3 / and\n            :op1 (s9c2 / country\n                :name (s9n3 / name\n                    :op1 \"Switzerland\"))\n            :op2 (s9c3 / country\n                :name (s9n4 / name\n                    :op1 \"England\")))\n        :place (s9s2 / stadium\n            :name (s9n5 / name\n                :op1 \"Wembley\"\n                :op2 \"Stadium\"))\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0159-s009",
+  "doc": "d0159",
+  "number": "4",
+  "token": [
+   "4"
+  ],
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph": "(s9a / and\n    :op1 (s9d / debut-01\n        :ARG1 (s9p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :temporal (s9d2 / date-entity\n            :day 17\n            :month 3)\n        :manner (s9d3 / defeat-01\n            :ARG0 (s9c / country\n                :name (s9n / name\n                    :op1 \"France\"))\n            :ARG1 s9p\n            :place (s9h / human-settlement\n                :name (s9n2 / name\n                    :op1 \"Madrid\"))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect process\n        :modal-strength full-affirmative)\n    :op2 (s9s / score-01\n        :ARG1 s9p\n        :temporal (s9a2 / appear-01\n            :ARG1 s9p\n            :mod (s9f / following)\n            :refer-number plural\n            :quant 2\n            :aspect process\n            :modal-strength full-affirmative)\n        :place (s9a3 / and\n            :op1 (s9c2 / country\n                :name (s9n3 / name\n                    :op1 \"Switzerland\"))\n            :op2 (s9c3 / country\n                :name (s9n4 / name\n                    :op1 \"England\")))\n        :place (s9s2 / stadium\n            :name (s9n5 / name\n                :op1 \"Wembley\"\n                :op2 \"Stadium\"))\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0163-s009",
+  "doc": "d0163",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "Instead of a one-man project, promotional material showcased the project as a fleshed out group.",
+  "graph": "(s9s / showcase-01\n    :ARG0 (s9m / material\n        :mod (s9p / promotional))\n    :ARG1 (s9p2 / project)\n    :manner (s9g / group\n        :ARG1-of (s9f / flesh_out-01\n            :aspect state\n            :modal-strength full-affirmative))\n    :mod (s9i / instead-of\n        :op1 (s9p3 / project\n            :mod (s9o / one-man)))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0163-s014",
+  "doc": "d0163",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "Live, Der Blutharsch started as a one-man electronic music show.",
+  "graph": "(s14s / start-01\n    :ARG1 (s14h / have-role-91\n        :ARG1 (s14o / organization\n            :name (s14n / name\n                :op1 \"Der\"\n                :op2 \"Blutharsch\"))\n        :ARG3 (s14s2 / show-04\n            :mod (s14o2 / one-man)\n            :mod (s14m / music\n                :mod (s14e / electronic))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect state\n        :modal-strength full-affirmative)\n    :manner (s14l / live)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0181-s012",
+  "doc": "d0181",
+  "number": "15",
+  "token": [
+   "15"
+  ],
+  "text": "Keep the room temperature between 60 and 67 degrees Fahrenheit (15-19 degrees Celsius) for optimal comfort.",
+  "graph": "(s12k / keep-04\n    :ARG0 (s12p / person\n        :refer-person 2nd\n        :refer-number singular)\n    :ARG1 (s12t / temperature\n        :mod (s12r / room))\n    :ARG2 (s12t2 / temperature-quantity\n        :quant (s12r2 / range\n            :op1 60\n            :op2 67)\n        :unit (s12f / fahrenheit))\n    :purpose (s12c / comfort-01\n        :mod (s12o / optimal)\n        :aspect process\n        :modal-strength partial-affirmative)\n    :aspect performance\n    :modal-strength partial-affirmative\n    :mode imperative)"
+ },
+ {
+  "uid": "d0181-s012",
+  "doc": "d0181",
+  "number": "19",
+  "token": [
+   "19"
+  ],
+  "text": "Keep the room temperature between 60 and 67 degrees Fahrenheit (15-19 degrees Celsius) for optimal comfort.",
+  "graph": "(s12k / keep-04\n    :ARG0 (s12p / person\n        :refer-person 2nd\n        :refer-number singular)\n    :ARG1 (s12t / temperature\n        :mod (s12r / room))\n    :ARG2 (s12t2 / temperature-quantity\n        :quant (s12r2 / range\n            :op1 60\n            :op2 67)\n        :unit (s12f / fahrenheit))\n    :purpose (s12c / comfort-01\n        :mod (s12o / optimal)\n        :aspect process\n        :modal-strength partial-affirmative)\n    :aspect performance\n    :modal-strength partial-affirmative\n    :mode imperative)"
+ },
+ {
+  "uid": "d0193-s029",
+  "doc": "d0193",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "In fact the bulk of the project is about the heritage and conservation and the mural is just one part of it, and the most visible because of its situation,\" Mr Whyatt later added.",
+  "graph": "(s29a / add-01\n    :ARG0 (s29p / person\n        :name (s29n / name\n            :op1 \"Whyatt\"))\n    :ARG1 (s29a2 / and\n        :op1 (s29i / identity-91\n            :ARG1 (s29b / bulk\n                :part-of (s29p2 / project))\n            :ARG2 (s29a3 / and\n                :op1 (s29h / heritage)\n                :op2 (s29c / conserve-01\n                    :ARG1 s29h\n                    :aspect process\n                    :modal-strength full-affirmative))\n            :aspect state\n            :modal-strength full-affirmative)\n        :op2 (s29i2 / identity-91\n            :ARG1 (s29m / mural)\n            :ARG2 (s29p3 / part\n                :part-of s29p2\n                :ARG1-of (s29h2 / have-degree-91\n                    :ARG2 (s29v / visible)\n                    :ARG3 (s29m2 / most)\n                    :cause (s29s / situation\n                        :possessor s29m)\n                    :aspect state\n                    :modal-strength full-affirmative))\n            :aspect state\n            :modal-strength full-affirmative))\n    :temporal (s29l / later)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0193-s030",
+  "doc": "d0193",
+  "number": "7.3",
+  "token": [
+   "7.30"
+  ],
+  "text": "There will be a public meeting about the heritage and mural project at 7.30 pm tomorrow (Tuesday), at the Neighbourhood Centre, 39 Tottenham Street.",
+  "graph": "(s30e / exist-91\n    :ARG2 (s30m / meet-03\n        :mod (s30p / public)\n        :temporal (s30d / date-entity\n            :mod (s30t / tomorrow)\n            :weekday (s30t2 / tuesday)\n            :time \"19:30\")\n        :place (s30l / location\n            :name (s30n / name\n                :op1 \"Neighbourhood\"\n                :op2 \"Centre\")\n            :place (s30s / street\n                :name (s30n2 / name\n                    :op1 \"Tottenham\"\n                    :op2 \"Street\")\n                :quant 39))\n        :topic (s30p2 / project\n            :mod (s30a / and\n                :op1 (s30h / heritage)\n                :op2 (s30m2 / mural)))\n        :aspect process\n        :modal-strength full-affirmative)\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0201-s010",
+  "doc": "d0201",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "Familiarize yourself with these policy forms to determine which one suits your situation best.",
+  "graph": "(s10f / familiarize-01\n    :ARG0 (s10p / person\n        :ARG1-of s10f\n        :refer-person 2nd\n        :refer-number singular)\n    :ARG2 (s10f2 / form\n        :mod (s10p2 / policy)\n        :mod (s10t / this)\n        :refer-number plural)\n    :purpose (s10d / determine-01\n        :ARG0 s10p\n        :ARG1 (s10s / suit-01\n            :ARG1 s10f2\n            :ARG2 (s10s2 / situation\n                :possessor s10p)\n            :manner (s10h / have-degree-91\n                :ARG2 (s10g / good)\n                :ARG3 (s10m / most)\n                :aspect state\n                :modal-strength full-affirmative)\n            :aspect state\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength partial-affirmative)\n    :aspect performance\n    :modal-strength partial-affirmative\n    :mode imperative)"
+ },
+ {
+  "uid": "d0202-s011",
+  "doc": "d0202",
+  "number": "1",
+  "token": [
+   "1"
+  ],
+  "text": "The Reuters news agency reports that, at their height, the losses cause equity values to lose $1 trillion.",
+  "graph": "(s11r / report-01\n    :ARG0 (s11o / organization\n        :name (s11n / name\n            :op1 \"Reuters\")\n        :mod (s11n2 / news))\n    :ARG1 (s11c / cause-01\n        :ARG0 (s11l / lose-01\n            :refer-number plural\n            :aspect process\n            :modal-strength full-affirmative)\n        :ARG1 (s11l2 / lose-01\n            :ARG1 (s11v / value\n                :mod (s11e / equity)\n                :refer-number plural)\n            :ARG2 (s11m / monetary-quantity\n                :unit (s11d / dollar)\n                :quant 1000000000000)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :temporal (s11h / height\n            :possessor s11l)\n        :aspect state\n        :modal-strength full-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0202-s018",
+  "doc": "d0202",
+  "number": "2.4",
+  "token": [
+   "2.40"
+  ],
+  "text": "Nasdaq, meanwhile, says that all trades of stocks at prices 60% higher or lower than the preceding price at or around 2.40 PM \"or immediately prior\" are to be cancelled; it noted that it coordinated its move with the other exchanges.",
+  "graph": "(s18a / and\n    :op1 (s18s / say-01\n        :ARG0 (s18o / organization\n            :name (s18n / name\n                :op1 \"Nasdaq\"))\n        :ARG1 (s18c / cancel-01\n            :ARG1 (s18t / trade-01\n                :ARG1 (s18s2 / stock\n                    :refer-number plural)\n                :ARG3 (s18p / price\n                    :ARG1-of (s18h / have-degree-91\n                        :ARG2 (s18o2 / or\n                            :op1 (s18h2 / high)\n                            :op2 (s18l / low))\n                        :ARG3 (s18p2 / percentage-entity\n                            :value 60)\n                        :ARG4 (s18p3 / price\n                            :ARG1-of (s18p4 / precede-01\n                                :ARG2 s18p\n                                :aspect state\n                                :modal-strength full-affirmative))\n                        :aspect state\n                        :modal-strength full-affirmative))\n                :temporal (s18o3 / or\n                    :op1 (s18a2 / approximately\n                        :op1 (s18d / date-entity\n                            :time \"14:40\"))\n                    :op2 (s18b / before\n                        :mod (s18i / immediate)\n                        :op1 s18d))\n                :quant (s18a3 / all)\n                :aspect process\n                :modal-strength full-affirmative)\n            :aspect performance\n            :modal-strength partial-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s18n2 / note-01\n        :ARG0 s18o\n        :ARG1 (s18c2 / coordinate-01\n            :ARG0 s18o\n            :ARG1 (s18m / move-02\n                :ARG0 s18o\n                :aspect process\n                :modal-strength full-affirmative)\n            :ARG2 (s18e / exchange\n                :mod (s18o4 / other)\n                :refer-number plural)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0214-s014",
+  "doc": "d0214",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "However, one fateful day, the unexpected happened - little Lily accidentally pressed too hard on the 'Balance' button, causing the machine to malfunction.",
+  "graph": "(s14h / happen-01\n    :ARG1 (s14m / malfunction-01\n        :ARG0 (s14m2 / machine)\n        :cause (s14p / press-01\n            :ARG0 (s14p2 / person\n                :name (s14n / name\n                    :op1 \"Lily\")\n                :mod (s14l / little))\n            :ARG1 (s14b / button\n                :name (s14n2 / name\n                    :op1 \"Balance\"))\n            :mod (s14a / accidental)\n            :manner (s14h2 / hard\n                :degree intensifier)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :mod (s14u / unexpected)\n    :temporal (s14d / day\n        :mod (s14f / fateful))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0217-s001",
+  "doc": "d0217",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "In a bustling town called Lexiconville, lived two best friends - Fiona, who loved reading books, and Benny, who was always curious about how things worked.",
+  "graph": "(s1l / live-01\n    :ARG0 (s1a / and\n        :op1 (s1p / person\n            :ARG0-of (s1l2 / love-01\n                :ARG1 (s1r / read-01\n                    :ARG0 s1p\n                    :ARG1 (s1b / book\n                        :refer-number plural)\n                    :aspect activity\n                    :modal-strength full-affirmative)\n                :aspect state\n                :modal-strength full-affirmative)\n            :name (s1n / name\n                :op1 \"Fiona\"))\n        :op2 (s1p2 / person\n            :ARG1-of (s1h / have-rel-role-92\n                :ARG2 s1p\n                :ARG3 (s1f / friend\n                    :mod (s1b2 / best))\n                :aspect state\n                :modal-strength full-affirmative)\n            :ARG1-of (s1c / curious-01\n                :ARG0 (s1w / work-09\n                    :ARG1 (s1t / thing\n                        :refer-number plural)\n                    :aspect habitual\n                    :modal-strength full-affirmative)\n                :frequency (s1a2 / always)\n                :aspect habitual\n                :modal-strength full-affirmative)\n            :name (s1n2 / name\n                :op1 \"Benny\")))\n    :place (s1h2 / human-settlement\n        :name (s1n3 / name\n            :op1 \"Lexiconville\")\n        :mod (s1b3 / bustling))\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0232-s007",
+  "doc": "d0232",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "Following the vote, a United States Department of State spokesperson, Morgan Ortagus, indicated the United States was disappointed by the Parliament's decision: \"While we await further clarification on the legal nature and impact of today's resolution,\" he said, \"we strongly urge Iraqi leaders to reconsider the importance of the ongoing economic and security relationship between the two countries and the continued presence of the Global Coalition to Defeat ISIS\".",
+  "graph": "(s7a / and\n    :op1 (s7i / indicate-01\n        :ARG0 (s7p / person\n            :ARG1-of (s7h / have-org-role-92\n                :ARG2 (s7g / government-organization\n                    :name (s7n / name\n                        :op1 \"United\"\n                        :op2 \"States\"\n                        :op3 \"Department\"\n                        :op4 \"of\"\n                        :op5 \"State\"))\n                :ARG3 (s7s / spokesperson)\n                :aspect state\n                :modal-strength full-affirmative)\n            :name (s7n2 / name\n                :op1 \"Morgan\"\n                :op2 \"Ortagus\"))\n        :ARG1 (s7d / disappoint-01\n            :ARG0 (s7d2 / decide-01\n                :ARG0 (s7g2 / government-organization\n                    :name (s7n3 / name\n                        :op1 \"Parliament\"))\n                :aspect process\n                :modal-strength full-affirmative)\n            :ARG1 (s7c / country\n                :name (s7n4 / name\n                    :op1 \"United\"\n                    :op2 \"States\"))\n            :aspect state\n            :modal-strength full-affirmative)\n        :temporal (s7a2 / after\n            :op1 (s7v / vote-01\n                :aspect process\n                :modal-strength full-affirmative))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s7s2 / say-01\n        :ARG0 s7p\n        :ARG1 (s7u / urge-01\n            :ARG0 (s7p2 / person\n                :refer-person 1st\n                :refer-number plural)\n            :ARG1 (s7l / leader\n                :mod (s7c2 / country\n                    :name (s7n5 / name\n                        :op1 \"Iraq\"))\n                :refer-number plural)\n            :ARG2 (s7r / reconsider-01\n                :ARG0 s7l\n                :ARG1 (s7i2 / important-01\n                    :ARG1 (s7a3 / and\n                        :op1 (s7r2 / relationship\n                            :mod (s7o / ongoing)\n                            :mod (s7a4 / and\n                                :op1 (s7e / economic)\n                                :op2 (s7s3 / security))\n                            :group (s7a5 / and\n                                :op1 (s7c3 / country\n                                    :name (s7n6 / name\n                                        :op1 \"United\"\n                                        :op2 \"States\"))\n                                :op2 (s7c4 / country\n                                    :name (s7n7 / name\n                                        :op1 \"Iraq\"))))\n                        :op2 (s7p3 / presence\n                            :ARG1-of (s7c5 / continue-01\n                                :aspect state\n                                :modal-strength full-affirmative)\n                            :mod (s7c6 / coalition\n                                :name (s7n8 / name\n                                    :op1 \"Global\"\n                                    :op2 \"Coalition\"\n                                    :op3 \"to\"\n                                    :op4 \"Defeat\"\n                                    :op5 \"ISIS\"))))\n                    :aspect state\n                    :modal-strength full-affirmative)\n                :aspect performance\n                :modal-strength full-affirmative)\n            :degree intensifier\n            :temporal (s7a6 / await-01\n                :ARG1 s7p2\n                :ARG2 (s7c7 / clarify-10\n                    :ARG1 (s7a7 / and\n                        :op1 (s7n9 / nature\n                            :mod (s7l2 / legal)\n                            :part-of (s7r3 / resolve-02\n                                :temporal (s7t / today)\n                                :aspect process\n                                :modal-strength full-affirmative))\n                        :op2 (s7i3 / impact\n                            :possessor s7r3))\n                    :mod (s7f / further)\n                    :aspect process\n                    :modal-strength full-affirmative)\n                :aspect activity\n                :modal-strength full-affirmative)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0238-s001",
+  "doc": "d0238",
+  "number": "87",
+  "token": [
+   "87"
+  ],
+  "text": "For the 1986-87 season, Norwich City F.C. competed in Football League Division One, following their promotion from Division Two the previous season.",
+  "graph": "(s1c / compete-01\n    :ARG0 (s1o / organization\n        :name (s1n / name\n            :op1 \"Norwich\"\n            :op2 \"City\"\n            :op3 \"F.C.\"))\n    :place (s1o2 / organization\n        :name (s1n2 / name\n            :op1 \"Football\"\n            :op2 \"League\"\n            :op3 \"Division\"\n            :op4 \"One\"))\n    :temporal (s1s / season\n        :temporal (s1r / range\n            :op1 (s1d / date-entity\n                :year 1986)\n            :op2 (s1d2 / date-entity\n                :year 1987)))\n    :temporal (s1a / after\n        :op1 (s1p / promote-01\n            :ARG1 s1o\n            :ARG3 (s1o3 / organization\n                :name (s1n3 / name\n                    :op1 \"Division\"\n                    :op2 \"Two\"))\n            :temporal (s1s2 / season\n                :mod (s1p2 / previous))\n            :aspect process\n            :modal-strength full-affirmative))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0238-s007",
+  "doc": "d0238",
+  "number": "76",
+  "token": [
+   "76"
+  ],
+  "text": "This was Norwich's highest league finish to that point by some distance, beating the tenth-place finish in 1975-76, and would remain so until they finished fourth in 1988-89.",
+  "graph": "(s7a / and\n    :op1 (s7f / finish-07\n        :ARG0 (s7s / sports-organization\n            :name (s7n / name\n                :op1 \"Norwich\"))\n        :ARG1 (s7l / league)\n        :mod (s7h / highest)\n        :temporal (s7u / until\n            :op1 (s7p / point))\n        :extent (s7d / distance\n            :quant (s7s2 / some))\n        :aspect process\n        :modal-strength full-affirmative)\n    :op2 (s7b / beat-03\n        :ARG0 s7f\n        :ARG1 (s7f2 / finish-07\n            :ARG2 (s7p2 / place\n                :ord (s7o / ordinal-entity\n                    :value 10))\n            :temporal (s7r / range\n                :op1 (s7d2 / date-entity\n                    :year 1975)\n                :op2 (s7d3 / date-entity\n                    :year 1976))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op3 (s7r2 / remain-01\n        :ARG1 s7f\n        :temporal (s7u2 / until\n            :op1 (s7f3 / finish-07\n                :ARG0 s7s\n                :ARG2 (s7p3 / place\n                    :ord (s7o2 / ordinal-entity\n                        :value 4))\n                :temporal (s7r3 / range\n                    :op1 (s7d4 / date-entity\n                        :year 1988)\n                    :op2 (s7d5 / date-entity\n                        :year 1989))\n                :aspect performance\n                :modal-strength full-affirmative))\n        :aspect state\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0238-s007",
+  "doc": "d0238",
+  "number": "89",
+  "token": [
+   "89"
+  ],
+  "text": "This was Norwich's highest league finish to that point by some distance, beating the tenth-place finish in 1975-76, and would remain so until they finished fourth in 1988-89.",
+  "graph": "(s7a / and\n    :op1 (s7f / finish-07\n        :ARG0 (s7s / sports-organization\n            :name (s7n / name\n                :op1 \"Norwich\"))\n        :ARG1 (s7l / league)\n        :mod (s7h / highest)\n        :temporal (s7u / until\n            :op1 (s7p / point))\n        :extent (s7d / distance\n            :quant (s7s2 / some))\n        :aspect process\n        :modal-strength full-affirmative)\n    :op2 (s7b / beat-03\n        :ARG0 s7f\n        :ARG1 (s7f2 / finish-07\n            :ARG2 (s7p2 / place\n                :ord (s7o / ordinal-entity\n                    :value 10))\n            :temporal (s7r / range\n                :op1 (s7d2 / date-entity\n                    :year 1975)\n                :op2 (s7d3 / date-entity\n                    :year 1976))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op3 (s7r2 / remain-01\n        :ARG1 s7f\n        :temporal (s7u2 / until\n            :op1 (s7f3 / finish-07\n                :ARG0 s7s\n                :ARG2 (s7p3 / place\n                    :ord (s7o2 / ordinal-entity\n                        :value 4))\n                :temporal (s7r3 / range\n                    :op1 (s7d4 / date-entity\n                        :year 1988)\n                    :op2 (s7d5 / date-entity\n                        :year 1989))\n                :aspect performance\n                :modal-strength full-affirmative))\n        :aspect state\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0240-s005",
+  "doc": "d0240",
+  "number": "58",
+  "token": [
+   "58"
+  ],
+  "text": "In US, he worked at Rensselaer Polytechnic Institute as a graduate teaching assistant (1956-58), at EBSCO Information Services as a junior engineer (1957), at IBM and as Engineer (1958-59), at University of Michigan as a research engineer (1959-63), at Litton Industries as a senior engineer (1963-66) and also had a short stint at University of California Extension Service as a part-time teacher.",
+  "graph": "(s5a / and\n    :place (s5c / country\n        :name (s5n / name\n            :op1 \"US\"))\n    :op1 (s5w / work-01\n        :ARG0 (s5p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :ARG1 (s5a2 / assistant\n            :mod (s5g / graduate)\n            :mod (s5t / teach-01\n                :aspect process\n                :modal-strength full-affirmative))\n        :ARG2 (s5a3 / academic-organization\n            :name (s5n2 / name\n                :op1 \"Rensselaer\"\n                :op2 \"Polytechnic\"\n                :op3 \"Institute\"))\n        :temporal (s5r / range\n            :op1 (s5d / date-entity\n                :year 1956)\n            :op2 (s5d2 / date-entity\n                :year 1958))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s5w2 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e / engineer\n            :mod (s5j / junior))\n        :ARG2 (s5c2 / company\n            :name (s5n3 / name\n                :op1 \"EBSCO\"\n                :op2 \"Information\"\n                :op3 \"Services\"))\n        :temporal (s5d3 / date-entity\n            :year 1957)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op3 (s5w3 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e2 / engineer)\n        :ARG2 (s5c3 / company\n            :name (s5n4 / name\n                :op1 \"IBM\"))\n        :temporal (s5r2 / range\n            :op1 (s5d4 / date-entity\n                :year 1958)\n            :op2 (s5d5 / date-entity\n                :year 1959))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op4 (s5w4 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e3 / engineer\n            :mod (s5r3 / research))\n        :ARG2 (s5a4 / academic-organization\n            :name (s5n5 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"Michigan\"))\n        :temporal (s5r4 / range\n            :op1 (s5d6 / date-entity\n                :year 1959)\n            :op2 (s5d7 / date-entity\n                :year 1963))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op5 (s5w5 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e4 / engineer\n            :mod (s5s / senior))\n        :ARG2 (s5c4 / company\n            :name (s5n6 / name\n                :op1 \"Litton\"\n                :op2 \"Industries\"))\n        :temporal (s5r5 / range\n            :op1 (s5d8 / date-entity\n                :year 1963)\n            :op2 (s5d9 / date-entity\n                :year 1966))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op6 (s5w6 / work-01\n        :ARG0 s5p\n        :ARG1 (s5t2 / teacher\n            :mod (s5p2 / part-time))\n        :ARG2 (s5a5 / academic-organization\n            :name (s5n7 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"California\"\n                :op4 \"Extension\"\n                :op5 \"Service\"))\n        :mod (s5s2 / short)\n        :mod (s5a6 / also)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0240-s005",
+  "doc": "d0240",
+  "number": "59",
+  "token": [
+   "59"
+  ],
+  "text": "In US, he worked at Rensselaer Polytechnic Institute as a graduate teaching assistant (1956-58), at EBSCO Information Services as a junior engineer (1957), at IBM and as Engineer (1958-59), at University of Michigan as a research engineer (1959-63), at Litton Industries as a senior engineer (1963-66) and also had a short stint at University of California Extension Service as a part-time teacher.",
+  "graph": "(s5a / and\n    :place (s5c / country\n        :name (s5n / name\n            :op1 \"US\"))\n    :op1 (s5w / work-01\n        :ARG0 (s5p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :ARG1 (s5a2 / assistant\n            :mod (s5g / graduate)\n            :mod (s5t / teach-01\n                :aspect process\n                :modal-strength full-affirmative))\n        :ARG2 (s5a3 / academic-organization\n            :name (s5n2 / name\n                :op1 \"Rensselaer\"\n                :op2 \"Polytechnic\"\n                :op3 \"Institute\"))\n        :temporal (s5r / range\n            :op1 (s5d / date-entity\n                :year 1956)\n            :op2 (s5d2 / date-entity\n                :year 1958))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s5w2 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e / engineer\n            :mod (s5j / junior))\n        :ARG2 (s5c2 / company\n            :name (s5n3 / name\n                :op1 \"EBSCO\"\n                :op2 \"Information\"\n                :op3 \"Services\"))\n        :temporal (s5d3 / date-entity\n            :year 1957)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op3 (s5w3 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e2 / engineer)\n        :ARG2 (s5c3 / company\n            :name (s5n4 / name\n                :op1 \"IBM\"))\n        :temporal (s5r2 / range\n            :op1 (s5d4 / date-entity\n                :year 1958)\n            :op2 (s5d5 / date-entity\n                :year 1959))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op4 (s5w4 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e3 / engineer\n            :mod (s5r3 / research))\n        :ARG2 (s5a4 / academic-organization\n            :name (s5n5 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"Michigan\"))\n        :temporal (s5r4 / range\n            :op1 (s5d6 / date-entity\n                :year 1959)\n            :op2 (s5d7 / date-entity\n                :year 1963))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op5 (s5w5 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e4 / engineer\n            :mod (s5s / senior))\n        :ARG2 (s5c4 / company\n            :name (s5n6 / name\n                :op1 \"Litton\"\n                :op2 \"Industries\"))\n        :temporal (s5r5 / range\n            :op1 (s5d8 / date-entity\n                :year 1963)\n            :op2 (s5d9 / date-entity\n                :year 1966))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op6 (s5w6 / work-01\n        :ARG0 s5p\n        :ARG1 (s5t2 / teacher\n            :mod (s5p2 / part-time))\n        :ARG2 (s5a5 / academic-organization\n            :name (s5n7 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"California\"\n                :op4 \"Extension\"\n                :op5 \"Service\"))\n        :mod (s5s2 / short)\n        :mod (s5a6 / also)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0240-s005",
+  "doc": "d0240",
+  "number": "63",
+  "token": [
+   "63"
+  ],
+  "text": "In US, he worked at Rensselaer Polytechnic Institute as a graduate teaching assistant (1956-58), at EBSCO Information Services as a junior engineer (1957), at IBM and as Engineer (1958-59), at University of Michigan as a research engineer (1959-63), at Litton Industries as a senior engineer (1963-66) and also had a short stint at University of California Extension Service as a part-time teacher.",
+  "graph": "(s5a / and\n    :place (s5c / country\n        :name (s5n / name\n            :op1 \"US\"))\n    :op1 (s5w / work-01\n        :ARG0 (s5p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :ARG1 (s5a2 / assistant\n            :mod (s5g / graduate)\n            :mod (s5t / teach-01\n                :aspect process\n                :modal-strength full-affirmative))\n        :ARG2 (s5a3 / academic-organization\n            :name (s5n2 / name\n                :op1 \"Rensselaer\"\n                :op2 \"Polytechnic\"\n                :op3 \"Institute\"))\n        :temporal (s5r / range\n            :op1 (s5d / date-entity\n                :year 1956)\n            :op2 (s5d2 / date-entity\n                :year 1958))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s5w2 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e / engineer\n            :mod (s5j / junior))\n        :ARG2 (s5c2 / company\n            :name (s5n3 / name\n                :op1 \"EBSCO\"\n                :op2 \"Information\"\n                :op3 \"Services\"))\n        :temporal (s5d3 / date-entity\n            :year 1957)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op3 (s5w3 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e2 / engineer)\n        :ARG2 (s5c3 / company\n            :name (s5n4 / name\n                :op1 \"IBM\"))\n        :temporal (s5r2 / range\n            :op1 (s5d4 / date-entity\n                :year 1958)\n            :op2 (s5d5 / date-entity\n                :year 1959))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op4 (s5w4 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e3 / engineer\n            :mod (s5r3 / research))\n        :ARG2 (s5a4 / academic-organization\n            :name (s5n5 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"Michigan\"))\n        :temporal (s5r4 / range\n            :op1 (s5d6 / date-entity\n                :year 1959)\n            :op2 (s5d7 / date-entity\n                :year 1963))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op5 (s5w5 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e4 / engineer\n            :mod (s5s / senior))\n        :ARG2 (s5c4 / company\n            :name (s5n6 / name\n                :op1 \"Litton\"\n                :op2 \"Industries\"))\n        :temporal (s5r5 / range\n            :op1 (s5d8 / date-entity\n                :year 1963)\n            :op2 (s5d9 / date-entity\n                :year 1966))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op6 (s5w6 / work-01\n        :ARG0 s5p\n        :ARG1 (s5t2 / teacher\n            :mod (s5p2 / part-time))\n        :ARG2 (s5a5 / academic-organization\n            :name (s5n7 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"California\"\n                :op4 \"Extension\"\n                :op5 \"Service\"))\n        :mod (s5s2 / short)\n        :mod (s5a6 / also)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0240-s005",
+  "doc": "d0240",
+  "number": "66",
+  "token": [
+   "66"
+  ],
+  "text": "In US, he worked at Rensselaer Polytechnic Institute as a graduate teaching assistant (1956-58), at EBSCO Information Services as a junior engineer (1957), at IBM and as Engineer (1958-59), at University of Michigan as a research engineer (1959-63), at Litton Industries as a senior engineer (1963-66) and also had a short stint at University of California Extension Service as a part-time teacher.",
+  "graph": "(s5a / and\n    :place (s5c / country\n        :name (s5n / name\n            :op1 \"US\"))\n    :op1 (s5w / work-01\n        :ARG0 (s5p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :ARG1 (s5a2 / assistant\n            :mod (s5g / graduate)\n            :mod (s5t / teach-01\n                :aspect process\n                :modal-strength full-affirmative))\n        :ARG2 (s5a3 / academic-organization\n            :name (s5n2 / name\n                :op1 \"Rensselaer\"\n                :op2 \"Polytechnic\"\n                :op3 \"Institute\"))\n        :temporal (s5r / range\n            :op1 (s5d / date-entity\n                :year 1956)\n            :op2 (s5d2 / date-entity\n                :year 1958))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s5w2 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e / engineer\n            :mod (s5j / junior))\n        :ARG2 (s5c2 / company\n            :name (s5n3 / name\n                :op1 \"EBSCO\"\n                :op2 \"Information\"\n                :op3 \"Services\"))\n        :temporal (s5d3 / date-entity\n            :year 1957)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op3 (s5w3 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e2 / engineer)\n        :ARG2 (s5c3 / company\n            :name (s5n4 / name\n                :op1 \"IBM\"))\n        :temporal (s5r2 / range\n            :op1 (s5d4 / date-entity\n                :year 1958)\n            :op2 (s5d5 / date-entity\n                :year 1959))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op4 (s5w4 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e3 / engineer\n            :mod (s5r3 / research))\n        :ARG2 (s5a4 / academic-organization\n            :name (s5n5 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"Michigan\"))\n        :temporal (s5r4 / range\n            :op1 (s5d6 / date-entity\n                :year 1959)\n            :op2 (s5d7 / date-entity\n                :year 1963))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op5 (s5w5 / work-01\n        :ARG0 s5p\n        :ARG1 (s5e4 / engineer\n            :mod (s5s / senior))\n        :ARG2 (s5c4 / company\n            :name (s5n6 / name\n                :op1 \"Litton\"\n                :op2 \"Industries\"))\n        :temporal (s5r5 / range\n            :op1 (s5d8 / date-entity\n                :year 1963)\n            :op2 (s5d9 / date-entity\n                :year 1966))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op6 (s5w6 / work-01\n        :ARG0 s5p\n        :ARG1 (s5t2 / teacher\n            :mod (s5p2 / part-time))\n        :ARG2 (s5a5 / academic-organization\n            :name (s5n7 / name\n                :op1 \"University\"\n                :op2 \"of\"\n                :op3 \"California\"\n                :op4 \"Extension\"\n                :op5 \"Service\"))\n        :mod (s5s2 / short)\n        :mod (s5a6 / also)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0247-s011",
+  "doc": "d0247",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "However, when President Yushchenko was sworn in during the Orange Revolution last year, the two countries gradually improved ties, especially since B\u0103sescu focussed more on the Black Sea region than his predecessor, Ion Illiescu, and said that Romania and Ukraine would try to reach an agreement on their problems without going to international courts.",
+  "graph": "(s11a / and\n    :op1 (s11i / improve-01\n        :ARG0 (s11a2 / and\n            :op1 (s11c / country\n                :name (s11n / name\n                    :op1 \"Romania\"))\n            :op2 (s11c2 / country\n                :name (s11n2 / name\n                    :op1 \"Ukraine\")))\n        :ARG1 (s11t / tie\n            :refer-number plural)\n        :manner (s11g / gradual)\n        :temporal (s11s / swear-07\n            :ARG1 (s11p / person\n                :name (s11n3 / name\n                    :op1 \"Yushchenko\"))\n            :ARG2 (s11p2 / president)\n            :temporal (s11d / during\n                :op1 (s11r / revolution\n                    :name (s11n4 / name\n                        :op1 \"Orange\"\n                        :op2 \"Revolution\")\n                    :temporal (s11y / year\n                        :mod (s11l / last))))\n            :aspect performance\n            :modal-strength full-affirmative)\n        :temporal (s11s2 / since\n            :op1 (s11f / focus-01\n                :ARG0 (s11p3 / person\n                    :name (s11n5 / name\n                        :op1 \"B\u0103sescu\"))\n                :ARG1 (s11r2 / region\n                    :mod (s11b / black-sea))\n                :ARG1-of (s11h / have-degree-91\n                    :ARG3 more\n                    :ARG4 (s11p4 / person\n                        :name (s11n6 / name\n                            :op1 \"Ion\"\n                            :op2 \"Illiescu\")\n                        :ARG1-of (s11h2 / have-rel-role-92\n                            :ARG2 s11p3\n                            :ARG3 (s11p5 / predecessor)\n                            :aspect state\n                            :modal-strength full-affirmative))\n                    :aspect state\n                    :modal-strength full-affirmative)\n                :aspect performance\n                :modal-strength full-affirmative))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s11s3 / say-01\n        :ARG0 s11p3\n        :ARG1 (s11t2 / try-01\n            :ARG0 s11a2\n            :ARG1 (s11r3 / reach-01\n                :ARG0 s11a2\n                :ARG1 (s11a3 / agree-01\n                    :ARG1 (s11p6 / problem\n                        :possessor s11a2\n                        :refer-number plural)\n                    :aspect process\n                    :modal-strength neutral-affirmative)\n                :aspect performance\n                :modal-strength neutral-affirmative)\n            :manner (s11g2 / go-01\n                :ARG1 s11a2\n                :ARG4 (s11c3 / court\n                    :mod (s11i2 / international)\n                    :refer-number plural)\n                :polarity -\n                :aspect performance\n                :modal-strength full-negative)\n            :aspect performance\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0266-s001",
+  "doc": "d0266",
+  "number": "1",
+  "token": [
+   "One"
+  ],
+  "text": "One cold winter night, I, u/LateNightBreakInBirder, found myself driving home from work, feeling exhausted but satisfied after completing a successful project launch.",
+  "graph": "(s1f / find-01\n    :ARG0 (s1p / person\n        :refer-person 1st\n        :refer-number singular\n        :name (s1n / name\n            :op1 \"u\"\n            :op2 \"LateNightBreakInBirder\"))\n    :ARG1 (s1d / drive-01\n        :ARG0 s1p\n        :goal (s1h / home)\n        :source (s1w / work)\n        :aspect activity\n        :modal-strength full-affirmative)\n    :temporal (s1n2 / night\n        :mod (s1c / cold)\n        :mod (s1w2 / winter))\n    :manner (s1f2 / feel-01\n        :ARG0 s1p\n        :ARG1 (s1b / but-91\n            :op1 (s1e / exhausted)\n            :op2 (s1s / satisfied))\n        :temporal (s1a / after\n            :op1 (s1c2 / complete-01\n                :ARG0 s1p\n                :ARG1 (s1l / launch-01\n                    :ARG0 s1p\n                    :ARG1 (s1p2 / project)\n                    :mod (s1s2 / successful)\n                    :aspect process\n                    :modal-strength full-affirmative)\n                :aspect performance\n                :modal-strength full-affirmative))\n        :aspect state\n        :modal-strength full-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0266-s008",
+  "doc": "d0266",
+  "number": "1",
+  "token": [
+   "One"
+  ],
+  "text": "One particularly insomniac evening, while lying awake listening to every creak and groan of my newly fortified abode, I stumbled across r/whatsthisbird, a subreddit dedicated entirely to bird identification.",
+  "graph": "(s8d / discover-01\n    :ARG0 (s8p / person\n        :refer-person 1st\n        :refer-number singular)\n    :ARG1 (s8s / subreddit\n        :ARG1-of (s8d2 / dedicate-01\n            :ARG2 (s8i / identify-01\n                :ARG1 (s8b / bird\n                    :refer-number plural)\n                :aspect process\n                :modal-strength full-affirmative)\n            :manner (s8e / entirely)\n            :aspect state\n            :modal-strength full-affirmative)\n        :name (s8n / name\n            :op1 \"r\"\n            :op2 \"whatsthisbird\"))\n    :temporal (s8l / lie-07\n        :ARG1 s8p\n        :manner (s8a / awake)\n        :manner (s8l2 / listen-01\n            :ARG0 s8p\n            :ARG1 (s8a2 / and\n                :op1 (s8c / creak-01\n                    :ARG0 (s8a3 / abode\n                        :possessor s8p\n                        :ARG1-of (s8f / fortify-01\n                            :temporal (s8r / recent)\n                            :aspect state\n                            :modal-strength full-affirmative))\n                    :aspect process\n                    :modal-strength full-affirmative)\n                :op2 (s8g / groan-01\n                    :ARG0 s8a3\n                    :aspect process\n                    :modal-strength full-affirmative))\n            :aspect activity\n            :modal-strength full-affirmative)\n        :aspect activity\n        :modal-strength full-affirmative)\n    :temporal (s8e2 / evening\n        :mod (s8i2 / insomniac\n            :degree intensifier))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0266-s016",
+  "doc": "d0266",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "Drawn by the melodic song echoing throughout my yard one morning, I spotted a rare sight-a Snowy Owl perched gracefully on my fence!",
+  "graph": "(s16s / spot-01\n    :ARG0 (s16p / person\n        :refer-person 1st\n        :refer-number singular)\n    :ARG1 (s16s2 / sight\n        :mod (s16r / rare)\n        :mod (s16o / owl\n            :mod (s16s3 / snowy)\n            :ARG1-of (s16p2 / perch-01\n                :ARG2 (s16f / fence\n                    :possessor s16p)\n                :manner (s16g / graceful)\n                :aspect state\n                :modal-strength full-affirmative)))\n    :cause (s16d / draw-02\n        :ARG0 (s16s4 / song\n            :ARG0-of (s16e / echo-01\n                :place (s16y / yard\n                    :possessor s16p)\n                :temporal (s16m / morning)\n                :aspect activity\n                :modal-strength full-affirmative)\n            :mod (s16m2 / melodic))\n        :ARG1 s16p\n        :aspect performance\n        :modal-strength full-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0281-s004",
+  "doc": "d0281",
+  "number": "2021",
+  "token": [
+   "2021"
+  ],
+  "text": "We use this protocol to collect SQuALITY, a dataset of question-focused summaries built on the same public-domain short stories as the multiple-choice dataset QuALITY (Pang et al., 2021).",
+  "graph": "(s4u / use-01\n    :ARG0 (s4p / person\n        :refer-person 1st\n        :refer-number plural)\n    :ARG1 (s4p2 / protocol\n        :mod (s4t / this))\n    :purpose (s4c / collect-01\n        :ARG0 s4p\n        :ARG1 (s4d / dataset\n            :name (s4n / name\n                :op1 \"SQuALITY\")\n            :ARG1-of (s4b / build-01\n                :ARG2 (s4s / story\n                    :mod (s4p3 / public-domain)\n                    :mod (s4s2 / short)\n                    :mod (s4s3 / same)\n                    :refer-number plural)\n                :source (s4d2 / dataset\n                    :name (s4n2 / name\n                        :op1 \"QuALITY\")\n                    :mod (s4m / multiple-choice))\n                :aspect performance\n                :modal-strength full-affirmative)\n            :mod (s4s4 / summary\n                :mod (s4q / question-focused)\n                :refer-number plural))\n        :aspect performance\n        :modal-strength partial-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0293-s008",
+  "doc": "d0293",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "Forewing dark greyish brown, five white lines in the basal area, a costal from one-quarter to the transverse fascia, a subcostal from base to one-third, bending from costa in distal half, a medial from base to the basal protrusion of the transverse fascia, a slightly oblique subdorsal from one-third to the transverse fascia, a dorsal from beyond base to one-quarter, a broad pale yellow transverse fascia from the middle with a short basal protrusion and an apical prolongation, bordered at the inner edge by two silver metallic subcostal and subdorsal spots, the subcostal spot with a patch of blackish scales on the outside, the subdorsal spot beyond inner edge of transverse fascia and further from base than the subcostal, edged dark brown on the inner side, two similarly coloured costal and dorsal spots at two-thirds of the transverse fascia, both spots opposite, the dorsal spot slightly larger than the costal, a white costal streak connected to the outer costal spot, a broad shining white apical line from the prolongation of the transverse fascia to apex, cilia ochreous-grey around apex, paler towards dorsum.",
+  "graph": "(s8a / and\n    :op1 (s8h / have-mod-91\n        :ARG1 (s8w / wing\n            :mod (s8f / forewing))\n        :ARG2 (s8d / dark-greyish-brown)\n        :aspect state\n        :modal-strength full-affirmative)\n    :op2 (s8h2 / have-91\n        :ARG1 s8w\n        :ARG2 (s8l / line\n            :mod (s8w2 / white)\n            :place (s8a2 / area\n                :mod (s8b / basal))\n            :quant 5\n            :refer-number plural\n            :example (s8a3 / and\n                :op1 (s8l2 / line\n                    :mod (s8c / costal)\n                    :source (s8q / quarter\n                        :mod (s8o / one))\n                    :goal s8f2)\n                :op2 (s8l3 / line\n                    :mod (s8s / subcostal)\n                    :source (s8b2 / base)\n                    :goal (s8t / third))\n                :op3 (s8l4 / line\n                    :mod (s8m / medial)\n                    :source (s8b3 / base)\n                    :goal (s8p / protrusion\n                        :mod (s8b4 / basal)\n                        :part-of s8f2))\n                :op4 (s8l5 / line\n                    :mod (s8s2 / subdorsal)\n                    :mod (s8o2 / oblique\n                        :degree downtoner)\n                    :source (s8t2 / third)\n                    :goal s8f2)\n                :op5 (s8l6 / line\n                    :mod (s8d2 / dorsal)\n                    :source (s8b5 / beyond\n                        :op1 (s8b6 / base))\n                    :goal (s8q2 / quarter\n                        :mod (s8o3 / one)))))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op3 (s8b7 / bend-01\n        :ARG1 s8l3\n        :source (s8c2 / costa)\n        :place (s8h3 / half\n            :mod (s8d3 / distal))\n        :aspect activity\n        :modal-strength full-affirmative)\n    :op4 (s8h4 / have-91\n        :ARG1 (s8f2 / fascia\n            :mod (s8t3 / transverse))\n        :ARG2 (s8a4 / and\n            :op1 (s8p2 / protrusion\n                :mod (s8s3 / short)\n                :mod (s8b8 / basal))\n            :op2 (s8p3 / prolongation\n                :mod (s8a5 / apical)))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op5 (s8h5 / have-mod-91\n        :ARG1 s8f2\n        :ARG2 (s8a6 / and\n            :op1 (s8b9 / broad)\n            :op2 (s8p4 / pale)\n            :op3 (s8y / yellow))\n        :source (s8m2 / middle)\n        :aspect state\n        :modal-strength full-affirmative)\n    :op6 (s8b10 / border-01\n        :ARG0 (s8a7 / and\n            :op1 (s8s4 / spot\n                :mod (s8s5 / subcostal)\n                :mod (s8s6 / silver)\n                :mod (s8m3 / metallic))\n            :op2 (s8s7 / spot\n                :mod (s8s8 / subdorsal)\n                :mod (s8s9 / silver)\n                :mod (s8m4 / metallic)))\n        :ARG1 s8f2\n        :ARG2 (s8e / edge\n            :mod (s8i / inner))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op7 (s8h6 / have-91\n        :ARG1 s8s4\n        :ARG2 (s8p5 / patch\n            :mod (s8s10 / scale\n                :mod (s8b11 / blackish)\n                :refer-number plural)\n            :place (s8o4 / outside))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op8 (s8h7 / have-place-91\n        :ARG1 s8s7\n        :ARG2 (s8b12 / beyond\n            :op1 (s8e2 / edge\n                :mod (s8i2 / inner)\n                :part-of s8f2))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op9 (s8h8 / have-degree-91\n        :ARG1 s8s7\n        :ARG2 (s8f3 / far\n            :source (s8b13 / base))\n        :ARG3 (s8m5 / more)\n        :ARG4 s8s4\n        :aspect state\n        :modal-strength full-affirmative)\n    :op10 (s8h9 / have-mod-91\n        :ARG1 (s8e3 / edge\n            :part-of s8s7\n            :mod (s8i3 / inner))\n        :ARG2 (s8d4 / dark-brown)\n        :aspect state\n        :modal-strength full-affirmative)\n    :op11 (s8h10 / have-place-91\n        :ARG1 (s8a8 / and\n            :op1 (s8s11 / spot\n                :mod (s8c3 / costal)\n                :mod (s8s12 / similarly-coloured))\n            :op2 (s8s13 / spot\n                :mod (s8d5 / dorsal)\n                :mod (s8s14 / similarly-coloured)))\n        :ARG2 (s8p6 / part\n            :quant 0.67\n            :part-of s8f2)\n        :aspect state\n        :modal-strength full-affirmative)\n    :op12 (s8h11 / have-mod-91\n        :ARG1 s8a8\n        :ARG2 (s8o5 / opposite)\n        :aspect state\n        :modal-strength full-affirmative)\n    :op13 (s8h12 / have-degree-91\n        :ARG1 s8s13\n        :ARG2 (s8l7 / large)\n        :ARG3 (s8m6 / more)\n        :ARG4 s8s11\n        :degree downtoner\n        :aspect state\n        :modal-strength full-affirmative)\n    :op14 (s8h13 / have-mod-91\n        :ARG1 (s8s15 / streak\n            :mod (s8w3 / white)\n            :mod (s8c4 / costal))\n        :ARG2 (s8c5 / connected\n            :place (s8s16 / spot\n                :mod (s8o6 / outer)\n                :mod (s8c6 / costal)))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op15 (s8h14 / have-mod-91\n        :ARG1 (s8l8 / line\n            :mod (s8b14 / broad)\n            :mod (s8a9 / apical)\n            :source (s8p7 / prolongation\n                :part-of s8f2)\n            :goal (s8a10 / apex))\n        :ARG2 (s8a11 / and\n            :op1 (s8s17 / shining)\n            :op2 (s8w4 / white))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op16 (s8h15 / have-mod-91\n        :ARG1 (s8c7 / cilium\n            :refer-number plural)\n        :ARG2 (s8o7 / ochreous-grey)\n        :place (s8a12 / around\n            :op1 (s8a13 / apex))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op17 (s8h16 / have-degree-91\n        :ARG1 s8c7\n        :ARG2 (s8p8 / pale)\n        :ARG3 (s8m7 / more)\n        :direction (s8d6 / dorsum)\n        :aspect state\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0310-s023",
+  "doc": "d0310",
+  "number": "1",
+  "token": [
+   "One"
+  ],
+  "text": "One particularly memorable exchange occurred during a discussion on xeriscaping - the practice of designing landscapes that require minimal irrigation.",
+  "graph": "(s23o / occur-01\n    :ARG1 (s23e / exchange-01\n        :mod (s23m / memorable\n            :degree intensifier)\n        :aspect process\n        :modal-strength full-affirmative)\n    :temporal (s23d / discuss-01\n        :ARG1 (s23x / xeriscaping\n            :ARG1-of (s23i / identity-91\n                :ARG2 (s23p / practice-01\n                    :ARG1 (s23d2 / design-01\n                        :ARG1 (s23l / landscape\n                            :ARG0-of (s23r / require-01\n                                :ARG1 (s23i2 / irrigate-01\n                                    :mod (s23m2 / minimal)\n                                    :aspect process\n                                    :modal-strength full-affirmative)\n                                :aspect habitual\n                                :modal-strength full-affirmative)\n                            :refer-number plural)\n                        :aspect process\n                        :modal-strength full-affirmative)\n                    :aspect process\n                    :modal-strength full-affirmative)\n                :aspect state\n                :modal-strength full-affirmative))\n        :aspect process\n        :modal-strength full-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0311-s006",
+  "doc": "d0311",
+  "number": "353",
+  "token": [
+   "0353"
+  ],
+  "text": "The Jet Propulsion Laboratory (JPL) reported Juno was confirmed in Jupiter's orbit at 0353 UTC.",
+  "graph": "(s6r / report-01\n    :ARG0 (s6o / organization\n        :name (s6n / name\n            :op1 \"Jet\"\n            :op2 \"Propulsion\"\n            :op3 \"Laboratory\"))\n    :ARG1 (s6c / confirm-01\n        :ARG1 (s6h / have-place-91\n            :ARG1 (s6m / mission\n                :name (s6n2 / name\n                    :op1 \"Juno\"))\n            :ARG2 (s6o2 / orbit\n                :possessor (s6p / planet\n                    :name (s6n3 / name\n                        :op1 \"Jupiter\")))\n            :aspect state\n            :modal-strength full-affirmative)\n        :temporal (s6d / date-entity\n            :time \"03:53\"\n            :timezone \"UTC\")\n        :aspect performance\n        :modal-strength full-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0316-s010",
+  "doc": "d0316",
+  "number": "2",
+  "token": [
+   "Two"
+  ],
+  "text": "Goldberg has starred in such films as \"The Color Purple\" (1985), \"Ghost\" (1990) and \"Sister Act\" One and Two (1992 & 1993)",
+  "graph": "(s10s / star-01\n    :ARG1 (s10p / person\n        :name (s10n / name\n            :op1 \"Goldberg\"))\n    :ARG2 (s10f / film\n        :example (s10a / and\n            :op1 (s10c / cultural-artifact\n                :name (s10n2 / name\n                    :op1 \"The\"\n                    :op2 \"Color\"\n                    :op3 \"Purple\")\n                :temporal (s10d / date-entity\n                    :year 1985))\n            :op2 (s10c2 / cultural-artifact\n                :name (s10n3 / name\n                    :op1 \"Ghost\")\n                :temporal (s10d2 / date-entity\n                    :year 1990))\n            :op3 (s10c3 / cultural-artifact\n                :name (s10n4 / name\n                    :op1 \"Sister\"\n                    :op2 \"Act\"\n                    :op3 \"One\")\n                :temporal (s10d3 / date-entity\n                    :year 1992))\n            :op4 (s10c4 / cultural-artifact\n                :name (s10n5 / name\n                    :op1 \"Sister\"\n                    :op2 \"Act\"\n                    :op3 \"Two\")\n                :temporal (s10d4 / date-entity\n                    :year 1993)))\n        :refer-number plural)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0332-s010",
+  "doc": "d0332",
+  "number": "5",
+  "token": [
+   "five"
+  ],
+  "text": "Besides \"Torn\" and \"My Heart Will Go On\", five songs stayed at the summit for at least three weeks: \"Back to You\" by Bryan Adams, \"Iris\" by Goo Goo Dolls, \"Crush\" by Jennifer Paige, \"Sweetest Thing\" by U2, and \"Thank U\" by Alanis Morissette.",
+  "graph": "(s10s / stay-01\n    :ARG1 (s10a / and\n        :op1 (s10s2 / song\n            :name (s10n / name\n                :op1 \"Back\"\n                :op2 \"to\"\n                :op3 \"You\")\n            :possessor (s10p / person\n                :name (s10n2 / name\n                    :op1 \"Bryan\"\n                    :op2 \"Adams\")))\n        :op2 (s10s3 / song\n            :name (s10n3 / name\n                :op1 \"Iris\")\n            :possessor (s10g / group\n                :name (s10n4 / name\n                    :op1 \"Goo\"\n                    :op2 \"Goo\"\n                    :op3 \"Dolls\")))\n        :op3 (s10s4 / song\n            :name (s10n5 / name\n                :op1 \"Crush\")\n            :possessor (s10p2 / person\n                :name (s10n6 / name\n                    :op1 \"Jennifer\"\n                    :op2 \"Paige\")))\n        :op4 (s10s5 / song\n            :name (s10n7 / name\n                :op1 \"Sweetest\"\n                :op2 \"Thing\")\n            :possessor (s10g2 / group\n                :name (s10n8 / name\n                    :op1 \"U2\")))\n        :op5 (s10s6 / song\n            :name (s10n9 / name\n                :op1 \"Thank\"\n                :op2 \"U\")\n            :possessor (s10p3 / person\n                :name (s10n10 / name\n                    :op1 \"Alanis\"\n                    :op2 \"Morissette\"))))\n    :place (s10s7 / summit)\n    :duration (s10t / temporal-quantity\n        :unit (s10w / week)\n        :quant (s10a2 / at-least\n            :op1 3))\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0345-s036",
+  "doc": "d0345",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "Ask open-ended questions about the dynamics between you two without leading them towards a specific answer.",
+  "graph": "(s36a / ask-01\n    :ARG0 (s36p / person\n        :refer-person 2nd\n        :refer-number singular)\n    :ARG1 (s36q / question\n        :mod (s36o / open-ended)\n        :topic (s36d / dynamic\n            :ARG1-of (s36b / between-00\n                :ARG1 s36p\n                :ARG2 (s36p2 / person\n                    :refer-person 3rd\n                    :refer-number singular)\n                :aspect state\n                :modal-strength full-affirmative)\n            :refer-number plural)\n        :refer-number plural)\n    :manner (s36l / lead-01\n        :ARG0 s36p\n        :ARG1 (s36p3 / person\n            :refer-person 3rd\n            :refer-number plural)\n        :goal (s36a2 / answer\n            :mod (s36s / specific))\n        :polarity -\n        :aspect performance\n        :modal-strength full-negative)\n    :aspect performance\n    :modal-strength partial-affirmative\n    :mode imperative)"
+ },
+ {
+  "uid": "d0346-s014",
+  "doc": "d0346",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "NES is sometimes comorbid with excess weight; as many as 28% of individuals seeking gastric bypass surgery were found to have NES in one study.",
+  "graph": "(s14a / and\n    :op1 (s14c / coincide-01\n        :ARG1 (s14t / thing\n            :name (s14n / name\n                :op1 \"NES\"))\n        :ARG2 (s14w / weight\n            :mod (s14e / excess))\n        :frequency (s14s / sometimes)\n        :aspect habitual\n        :modal-strength full-affirmative)\n    :op2 (s14f / find-01\n        :ARG1 (s14h / have-91\n            :ARG1 (s14p / person\n                :ARG0-of (s14s2 / seek-01\n                    :ARG1 (s14s3 / surgery-01\n                        :ARG2 (s14b / bypass\n                            :mod (s14g / gastric))\n                        :aspect process\n                        :modal-strength full-affirmative)\n                    :aspect performance\n                    :modal-strength full-affirmative)\n                :refer-number plural\n                :quant (s14a2 / at-most\n                    :op1 (s14p2 / percentage-entity\n                        :value 28)))\n            :ARG2 s14t\n            :aspect state\n            :modal-strength full-affirmative)\n        :source (s14s4 / study-01\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0355-s011",
+  "doc": "d0355",
+  "number": "2",
+  "token": [
+   "Two"
+  ],
+  "text": "To keep things fun, they played Two Truths and a Lie.",
+  "graph": "(s11p / play-01\n    :ARG0 (s11p2 / person\n        :refer-person 3rd\n        :refer-number plural)\n    :ARG1 (s11g / game\n        :name (s11n / name\n            :op1 \"Two\"\n            :op2 \"Truths\"\n            :op3 \"and\"\n            :op4 \"Lie\"))\n    :purpose (s11k / keep-02\n        :ARG0 s11p2\n        :ARG1 (s11t / thing\n            :refer-person 3rd\n            :refer-number plural)\n        :ARG2 (s11f / fun-01\n            :ARG1 s11t\n            :aspect state\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength partial-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0357-s003",
+  "doc": "d0357",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "42-year-old Sergeant Smith was responding to a priority one emergency involving ten school children on a crashed school bus, from Isla Bank School in Winton, Invercargill, New Zealand, and a car.",
+  "graph": "(s3r / respond-01\n    :ARG0 (s3p / person\n        :ARG1-of (s3h / have-org-role-92\n            :ARG2 (s3p2 / police-organization)\n            :ARG3 (s3s / sergeant)\n            :aspect state\n            :modal-strength full-affirmative)\n        :age (s3t / temporal-quantity\n            :unit (s3y / year)\n            :quant 42)\n        :name (s3n / name\n            :op1 \"Smith\"))\n    :ARG1 (s3e / emergency\n        :ARG1-of (s3i / involve-01\n            :ARG2 (s3a / and\n                :op1 (s3c / child\n                    :mod (s3s2 / school)\n                    :refer-number plural\n                    :quant 10)\n                :op2 (s3c2 / car))\n            :aspect state\n            :modal-strength full-affirmative)\n        :mod (s3p3 / priority-one)\n        :place (s3b / bus\n            :ARG1-of (s3c3 / crash-01\n                :aspect state\n                :modal-strength full-affirmative)\n            :mod (s3s3 / school)\n            :source (s3s4 / school\n                :name (s3n2 / name\n                    :op1 \"Isla\"\n                    :op2 \"Bank\"\n                    :op3 \"School\")\n                :place (s3h2 / human-settlement\n                    :name (s3n3 / name\n                        :op1 \"Winton\")\n                    :place (s3h3 / human-settlement\n                        :name (s3n4 / name\n                            :op1 \"Invercargill\")\n                        :place (s3c4 / country\n                            :name (s3n5 / name\n                                :op1 \"New\"\n                                :op2 \"Zealand\")))))))\n    :aspect activity\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0360-s017",
+  "doc": "d0360",
+  "number": "3",
+  "token": [
+   "three"
+  ],
+  "text": "After reportedly having trouble obtaining a clear run in the straight he finished strongly to take second place, three quarters of a length behind Pharly.",
+  "graph": "(s17f / finish-07\n    :ARG0 (s17p / person\n        :refer-person 3rd\n        :refer-number singular)\n    :ARG2 (s17o / ordinal-entity\n        :value 2)\n    :temporal (s17a / after\n        :op1 (s17t / trouble-01\n            :ARG0 s17p\n            :ARG1 (s17o2 / obtain-01\n                :ARG0 s17p\n                :ARG1 (s17r / run-02\n                    :mod (s17c / clear)\n                    :place (s17s / straight)\n                    :aspect process\n                    :modal-strength full-affirmative)\n                :aspect performance\n                :modal-strength full-affirmative)\n            :aspect state\n            :modal-strength neutral-affirmative))\n    :manner (s17s2 / strong)\n    :extent (s17b / behind\n        :extent (s17d / distance-quantity\n            :unit (s17l / length)\n            :quant 0.75)\n        :op1 (s17h / horse\n            :name (s17n / name\n                :op1 \"Pharly\")))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0376-s001",
+  "doc": "d0376",
+  "number": "50",
+  "token": [
+   "50"
+  ],
+  "text": "A major winter storm, which has been nicknamed by some as \"Snowmageddon\", has pummeled parts of the U.S. Middle Atlantic region, dumping up to 19 inches (50 centimeters) of snow in some parts of the Washington area.",
+  "graph": "(s1a / and\n    :op1 (s1p / pummel-01\n        :ARG0 (s1s / storm-01\n            :ARG1-of (s1n / nickname-01\n                :ARG0 (s1p2 / person\n                    :quant some\n                    :refer-number plural)\n                :ARG2 (s1t / thing\n                    :name (s1n2 / name\n                        :op1 \"Snowmageddon\"))\n                :aspect performance\n                :modal-strength full-affirmative)\n            :mod (s1m / major)\n            :mod (s1w / winter)\n            :aspect process\n            :modal-strength full-affirmative)\n        :ARG1 (s1p3 / part\n            :place (s1r / region\n                :name (s1n3 / name\n                    :op1 \"U.S.\"\n                    :op2 \"Middle\"\n                    :op3 \"Atlantic\"))\n            :refer-number plural)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s1d / dump-01\n        :ARG0 s1s\n        :ARG1 (s1s2 / snow\n            :quant (s1a2 / at-most\n                :op1 (s1d2 / distance-quantity\n                    :quant 19\n                    :unit (s1i / inch))))\n        :place (s1p4 / part\n            :quant some\n            :place (s1a3 / area\n                :name (s1n4 / name\n                    :op1 \"Washington\"))\n            :refer-number plural)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0376-s002",
+  "doc": "d0376",
+  "number": "60",
+  "token": [
+   "60"
+  ],
+  "text": "The National Weather Service is predicting as much as 24 to 30 inches (60 to 75 cm) of snow for the Washington, D.C. region by late Saturday.",
+  "graph": "(s2p / predict-01\n    :ARG0 (s2g / government-organization\n        :name (s2n / name\n            :op1 \"National\"\n            :op2 \"Weather\"\n            :op3 \"Service\"))\n    :ARG1 (s2s / snow\n        :quant (s2r / range\n            :op1 (s2d / distance-quantity\n                :quant 24\n                :unit (s2i / inch))\n            :op2 (s2d2 / distance-quantity\n                :quant 30\n                :unit s2i))\n        :place (s2r2 / region\n            :name (s2n2 / name\n                :op1 \"Washington\"\n                :op2 \"D.C.\")))\n    :temporal (s2d3 / date-entity\n        :weekday (s2s2 / saturday)\n        :dayperiod (s2l / late))\n    :aspect activity\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0376-s002",
+  "doc": "d0376",
+  "number": "75",
+  "token": [
+   "75"
+  ],
+  "text": "The National Weather Service is predicting as much as 24 to 30 inches (60 to 75 cm) of snow for the Washington, D.C. region by late Saturday.",
+  "graph": "(s2p / predict-01\n    :ARG0 (s2g / government-organization\n        :name (s2n / name\n            :op1 \"National\"\n            :op2 \"Weather\"\n            :op3 \"Service\"))\n    :ARG1 (s2s / snow\n        :quant (s2r / range\n            :op1 (s2d / distance-quantity\n                :quant 24\n                :unit (s2i / inch))\n            :op2 (s2d2 / distance-quantity\n                :quant 30\n                :unit s2i))\n        :place (s2r2 / region\n            :name (s2n2 / name\n                :op1 \"Washington\"\n                :op2 \"D.C.\")))\n    :temporal (s2d3 / date-entity\n        :weekday (s2s2 / saturday)\n        :dayperiod (s2l / late))\n    :aspect activity\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0376-s009",
+  "doc": "d0376",
+  "number": "81",
+  "token": [
+   "81"
+  ],
+  "text": "The largest amount of snowfall recorded so far has been in Elkridge, Maryland, reporting 32 inches (81 cm).",
+  "graph": "(s9a / and\n    :op1 (s9h / have-place-91\n        :ARG1 (s9s / snowfall-00\n            :ARG1 (s9s2 / snow)\n            :ARG1-of (s9r / record-01\n                :temporal (s9s3 / so-far)\n                :aspect performance\n                :modal-strength full-affirmative)\n            :quant (s9m / most)\n            :aspect process\n            :modal-strength full-affirmative)\n        :ARG2 (s9h2 / human-settlement\n            :name (s9n / name\n                :op1 \"Elkridge\")\n            :part-of (s9s4 / state\n                :name (s9n2 / name\n                    :op1 \"Maryland\")))\n        :aspect state\n        :modal-strength full-affirmative)\n    :op2 (s9r2 / report-01\n        :ARG0 s9h2\n        :ARG1 (s9d / distance-quantity\n            :quant 32\n            :unit (s9i / inch))\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0376-s011",
+  "doc": "d0376",
+  "number": "71",
+  "token": [
+   "71"
+  ],
+  "text": "Snowfall in that storm measured 28 inches (71 cm).",
+  "graph": "(s11m / measure-01\n    :ARG1 (s11s / snowfall-00\n        :ARG1 (s11s2 / storm\n            :mod (s11t / that))\n        :aspect process\n        :modal-strength full-affirmative)\n    :ARG3 (s11d / distance-quantity\n        :unit (s11i / inch)\n        :quant 28)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0377-s014",
+  "doc": "d0377",
+  "number": "2",
+  "token": [
+   "two"
+  ],
+  "text": "In 1991 and 1992 four of six Yugoslavian republics declared independence but two, Serbia and Montenegro, remained together.",
+  "graph": "(s14b / but-91\n    :ARG1 (s14d / declare-01\n        :ARG0 (s14r / republic\n            :refer-number plural\n            :quant 4\n            :ARG1-of (s14i / include-91\n                :ARG2 (s14r2 / republic\n                    :mod (s14c / country\n                        :name (s14n / name\n                            :op1 \"Yugoslavia\"))\n                    :refer-number plural\n                    :quant 6)\n                :aspect state\n                :modal-strength full-affirmative))\n        :ARG1 (s14i2 / independence)\n        :temporal (s14a / and\n            :op1 (s14d2 / date-entity\n                :year 1991)\n            :op2 (s14d3 / date-entity\n                :year 1992))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :ARG2 (s14r3 / remain-01\n        :ARG1 (s14a2 / and\n            :op1 (s14c2 / country\n                :name (s14n2 / name\n                    :op1 \"Serbia\"))\n            :op2 (s14c3 / country\n                :name (s14n3 / name\n                    :op1 \"Montenegro\")))\n        :ARG3 (s14t / together)\n        :aspect state\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0390-s015",
+  "doc": "d0390",
+  "number": "1340",
+  "token": [
+   "1340"
+  ],
+  "text": "Tri-Cities Broadcasting consisted of John B. Walton and his wife Helen, as well as Ross Rucker, the general manager of Monahans radio station KVKM (1340 AM; now KCKM 1330).",
+  "graph": "(s15c / consist-01\n    :ARG1 (s15o / organization\n        :name (s15n / name\n            :op1 \"Tri-Cities\"\n            :op2 \"Broadcasting\"))\n    :ARG2 (s15a / and\n        :op1 (s15p / person\n            :name (s15n2 / name\n                :op1 \"John\"\n                :op2 \"B.\"\n                :op3 \"Walton\"))\n        :op2 (s15p2 / person\n            :name (s15n3 / name\n                :op1 \"Helen\")\n            :ARG1-of (s15h / have-rel-role-92\n                :ARG2 s15p\n                :ARG3 (s15w / wife)\n                :aspect state\n                :modal-strength full-affirmative))\n        :op3 (s15p3 / person\n            :name (s15n4 / name\n                :op1 \"Ross\"\n                :op2 \"Rucker\")\n            :ARG1-of (s15h2 / have-org-role-92\n                :ARG2 (s15s / station\n                    :name (s15n5 / name\n                        :op1 \"KVKM\")\n                    :mod (s15r / radio)\n                    :place (s15h3 / human-settlement\n                        :name (s15n6 / name\n                            :op1 \"Monahans\")))\n                :ARG3 (s15m / manager\n                    :mod (s15g / general))\n                :aspect state\n                :modal-strength full-affirmative))\n        :mod (s15a2 / also))\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0390-s015",
+  "doc": "d0390",
+  "number": "1330",
+  "token": [
+   "1330"
+  ],
+  "text": "Tri-Cities Broadcasting consisted of John B. Walton and his wife Helen, as well as Ross Rucker, the general manager of Monahans radio station KVKM (1340 AM; now KCKM 1330).",
+  "graph": "(s15c / consist-01\n    :ARG1 (s15o / organization\n        :name (s15n / name\n            :op1 \"Tri-Cities\"\n            :op2 \"Broadcasting\"))\n    :ARG2 (s15a / and\n        :op1 (s15p / person\n            :name (s15n2 / name\n                :op1 \"John\"\n                :op2 \"B.\"\n                :op3 \"Walton\"))\n        :op2 (s15p2 / person\n            :name (s15n3 / name\n                :op1 \"Helen\")\n            :ARG1-of (s15h / have-rel-role-92\n                :ARG2 s15p\n                :ARG3 (s15w / wife)\n                :aspect state\n                :modal-strength full-affirmative))\n        :op3 (s15p3 / person\n            :name (s15n4 / name\n                :op1 \"Ross\"\n                :op2 \"Rucker\")\n            :ARG1-of (s15h2 / have-org-role-92\n                :ARG2 (s15s / station\n                    :name (s15n5 / name\n                        :op1 \"KVKM\")\n                    :mod (s15r / radio)\n                    :place (s15h3 / human-settlement\n                        :name (s15n6 / name\n                            :op1 \"Monahans\")))\n                :ARG3 (s15m / manager\n                    :mod (s15g / general))\n                :aspect state\n                :modal-strength full-affirmative))\n        :mod (s15a2 / also))\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0390-s038",
+  "doc": "d0390",
+  "number": "18",
+  "token": [
+   "18"
+  ],
+  "text": "Midland Telecasting Company, which operated the short-lived KDCD-TV (channel 18) in Midland, filed a petition to deny the renewal with the FCC.",
+  "graph": "(s38f / file-01\n    :ARG0 (s38c / company\n        :ARG0-of (s38o / operate-01\n            :ARG1 (s38o2 / organization\n                :name (s38n / name\n                    :op1 \"KDCD-TV\")\n                :mod (s38s / short-lived))\n            :place (s38h / human-settlement\n                :name (s38n2 / name\n                    :op1 \"Midland\"))\n            :aspect activity\n            :modal-strength full-affirmative)\n        :name (s38n3 / name\n            :op1 \"Midland\"\n            :op2 \"Telecasting\"\n            :op3 \"Company\"))\n    :ARG1 (s38p / petition-01\n        :ARG0 s38c\n        :ARG1 (s38d / deny-01\n            :ARG1 (s38r / renew-01\n                :aspect process\n                :modal-strength full-negative)\n            :aspect performance\n            :modal-strength neutral-affirmative)\n        :aspect process\n        :modal-strength full-affirmative)\n    :ARG2 (s38g / government-organization\n        :name (s38n4 / name\n            :op1 \"FCC\"))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0390-s073",
+  "doc": "d0390",
+  "number": "104.7",
+  "token": [
+   "104.7"
+  ],
+  "text": "The next year, the company acquired KTXC (104.7 FM), a station in Lamesa airing a Regional Mexican format, to add to its Hispanic media portfolio.",
+  "graph": "(s73a / acquire-01\n    :ARG0 (s73c / company)\n    :ARG1 (s73s / station\n        :name (s73n / name\n            :op1 \"KTXC\")\n        :place (s73h / human-settlement\n            :name (s73n2 / name\n                :op1 \"Lamesa\"))\n        :ARG0-of (s73a2 / air-01\n            :ARG1 (s73f / format\n                :name (s73n3 / name\n                    :op1 \"Regional\"\n                    :op2 \"Mexican\"))\n            :aspect activity\n            :modal-strength full-affirmative))\n    :temporal (s73n4 / next\n        :op1 (s73y / year))\n    :purpose (s73a3 / add-02\n        :ARG0 s73c\n        :ARG1 s73s\n        :ARG2 (s73p / portfolio\n            :possessor s73c\n            :mod (s73m / media)\n            :mod (s73h2 / hispanic))\n        :aspect performance\n        :modal-strength partial-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0435-s053",
+  "doc": "d0435",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "The head is tilted to one side which stimulates both the canals and the otoliths.",
+  "graph": "(s53t / tilt-01\n    :ARG1 (s53h / head)\n    :ARG2 (s53s / side\n        :ARG0-of (s53s2 / stimulate-01\n            :ARG1 (s53a / and\n                :op1 (s53c / canal\n                    :refer-number plural)\n                :op2 (s53o / otolith\n                    :refer-number plural))\n            :aspect habitual\n            :modal-strength full-affirmative))\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0455-s080",
+  "doc": "d0455",
+  "number": "20",
+  "token": [
+   "20"
+  ],
+  "text": "Many internet businesses were shut down during the 2019-20 Iranian protests.",
+  "graph": "(s80s / shut_down-05\n    :ARG1 (s80b / business\n        :mod (s80i / internet)\n        :refer-number plural\n        :quant (s80m / many))\n    :temporal (s80p / protest-01\n        :place (s80c / country\n            :name (s80n / name\n                :op1 \"Iran\"))\n        :temporal (s80r / range\n            :op1 (s80d / date-entity\n                :year 2019)\n            :op2 (s80d2 / date-entity\n                :year 2020))\n        :aspect process\n        :modal-strength full-affirmative)\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0455-s089",
+  "doc": "d0455",
+  "number": "2007",
+  "token": [
+   "2007"
+  ],
+  "text": "In 2007, after student newspapers at Amirkabir University of Technology published articles suggesting that no human being-including Muhammad-could be infallible, eight student leaders were arrested and taken to Evin Prison.",
+  "graph": "(s89a / arrest-01\n    :ARG1 (s89l / leader\n        :mod (s89s / student)\n        :refer-number plural\n        :quant 8)\n    :temporal (s89a2 / after\n        :op1 (s89p / publish-01\n            :ARG0 (s89n / newspaper\n                :possessor (s89a3 / academic-organization\n                    :name (s89n2 / name\n                        :op1 \"Amirkabir\"\n                        :op2 \"University\"\n                        :op3 \"of\"\n                        :op4 \"Technology\"))\n                :mod (s89s2 / student)\n                :refer-number plural)\n            :ARG1 (s89a4 / article\n                :ARG0-of (s89s3 / suggest-01\n                    :ARG1 (s89h / have-mod-91\n                        :ARG1 (s89p2 / person\n                            :ARG2-of (s89i / include-91\n                                :ARG1 (s89p3 / person\n                                    :name (s89n3 / name\n                                        :op1 \"Muhammad\"))\n                                :aspect state\n                                :modal-strength full-affirmative)\n                            :mod (s89h2 / human))\n                        :ARG2 (s89i2 / infallible)\n                        :polarity -\n                        :aspect state\n                        :modal-strength full-negative)\n                    :aspect state\n                    :modal-strength full-affirmative)\n                :refer-number plural)\n            :aspect performance\n            :modal-strength full-affirmative))\n    :goal (s89p4 / prison\n        :name (s89n4 / name\n            :op1 \"Evin\"))\n    :aspect performance\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0459-s001",
+  "doc": "d0459",
+  "number": "547",
+  "token": [
+   "547"
+  ],
+  "text": "Hill v. McDonough, 547 U.S. 573 (2006), was a United States Supreme Court case challenging the use of lethal injection as a form of execution in the state of Florida.",
+  "graph": "(s1h / have-role-91\n    :ARG1 (s1c / case\n        :name (s1n / name\n            :op1 \"Hill\"\n            :op2 \"v.\"\n            :op3 \"McDonough\")\n        :mod (s1s / supreme-court\n            :mod (s1c2 / country\n                :name (s1n2 / name\n                    :op1 \"United\"\n                    :op2 \"States\")))\n        :temporal (s1d / date-entity\n            :year 2006))\n    :ARG3 (s1c3 / challenge-01\n        :ARG0 s1c\n        :ARG1 (s1u / use-01\n            :ARG1 (s1i / inject-01\n                :mod (s1l / lethal)\n                :aspect process\n                :modal-strength full-affirmative)\n            :ARG2 (s1f / form\n                :mod (s1e / execute-01\n                    :aspect process\n                    :modal-strength full-affirmative))\n            :place (s1s2 / state\n                :name (s1n3 / name\n                    :op1 \"Florida\"))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect process\n        :modal-strength full-affirmative)\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0459-s001",
+  "doc": "d0459",
+  "number": "573",
+  "token": [
+   "573"
+  ],
+  "text": "Hill v. McDonough, 547 U.S. 573 (2006), was a United States Supreme Court case challenging the use of lethal injection as a form of execution in the state of Florida.",
+  "graph": "(s1h / have-role-91\n    :ARG1 (s1c / case\n        :name (s1n / name\n            :op1 \"Hill\"\n            :op2 \"v.\"\n            :op3 \"McDonough\")\n        :mod (s1s / supreme-court\n            :mod (s1c2 / country\n                :name (s1n2 / name\n                    :op1 \"United\"\n                    :op2 \"States\")))\n        :temporal (s1d / date-entity\n            :year 2006))\n    :ARG3 (s1c3 / challenge-01\n        :ARG0 s1c\n        :ARG1 (s1u / use-01\n            :ARG1 (s1i / inject-01\n                :mod (s1l / lethal)\n                :aspect process\n                :modal-strength full-affirmative)\n            :ARG2 (s1f / form\n                :mod (s1e / execute-01\n                    :aspect process\n                    :modal-strength full-affirmative))\n            :place (s1s2 / state\n                :name (s1n3 / name\n                    :op1 \"Florida\"))\n            :aspect process\n            :modal-strength full-affirmative)\n        :aspect process\n        :modal-strength full-affirmative)\n    :aspect state\n    :modal-strength full-affirmative)"
+ },
+ {
+  "uid": "d0467-s020",
+  "doc": "d0467",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "Despite having attracted the attention of Liam Butcher (James Forde), she has a one-night stand with TJ Spraggan (George Sargeant).",
+  "graph": "(s20s / stand\n    :mod (s20o / one-night)\n    :possessor (s20p / person\n        :refer-person 3rd\n        :refer-number singular)\n    :companion (s20p2 / person\n        :name (s20n / name\n            :op1 \"TJ\"\n            :op2 \"Spraggan\"))\n    :concession (s20a / attract-01\n        :ARG0 s20p\n        :ARG1 (s20a2 / attention\n            :possessor (s20p3 / person\n                :name (s20n2 / name\n                    :op1 \"Liam\"\n                    :op2 \"Butcher\")))\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0467-s028",
+  "doc": "d0467",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "Cindy reveals Lucy's addiction to the police, angering Ian, as he is convinced Lucy only took drugs as a one-off.",
+  "graph": "(s28a / and\n    :op1 (s28r / reveal-01\n        :ARG0 (s28p / person\n            :name (s28n / name\n                :op1 \"Cindy\"))\n        :ARG1 (s28a2 / addict-01\n            :ARG1 (s28p2 / person\n                :name (s28n2 / name\n                    :op1 \"Lucy\"))\n            :aspect process\n            :modal-strength full-affirmative)\n        :ARG2 (s28p3 / police\n            :refer-number plural)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s28a3 / anger-01\n        :ARG0 s28r\n        :ARG1 (s28p4 / person\n            :name (s28n3 / name\n                :op1 \"Ian\"))\n        :cause (s28c / convince-01\n            :ARG1 s28p4\n            :ARG2 (s28t / take-01\n                :ARG0 s28p2\n                :ARG1 (s28d / drug\n                    :refer-number plural)\n                :mod (s28o / only)\n                :aspect performance\n                :modal-strength full-affirmative)\n            :aspect state\n            :modal-strength full-affirmative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0467-s067",
+  "doc": "d0467",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "Ian stops Liam from telling Carol or the police and buys Liam and Cindy a one-way ticket each to Devon so the truth does not come out.",
+  "graph": "(s67a / and\n    :op1 (s67s / stop-01\n        :ARG0 (s67p / person\n            :name (s67n / name\n                :op1 \"Ian\"))\n        :ARG1 (s67t / tell-01\n            :ARG0 (s67p2 / person\n                :name (s67n2 / name\n                    :op1 \"Liam\"))\n            :ARG2 (s67o / or\n                :op1 (s67p3 / person\n                    :name (s67n3 / name\n                        :op1 \"Carol\"))\n                :op2 (s67p4 / police))\n            :aspect performance\n            :modal-strength full-negative)\n        :aspect performance\n        :modal-strength full-affirmative)\n    :op2 (s67b / buy-01\n        :ARG0 s67p\n        :ARG1 (s67t2 / ticket\n            :mod (s67o2 / one-way)\n            :goal (s67r / region\n                :name (s67n4 / name\n                    :op1 \"Devon\")))\n        :ARG4 (s67a2 / and\n            :op1 s67p2\n            :op2 (s67p5 / person\n                :name (s67n5 / name\n                    :op1 \"Cindy\")))\n        :purpose (s67e / emerge-01\n            :ARG1 (s67t3 / truth)\n            :polarity -\n            :aspect performance\n            :modal-strength partial-negative)\n        :aspect performance\n        :modal-strength full-affirmative))"
+ },
+ {
+  "uid": "d0467-s094",
+  "doc": "d0467",
+  "number": "1",
+  "token": [
+   "one"
+  ],
+  "text": "She had fallen pregnant with TJ Spraggan's baby after a one-night stand, but afterwards decided to keep the baby, before the truth was revealed to their two families.",
+  "graph": "(s94b / but-91\n    :ARG1 (s94f / fall-07\n        :ARG1 (s94p / person\n            :refer-person 3rd\n            :refer-number singular)\n        :ARG2 (s94p2 / pregnant-00\n            :ARG1 s94p\n            :ARG2 (s94b2 / baby\n                :possessor (s94p3 / person\n                    :name (s94n / name\n                        :op1 \"TJ\"\n                        :op2 \"Spraggan\")))\n            :aspect state\n            :modal-strength full-affirmative)\n        :temporal (s94a / after\n            :op1 (s94s / stand\n                :mod (s94o / one-night)))\n        :aspect performance\n        :modal-strength full-affirmative)\n    :ARG2 (s94d / decide-01\n        :ARG0 s94p\n        :ARG1 (s94k / keep-01\n            :ARG0 s94p\n            :ARG1 s94b2\n            :aspect performance\n            :modal-strength partial-affirmative)\n        :temporal (s94b3 / before\n            :op1 (s94r / reveal-01\n                :ARG1 (s94t / truth)\n                :ARG2 (s94f2 / family\n                    :possessor (s94a2 / and\n                        :op1 s94p\n                        :op2 s94p3)\n                    :refer-number plural\n                    :quant 2)\n                :aspect performance\n                :modal-strength full-affirmative))\n        :aspect performance\n        :modal-strength full-affirmative))"
+ }
+]

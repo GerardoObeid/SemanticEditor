@@ -1,0 +1,939 @@
+[
+ {
+  "set": "v3",
+  "sent_id": "d0266-s008",
+  "token": "One",
+  "value": "1",
+  "text": "One particularly insomniac evening, while lying awake listening to every creak and groan of my newly fortified abode, I stumbled across r/whatsthisbird, a subreddit dedicated entirely to bird identification.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0293-s008",
+  "token": "two",
+  "value": "2",
+  "text": "Forewing dark greyish brown, five white lines in the basal area, a costal from one-quarter to the transverse fascia, a subcostal from base to one-third, bending from costa in distal half, a medial from base to the basal protrusion of the transverse fascia, a slightly oblique subdorsal from one-third to the transverse fascia, a dorsal from beyond base to one-quarter, a broad pale yellow transverse fascia from the middle with a short basal protrusion and an apical prolongation, bordered at the inner edge by two silver metallic subcostal and subdorsal spots, the subcostal spot with a patch of blackish scales on the outside, the subdorsal spot beyond inner edge of transverse fascia and further from base than the subcostal, edged dark brown on the inner side, two similarly coloured costal and dorsal spots at two-thirds of the transverse fascia, both spots opposite, the dorsal spot slightly larger than the costal, a white costal streak connected to the outer costal spot, a broad shining white apical line from the prolongation of the transverse fascia to apex, cilia ochreous-grey around apex, paler towards dorsum.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=0.67"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s005",
+  "token": "7044",
+  "value": "7044",
+  "text": "Area residents are being advised to call 919-856-7044 for general information as 911 lines are overloaded.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0181-s012",
+  "token": "15",
+  "value": "15",
+  "text": "Keep the room temperature between 60 and 67 degrees Fahrenheit (15-19 degrees Celsius) for optimal comfort.",
+  "graph_numbers": [
+   ":op1=60",
+   ":op2=67"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0345-s036",
+  "token": "two",
+  "value": "2",
+  "text": "Ask open-ended questions about the dynamics between you two without leading them towards a specific answer.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s007",
+  "token": "one",
+  "value": "1",
+  "text": "Two other songs also interrupted a single's reign at number one: \"3 AM\" by Matchbox Twenty kept Bryan Adams' \"Back to You\" off number one for two weeks, and \"Iris\" by Goo Goo Dolls lost the number-one position on the issue of 17 August to Brandy and Monica's \"The Boy Is Mine\".",
+  "graph_numbers": [
+   ":quant=2",
+   ":op1=3*",
+   ":op2=Twenty*",
+   ":quant=2",
+   ":day=17"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0276-s005",
+  "token": "one",
+  "value": "1",
+  "text": "\"There is one man who knows and understands that this is a time for bold leadership...there is one man who knows in his heart that it is time to create one America, not two - and that man is Barack Obama.\"",
+  "graph_numbers": [
+   ":quant=1",
+   ":quant=1",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0215-s006",
+  "token": "one",
+  "value": "1",
+  "text": "He said, \u00e2\u20ac\u0153Don\u00e2\u20ac\u2122t worry, little one!",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s007",
+  "token": "one",
+  "value": "1",
+  "text": "Two other songs also interrupted a single's reign at number one: \"3 AM\" by Matchbox Twenty kept Bryan Adams' \"Back to You\" off number one for two weeks, and \"Iris\" by Goo Goo Dolls lost the number-one position on the issue of 17 August to Brandy and Monica's \"The Boy Is Mine\".",
+  "graph_numbers": [
+   ":quant=2",
+   ":op1=3*",
+   ":op2=Twenty*",
+   ":quant=2",
+   ":day=17"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0249-s003",
+  "token": "One",
+  "value": "1",
+  "text": "One sunny afternoon, they stumbled upon an old record store that had been closed for years.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s009",
+  "token": "two",
+  "value": "2",
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph_numbers": [
+   ":day=17",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0334-s004",
+  "token": "1",
+  "value": "1",
+  "text": "The license application will be identical to one for a regular marriage, except \"bride\" and \"groom\" are replaced with \"party 1\" and \"party 2.\"",
+  "graph_numbers": [
+   ":value=1",
+   ":value=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s010",
+  "token": "1119-1121",
+  "value": "1119",
+  "text": "\"We would use a Special Development Plan to rezone 1119-1121 Elmwood and 605 Forest to a C-2 zoning category,\" stated Hassett.",
+  "graph_numbers": [
+   ":op1=605*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0206-s003",
+  "token": "5",
+  "value": "5",
+  "text": "The disaster occurred some 250 miles north of Karachi at 2:00 a.m. PST (UTC+5).",
+  "graph_numbers": [
+   ":time=02:00",
+   ":op1=250"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0368-s006",
+  "token": "two",
+  "value": "2",
+  "text": "The release states that, \"The Commission will continue to carefully monitor whether the two countries respect their engagements and obligations until accession and will support the two with all the instruments at its disposal.\"",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0091-s026",
+  "token": "two",
+  "value": "2",
+  "text": "Again, keeping the same compass opening, locate two intersections U and V along NR, then find the intersection B forming BA || RO.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0167-s019",
+  "token": "one",
+  "value": "1",
+  "text": "Or would one inevitably consume the other?",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s010",
+  "token": "1119-1121",
+  "value": "1211",
+  "text": "\"We would use a Special Development Plan to rezone 1119-1121 Elmwood and 605 Forest to a C-2 zoning category,\" stated Hassett.",
+  "graph_numbers": [
+   ":op1=605*"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0217-s001",
+  "token": "two",
+  "value": "2",
+  "text": "In a bustling town called Lexiconville, lived two best friends - Fiona, who loved reading books, and Benny, who was always curious about how things worked.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s005",
+  "token": "911",
+  "value": "911",
+  "text": "Area residents are being advised to call 919-856-7044 for general information as 911 lines are overloaded.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0249-s017",
+  "token": "one",
+  "value": "1",
+  "text": "However, one thing still puzzled them - why did some songs focus on negativity instead of unity?",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s005",
+  "token": "856",
+  "value": "856",
+  "text": "Area residents are being advised to call 919-856-7044 for general information as 911 lines are overloaded.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s002",
+  "token": "one",
+  "value": "1",
+  "text": "In 1998, fifteen songs peaked at number one on the magazine's chart.",
+  "graph_numbers": [
+   ":quant=15",
+   ":year=1998"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0293-s008",
+  "token": "two",
+  "value": "2",
+  "text": "Forewing dark greyish brown, five white lines in the basal area, a costal from one-quarter to the transverse fascia, a subcostal from base to one-third, bending from costa in distal half, a medial from base to the basal protrusion of the transverse fascia, a slightly oblique subdorsal from one-third to the transverse fascia, a dorsal from beyond base to one-quarter, a broad pale yellow transverse fascia from the middle with a short basal protrusion and an apical prolongation, bordered at the inner edge by two silver metallic subcostal and subdorsal spots, the subcostal spot with a patch of blackish scales on the outside, the subdorsal spot beyond inner edge of transverse fascia and further from base than the subcostal, edged dark brown on the inner side, two similarly coloured costal and dorsal spots at two-thirds of the transverse fascia, both spots opposite, the dorsal spot slightly larger than the costal, a white costal streak connected to the outer costal spot, a broad shining white apical line from the prolongation of the transverse fascia to apex, cilia ochreous-grey around apex, paler towards dorsum.",
+  "graph_numbers": [
+   ":quant=5",
+   ":quant=0.67"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0244-s010",
+  "token": "one",
+  "value": "1",
+  "text": "\"I was able to be a part of three relays and we were able to put up a solid team effort and we came together as one unit.",
+  "graph_numbers": [
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s058",
+  "token": "1119-1121",
+  "value": "1211",
+  "text": "To date, none of the business owners or residents of 1119-1121 Elmwood have received an eviction notice.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s009",
+  "token": "4",
+  "value": "4",
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph_numbers": [
+   ":day=17",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0193-s029",
+  "token": "one",
+  "value": "1",
+  "text": "In fact the bulk of the project is about the heritage and conservation and the mural is just one part of it, and the most visible because of its situation,\" Mr Whyatt later added.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s005",
+  "token": "4",
+  "value": "4",
+  "text": "The station was owned by Grayson Enterprises in the 1970s under the KMOM-TV call sign; allegations of falsified program logs and other violations, as well as the gutting of Grayson-owned KWAB (channel 4, now KCWO-TV) in Big Spring to rebroadcast KMOM-TV, led to license renewal hearings that culminated in a distress sale to a minority-owned company, Permian Basin Television Corporation.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s059",
+  "token": "one",
+  "value": "1",
+  "text": "Business owners and residents gave an indication of what they would like to see happen at the corner; a project similar to one done locally last year.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0376-s002",
+  "token": "60",
+  "value": "60",
+  "text": "The National Weather Service is predicting as much as 24 to 30 inches (60 to 75 cm) of snow for the Washington, D.C. region by late Saturday.",
+  "graph_numbers": [
+   ":quant=24",
+   ":quant=30"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0158-s058",
+  "token": "1119-1121",
+  "value": "1119",
+  "text": "To date, none of the business owners or residents of 1119-1121 Elmwood have received an eviction notice.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s010",
+  "token": "five",
+  "value": "5",
+  "text": "Besides \"Torn\" and \"My Heart Will Go On\", five songs stayed at the summit for at least three weeks: \"Back to You\" by Bryan Adams, \"Iris\" by Goo Goo Dolls, \"Crush\" by Jennifer Paige, \"Sweetest Thing\" by U2, and \"Thank U\" by Alanis Morissette.",
+  "graph_numbers": [
+   ":op1=3"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0217-s002",
+  "token": "One",
+  "value": "1",
+  "text": "One sunny day, they decided to build something amazing together!",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0097-s002",
+  "token": "one",
+  "value": "1",
+  "text": "Finding a niche market is one strategy that could potentially lead to success.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0332-s004",
+  "token": "one",
+  "value": "1",
+  "text": "Seven musical acts attained their first Canadian number one this year: Matchbox Twenty, Natalie Imbruglia, Fastball, Goo Goo Dolls, Brandy, Monica, and Jennifer Paige.",
+  "graph_numbers": [
+   ":op2=Twenty*",
+   ":quant=7"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0298-s022",
+  "token": "One",
+  "value": "1",
+  "text": "One distinctive feature of Golden Goose sneakers is the star pattern on the sides.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s009",
+  "token": "3",
+  "value": "3",
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph_numbers": [
+   ":day=17",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s038",
+  "token": "18",
+  "value": "18",
+  "text": "Midland Telecasting Company, which operated the short-lived KDCD-TV (channel 18) in Midland, filed a petition to deny the renewal with the FCC.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0111-s008",
+  "token": "One",
+  "value": "1",
+  "text": "One ran into the other as they headed towards Upper Egypt.\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0046-s005",
+  "token": "919",
+  "value": "919",
+  "text": "Area residents are being advised to call 919-856-7044 for general information as 911 lines are overloaded.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0376-s009",
+  "token": "81",
+  "value": "81",
+  "text": "The largest amount of snowfall recorded so far has been in Elkridge, Maryland, reporting 32 inches (81 cm).",
+  "graph_numbers": [
+   ":quant=32"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0007-s028",
+  "token": "one",
+  "value": "1",
+  "text": "This journey led me down an unexpected path-one filled with revelations about ourselves and our relationship.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0390-s073",
+  "token": "104.7",
+  "value": "104.7",
+  "text": "The next year, the company acquired KTXC (104.7 FM), a station in Lamesa airing a Regional Mexican format, to add to its Hispanic media portfolio.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s006",
+  "token": "0",
+  "value": "0",
+  "text": "On 29 June 1958, Arieta opened the scoring in the Spanish Cup final, helping defeat hosts Real Madrid 2-0 and winning the second of his third trophies in the tournament.",
+  "graph_numbers": [
+   ":day=29",
+   ":year=1958",
+   ":value=2",
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0459-s001",
+  "token": "547",
+  "value": "547",
+  "text": "Hill v. McDonough, 547 U.S. 573 (2006), was a United States Supreme Court case challenging the use of lethal injection as a form of execution in the state of Florida.",
+  "graph_numbers": [
+   ":year=2006"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0159-s009",
+  "token": "1",
+  "value": "1",
+  "text": "His debut came on 17 March in a 1-2 defeat to France in Madrid, and he scored in the following two appearances, in Switzerland (3-0) and against England (4-1 loss at Wembley Stadium).",
+  "graph_numbers": [
+   ":day=17",
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0310-s023",
+  "token": "One",
+  "value": "1",
+  "text": "One particularly memorable exchange occurred during a discussion on xeriscaping - the practice of designing landscapes that require minimal irrigation.",
+  "graph_numbers": []
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0110-s006",
+  "token": "one",
+  "value": "1",
+  "text": "Measure and cut two equal squares - one for the front panel and another for the back panel - ensuring they are at least several inches larger than your desired finished size.",
+  "graph_numbers": [
+   ":quant=2"
+  ]
+ },
+ {
+  "set": "v3",
+  "sent_id": "d0275-s001",
+  "token": "600MB",
+  "value": "600",
+  "text": "Even though the USB 3.0 standard, with transmission speeds nearing 5Gbit/s (600MB/s), has not yet matured and is not expected until 2009 or 2010, technology leaders Intel, AMD, and nVidia are battling to take the lead on the USB 3.0 specifications.",
+  "graph_numbers": [
+   ":op1=3.0*",
+   ":op1=5",
+   ":op1=3.0*",
+   ":year=2009",
+   ":year=2010"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0758-s002",
+  "token": "two",
+  "value": "2",
+  "text": "I chose to focus on two giants - Walmart and Target.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0491-s016",
+  "token": "one",
+  "value": "1",
+  "text": "She is taken in, unrecognized, by the prince's uncle (a duke) and aunt, who had become interested in the origin of the fine needlework and, after taking one look at the princess, recognizes her nobility.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0474-s005",
+  "token": "three",
+  "value": "3",
+  "text": "Tomlin was born in Hampton, Virginia, the younger of two sons; his brother, Eddie, is three and a half years older.",
+  "graph_numbers": [
+   ":quant=2",
+   ":quant=3.5"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0524-s022",
+  "token": "two",
+  "value": "2",
+  "text": "The Boston Globe reported Merrick's response, that upon the verdict, \"In a moment or two, his senior counsel, Judge Merrick, to the dock, and addressed a few words to the prisoner, to which, so far as we could judge, he replied.- Judge Merrick was deeply affected, and so agitated that he could hardly stand.\"",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1003-s025",
+  "token": "One",
+  "value": "1",
+  "text": "One potential reason that the AVIS task is rarely studied is the absence of a high-quality dataset.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0152-s002",
+  "token": "90.0",
+  "value": "90",
+  "text": "The first 7.2 quake was recorded at 4:08 a.m., Thursday morning local time (UTC+11), 55 kilometers (35 miles) east, southeast of Luganville, Espiritu Santo, Vanuatu with a depth of 144.8 km (90.0 miles).",
+  "graph_numbers": [
+   ":value=1",
+   ":quant=7.2",
+   ":time=04:08",
+   ":op2=+11*",
+   ":quant=55",
+   ":quant=35",
+   ":quant=144.8",
+   ":quant=90.0"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0230-s019",
+  "token": "2020",
+  "value": "2020",
+  "text": "2020 \"Models of banking sectors integration: The Experience of the Baltics and Central Eastern Europe\", in Does EU membership facilitate convergence?",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0486-s040",
+  "token": "one",
+  "value": "1",
+  "text": "Well we just had one in the United States at the Republic Windows and Doors Factory, it's hard to know, I mean these things are just hard to predict, they may take off, and they may take on a broader scope, they may fizzle away or be diverted.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0755-s017",
+  "token": "one",
+  "value": "1",
+  "text": "Fast forward six months, most of the preparations were under control except for one thing - guest accommodations.",
+  "graph_numbers": [
+   ":quant=6"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0757-s003",
+  "token": "Two",
+  "value": "2",
+  "text": "Two friends, Maya and Leo, who owned a small import business together, found themselves caught in the crossfire.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0963-s025",
+  "token": "4",
+  "value": "4",
+  "text": "Experiments ( 3 ) presents and analyzes the results, and Discussion and Conclusion ( 4 ) interprets the results, discusses the limitations, and concludes some future directions for this study.",
+  "graph_numbers": [
+   ":quant=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s032",
+  "token": "2",
+  "value": "2",
+  "text": "She finds favour in the King's eyes, and is crowned his new queen, but does not reveal her Jewish heritage (2:8-20).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s028",
+  "token": "1:12",
+  "value": "T01:12",
+  "text": "She refuses, infuriating Ahasuerus, who on the advice of his counselors removes her from her position as an example to other women who might be emboldened to disobey their husbands (1:12-19).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0780-s011",
+  "token": "one",
+  "value": "1",
+  "text": "For one thing, I live in a rural area where charging stations are few and far between.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0982-s017",
+  "token": "one",
+  "value": "1",
+  "text": "This is observed because the datasets are often underspecified and can be modeled by multiple models that each describe the data equally well; however, the data offers no further evidence to prefer one over another.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0506-s008",
+  "token": "70",
+  "value": "70",
+  "text": "Keith and Mike continued to perform musically both on local television stations, the local band scene, and even on ABC Radio throughout the 70's.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1037-s028",
+  "token": "three",
+  "value": "3",
+  "text": "This is particularly challenging for three reasons: First, modeling market dynamics requires LLM agents to understand money, quantities, and mathematical concepts-areas where they initially struggled.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0551-s005",
+  "token": "20",
+  "value": "20",
+  "text": "For small families with limited financial resources, consider smaller lots (e.g., 20x30) as they are more affordable but still offer enough space for essential rooms such as kitchen, bathroom, living room, and one bedroom.",
+  "graph_numbers": [
+   ":quant=1"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0230-s033",
+  "token": "2014",
+  "value": "2014",
+  "text": "2014\"Financial Markets (Re) Segmentation in the Euro Area\", author and guest editor, Comparative Economic Studies, Volume 56, Issue 3, September 2014, Palgrave.",
+  "graph_numbers": [
+   ":year=2014",
+   ":value=56",
+   ":value=3"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0977-s018",
+  "token": "two",
+  "value": "2",
+  "text": "From our bound, we derive two key insights: (1) using only pseudo-labels may be insufficient, but combining pseudo-labels with distributional alignment significantly enhances robust UDA performance; and (2) initializing robust UDA algorithms with a robustly pre-trained model (Robust-PT ) is notably more effective than starting from a non-robust pre-trained model.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s039",
+  "token": "15",
+  "value": "15",
+  "text": "A royal decree is issued throughout the kingdom to slay all Jews on that date (3:13-15).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0507-s023",
+  "token": "1739-1798",
+  "value": "1817",
+  "text": "In 1759, Hoisington married Mary Boardman (1739-1798).",
+  "graph_numbers": [
+   ":year=1798",
+   ":year=1739",
+   ":year=1759"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1030-s019",
+  "token": "zero",
+  "value": "0",
+  "text": "Next, I show that a plausible solution to this lack of identification is a hybrid method that merges proxies with zero and sign restrictions to the response of key macroeconomic aggregates -- namely measures of output, inflation, short/medium/long interest rates, and money supply.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0486-s031",
+  "token": "one",
+  "value": "1",
+  "text": "Well I think that's a pretty good question; I don't see why it should, I mean there happens to be no other military alliance remotely comparable - if there happened to be one I'd be opposed to that too.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0395-s019",
+  "token": "2007",
+  "value": "2007",
+  "text": "On October 12, The 2007 Nobel Peace Prize was awarded to former U.S. Vice President Al Gore and the Intergovernmental Panel on Climate Change (IPCC).",
+  "graph_numbers": [
+   ":day=12"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0963-s024",
+  "token": "2.4",
+  "value": "2.4",
+  "text": "We also detail the localization methods we used in this study and compare their outputs with ET bounding boxes ( 2.3 ) with the appropriate evaluation metrics 2.4.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0440-s038",
+  "token": "33",
+  "value": "33",
+  "text": "Bell Laboratories had been experimentally recording the Philadelphia Orchestra in high fidelity and stereophonic sound; RCA Victor reportedly used the new technology to record the performances on 33 1/3 rpm masters.",
+  "graph_numbers": [
+   ":quant=33.33"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0983-s022",
+  "token": "zero",
+  "value": "0",
+  "text": "In addition, the group lasso penalty can be combined with the lasso penalty to form the sparse group lasso (SGL) penalty, in which individual coefficients within the remaining groups can be shrunk to zero.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1030-s032",
+  "token": "1995-2024",
+  "value": "2020",
+  "text": "The proposed VAR methods are applied to monthly macroeconomic data for the US for the period 1995-2024.",
+  "graph_numbers": [
+   ":year=1995",
+   ":year=2024"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s033",
+  "token": "8",
+  "value": "8",
+  "text": "Mark Plati - engineer (1-4, 6, 7), recording (5, 8), additional recording (6), mixing (8)",
+  "graph_numbers": [
+   ":op1=1",
+   ":op2=4"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s034",
+  "token": "9",
+  "value": "9",
+  "text": "Frank Filipetti - engineer (4, 9), mixing (9), additional recording (11)",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0207-s034",
+  "token": "4",
+  "value": "4",
+  "text": "Frank Filipetti - engineer (4, 9), mixing (9), additional recording (11)",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0729-s001",
+  "token": "2",
+  "value": "2",
+  "text": "We employ the mean-field approach in the fermionic picture of the spin-1/2 XXZ chain to investigate the dynamics of bipartite quantum discord and concurrence under sudden quenching.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1038-s009",
+  "token": "91",
+  "value": "91",
+  "text": "MSC 2020: 91G30, 91G60, 91B84, 60H10, 62P05, 91G20, 91G70.",
+  "graph_numbers": [
+   ":op2=2020*"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s026",
+  "token": "1",
+  "value": "1",
+  "text": "King Ahasuerus, ruler of the Persian Empire, holds a lavish 180-day banquet for his court and dignitaries from across the 127 provinces of his empire (Esther 1:1-4), and afterwards a seven-day banquet for all inhabitants of the capital city, Shushan (1:5-9).",
+  "graph_numbers": [
+   ":quant=180",
+   ":quant=127",
+   ":quant=7"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0743-s021",
+  "token": "one",
+  "value": "1",
+  "text": "Ultimately, engaging with fellow enthusiasts online allowed me to foster a sense of community based on mutual respect and intellectual curiosity - one that transcends narrow interpretations and embraces diverse perspectives.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0772-s024",
+  "token": "one",
+  "value": "1",
+  "text": "At one particularly tense meeting, disagreements escalated regarding proposed cuts to specific therapy programs viewed vital by many attendees.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0592-s017",
+  "token": "one",
+  "value": "1",
+  "text": "Draw a gently curving line above the eye, starting from one corner and ending near the other.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0131-s014",
+  "token": "11 million",
+  "value": "11000000",
+  "text": "The eyewitness reports that the depot has approximately 20 tanks which can hold about 3 million gallons (11 million litres or 70,000 barrels) each.",
+  "graph_numbers": [
+   ":op1=3000000",
+   ":quant=11000000",
+   ":quant=70000",
+   ":op1=20"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0667-s002",
+  "token": "two",
+  "value": "2",
+  "text": "To predict free energy differences with high accuracy, Molecular Dynamics (MD) and other methods based on atomistic Hamiltonians conduct sampling simulations in intermediate thermodynamic states that bridge the configuration space densities between two states of interest ('alchemical transformations').",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0480-s037",
+  "token": "1201",
+  "value": "1201",
+  "text": "GitHub also announced any new 1201 takedown notices will be \"carefully scrutinised by legal experts\" to reject \"unwarranted claims\", and said it will side with software developers if the claims are ambiguous.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s036",
+  "token": "2",
+  "value": "2",
+  "text": "Mordecai, who sits at the palace gates, falls into Haman's disfavour, as he refuses to bow down to him (3:2-5).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0989-s017",
+  "token": "5",
+  "value": "5",
+  "text": "The present study aims to develop LSH families for Euclidean distance (Equation ( 5 )) and cosine similarity (Equation ( 6 )) for tensor data.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s036",
+  "token": "3",
+  "value": "3",
+  "text": "Mordecai, who sits at the palace gates, falls into Haman's disfavour, as he refuses to bow down to him (3:2-5).",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d1031-s026",
+  "token": "zero",
+  "value": "0",
+  "text": "Interestingly, a small world transition takes place from relatively \"fair\" behaviour in a ring-shaped regular network topology to much more greedy splits in the small world, i.e. Furthermore, both present analytical invasion analysis that explores why non-zero rejection strategies can successfully stabilise within a structured population.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0497-s039",
+  "token": "one",
+  "value": "1",
+  "text": "It was even hard to find deputies, since so many men in the county were aligned with one or the other of the factions.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0397-s001",
+  "token": "1",
+  "value": "1",
+  "text": "On day twelve of the 2018 FIFA football World Cup, June 25, Saudi Arabia defeated Egypt 2-1, Uruguay defeated hosts Russia 3-0, Iran drew 1-1 against Portugal and missed out qualification of \"Last 16\", while Spain drew 2-2 against Morocco.",
+  "graph_numbers": [
+   ":day=25",
+   ":value=12",
+   ":year=2018",
+   ":op1=2",
+   ":op2=1",
+   ":op1=3",
+   ":op2=0",
+   ":op2=16*",
+   ":op1=2",
+   ":op2=2"
+  ]
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0989-s006",
+  "token": "two",
+  "value": "2",
+  "text": "To address this problem, we suggest two methods for LSH for Euclidean distance and cosine similarity, namely CP-E2LSH, TT-E2LSH, and CP-SRP, TT-SRP, respectively, building on CP and tensor train (TT) decompositions techniques.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0418-s029",
+  "token": "two",
+  "value": "2",
+  "text": "On the same date, the two ships (Suzutsuki and Takanami) were classified into the ship classification chart.",
+  "graph_numbers": []
+ },
+ {
+  "set": "expansion",
+  "sent_id": "d0402-s029",
+  "token": "1:20",
+  "value": "T01:20",
+  "text": "A decree follows that \"every man should bear rule in his own house\" (1:20-22).",
+  "graph_numbers": []
+ }
+]

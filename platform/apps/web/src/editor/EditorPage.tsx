@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import type { Profile } from "@semproj/contracts";
 import {
   useCreateDocument,
+  useDeleteDocument,
   useCreatePrompt,
   useDocuments,
   useDocument,
@@ -10,13 +11,13 @@ import {
   usePreviewEdit,
   usePrompts,
   useUpdateDocument,
-  useRuns,
   useTrace,
-  getLastRunId,
   setLastRunId,
 } from "../lib/hooks";
 import { ApiError } from "../lib/api";
 import { DEFAULT_ZOOM, GraphView, ZoomControls } from "../graph/GraphView";
+import { UmrText } from "../graph/UmrText";
+import { EditHistory, EditPreviewPanel } from "./EditSuggestions";
 import {
   LINK_TYPES,
   buildDocumentGraph,
@@ -32,7 +33,6 @@ const AUTOSAVE_MS = 1000;
 
 // Graph pane: one sentence or the whole document; drawn as a graph or as PENMAN.
 type GraphFormat = "graph" | "penman";
-import { DebugPanel } from "./DebugPanel";
 
 // View modes: compare the plain-text edition against the graph-assisted one.
 type ViewMode = "text" | "split" | "graph";
@@ -47,14 +47,16 @@ export function EditorPage() {
   const [title, setTitle] = useState("");
   const [dirty, setDirty] = useState(false);
   // Debug panel starts collapsed so the graph gets the vertical space; open it from its header.
-  const [showDebug, setShowDebug] = useState(false);
   const [graphFormat, setGraphFormat] = useState<GraphFormat>("graph");
   const [graphZoom, setGraphZoom] = useState<number>(DEFAULT_ZOOM);
+  const [fitKey, setFitKey] = useState(0);
+  const [tidyKey, setTidyKey] = useState(0);
   const [graphExpanded, setGraphExpanded] = useState(false);
   // Escape leaves the full-size graph.
   useEffect(() => {
     if (!graphExpanded) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setGraphExpanded(false);
+    const onKey = (e: KeyboardEvent) =>
+      e.key === "Escape" && !e.defaultPrevented && setGraphExpanded(false);
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [graphExpanded]);
@@ -72,6 +74,7 @@ export function EditorPage() {
   }, [document.data?.id]);
 
   const create = useCreateDocument();
+  const remove = useDeleteDocument();
   const update = useUpdateDocument(documentId);
   const analyze = useAnalyzeDocument(documentId);
   const preview = usePreviewEdit(documentId);
@@ -80,7 +83,6 @@ export function EditorPage() {
   const sendPrompt = useCreatePrompt(documentId);
 
   const sentences = document.data?.sentences ?? [];
-  const canDebug = documentId !== null && getLastRunId(documentId) !== null;
 
   // Document-level links drawn on the graph, one switch per type.
   const [shownLinks, setShownLinks] = useState<Record<LinkType, boolean>>({
@@ -132,10 +134,40 @@ export function EditorPage() {
     if (dirty && documentId !== null) update.mutate({ title: title || "Untitled", text });
   };
 
-  const newDocument = (source: "pasted" | "written") => {
+  const removeDocument = (id: string, name: string) => {
+    if (!window.confirm(`Delete "${name}" and its graphs? This cannot be undone.`)) return;
+    const next = (documents.data ?? []).find((d) => d.id !== id)?.id;
+    if (id === documentId) setDirty(false);
+    remove.mutate(id, {
+      onSuccess: () => {
+        if (id === documentId) navigate(next ? `/editor/${next}` : "/editor");
+      },
+    });
+  };
+
+  const expandButton = (
+    <button
+      type="button"
+      className="expand-graph"
+      aria-pressed={graphExpanded}
+      onClick={() => setGraphExpanded((v) => !v)}
+      title={graphExpanded ? "Back to the editor (Esc)" : "Show the graph at full size"}
+      aria-label={graphExpanded ? "Exit full size" : "Show the graph at full size"}
+    >
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+        {graphExpanded ? (
+          <path d="M6 2v4H2M10 2v4h4M10 14v-4h4M6 14v-4H2" />
+        ) : (
+          <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" />
+        )}
+      </svg>
+    </button>
+  );
+
+  const newDocument = () => {
     leave();
     create.mutate(
-      { title: source === "pasted" ? "Pasted document" : "Untitled", text: "", source },
+      { title: "Untitled", text: "", source: "written" },
       { onSuccess: (doc) => navigate(`/editor/${doc.id}`) },
     );
   };
@@ -189,17 +221,10 @@ export function EditorPage() {
             <div className="editor-empty-actions">
               <button
                 className="button primary"
-                onClick={() => newDocument("written")}
+                onClick={() => newDocument()}
                 disabled={create.isPending}
               >
                 New document
-              </button>
-              <button
-                className="button"
-                onClick={() => newDocument("pasted")}
-                disabled={create.isPending}
-              >
-                Paste text
               </button>
             </div>
             {create.isError && <p className="error-text">{(create.error as Error).message}</p>}
@@ -207,155 +232,153 @@ export function EditorPage() {
         ) : (
           <>
             <div className="editor-toolbar">
-              <div className="doc-menu">
-                <button
-                  className={docMenuOpen ? "button doc-menu-btn open" : "button doc-menu-btn"}
-                  onClick={() => setDocMenuOpen(!docMenuOpen)}
-                >
-                  Documents
-                  <span className="doc-menu-count">{documents.data?.length ?? 0}</span>
-                  <span className="doc-menu-caret" aria-hidden>
-                    ▾
-                  </span>
-                </button>
-                {docMenuOpen && (
-                  <>
-                    <div className="doc-menu-backdrop" onClick={() => setDocMenuOpen(false)} />
-                    <div className="doc-menu-panel">
-                      <div className="rail-actions">
-                        <button
-                          className="button small"
-                          onClick={() => {
-                            setDocMenuOpen(false);
-                            newDocument("written");
-                          }}
-                        >
-                          New
-                        </button>
-                        <button
-                          className="button small"
-                          onClick={() => {
-                            setDocMenuOpen(false);
-                            newDocument("pasted");
-                          }}
-                        >
-                          Paste text
-                        </button>
+              <div className="toolbar-row">
+                <div className="doc-menu">
+                  <button
+                    className={docMenuOpen ? "button doc-menu-btn open" : "button doc-menu-btn"}
+                    onClick={() => setDocMenuOpen(!docMenuOpen)}
+                  >
+                    Documents
+                    <span className="doc-menu-count">{documents.data?.length ?? 0}</span>
+                    <span className="doc-menu-caret" aria-hidden>
+                      ▾
+                    </span>
+                  </button>
+                  {docMenuOpen && (
+                    <>
+                      <div className="doc-menu-backdrop" onClick={() => setDocMenuOpen(false)} />
+                      <div className="doc-menu-panel">
+                        <div className="rail-actions">
+                          <button
+                            className="button small"
+                            onClick={() => {
+                              setDocMenuOpen(false);
+                              newDocument();
+                            }}
+                          >
+                            New
+                          </button>
+                        </div>
+                        <ul className="doc-list">
+                          {(documents.data ?? []).map((doc) => (
+                            <li key={doc.id} className="doc-row">
+                              <button
+                                className={doc.id === documentId ? "doc-item active" : "doc-item"}
+                                onClick={() => {
+                                  setDocMenuOpen(false);
+                                  if (doc.id !== documentId) {
+                                    leave();
+                                    navigate(`/editor/${doc.id}`);
+                                  }
+                                }}
+                              >
+                                {doc.title}
+                                <span className="doc-meta">{doc.sentenceCount} sentences</span>
+                              </button>
+                              <button
+                                type="button"
+                                className="doc-delete"
+                                aria-label={`Delete ${doc.title}`}
+                                title="Delete document"
+                                disabled={remove.isPending}
+                                onClick={() => removeDocument(doc.id, doc.title)}
+                              >
+                                <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden>
+                                  <path
+                                    d="M3 4.5h10M6.5 4.5V3h3v1.5M4.5 4.5l.5 8.5h6l.5-8.5M7 7v4M9 7v4"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    strokeWidth="1.3"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                  />
+                                </svg>
+                              </button>
+                            </li>
+                          ))}
+                          {documents.data?.length === 0 && (
+                            <li className="doc-meta">No documents yet.</li>
+                          )}
+                        </ul>
                       </div>
-                      <ul className="doc-list">
-                        {(documents.data ?? []).map((doc) => (
-                          <li key={doc.id}>
-                            <button
-                              className={doc.id === documentId ? "doc-item active" : "doc-item"}
-                              onClick={() => {
-                                setDocMenuOpen(false);
-                                if (doc.id !== documentId) {
-                                  leave();
-                                  navigate(`/editor/${doc.id}`);
-                                }
-                              }}
-                            >
-                              {doc.title}
-                              <span className="doc-meta">{doc.sentenceCount} sentences</span>
-                            </button>
-                          </li>
-                        ))}
-                        {documents.data?.length === 0 && (
-                          <li className="doc-meta">No documents yet.</li>
-                        )}
-                      </ul>
-                    </div>
+                    </>
+                  )}
+                </div>
+                <input
+                  className="title-input"
+                  value={title}
+                  onChange={(e) => {
+                    setTitle(e.target.value);
+                    setDirty(true);
+                  }}
+                  placeholder="Document title"
+                />
+                <span
+                  className={`save-status ${saveStatus === "Unsaved" ? "unsaved" : ""}`}
+                  title={analyze.isError ? (analyze.error as Error).message : undefined}
+                  aria-live="polite"
+                >
+                  {saveStatus}
+                </span>
+                <button
+                  type="button"
+                  className="button primary small"
+                  onClick={() => runAnalysis()}
+                  disabled={analyze.isPending || dirty || documentId === null}
+                  title={
+                    dirty
+                      ? "Wait until the text is saved"
+                      : "Parse every sentence and find the document-level links"
+                  }
+                >
+                  {analyze.isPending ? `Analyzing… ${elapsed}s` : "Analyze document"}
+                </button>
+              </div>
+              <div className="toolbar-row">
+                <div className="view-toggle" role="tablist" aria-label="View mode">
+                  {(["text", "split", "graph"] as const).map((mode) => (
+                    <button
+                      key={mode}
+                      role="tab"
+                      aria-selected={view === mode}
+                      className={view === mode ? "view-tab active" : "view-tab"}
+                      onClick={() => setView(mode)}
+                      title={
+                        mode === "text"
+                          ? "Plain text edition, no graph"
+                          : mode === "split"
+                            ? "Text and graph side by side"
+                            : "Graph focus"
+                      }
+                    >
+                      {mode === "text" ? "Text" : mode === "split" ? "Split" : "Graph only"}
+                    </button>
+                  ))}
+                </div>
+                <span className="toolbar-spacer" />
+                {view !== "text" && (
+                  <>
+                    <Segmented<GraphFormat>
+                      label="Graph format"
+                      value={graphFormat}
+                      onChange={setGraphFormat}
+                      options={[
+                        { value: "graph", label: "Graph" },
+                        { value: "penman", label: "PENMAN" },
+                      ]}
+                    />
+                    {graphFormat === "graph" && (
+                      <ZoomControls
+                        zoom={graphZoom}
+                        onChange={setGraphZoom}
+                        onFit={() => {
+                          setTidyKey((k) => k + 1);
+                          setFitKey((k) => k + 1);
+                        }}
+                      />
+                    )}
                   </>
                 )}
-              </div>
-              <input
-                className="title-input"
-                value={title}
-                onChange={(e) => {
-                  setTitle(e.target.value);
-                  setDirty(true);
-                }}
-                placeholder="Document title"
-              />
-              <span
-                className={`save-status ${saveStatus === "Unsaved" ? "unsaved" : ""}`}
-                title={analyze.isError ? (analyze.error as Error).message : undefined}
-                aria-live="polite"
-              >
-                {saveStatus}
-              </span>
-              <button
-                type="button"
-                className="button small"
-                onClick={() => runAnalysis()}
-                disabled={analyze.isPending || dirty || documentId === null}
-                title={
-                  dirty
-                    ? "Wait until the text is saved"
-                    : "Parse every sentence and find the document-level links"
-                }
-              >
-                {analyze.isPending ? `Analyzing… ${elapsed}s` : "Analyze document"}
-              </button>
-              {view !== "text" && (
-                <>
-                  <Segmented<GraphFormat>
-                    label="Graph format"
-                    value={graphFormat}
-                    onChange={setGraphFormat}
-                    options={[
-                      { value: "graph", label: "Graph" },
-                      { value: "penman", label: "PENMAN" },
-                    ]}
-                  />
-                  {graphFormat === "graph" && (
-                    <ZoomControls zoom={graphZoom} onChange={setGraphZoom} />
-                  )}
-                  <button
-                    type="button"
-                    className="expand-graph"
-                    aria-pressed={graphExpanded}
-                    onClick={() => setGraphExpanded((v) => !v)}
-                    title={
-                      graphExpanded ? "Back to the editor (Esc)" : "Show the graph at full size"
-                    }
-                    aria-label={graphExpanded ? "Exit full size" : "Show the graph at full size"}
-                  >
-                    <svg
-                      viewBox="0 0 16 16"
-                      width="16"
-                      height="16"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      {graphExpanded ? (
-                        <path d="M6 2v4H2M10 2v4h4M10 14v-4h4M6 14v-4H2" />
-                      ) : (
-                        <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" />
-                      )}
-                    </svg>
-                  </button>
-                </>
-              )}
-              <div className="view-toggle" role="tablist" aria-label="View mode">
-                {(["text", "split", "graph"] as const).map((mode) => (
-                  <button
-                    key={mode}
-                    role="tab"
-                    aria-selected={view === mode}
-                    className={view === mode ? "view-tab active" : "view-tab"}
-                    onClick={() => setView(mode)}
-                    title={
-                      mode === "text"
-                        ? "Plain text edition, no graph"
-                        : mode === "split"
-                          ? "Text and graph side by side"
-                          : "Graph focus"
-                    }
-                  >
-                    {mode === "text" ? "Text" : mode === "split" ? "Split" : "Graph"}
-                  </button>
-                ))}
               </div>
             </div>
 
@@ -372,32 +395,23 @@ export function EditorPage() {
               />
               {view !== "text" && (
                 <div className="pane-graph">
-                  {document.data?.analysis && (
-                    <DocumentLinks
-                      analysis={document.data.analysis}
-                      counts={countByType(allLinks)}
-                      shown={shownLinks}
-                      onToggle={(type) =>
-                        setShownLinks((prev) => ({ ...prev, [type]: !prev[type] }))
-                      }
-                    />
-                  )}
                   <GraphPane
                     title={title}
                     sentences={sentences}
                     format={graphFormat}
                     links={drawnLinks}
                     zoom={graphZoom}
+                    onZoom={setGraphZoom}
+                    fitKey={fitKey}
+                    physics
+                    resetKey={tidyKey}
+                    corner={expandButton}
                     parseError={analyze.isError ? (analyze.error as Error).message : null}
+                    analysis={document.data?.analysis ?? null}
+                    counts={countByType(allLinks)}
+                    shown={shownLinks}
+                    onToggle={(type) => setShownLinks((prev) => ({ ...prev, [type]: !prev[type] }))}
                   />
-                  {documentId !== null && (
-                    <DebugPanelWrapper
-                      documentId={documentId}
-                      canDebug={canDebug}
-                      showDebug={showDebug}
-                      setShowDebug={setShowDebug}
-                    />
-                  )}
                 </div>
               )}
             </div>
@@ -412,6 +426,12 @@ export function EditorPage() {
               }}
               previewOpen={previewOpen}
               onClosePreview={() => setPreviewOpen(false)}
+              onRepreview={(next) => {
+                setPromptText(next);
+                setPreviewOpen(true);
+                preview.mutate({ prompt: next.trim() });
+              }}
+              documentId={documentId}
               previewing={preview.isPending}
               previewResult={preview.data ?? null}
               previewError={preview.isError ? (preview.error as Error).message : null}
@@ -444,112 +464,99 @@ function countByType(links: DocLink[]): Record<LinkType, number> {
   return counts;
 }
 
-function DocumentLinks({
+// Legend of the document-level annotation types, with the colour each has in the PENMAN view and
+// on the graph. On the graph the labels are also the switches. The info button lists what the
+// reader should know: it is a prediction, when it ran, and the validator's messages.
+function LinkLegend({
   analysis,
+  format,
   counts,
   shown,
   onToggle,
 }: {
   analysis: StoredAnalysis;
+  format: GraphFormat;
   counts: Record<LinkType, number>;
   shown: Record<LinkType, boolean>;
   onToggle: (type: LinkType) => void;
 }) {
-  const a = analysis.annotation;
-  const count =
-    a.temporal.length + a.modal.length + a.coref.length + a.sameEvent.length + a.relations.length;
+  const [infoOpen, setInfoOpen] = useState(false);
+  // On the graph the switches stay folded until asked for; only the types found are listed.
+  const [open, setOpen] = useState(false);
+  const types = LINK_TYPES.filter(
+    ({ type }) => counts[type] > 0 && (format === "graph" || type !== "relations"),
+  );
+  const alerts = analysis.problems.length;
+  const total = types.reduce((n, { type }) => n + counts[type], 0);
   return (
-    <details className="doc-links" open>
-      <summary>
-        Document-level links: {count}
-        <span className="doc-meta">
-          {" "}
-          prediction from models trained on silver labels · analysed{" "}
-          {new Date(analysis.analyzedAt).toLocaleString()} in {Math.round(analysis.seconds)} s
-        </span>
-      </summary>
-      <div className="doc-links-switches" role="group" aria-label="Links drawn on the graph">
-        {LINK_TYPES.map(({ type, label }) => (
-          <label key={type} className={`link-switch link-switch-${type}`}>
-            <input type="checkbox" checked={shown[type]} onChange={() => onToggle(type)} />
-            {label} <span className="doc-meta">{counts[type]}</span>
-          </label>
-        ))}
-      </div>
-      {count === 0 ? (
-        <p className="doc-meta">The model found no links in this document.</p>
-      ) : (
-        <dl className="doc-links-list">
-          {a.temporal.length > 0 && (
-            <>
-              <dt>Temporal</dt>
-              <dd>
-                {a.temporal.map((t, i) => (
-                  <div key={i}>
-                    {t.event} {t.rel} {t.other}
-                  </div>
-                ))}
-              </dd>
-            </>
-          )}
-          {a.modal.length > 0 && (
-            <>
-              <dt>Modal</dt>
-              <dd>
-                {a.modal.map((m, i) => (
-                  <div key={i}>
-                    {m.event}: {m.strength} (source {m.source})
-                  </div>
-                ))}
-              </dd>
-            </>
-          )}
-          {a.coref.length > 0 && (
-            <>
-              <dt>Same entity</dt>
-              <dd>
-                {a.coref.map((chain, i) => (
-                  <div key={i}>{chain.join(", ")}</div>
-                ))}
-              </dd>
-            </>
-          )}
-          {a.sameEvent.length > 0 && (
-            <>
-              <dt>Same event</dt>
-              <dd>
-                {a.sameEvent.map((chain, i) => (
-                  <div key={i}>{chain.join(", ")}</div>
-                ))}
-              </dd>
-            </>
-          )}
-          {a.relations.length > 0 && (
-            <>
-              <dt>Relations</dt>
-              <dd>
-                {a.relations.map((r, i) => (
-                  <div key={i}>
-                    {r.from} {r.rel} {r.to}
-                    {r.cue ? ` (cue: ${r.cue})` : ""}
-                  </div>
-                ))}
-              </dd>
-            </>
-          )}
-        </dl>
+    <div className="link-legend">
+      {format === "graph" && (
+        <button
+          type="button"
+          className="button small"
+          aria-expanded={open}
+          onClick={() => setOpen((v) => !v)}
+          title="Show or hide the document links"
+        >
+          Links <span className="doc-meta">{total}</span> {open ? "▴" : "▾"}
+        </button>
       )}
-      {analysis.problems.length > 0 && (
-        <>
-          <p className="doc-meta">Validator messages:</p>
-          <ul>
-            {analysis.problems.map((p, i) => (
-              <li key={i}>{p}</li>
-            ))}
-          </ul>
-        </>
+      {(format !== "graph" || open) && (
+        <div
+          className="doc-links-switches"
+          role="group"
+          aria-label="Document-level annotation types"
+        >
+          {types.map(({ type, label }) =>
+            format === "graph" ? (
+              <label key={type} className={`link-switch link-switch-${type}`}>
+                <input type="checkbox" checked={shown[type]} onChange={() => onToggle(type)} />
+                {label} <span className="doc-meta">{counts[type]}</span>
+              </label>
+            ) : (
+              <span key={type} className={`link-switch link-switch-${type}`}>
+                {label} <span className="doc-meta">{counts[type]}</span>
+              </span>
+            ),
+          )}
+        </div>
       )}
-    </details>
+      <button
+        type="button"
+        className="button small info-button"
+        aria-expanded={infoOpen}
+        aria-label="About the document-level annotation"
+        onClick={() => setInfoOpen((v) => !v)}
+      >
+        ⓘ{alerts > 0 ? ` ${alerts}` : ""}
+      </button>
+      {infoOpen && (
+        <div className="info-popover" role="note">
+          <p>
+            A prediction from the models, not checked by a person. Analysed{" "}
+            {new Date(analysis.analyzedAt).toLocaleString()} in {Math.round(analysis.seconds)} s.
+          </p>
+          {format !== "graph" && (
+            <p>
+              Cause, condition and contrast links have no place in the UMR block; the graph view
+              shows them.
+            </p>
+          )}
+          {alerts > 0 ? (
+            <>
+              <p className="doc-meta">Validator messages:</p>
+              <ul>
+                {analysis.problems.map((p, i) => (
+                  <li key={i}>{p}</li>
+                ))}
+              </ul>
+            </>
+          ) : (
+            <p className="doc-meta">The validator found no problems.</p>
+          )}
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -559,29 +566,82 @@ function GraphPane({
   sentences,
   format,
   zoom,
+  onZoom,
+  fitKey,
+  physics,
+  resetKey,
+  corner,
   parseError,
   links,
+  analysis,
+  counts,
+  shown,
+  onToggle,
 }: {
   title: string;
   sentences: SentenceGraph[];
   format: GraphFormat;
   zoom: number;
+  onZoom: (zoom: number) => void;
+  fitKey: number;
+  physics: boolean;
+  resetKey: number;
+  corner?: ReactNode;
   parseError: string | null;
   links: DocLink[];
+  analysis: StoredAnalysis | null;
+  counts: Record<LinkType, number>;
+  shown: Record<LinkType, boolean>;
+  onToggle: (type: LinkType) => void;
 }) {
   const doc = useMemo(() => buildDocumentGraph(title, sentences), [title, sentences]);
   return (
     <>
       {parseError && <p className="error-text">{parseError}</p>}
+      {analysis && format === "penman" && (
+        <LinkLegend
+          analysis={analysis}
+          format={format}
+          counts={counts}
+          shown={shown}
+          onToggle={onToggle}
+        />
+      )}
       {format === "graph" ? (
         sentences.length === 0 ? (
           <p className="graph-empty">No sentences yet. Write a sentence and it appears here.</p>
         ) : (
-          <GraphView nodes={doc.nodes} edges={doc.edges} zoom={zoom} links={links} />
+          <GraphView
+            nodes={doc.nodes}
+            edges={doc.edges}
+            zoom={zoom}
+            links={links}
+            onFit={onZoom}
+            onZoom={onZoom}
+            fitKey={fitKey}
+            physics={physics}
+            resetKey={resetKey}
+            corner={corner}
+            overlay={
+              analysis ? (
+                <LinkLegend
+                  analysis={analysis}
+                  format={format}
+                  counts={counts}
+                  shown={shown}
+                  onToggle={onToggle}
+                />
+              ) : undefined
+            }
+          />
         )
       ) : (
         <pre className="penman-block">
-          {sentences.length ? documentPenman(sentences) : "No sentences yet."}
+          {sentences.length ? (
+            <UmrText text={documentPenman(sentences, analysis?.annotation)} />
+          ) : (
+            "No sentences yet."
+          )}
         </pre>
       )}
     </>
@@ -620,175 +680,6 @@ function Segmented<T extends string>({
 // The prompt bar as a mini chat: prompts you send stay as a thread, each with
 // the assistant's receipt. Prompts are registered by the API; the model pipeline
 // is not connected yet, so they show as "received".
-// A read-only suggestion from the editor service: what the prompt would change, and how each
-// sentence would read after it. Nothing here is applied or stored.
-type PreviewTarget = { index: number; role: string; nodes?: string[]; reasons?: string[] };
-type PreviewItem = {
-  index: number;
-  var: string;
-  before: { text: string };
-  after: { text: string | null };
-  report: { ok: boolean; notes: string[] };
-};
-type PreviewSite = { index: number; var: string; concept: string };
-type PreviewEdit = {
-  tool: string;
-  confidence: number;
-  request: string;
-  preview_status: string;
-  preview_note?: string | null;
-  notes: string[];
-  alternatives?: Array<{ tool: string; score: number }>;
-  targets: PreviewTarget[];
-  sites?: PreviewSite[];
-  preserve?: number[];
-  previews: PreviewItem[];
-};
-
-// What the editor is about to do, in plain words.
-const ACTION_LABELS: Record<string, string> = {
-  change_name: "Change a name",
-  change_concept: "Change a concept",
-  change_frame: "Change the action",
-  set_quantity: "Change a quantity",
-  set_polarity: "Change negation",
-  set_aspect: "Change aspect",
-  set_person_number: "Change person or number",
-  change_role: "Change a role",
-  add_subgraph: "Add content",
-  remove_subgraph: "Remove content",
-  replace_subgraph: "Replace content",
-  clarify: "Ask for clarification",
-};
-type OperationPreview = {
-  operation: { tool: string; index: number; node?: string };
-  index: number;
-  report: { ok: boolean; notes: string[] };
-};
-
-function EditPreviewPanel({ result, onClose }: { result: EditPreview; onClose: () => void }) {
-  const edits = result.edits as unknown as PreviewEdit[];
-  const operations = result.operation_previews as unknown as OperationPreview[];
-  return (
-    <section className="edit-preview" aria-label="Suggested edit (read-only)">
-      <div className="edit-preview-head">
-        <span className="prompt-title">Suggested edit</span>
-        <span className="prompt-sub">read-only: nothing is changed or stored</span>
-        <button type="button" className="button small" onClick={onClose}>
-          Close
-        </button>
-      </div>
-      {result.notes.map((n, i) => (
-        <p key={i} className="note">
-          {n}
-        </p>
-      ))}
-      {edits.length === 0 && <p className="note">No edit was found for this prompt.</p>}
-      {edits.map((edit, i) => (
-        <article key={i} className="edit-item">
-          <h4>
-            {ACTION_LABELS[edit.tool] ?? edit.tool}{" "}
-            <span className="doc-meta">
-              {edit.tool} · confidence {Math.round(edit.confidence * 100)}%
-            </span>
-          </h4>
-          <p className="note">“{edit.request}”</p>
-          {edit.targets.length > 0 && (
-            <div className="edit-affected">
-              <div className="edit-change-label">Affected sentences</div>
-              {edit.targets.map((t) => {
-                const sites = (edit.sites ?? []).filter((site) => site.index === t.index);
-                return (
-                  <div key={t.index} className="edit-target">
-                    <strong>Sentence {t.index + 1}</strong>{" "}
-                    <span className="doc-meta">
-                      {t.role === "direct"
-                        ? "named by the request"
-                        : t.role === "linked"
-                          ? "linked by a document-level link"
-                          : t.role}
-                    </span>
-                    {t.nodes && t.nodes.length > 0 && (
-                      <div className="note">
-                        Nodes:{" "}
-                        {t.nodes
-                          .map((v) => {
-                            const site = sites.find((x) => x.var === v);
-                            return site ? `${v} (${site.concept})` : v;
-                          })
-                          .join(", ")}
-                      </div>
-                    )}
-                    {t.reasons && t.reasons.length > 0 && (
-                      <div className="doc-meta">why: {t.reasons.join(" · ")}</div>
-                    )}
-                  </div>
-                );
-              })}
-              {edit.preserve && edit.preserve.length > 0 && (
-                <p className="note">
-                  Kept as is: sentence{edit.preserve.length > 1 ? "s" : ""}{" "}
-                  {edit.preserve.map((i) => i + 1).join(", ")}
-                </p>
-              )}
-            </div>
-          )}
-          {edit.alternatives && edit.alternatives.length > 0 && (
-            <p className="doc-meta">
-              Other options:{" "}
-              {edit.alternatives
-                .map((a) => `${ACTION_LABELS[a.tool] ?? a.tool} (${Math.round(a.score * 100)}%)`)
-                .join(", ")}
-            </p>
-          )}
-          {edit.preview_status !== "ready" && (
-            <p className="note">
-              The sentences are found, but the exact change is not chosen yet, so there is no text
-              preview for this edit.
-            </p>
-          )}
-          {edit.previews.map((pv, j) => (
-            <div key={j} className="edit-change">
-              <div className="edit-change-label">Sentence {pv.index + 1}</div>
-              <div className="edit-before">{pv.before.text}</div>
-              <div className="edit-after">
-                {pv.after.text ?? (
-                  <span className="note">
-                    text not regenerated for this edit; the graph changes only
-                  </span>
-                )}
-              </div>
-              {pv.report.notes.map((n, k) => (
-                <p key={k} className="note">
-                  {n}
-                </p>
-              ))}
-            </div>
-          ))}
-          {edit.preview_status === "ready" &&
-            edit.notes.map((n, k) => (
-              <p key={k} className="note">
-                {n}
-              </p>
-            ))}
-        </article>
-      ))}
-      {operations.length > 0 && (
-        <div className="edit-item">
-          <h4>Graph changes</h4>
-          {operations.map((op, i) => (
-            <p key={i} className="note">
-              {op.operation.tool} on sentence {op.index + 1}
-              {op.operation.node ? ` (node ${op.operation.node})` : ""}:{" "}
-              {op.report.notes.join(" ") || (op.report.ok ? "ok" : "rejected")}
-            </p>
-          ))}
-        </div>
-      )}
-    </section>
-  );
-}
-
 function PromptBar({
   value,
   onChange,
@@ -798,6 +689,8 @@ function PromptBar({
   previewResult,
   previewOpen,
   onClosePreview,
+  onRepreview,
+  documentId,
   previewError,
   previewNeedsAnalysis,
   onAnalyze,
@@ -814,6 +707,8 @@ function PromptBar({
   previewResult: EditPreview | null;
   previewOpen: boolean;
   onClosePreview: () => void;
+  onRepreview: (prompt: string) => void;
+  documentId: string | null;
   previewError: string | null;
   previewNeedsAnalysis: boolean;
   onAnalyze: () => void;
@@ -828,7 +723,8 @@ function PromptBar({
       <div className="prompt-header">
         <span className="prompt-title">Assistant</span>
         <span className="prompt-sub">
-          Preview shows the editor's suggestion; nothing is applied or stored yet
+          Preview shows the editor's suggestion; you accept or reject each change before anything is
+          applied
         </span>
       </div>
 
@@ -849,8 +745,14 @@ function PromptBar({
         </p>
       )}
       {previewResult && previewOpen && (
-        <EditPreviewPanel result={previewResult} onClose={onClosePreview} />
+        <EditPreviewPanel
+          result={previewResult}
+          documentId={documentId}
+          onClose={onClosePreview}
+          onRepreview={onRepreview}
+        />
       )}
+      {documentId && <EditHistory documentId={documentId} />}
 
       {thread.length > 0 && (
         <ul className="prompt-thread">
@@ -943,37 +845,5 @@ function PromptBar({
       </div>
       {error && <p className="error-text">{error}</p>}
     </div>
-  );
-}
-
-function DebugPanelWrapper({
-  documentId,
-  canDebug,
-  showDebug,
-  setShowDebug,
-}: {
-  documentId: string;
-  canDebug: boolean;
-  showDebug: boolean;
-  setShowDebug: (v: boolean) => void;
-}) {
-  const runs = useRuns(documentId);
-  const lastRunId = getLastRunId(documentId);
-  const [runId, setRunId] = useState<string | null>(lastRunId);
-
-  useEffect(() => {
-    if (lastRunId) setRunId(lastRunId);
-  }, [lastRunId]);
-
-  return (
-    <DebugPanel
-      documentId={documentId}
-      runId={runId}
-      runs={runs.data ?? []}
-      onPickRun={setRunId}
-      showDebug={showDebug}
-      setShowDebug={setShowDebug}
-      canDebug={canDebug}
-    />
   );
 }

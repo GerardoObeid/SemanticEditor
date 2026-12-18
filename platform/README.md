@@ -12,17 +12,17 @@ separate service.
 
 ```bash
 bash tools/local-up.sh     # .env, dependencies, PostgreSQL (15477), migrations, seed
-pnpm dev                   # mock OIDC (15478), parser (8101), API (4421), web (4420)
+pnpm dev                   # mock OIDC (15478), parser (8101), editor locator (8102), PropBank frames (8103), API (4421), web (4420)
 ```
 
 Open http://127.0.0.1:4420. Visitors who are not signed in get the landing page. The mock
 identity provider accepts any password; the subject is the email. Seeded accounts:
 
-| account              | permissions                                               |
-| -------------------- | --------------------------------------------------------- |
-| `admin@semproj.dev`  | editor, editor.debug, users.manage                        |
-| `writer@semproj.dev` | editor                                                    |
-| `reader@semproj.dev` | none (the "Account not set up" page, with a request form) |
+| account              | permissions                                                         |
+| -------------------- | ------------------------------------------------------------------- |
+| `admin@semproj.dev`  | editor, editor.debug, users.manage, developer, review, review.admin |
+| `writer@semproj.dev` | editor, developer, review                                           |
+| `reader@semproj.dev` | none (the "Account not set up" page, with a request form)           |
 
 Permissions are per user (rows in `user_permissions`), deny by default. There are no
 organizations and no user levels.
@@ -30,7 +30,7 @@ organizations and no user levels.
 Operator command, from the terminal:
 
 ```bash
-pnpm --filter @semproj/api user:grant <email> <editor|editor.debug|developer|users.manage> [--revoke]
+pnpm --filter @semproj/api user:grant <email> <editor|editor.debug|developer|review|review.admin|users.manage> [--revoke]
 ```
 
 ## What works today
@@ -86,7 +86,13 @@ venv/bin/python platform/tools/build_dataset_bundle.py     # reads dataset/data
 venv/bin/python platform/tools/build_guidelines_bundle.py  # reads dataset/guidelines
 ```
 
-The dataset bundle reads our final data: sentence graphs from `dataset/data/v1/clean_docs.jsonl` (the 40 training documents are the `old40` rows, for their split and original text), silver document-level annotation from `dataset/data/doclevel/*.json`, and domain and source from `dataset/corpus/raw.jsonl`. The rule-based aligner computes the word alignments (`pipeline/aligner.py`).
+The dataset bundle reads the reviewed set from `dataset/data/v3/reviewed` (v2 is frozen) and the model output from `dataset/data/v3/expansion/model_output`: sentence graphs from `sentences.jsonl`, document-level links from `documents.jsonl` (written by a model and checked by rules and a model, not by people), the split from `splits.json`, and domain and source from `dataset/corpus/raw.jsonl`. The documents of the first dataset (`old40_*` sets) are the gold "training" stage; the other v2 documents are the "new" stage. the word alignments are the ones stored in `sentences.jsonl` (rule-based, then reviewed), listed only for graph variables.
+
+## More documents
+
+- `docs/REVIEW.md`: review comments on dataset sentences (permissions, record, export, API).
+- `docs/PRODUCTION.md`: signing in with a real identity provider and the settings that change in production.
+- `DEPLOY_AZURE.md`: the Azure checklist.
 
 ## Commands
 

@@ -1,0 +1,22 @@
+{
+ "documents": 719,
+ "sentences": 16010,
+ "no_valid_graph": 0,
+ "hf_fallback": 144,
+ "beam_retry": 68,
+ "sentences_with_v2_gate_issues": 4,
+ "sentences_with_v2_flags": 353,
+ "v2_gate_issues_by_type": {
+  "frame_unknown": 3,
+  "role_not_in_frame": 1
+ },
+ "v2_flags_by_type": {
+  "name_not_in_text": 367,
+  "name_capital_article": 72,
+  "speech_cue_without_speech_event": 25,
+  "name_accent": 3
+ },
+ "sentences_with_v1_gate_issues (pipeline, mostly :possessor false alarms)": 6503,
+ "documents_with_validator_problems": 380,
+ "documents_with_left_out_sentences": 0
+}

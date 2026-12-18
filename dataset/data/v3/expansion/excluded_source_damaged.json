@@ -1,0 +1,554 @@
+{
+ "d0012-s002": {
+  "reason": "function word before punctuation",
+  "evidence": "organizations invited to the briefing, such as and \"\"."
+ },
+ "d0012-s004": {
+  "reason": "empty title",
+  "evidence": "\"\", the Associated Press, and so"
+ },
+ "d0012-s021": {
+  "reason": "empty title",
+  "evidence": "\"\" contributor David French also"
+ },
+ "d0022-s001": {
+  "reason": "empty title",
+  "evidence": ", one of the stars of the TV series \"\", has died in a car accident a"
+ },
+ "d0062-s021": {
+  "reason": "agent note: source text lost words",
+  "evidence": "She also reported that had arrived from the Isle of Desolation with 1600 barrels of \"black oil\"."
+ },
+ "d0085-s001": {
+  "reason": "flow A agent note: the source text lost the mover's name before '(Australian Liberal Party, )'",
+  "evidence": "The Australian House of Representatives yesterday discussed as part of a motion moved by (Australian Liberal Party, ) th"
+ },
+ "d0132-s003": {
+  "reason": "flow A agent note: text lost the names after 'such as' (S2a candidate); a person may want to exclude it",
+  "evidence": "During the conference weekend, presentations touched on programming languages, build systems, gaming (such as,, ), packa"
+ },
+ "d0132-s005": {
+  "reason": "function word before punctuation",
+  "evidence": "with stands from organisations such as the and the Free Knowledge Foundation"
+ },
+ "d0132-s008": {
+  "reason": "flow A agent note: the source text lost the full name of the EFF ('the ( EFF )')",
+  "evidence": "Wikinews reporters attended a barbecue hosted by the (EFF) on Friday for an interview with EFF and representatives about"
+ },
+ "d0179-s005": {
+  "reason": "lost plural word",
+  "evidence": "our, four, three UEFA Champions League, three s and three s."
+ },
+ "d0197-s002": {
+  "reason": "agent note: source text lost words",
+  "evidence": "The awards, given out every early October since 1991 by the, are a parody of the Nobel Prize, which are awards given out"
+ },
+ "d0308-s001": {
+  "reason": "lost section word",
+  "evidence": ", an Iraq War veteran, activist,"
+ },
+ "d0308-s003": {
+  "reason": "article before verb",
+  "evidence": "m while participating in a protest with the were published in \"The Washington"
+ },
+ "d0308-s006": {
+  "reason": "function word before punctuation",
+  "evidence": "Kokesh previously hosted a show on and currently hosts a show on."
+ },
+ "d0308-s007": {
+  "reason": "function word before punctuation",
+  "evidence": "Politically, Kokesh supported the and of Ron Paul."
+ },
+ "d0308-s014": {
+  "reason": "flow A agent note: the source text lost the first person's name ('Former New York gubernatorial candidate and former ...'); Sharpe is inferred from 'Sharpe suggested he ",
+  "evidence": "Former New York gubernatorial candidate and former Massachusetts governor William Weld were both previously considered p"
+ },
+ "d0339-s010": {
+  "reason": "article before verb",
+  "evidence": "The main impetus for the was the Meiji Restoration, a seri"
+ },
+ "d0339-s011": {
+  "reason": "flow A agent note: Source text damaged: 'a policy called.' lost the policy name (S2a); a person should decide whether to drop the sentence.",
+  "evidence": "From 1639 to 1854, Japan was closed to other countries under a policy called."
+ },
+ "d0339-s016": {
+  "reason": "flow A agent note: Source text damaged: 'the idea of was born' lost the idea's content (S2a); a person should decide whether to drop the sentence.",
+  "evidence": "As a result, people in Japan became more aware of the need to protect their country, and the idea of was born."
+ },
+ "d0339-s019": {
+  "reason": "agent note: source text lost words",
+  "evidence": "In an event called the, the Tokugawa Shogunate agreed to give up its powers."
+ },
+ "d0352-s001": {
+  "reason": "agent note: source text lost words",
+  "evidence": "was a launched in 1904, renamed HMS Zealandia in 1911 to free the name for the new battlecruiser, and sold in 1921."
+ },
+ "d0374-s009": {
+  "reason": "lost section word",
+  "evidence": ", publisher of the website, welc"
+ },
+ "d0400-s001": {
+  "reason": "flow A agent note: winner (subject) removed from the source text",
+  "evidence": "Saturday in a game played at Colegio San Agustin in Madrid in Spain's top level wheelchair basketball league, decisively"
+ },
+ "d0405-s006": {
+  "reason": "flow A agent note: source text is damaged (names removed after \"the\" and \"founded by\"); the ARG2 organization is a placeholder with no name",
+  "evidence": "One of the most visible Satanic organizations-though one that was never a suspect or charged in any of the Satanic Panic"
+ },
+ "d0405-s009": {
+  "reason": "function word before punctuation",
+  "evidence": "lgence, and \"\" morality, with influence from and; while its rituals and draw h"
+ },
+ "d0405-s013": {
+  "reason": "flow A agent note: title word before \"of the Church\" removed in source text",
+  "evidence": "On a windy October day in, \"Wikinews\" reporter sat down with the of the Church,, who has led LaVey's congregation of Sat"
+ },
+ "d0407-s001": {
+  "reason": "empty title",
+  "evidence": "r a few questions about his new role as \"\" at the US."
+ },
+ "d0407-s005": {
+  "reason": "article before verb",
+  "evidence": "Given the website's vast readership, the has proclaimed himself \"a big fan"
+ },
+ "d0407-s012": {
+  "reason": "empty title",
+  "evidence": "McDevitt-Parks is also preparing a \"\" on Wikipedia, where works fea"
+ },
+ "d0407-s013": {
+  "reason": "empty title",
+  "evidence": "the challenge was the Wikipedia article \"\", which incorporated an Archiv"
+ },
+ "d0410-s031": {
+  "reason": "flow A agent note: source text damaged: words lost after 'according to whom amber' (S2a); the etymology gloss (sucus 'juice') and exact 'besides' relation left out",
+  "evidence": "Pliny also cites the opinion of Nicias ( 470-413 BCE), according to whom amber Besides the fanciful explanations accordi"
+ },
+ "d0415-s002": {
+  "reason": "flow A agent note: source text damaged (\"such as, by various epithets:,,,,, and\"); S2a case, a person must decide whether to exclude",
+  "evidence": "He is distinguished from other saints named Anthony, such as, by various epithets:,,,,, and."
+ },
+ "d0418-s009": {
+  "reason": "function word before punctuation",
+  "evidence": "The ships measured overall, with a beam of and a draft of."
+ },
+ "d0418-s012": {
+  "reason": "function word before punctuation",
+  "evidence": "rated at a total of for a designed speed of."
+ },
+ "d0418-s023": {
+  "reason": "article before verb",
+  "evidence": "On November 1, 1940, the was launched at Mitsubishi Heavy"
+ },
+ "d0418-s027": {
+  "reason": "source text lost the ship name (\"On November 21 of that year, was launched.\")",
+  "evidence": "On November 21 of that year, was launched."
+ },
+ "d0418-s038": {
+  "reason": "agent note: source text lost words",
+  "evidence": "On the same day, the two ships Suzutsuki and were registered at Sasebo naval base."
+ },
+ "d0418-s039": {
+  "reason": "agent note: source text lost words",
+  "evidence": "At Sasebo, three ships - Suzutsuki, Hatsuzuki, and the - were designated as patrol destroyers."
+ },
+ "d0431-s004": {
+  "reason": "function word before punctuation",
+  "evidence": "Harris previously worked as an and small business owner."
+ },
+ "d0431-s015": {
+  "reason": "function word before punctuation",
+  "evidence": "ressional Campaign which was based upon the and the and which NEVER personall"
+ },
+ "d0431-s033": {
+  "reason": "lost section word",
+  "evidence": ", George W. Bush, George W. Bush"
+ },
+ "d0440-s004": {
+  "reason": "function word before punctuation",
+  "evidence": "obsen (translated from Danish to German by )."
+ },
+ "d0440-s012": {
+  "reason": "cut citation",
+  "evidence": "ks, such as the Three Pieces for Piano, Op."
+ },
+ "d0440-s013": {
+  "reason": "cut citation",
+  "evidence": "11, Five Pieces for Orchestra, Op."
+ },
+ "d0440-s014": {
+  "reason": "lost section word",
+  "evidence": "16 and Erwartung, Op."
+ },
+ "d0442-s018": {
+  "reason": "flow A agent note: source text is damaged at the end (\"director of the.\")",
+  "evidence": "Press access to the gallery on Monday was from around 11:30am, with refreshments and an opportunity to catch some of the"
+ },
+ "d0442-s019": {
+  "reason": "function word before punctuation",
+  "evidence": "of built with funds raised from around the and intended for his memorial sit"
+ },
+ "d0442-s025": {
+  "reason": "flow A agent note: source text damaged (names removed: \"Sir.,, playwright\"); the person of the portrait cannot be recovered",
+  "evidence": "Centre-stage in this exhibit is the newly-acquired portrait of Sir.,, playwright, and Dr Who actress also feature in the"
+ },
+ "d0442-s034": {
+  "reason": "function word before punctuation",
+  "evidence": "emed display which focuses on the works of and."
+ },
+ "d0443-s011": {
+  "reason": "agent note: source text lost words",
+  "evidence": "The stadium had a record attendance shortly before this inauguration: on April 1, 30,000 spectators came to the derby ag"
+ },
+ "d0443-s014": {
+  "reason": "agent note: source text lost words",
+  "evidence": "This record was set again on April 3, 1952, when 32,000 spectators filled the stadium, also against 1."
+ },
+ "d0443-s020": {
+  "reason": "agent note: source text lost words",
+  "evidence": "With the promotion to the 2."
+ },
+ "d0443-s026": {
+  "reason": "agent note: source text lost words",
+  "evidence": "The main stand (2,500 seats), as well as the south stand (4,300 standing) and Block and 1 (700 standing), remained in th"
+ },
+ "d0445-s004": {
+  "reason": "function word before punctuation",
+  "evidence": "The and company Los Angeles-based Gro"
+ },
+ "d0445-s020": {
+  "reason": "empty title",
+  "evidence": "s and Stuart Miller declined comment to \"\", and did not immediately retu"
+ },
+ "d0451-s031": {
+  "reason": "flow A agent note: source text lost a verb (\"willing to to our flag\"); pledge-01 is a guess",
+  "evidence": "To elaborate on how to make the process simpler: if they don't have a communicable disease, if they do not have a histor"
+ },
+ "d0452-s035": {
+  "reason": "empty title",
+  "evidence": "shed in the following Monday's issue of \"\" covered the history leading u"
+ },
+ "d0453-s009": {
+  "reason": "function word before punctuation",
+  "evidence": "7 men) set out in two separate columns, on and 6 April 1838."
+ },
+ "d0461-s004": {
+  "reason": "flow A agent note: sentence text damaged in the source; graph is partly guesswork",
+  "evidence": "The party heavily supported the, which banned the sale of alcohol, and resulted in the US period known as (1919-33)."
+ },
+ "d0462-s005": {
+  "reason": "article before verb",
+  "evidence": "It is written in the, and the is available on code-hosting sit"
+ },
+ "d0478-s001": {
+  "reason": "function word before punctuation",
+  "evidence": "dom to leave the European Union (EU) in the and the subsequent negotiations l"
+ },
+ "d0478-s004": {
+  "reason": "flow A agent note: source text is damaged (organization names stripped after \"at the\", \"the,\")",
+  "evidence": "His career spans over 15 years, including as chief economist at the, director of the Development Research Group of the W"
+ },
+ "d0479-s019": {
+  "reason": "agent note: source text lost words",
+  "evidence": "1st version (28 November 20058 May 2006)"
+ },
+ "d0479-s028": {
+  "reason": "agent note: source text lost words",
+  "evidence": "2nd version (9 May 20063 June 2007)"
+ },
+ "d0479-s030": {
+  "reason": "fragment of a TV schedule split at a parenthesis (\"), Ruth Elkrief (68p.m.\")",
+  "evidence": "), Ruth Elkrief (68p.m."
+ },
+ "d0479-s031": {
+  "reason": "fragment of a TV schedule split at a parenthesis",
+  "evidence": "), Olivier Mazerolle (89p.m."
+ },
+ "d0479-s032": {
+  "reason": "fragment of a TV schedule split at a parenthesis",
+  "evidence": "), Florence Duprat (9p.m.midnight) and Thomas Sotto (weekends 69p.m."
+ },
+ "d0480-s010": {
+  "reason": "flow A agent note: source text is damaged (\"is a.\" without the predicate); have-role-91 ARG3 is the concept \"is\" and cannot be repaired without the missing words",
+  "evidence": "Streaming a small portion of a song in a non-permanent fashion to test the operation of an independently created softwar"
+ },
+ "d0480-s017": {
+  "reason": "empty title",
+  "evidence": "It borrowed an analogy of from 's \"\" for explanation: travelers co"
+ },
+ "d0480-s030": {
+  "reason": "agent note: source text lost words",
+  "evidence": "Multiple Creative Commons-licensed and public domain videos on are uploaded via a tool called video2commons, which relie"
+ },
+ "d0491-s023": {
+  "reason": "flow A agent note: source text lost words",
+  "evidence": "The three fragments are in State Archive of the Russian Federation, cod."
+ },
+ "d0495-s001": {
+  "reason": "flow A agent note: source text damaged: the sentence starts with \"is\" and its subject (the farm) is missing; a person should decide on exclusion",
+  "evidence": "is a public pasture farm situated in Mount Rokkō, Kobe, Japan."
+ },
+ "d0497-s027": {
+  "reason": "flow A agent note: source text damaged: the sentence ends at \"when Tutt supporter S. W.\" (rest lost); making S. W. the shooter is inferred",
+  "evidence": "John \"Uncle Jacky\" Hurst had been shot in the leg while jumping in front of Sheriff Mooney when Tutt supporter S.W."
+ },
+ "d0508-s007": {
+  "reason": "flow A agent note: source sentence lost the measure values (\"in diameter\" without a number); may need to be marked source damaged",
+  "evidence": "The numerous flowers are yellow, daisy-like, in diameter."
+ },
+ "d0509-s011": {
+  "reason": "function word before punctuation",
+  "evidence": "e leaves along the stem range in length from and sometimes up to."
+ },
+ "d0509-s015": {
+  "reason": "flow A agent note: source text damaged: \"peduncle with\" ends the first clause and \"and in length\" lost its measure; a person should decide whether to exclude it",
+  "evidence": "Each head has a hairless peduncle with The involucres are cylindric to hemispheric in shape and in length."
+ },
+ "d0509-s017": {
+  "reason": "flow A agent note: source text damaged: \"from in length and wide\" lost its numbers; the :source/length/in nodes are not supported by the text and a person should decide ",
+  "evidence": "Its flowers have white ray florets that are from in length and wide."
+ },
+ "d0525-s008": {
+  "reason": "flow A agent note: source text lost words",
+  "evidence": "Sindhanur is the place with Most of the tractor sales take place in Asia. as agricultural activities take place year-rou"
+ },
+ "d0533-s029": {
+  "reason": "flow A agent note: source text damaged: the sentence ends at \"in command of\" (object lost); command-02 :ARG1 the Associators is inferred",
+  "evidence": "After news was received of the Battles of Lexington and Concord, the Philadelphia Associators was reorganized, with Capt"
+ },
+ "d0534-s011": {
+  "reason": "agent note: source text lost words",
+  "evidence": "Ty Majeski, driving for ThorSport Racing, would set the fastest time in the session, with a lap of 30.149, and an averag"
+ },
+ "d0534-s015": {
+  "reason": "agent note: source text lost words",
+  "evidence": "Kyle Busch, driving for his team, Kyle Busch Motorsports, would score the pole for the race, with a lap of 30.222, and a"
+ },
+ "d0538-s014": {
+  "reason": "agent note: source text lost words (\"becomes, and (\"seven\") becomes\")",
+  "evidence": "Most famously, it neutralizes and so (\"shellfish gathering\") becomes, and (\"seven\") becomes."
+ },
+ "d0538-s015": {
+  "reason": "agent note: garbled source about a sound change, words lost",
+  "evidence": "Also, it famously fronts to so Shinjuku becomes, and (\"operation\") becomes."
+ },
+ "d0538-s020": {
+  "reason": "function word before punctuation",
+  "evidence": "l speech, intervocalic is often changed to or sokuon so becomes (\"welcome b"
+ },
+ "d0538-s023": {
+  "reason": "flow A agent note: fragmentary table-like source text; the parenthesis \"another name of Kantō region\" and the accent facts may belong to a larger table",
+  "evidence": "(another name of Kantō region): accent on ba in Yamanote, Accentless in Shitamachi."
+ },
+ "d0538-s026": {
+  "reason": "fragment of a table row (\": accent on shi in Yamanote, ...\")",
+  "evidence": ": accent on shi in Yamanote, on su in Shitamachi."
+ },
+ "d0538-s039": {
+  "reason": "flow A agent note: source text damaged: \"translates to for in standard Japanese\" lost the Japanese words; the translate-01 ARG1 is only the English quotation",
+  "evidence": "For example, \"Won't you please wait for me?\" translates to for in standard Japanese, and in the traditional Tokyo dialec"
+ },
+ "d0538-s041": {
+  "reason": "function word before punctuation",
+  "evidence": "ine Shitamachi speech is commonly known as or \"Beranmee tone\"), for \"of cou"
+ },
+ "d0540-s002": {
+  "reason": "agent note: source text lost words (\"Raby,,, and,\")",
+  "evidence": "Established in 1987 to meet the demands of the growing suburbs of Raby,,, and, the school enrolled approximately 730 stu"
+ },
+ "d0576-s020": {
+  "reason": "agent note: source text lost words",
+  "evidence": "Research suggests consuming about 2 grams per day reduces LDL cholesterol by up to 10%."
+ },
+ "d0742-s013": {
+  "reason": "flow A agent note: the source sentence is truncated ('Although it wasn'') and should probably be excluded as source damaged (S2a); the predicate after 'wasn't' is unknow",
+  "evidence": "Although it wasn'"
+ },
+ "d0966-s017": {
+  "reason": "function word before punctuation",
+  "evidence": "ical functional taping approach as used in and analysed by."
+ },
+ "d0966-s019": {
+  "reason": "flow A agent note: source text lost the author after \"made by\" (S2a, damaged source); a person should decide whether to keep the sentence",
+  "evidence": "The key point made by is that one can attain the right computational complexity by starting from the very elegant dual-n"
+ },
+ "d0967-s024": {
+  "reason": "function word before punctuation",
+  "evidence": "ed algorithm outperforms existing works such as and by achieving a superior regre"
+ },
+ "d0967-s026": {
+  "reason": "flow A agent note: source text lost the citation after \"as detailed in,\" (S2a, possibly source damaged)",
+  "evidence": "By comparing with the established linear contextual effect model as detailed in, our method excels in enhancing the lead"
+ },
+ "d0978-s014": {
+  "reason": "flow A agent note: sentence ends 'as Cotra and Perez et al.' (citation tail lost in the source); a person may want to check S2a",
+  "evidence": "It is thus unclear whether such failures occur in more varied and realistic settings with production models, as well as "
+ },
+ "d0985-s015": {
+  "reason": "flow A agent note: \"dates back to,\" has lost its date (source damaged?)",
+  "evidence": "The study of Gaussian Mixture Models (GMMs) dates back to, and a vast body of literature has since explored various aspe"
+ },
+ "d0990-s020": {
+  "reason": "function word before punctuation",
+  "evidence": "her SBI works that address missing data include and, however, they fail to accoun"
+ },
+ "d0990-s022": {
+  "reason": "cut citation",
+  "evidence": "; Yoon et al."
+ },
+ "d0990-s023": {
+  "reason": "cut citation",
+  "evidence": "; Li et al."
+ },
+ "d0990-s024": {
+  "reason": "cut citation",
+  "evidence": "variational autoencoders (VAEs, Nazabal et al."
+ },
+ "d0990-s025": {
+  "reason": "cut citation",
+  "evidence": "; Collier et al."
+ },
+ "d0990-s026": {
+  "reason": "cut citation",
+  "evidence": "; Mattei and Frellsen; Ipsen et al."
+ },
+ "d0990-s027": {
+  "reason": "cut citation",
+  "evidence": "; Ghalebikesabi et al."
+ },
+ "d0993-s023": {
+  "reason": "function word before punctuation",
+  "evidence": "tion in machine learning (see HyperBand in ), in this paper we propose and"
+ },
+ "d0999-s025": {
+  "reason": "agent note: source text lost words",
+  "evidence": "For example, stacks segmentation maps and retinal images into a single input for GoogleNet, whereas VisionDeep-AI concat"
+ },
+ "d1002-s015": {
+  "reason": "flow A agent note: source damaged: the sentence ends 'such as.' with the examples lost (S2a); a person should exclude it",
+  "evidence": "There are already literature reviews conducted previously in this field, such as."
+ },
+ "d1006-s015": {
+  "reason": "cut citation",
+  "evidence": "Furthermore, the recent findings by Cho et al."
+ },
+ "d1009-s022": {
+  "reason": "function word before punctuation",
+  "evidence": "control problems of BNs were considered in and, respectively."
+ },
+ "d1016-s016": {
+  "reason": "agent note: source text lost words",
+  "evidence": "This workflow facilitates de novo applications by imposing synthetic accessibility by design, recasting molecular design"
+ },
+ "d1024-s024": {
+  "reason": "flow A agent note: the agent of \"studied by [citation]\" was lost in the source text",
+  "evidence": "The constraint is thus similar to that studied by in an international real business cycle model with endogenously incomp"
+ },
+ "d1030-s021": {
+  "reason": "function word before punctuation",
+  "evidence": "An emerging line of research, such as and, demonstrates the advantages"
+ },
+ "d1031-s023": {
+  "reason": "cut citation",
+  "evidence": "For instance, Henrich et al."
+ },
+ "d1031-s024": {
+  "reason": "cut citation",
+  "evidence": "the review by Debove et al."
+ },
+ "d1031-s031": {
+  "reason": "cut citation",
+  "evidence": "For instance, Li et al."
+ },
+ "d1048-s034": {
+  "reason": "lost section word",
+  "evidence": "3, we introduce additional architec"
+ },
+ "d1049-s009": {
+  "reason": "function word before punctuation",
+  "evidence": "Pioneered by the work of and subsequently, market making-a"
+ },
+ "d1049-s012": {
+  "reason": "function word before punctuation",
+  "evidence": "ptimal execution problem, set in motion by and."
+ },
+ "d1049-s013": {
+  "reason": "function word before punctuation",
+  "evidence": "We refer to and for excellent overviews of bo"
+ },
+ "d1049-s017": {
+  "reason": "function word before punctuation",
+  "evidence": "or hours (see the introduction section in )."
+ },
+ "d1056-s011": {
+  "reason": "lost section word",
+  "evidence": "88 and ULTRASAT: Ben-Ami et al."
+ },
+ "d1056-s019": {
+  "reason": "cut citation",
+  "evidence": "k on the pericenter scale., Hammerstein et al."
+ },
+ "d1057-s020": {
+  "reason": "lost section word",
+  "evidence": "2, we describe the NN-supported alg"
+ },
+ "d1057-s022": {
+  "reason": "lost section word",
+  "evidence": "4, we provide an example of a direc"
+ },
+ "d1057-s023": {
+  "reason": "lost section word",
+  "evidence": "5, we demonstrate how the same exam"
+ },
+ "d1057-s024": {
+  "reason": "lost section word",
+  "evidence": "6, we demonstrate how the presented"
+ },
+ "d1059-s014": {
+  "reason": "flow A agent note: source text lost words after \"The idea of\" (S2a, damaged source); a person should decide whether to keep the sentence",
+  "evidence": "The idea of was, then, that there is still some quantity that can grow for a long time - complexity."
+ },
+ "d1059-s026": {
+  "reason": "flow A agent note: the citations around \"In ... (see also ...)\" were stripped from the source (S2a, damaged source); a person should decide whether to keep the sentence",
+  "evidence": "In (see also for a simplified proof) linear growth was shown, but the notion of complexity was not physical - the author"
+ },
+ "d1059-s029": {
+  "reason": "function word before punctuation",
+  "evidence": "properties of such system were examined in and compared with properties of m"
+ },
+ "d1060-s015": {
+  "reason": "lost section word",
+  "evidence": "1 we have taken the data points fr"
+ },
+ "d1061-s025": {
+  "reason": "flow A agent note: source text lost words after \"The study by\" (citation name stripped): S2a candidate (excluded: source damaged); graph fixes made anyway",
+  "evidence": "The study by gave empirical evidence that Cepheids with a positive period change rate constitute nearly two-thirds of th"
+ },
+ "d1061-s032": {
+  "reason": "function word before punctuation",
+  "evidence": "pulation synthesis were used in a study by and they concluded that enhanced"
+ },
+ "d1062-s028": {
+  "reason": "lost section word",
+  "evidence": "2, we review the Kerr solutions of"
+ },
+ "d1062-s029": {
+  "reason": "lost section word",
+  "evidence": "3, we present our primary finding,"
+ },
+ "d1062-s030": {
+  "reason": "lost section word",
+  "evidence": "4, we discuss the wormhole geometry"
+ },
+ "d1062-s031": {
+  "reason": "lost section word",
+  "evidence": "5, we derive the zero mass limit of"
+ },
+ "d1062-s032": {
+  "reason": "lost section word",
+  "evidence": "6, we extend our analysis to the Ke"
+ },
+ "d1063-s009": {
+  "reason": "flow A agent note: the sentence ends after \"Eq.\" (source text lost the equation number and rest); a person may mark it damaged",
+  "evidence": "In contrast, we emphasize that Eq."
+ }
+}

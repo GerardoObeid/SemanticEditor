@@ -1,0 +1,7988 @@
+[
+ {
+  "doc_id": "d0013",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0241",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0018",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0212",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0216",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0172",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0269",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0221",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0024",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0222",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 60,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0335",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0234",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0312",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0134",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0278",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 18,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0379",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0035",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0102",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0033",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0014",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 36,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0065",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0145",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0015",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0259",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 21,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0189",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0016",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0315",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0182",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0136",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0327",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0237",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 51,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0258",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0119",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 46,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0354",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0300",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0087",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0635",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0610",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0604",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0616",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0605",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0607",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0634",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0622",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0615",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0632",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0628",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0644",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0648",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0608",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0629",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 19,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0645",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0625",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0623",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0637",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0620",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0641",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0618",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0647",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0624",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0646",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0631",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0636",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0633",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0619",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0621",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0606",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0650",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0630",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0617",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0603",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0639",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0614",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0649",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0638",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 19,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0611",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0627",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 57,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0204",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0200",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0356",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0103",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0359",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0166",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0183",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0304",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0109",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0344",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0366",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0253",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0367",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0303",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0066",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0147",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0250",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0084",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0139",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0687",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0706",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0662",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0732",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0699",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0700",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0723",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0692",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0674",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0733",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0682",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0668",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0669",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0735",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0694",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0727",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0702",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0651",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0683",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0697",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0736",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0714",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0654",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0673",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0695",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0690",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0709",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0724",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0707",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0725",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0686",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0720",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0660",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0729",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0688",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0689",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0663",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0684",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0680",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0672",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0679",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0681",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0678",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0685",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0710",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0715",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0698",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0696",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0722",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0667",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0658",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0730",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0693",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0726",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0659",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 14,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0653",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0716",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0661",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0731",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0711",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0676",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0718",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0734",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0657",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0671",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0708",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0655",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0721",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0670",
+  "group": "arxiv-abstracts-large",
+  "source": "UniverseTBD/arxiv-abstracts-large",
+  "config": "default",
+  "licence": "afl-3.0",
+  "origin": "b100_arxiv",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0078",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 46,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0245",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 31,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0205",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0162",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 19,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0194",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0190",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 28,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0330",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0133",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0161",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 36,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0370",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 24,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0324",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0121",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 25,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0138",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 25,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0378",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0382",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 28,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0220",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0287",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 24,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0323",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 22,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0092",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 34,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0224",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0174",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0255",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0026",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0060",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 33,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0100",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 27,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0302",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 37,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0299",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 32,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0029",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 24,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0196",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0331",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 28,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0280",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0261",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0771",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 23,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0775",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 33,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0758",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 19,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0761",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 30,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0747",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0754",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 22,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0763",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 24,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0767",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 24,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0743",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 21,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0742",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0748",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 32,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0784",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 25,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0760",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 23,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0776",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 22,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0749",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0753",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 21,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0768",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 19,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0757",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 40,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0746",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 31,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0765",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 21,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0772",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 32,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0752",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 22,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0741",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 22,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0755",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 36,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0737",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 21,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0750",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0773",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 22,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0738",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 32,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0770",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 29,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0739",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 20,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0779",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0759",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 32,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0782",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 28,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0766",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0762",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 25,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0740",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 25,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0751",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 34,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0780",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 39,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0778",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 24,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0783",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 24,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0027",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0124",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 48,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0021",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 49,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0284",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 47,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0008",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 55,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0009",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 40,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0049",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 36,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0362",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 49,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0173",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 53,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0160",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 58,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0006",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 48,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0129",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 45,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0157",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 40,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0229",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 39,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0047",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0256",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0002",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0005",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 56,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0353",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 49,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0098",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 48,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0032",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 38,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0048",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 44,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0551",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 47,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0564",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 32,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0560",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 36,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0555",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 29,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0578",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 44,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0584",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 38,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0589",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 39,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0585",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 34,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0558",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 27,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0561",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 46,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0596",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 54,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0546",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 38,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0552",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 39,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0573",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 29,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0595",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 34,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0587",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0556",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0568",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0547",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0579",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 44,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0569",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 41,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0567",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 29,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0548",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 41,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0590",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 37,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0553",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 44,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0592",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0574",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0594",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 55,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0565",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0570",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 46,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0571",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 41,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0600",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 53,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0577",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 32,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0591",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 45,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0562",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 33,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0583",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 33,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0563",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0566",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 26,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0601",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 38,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0550",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0543",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 40,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0572",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 42,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0557",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 41,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0597",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 40,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0545",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 46,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0554",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 39,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0588",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0549",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0593",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 29,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0576",
+  "group": "cosmopedia:wikihow",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "wikihow",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_wikihow",
+  "n_sentences": 36,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0132",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0308",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0239",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0041",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0152",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0228",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0126",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0178",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 60,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0123",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0004",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0131",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 36,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0012",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 35,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0268",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0085",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0326",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0052",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0179",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0137",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0374",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0044",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 27,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0211",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0375",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0042",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0263",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0319",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0279",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0038",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0338",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0072",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0023",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0383",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0106",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0054",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0175",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0019",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0099",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0372",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0168",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0207",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0352",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0056",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0093",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0491",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 58,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0507",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 25,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0523",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0528",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0502",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0504",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 8,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0503",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0532",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0517",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 52,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0522",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 18,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0541",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0499",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 21,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0509",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 38,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0525",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0535",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0536",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 7,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0538",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 37,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0518",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0534",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0490",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0542",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 19,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0520",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0539",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0495",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 11,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0496",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0537",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 10,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0493",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 9,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0533",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 42,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0505",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0514",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0497",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 48,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0516",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 40,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0530",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 5,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0521",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0511",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0501",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0498",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 16,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0500",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 4,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0510",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 12,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0513",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 15,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0515",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 43,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0524",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 34,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0508",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 17,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0529",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 13,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0526",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 6,
+  "phase": "b100"
+ },
+ {
+  "doc_id": "d0885",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0935",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0892",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0906",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 32,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0958",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0949",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0896",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0957",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0864",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 15,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0843",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 40,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0863",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0847",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0941",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 12,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0869",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0640",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0893",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0920",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0944",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0908",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0642",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0875",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0878",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0643",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 37,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0951",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0934",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 12,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0950",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 35,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0871",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0838",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0872",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0831",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 37,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0884",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0911",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 15,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0903",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0861",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 39,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0901",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 15,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0830",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 12,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0948",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0880",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 33,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0835",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0866",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0932",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0959",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 30,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0855",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0288",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "first_set",
+  "n_sentences": 64,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0899",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0862",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0841",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0609",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 46,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0897",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 34,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0890",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0613",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 51,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0955",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0938",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0942",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0867",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 34,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0933",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 12,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0904",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 9,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0917",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 9,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0889",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0859",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0952",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0856",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 45,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0602",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "b100_tinystories",
+  "n_sentences": 15,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0902",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0870",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0891",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0836",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0883",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 55,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0860",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0922",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 58,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0923",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 31,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0865",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0929",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0833",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0910",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 12,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0912",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0927",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0954",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0839",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0882",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0943",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0936",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 52,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0924",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0845",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 15,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0928",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0879",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 54,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0888",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0915",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0857",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0853",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0881",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0886",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0925",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0940",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 14,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0848",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0930",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0846",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 15,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0868",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0832",
+  "group": "TinyStories",
+  "source": "roneneldan/TinyStories",
+  "config": "default",
+  "licence": "cdla-sharing-1.0",
+  "origin": "bal_tinystories",
+  "n_sentences": 40,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d1064",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 36,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2502.13911v2",
+  "title": "Application of autoresonance in rapid beam extraction of synchrotrons"
+ },
+ {
+  "doc_id": "d0967",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 30,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00929v1",
+  "title": "Parameter-Adaptive Dynamic Pricing"
+ },
+ {
+  "doc_id": "d0985",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.05300v1",
+  "title": "Dimension-Free Convergence of Diffusion Models for Approximate Gaussian Mixtures"
+ },
+ {
+  "doc_id": "d0991",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 28,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.09906v2",
+  "title": "ValSub: Subsampling Validation Data to Mitigate Forgetting during ASR Personalization"
+ },
+ {
+  "doc_id": "d0970",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 29,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00999v1",
+  "title": "Federated Conversational Recommender System"
+ },
+ {
+  "doc_id": "d0988",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 28,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2505.06281v1",
+  "title": "A Data-Driven Probabilistic Framework for Cascading Urban Risk Analysis Using Bayesian Networks"
+ },
+ {
+  "doc_id": "d0973",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 27,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01173v1",
+  "title": "Velocity-Aware Statistical Analysis of Peak AoI for Ground and Aerial Users"
+ },
+ {
+  "doc_id": "d1041",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2506.06329v1",
+  "title": "The Hype Index: an NLP-driven Measure of Market News Attention"
+ },
+ {
+  "doc_id": "d1061",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 56,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00661v1",
+  "title": "Non-evolutionary effects on period change in Magellanic Cepheids II. Empirical constraints on non-linear period changes"
+ },
+ {
+  "doc_id": "d1062",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 34,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2412.08844v2",
+  "title": "Zero Mass limit of Kerr-MOG Black Hole Equals Wormhole"
+ },
+ {
+  "doc_id": "d1031",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 48,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2505.07060v1",
+  "title": "More Than Opinions: The Role of Values in Shaping Fairness and Status in the Ultimatum Game within Structured Societies"
+ },
+ {
+  "doc_id": "d1005",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 51,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2210.08849v1",
+  "title": "Towards Provably Secure Encrypted Control Using Homomorphic Encryption"
+ },
+ {
+  "doc_id": "d1003",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 44,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2310.18709v4",
+  "title": "Audio-Visual Instance Segmentation"
+ },
+ {
+  "doc_id": "d0983",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 35,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.05034v1",
+  "title": "Dominating Hyperplane Regularization for Variable Selection in Multivariate Count Regression"
+ },
+ {
+  "doc_id": "d1063",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2410.06896v3",
+  "title": "Failure of the large-N expansion in a Bosonic Tensor Model"
+ },
+ {
+  "doc_id": "d1048",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 38,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2506.06288v1",
+  "title": "DELPHYNE: A Pre-Trained Model for General and Financial Time Series"
+ },
+ {
+  "doc_id": "d0960",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2405.13392v3",
+  "title": "Local convergence of simultaneous min-max algorithms to differential equilibrium on Riemannian manifold"
+ },
+ {
+  "doc_id": "d1001",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 37,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2302.12154v2",
+  "title": "Optimal Controller and Security Parameter for Encrypted Control Systems Under Least Squares Identification"
+ },
+ {
+  "doc_id": "d1020",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2405.17656v2",
+  "title": "Equivariant Denoisers Cannot Copy Graphs: Align Your Graph Diffusion Models"
+ },
+ {
+  "doc_id": "d1024",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 51,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.04636v1",
+  "title": "Optimal macroprudential policy with preemptive bailouts"
+ },
+ {
+  "doc_id": "d0998",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 49,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01770v1",
+  "title": "m4: A Learned Flow-level Network Simulator"
+ },
+ {
+  "doc_id": "d1045",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 42,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2502.14897v2",
+  "title": "Market-Derived Financial Sentiment Analysis: Context-Aware Language Models for Crypto Forecasting"
+ },
+ {
+  "doc_id": "d1007",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 38,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2502.15786v2",
+  "title": "MindLLM: A Subject-Agnostic and Versatile Model for fMRI-to-Text Decoding"
+ },
+ {
+  "doc_id": "d1038",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 34,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2506.06317v1",
+  "title": "A Sinusoidal Hull-White Model for Interest Rate Dynamics: Capturing Long-Term Periodicity in U.S. Treasury Yields"
+ },
+ {
+  "doc_id": "d1050",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 46,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2502.16307v1",
+  "title": "Bursty acceleration and 3D trajectories of electrons in a solar flare"
+ },
+ {
+  "doc_id": "d1006",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 33,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2406.12998v4",
+  "title": "Coding Speech through Vocal Tract Kinematics"
+ },
+ {
+  "doc_id": "d1039",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 36,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2412.15448v2",
+  "title": "Risk-Adjusted Performance of Random Forest Models in High-Frequency Trading"
+ },
+ {
+  "doc_id": "d1033",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 48,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00883v1",
+  "title": "Keynesian Beauty Contest in Morocco&#39;s Public Procurement Reform"
+ },
+ {
+  "doc_id": "d1043",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 27,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.05102",
+  "title": "Underreporting of Intimate Partner Violence in Brazil"
+ },
+ {
+  "doc_id": "d1065",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 35,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00321v1",
+  "title": "Note on the noise reduction in spectroscopic detection with compressed sensing"
+ },
+ {
+  "doc_id": "d0971",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 22,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00930v1",
+  "title": "Behavior Preference Regression for Offline Reinforcement Learning"
+ },
+ {
+  "doc_id": "d0966",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2207.03418v4",
+  "title": "Parallel Dual-Numbers Reverse AD"
+ },
+ {
+  "doc_id": "d0981",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 15,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00239v1",
+  "title": "Wild posteriors in the wild"
+ },
+ {
+  "doc_id": "d1023",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 47,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00549v1",
+  "title": "The Uncertainty of Machine Learning Predictions in Asset Pricing"
+ },
+ {
+  "doc_id": "d0989",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 35,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2402.07189v2",
+  "title": "Improving LSH via Tensorized Random Projection"
+ },
+ {
+  "doc_id": "d1051",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 27,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2502.20247v2",
+  "title": "Explainable physics-based constraints on reinforcement learning for accelerator controls"
+ },
+ {
+  "doc_id": "d1059",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 43,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2303.17538v3",
+  "title": "Extremal jumps of circuit complexity of unitary evolutions generated by random Hamiltonians"
+ },
+ {
+  "doc_id": "d0986",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2410.06262v2",
+  "title": "SymDiff: Equivariant Diffusion via Stochastic Symmetrisation"
+ },
+ {
+  "doc_id": "d0972",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 43,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00684v1",
+  "title": "Factorized Deep Q-Network for Cooperative Multi-Agent Reinforcement Learning in Victim Tagging"
+ },
+ {
+  "doc_id": "d1030",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 42,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2505.06649v1",
+  "title": "Exploring Monetary Policy Shocks with Large-Scale Bayesian VARs"
+ },
+ {
+  "doc_id": "d1037",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 53,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2505.07457v1",
+  "title": "Can Generative AI agents behave like humans? Evidence from laboratory market experiments"
+ },
+ {
+  "doc_id": "d1060",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2411.18540v1",
+  "title": "Magnetic field tuned superconducting and normal phase magnetism in CeCo$_{0.5}$Rh$_{0.5}$In$_{5}$"
+ },
+ {
+  "doc_id": "d0984",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 31,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2505.07180v1",
+  "title": "Causal View of Time Series Imputation: Some Identification Results on Missing Mechanism"
+ },
+ {
+  "doc_id": "d1042",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 37,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2407.09321v3",
+  "title": "A note on Refracted Skew Brownian Motion with an application"
+ },
+ {
+  "doc_id": "d0965",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 44,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2208.02820v2",
+  "title": "MOVE: Effective and Harmless Ownership Verification via Embedded External Features"
+ },
+ {
+  "doc_id": "d0987",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01077v1",
+  "title": "Learning Stochastic Dynamical Systems with Structured Noise"
+ },
+ {
+  "doc_id": "d1009",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 45,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2402.08491v3",
+  "title": "Deep Reinforcement Learning for Controlled Traversing of the Attractor Landscape of Boolean Models in the Context of Cellular Reprogramming"
+ },
+ {
+  "doc_id": "d1049",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 59,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2307.14129v3",
+  "title": "Macroscopic Market Making"
+ },
+ {
+  "doc_id": "d1004",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 25,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00242v1",
+  "title": "Boundary-Emphasized Weight Maps for Distal Airway Segmentation"
+ },
+ {
+  "doc_id": "d0976",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 29,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2406.19141v2",
+  "title": "Improved small-sample inference for functions of parameters in the k-sample multinomial problem"
+ },
+ {
+  "doc_id": "d0995",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-sa-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 28,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.04369v1",
+  "title": "Opportunistic Beamforming and Dynamic Scheduling for Multi-User MIMO-ISAC Systems"
+ },
+ {
+  "doc_id": "d1027",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 55,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.04056v1",
+  "title": "Estimating Demand with Recentered Instruments"
+ },
+ {
+  "doc_id": "d1021",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 27,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2408.06050v2",
+  "title": "What Ails Generative Structure-based Drug Design: Expressivity is Too Little or Too Much?"
+ },
+ {
+  "doc_id": "d1010",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 25,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2407.11734v2",
+  "title": "Multi-Modal and Multi-Attribute Generation of Single Cells with CFGen"
+ },
+ {
+  "doc_id": "d1047",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 26,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2505.06864v1",
+  "title": "NewsNet-SDF: Stochastic Discount Factor Estimation with Pretrained Language Model News Embeddings via Adversarial Networks"
+ },
+ {
+  "doc_id": "d1015",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 38,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00586v1",
+  "title": "Cross-Attention Fusion of MRI and Jacobian Maps for Alzheimer&#39;s Disease Diagnosis"
+ },
+ {
+  "doc_id": "d0982",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 60,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2412.09712v1",
+  "title": "Investigating the Impact of Balancing, Filtering, and Complexity on Predictive Multiplicity: A Data-Centric Perspective"
+ },
+ {
+  "doc_id": "d1025",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 39,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00650v1",
+  "title": "The Hidden Cost of Waiting for Accurate Predictions"
+ },
+ {
+  "doc_id": "d0969",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 33,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2410.14493v2",
+  "title": "Safeguarding Blockchain Ecosystem: Understanding and Detecting Attack Transactions on Cross-chain Bridges"
+ },
+ {
+  "doc_id": "d1028",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 41,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00142v1",
+  "title": "The Unequal Costs of Pollution: Carbon Tax, Inequality, and Redistribution"
+ },
+ {
+  "doc_id": "d0968",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 28,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2407.10967v2",
+  "title": "BECAUSE: Bilinear Causal Representation for Generalizable Offline Model-based Reinforcement Learning"
+ },
+ {
+  "doc_id": "d0963",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 25,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01037v1",
+  "title": "A Comparison of Object Detection and Phrase Grounding Models in Chest X-ray Abnormality Localization using Eye-tracking Data"
+ },
+ {
+  "doc_id": "d0999",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 36,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00267v1",
+  "title": "SegImgNet: Segmentation-Guided Dual-Branch Network for Retinal Disease Diagnoses"
+ },
+ {
+  "doc_id": "d0974",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 30,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00841v1",
+  "title": "A Law Reasoning Benchmark for LLM with Tree-Organized Structures including Factum Probandum, Evidence and Experiences"
+ },
+ {
+  "doc_id": "d1046",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 24,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2506.06653v1",
+  "title": "Explaining Risks: Axiomatic Risk Attributions for Financial Models"
+ },
+ {
+  "doc_id": "d0993",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 40,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.03926v1",
+  "title": "An Exploration-free Method for a Linear Stochastic Bandit Driven by a Linear Gaussian Dynamical System"
+ },
+ {
+  "doc_id": "d1034",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 38,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2410.19202v2",
+  "title": "Towards Generalizable AI-Assisted Misinformation Inoculation: Protecting Confidence Against False Election Narratives"
+ },
+ {
+  "doc_id": "d1008",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 26,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01250v1",
+  "title": "A Study on the Specialist Predator with the Allee Effect on the Prey"
+ },
+ {
+  "doc_id": "d1019",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 30,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2501.18009v2",
+  "title": "Large Language Models Think Too Fast To Explore Effectively"
+ },
+ {
+  "doc_id": "d0990",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-sa-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 23,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01287v1",
+  "title": "Robust Simulation-Based Inference under Missing Data via Neural Processes"
+ },
+ {
+  "doc_id": "d0979",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 47,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2410.04870v2",
+  "title": "On the Optimization and Generalization of Two-layer Transformers with Sign Gradient Descent"
+ },
+ {
+  "doc_id": "d1044",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 57,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2410.11773v7",
+  "title": "Time-Series Foundation AI Model for Value-at-Risk Forecasting"
+ },
+ {
+  "doc_id": "d0962",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 33,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01440v1",
+  "title": "Trajectory-Class-Aware Multi-Agent Reinforcement Learning"
+ },
+ {
+  "doc_id": "d1022",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 51,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2210.06639v4",
+  "title": "Robust Estimation and Inference in Panels with Interactive Fixed Effects"
+ },
+ {
+  "doc_id": "d0975",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 29,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01710v1",
+  "title": "Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens"
+ },
+ {
+  "doc_id": "d0961",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 43,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.00029v1",
+  "title": "Streaming Looking Ahead with Token-level Self-reward"
+ },
+ {
+  "doc_id": "d1035",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 38,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2409.10938v2",
+  "title": "Beyond Rationality: Unveiling the Role of Animal Spirits and Inflation Extrapolation in Central Bank Communication of the US"
+ },
+ {
+  "doc_id": "d1054",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc0-1.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2411.04624v1",
+  "title": "Transport of Vector Solitons in Spin-Dependent Nonlinear Thouless Pumps"
+ },
+ {
+  "doc_id": "d1032",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 24,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2506.07421v1",
+  "title": "The impact of extracurricular education on socioeconomic mobility in Japan: an application of causal machine learning"
+ },
+ {
+  "doc_id": "d1016",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 30,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2409.05873v2",
+  "title": "Procedural Synthesis of Synthesizable Molecules"
+ },
+ {
+  "doc_id": "d1018",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 37,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2506.07060v1",
+  "title": "Less is More: some Computational Principles based on Parcimony, and Limitations of Natural Intelligence"
+ },
+ {
+  "doc_id": "d0977",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 26,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2505.06580v1",
+  "title": "TAROT: Towards Essentially Domain-Invariant Robustness with Theoretical Justification"
+ },
+ {
+  "doc_id": "d0978",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 35,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2310.13548v4",
+  "title": "Towards Understanding Sycophancy in Language Models"
+ },
+ {
+  "doc_id": "d1056",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 36,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2409.02894v2",
+  "title": "Follow the Mass -- A Concordance Picture of Tidal Disruption Events"
+ },
+ {
+  "doc_id": "d1002",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 50,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2406.17800v3",
+  "title": "Fish Tracking, Counting, and Behaviour Analysis in Digital Aquaculture: A Comprehensive Survey"
+ },
+ {
+  "doc_id": "d1017",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 28,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2209.15563v3",
+  "title": "Actionable Neural Representations: Grid Cells from Minimal Constraints"
+ },
+ {
+  "doc_id": "d1057",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 25,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2503.01379v1",
+  "title": "A neural-network-based Python package for performing large-scale atomic CI using pCI and other high-performance atomic codes"
+ },
+ {
+  "doc_id": "d1011",
+  "group": "arxiv-abstracts-large",
+  "source": "arxiv.org",
+  "config": "abstract+introduction",
+  "licence": "cc-by-4.0",
+  "origin": "bal_arxiv_papers",
+  "n_sentences": 40,
+  "max_sentences": 40,
+  "phase": "balance",
+  "url": "https://arxiv.org/abs/2504.04647v1",
+  "title": "Sub-Clustering for Class Distance Recalculation in Long-Tailed Drug Classification"
+ },
+ {
+  "doc_id": "d0813",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 39,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0814",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0764",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0821",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 23,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0795",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0809",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 23,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0756",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0801",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 25,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0816",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 33,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0824",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0820",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 13,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0788",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 23,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0789",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 16,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0804",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 24,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0811",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 22,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0744",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 22,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0790",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0774",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 28,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0792",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 23,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0828",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 23,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0745",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0785",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 26,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0827",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0817",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0799",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 22,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0791",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 29,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0803",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 26,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0810",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 21,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0793",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 23,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0800",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 24,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0808",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 19,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0798",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0807",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 27,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0787",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 20,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0815",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 24,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0796",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 19,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0781",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "b100_cosmo_stories",
+  "n_sentences": 30,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0802",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 32,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0812",
+  "group": "cosmopedia:stories",
+  "source": "HuggingFaceTB/cosmopedia",
+  "config": "stories",
+  "licence": "apache-2.0",
+  "origin": "bal_cosmo_stories",
+  "n_sentences": 26,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0442",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 82,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0022",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0478",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 127,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0272",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 5,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0438",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 86,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0421",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 138,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0405",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 91,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0395",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 126,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0297",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 73,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0408",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 119,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0101",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 10,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0401",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 83,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0416",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 151,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0451",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 163,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0003",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 4,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0480",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 130,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0400",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 85,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0434",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 99,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0475",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 87,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0454",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 163,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0417",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 128,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0468",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 84,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0424",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 111,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0079",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 247,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0365",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 7,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0428",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 103,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0449",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 131,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0432",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 89,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0487",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 157,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0413",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 166,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0399",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 137,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0031",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "first_set",
+  "n_sentences": 6,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0384",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 103,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0094",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 9,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0397",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 125,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0452",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 106,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0409",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 147,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0471",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 91,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0450",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 141,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0197",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set",
+  "n_sentences": 4,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0446",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 86,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0385",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 88,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0388",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 114,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0461",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 127,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0429",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 89,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0484",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 116,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0387",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 80,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0477",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 105,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0460",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 123,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0489",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 142,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0466",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 121,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0462",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 143,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0445",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 96,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0431",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 109,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0407",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "long_set",
+  "n_sentences": 102,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0337",
+  "group": "news",
+  "source": "kernelmachine/open-license-corpus",
+  "config": "ccby_wikinews",
+  "licence": "apache-2.0",
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 181,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0486",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 118,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0398",
+  "group": "news",
+  "source": "Fumika/Wikinews-multilingual",
+  "config": "default",
+  "licence": "cc-by-2.5",
+  "origin": "long_set",
+  "n_sentences": 128,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0418",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 133,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0519",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 11,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0414",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 95,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0403",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 153,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0423",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 103,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0411",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 83,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0527",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 7,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0463",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 154,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0479",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 163,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0415",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 108,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0427",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 146,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0443",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 95,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0422",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 191,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0402",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 149,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0410",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 198,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0230",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 81,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0458",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 158,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0391",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 115,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0494",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 18,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0420",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 182,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0506",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 17,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0540",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 4,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0394",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 155,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0062",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 99,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0436",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 80,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0476",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 97,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0392",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 160,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0474",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 109,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0412",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 92,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0470",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 104,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0389",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 82,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0440",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 118,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0465",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 148,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0531",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "b100_wikipedia",
+  "n_sentences": 55,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0437",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 165,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0447",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 133,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0453",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 90,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0339",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "first_set_refetched_whole",
+  "n_sentences": 91,
+  "max_sentences": 40,
+  "phase": "balance"
+ },
+ {
+  "doc_id": "d0483",
+  "group": "wikipedia",
+  "source": "wikimedia/wikipedia",
+  "config": "20231101.en",
+  "licence": [
+   "cc-by-sa-3.0",
+   "gfdl"
+  ],
+  "origin": "long_set",
+  "n_sentences": 141,
+  "max_sentences": 40,
+  "phase": "balance"
+ }
+]

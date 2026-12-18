@@ -1,0 +1,55 @@
+{
+ "dev": {
+  "by_gold_length": {
+   "1": [
+    1846,
+    0.961
+   ],
+   "2": [
+    201,
+    0.8358
+   ],
+   "3+": [
+    93,
+    0.8387
+   ],
+   "none": [
+    119,
+    0.8235
+   ]
+  },
+  "nodes": 2259,
+  "exact": 0.9376,
+  "exact_aligned": 0.9439,
+  "overlap_aligned": 0.9612,
+  "none_precision": 0.7967,
+  "none_recall": 0.8235
+ },
+ "test": {
+  "by_gold_length": {
+   "1": [
+    3443,
+    0.9695
+   ],
+   "2": [
+    232,
+    0.875
+   ],
+   "3+": [
+    157,
+    0.828
+   ],
+   "none": [
+    178,
+    0.7697
+   ]
+  },
+  "nodes": 4010,
+  "exact": 0.9496,
+  "exact_aligned": 0.958,
+  "overlap_aligned": 0.9716,
+  "none_precision": 0.8354,
+  "none_recall": 0.7697
+ },
+ "note": "measured with the GOLD graph as input; single seed"
+}

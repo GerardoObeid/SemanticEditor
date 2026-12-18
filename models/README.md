@@ -1,6 +1,6 @@
 # models/: the two adapters of the pipeline
 
-We computed the basic metrics of every generation the same way; they are in `../evaluation/METRICS.md` (`evaluation/metrics_history.py`). The predictions of the current sentence adapter on the 170 frozen test sentences are `sentence_parser/predictions_frozen_test.jsonl`.
+We computed the basic metrics of every generation the same way; they are in `../evaluation/scoring/METRICS.md` (`evaluation/scoring/metrics_history.py`). The predictions of the current sentence adapter on the 170 frozen test sentences are `sentence_parser/predictions_frozen_test.jsonl`.
 
 Both are LoRA adapters on `Qwen/Qwen3-1.7B` (base weights come from the Hugging Face cache). The adapter weights (`adapter/`) are git-ignored: GitHub refuses files over 100 MB (133 MB and 145 MB). Which model the pipeline uses is set in `serving/models.json`.
 
@@ -20,7 +20,20 @@ Both are LoRA adapters on `Qwen/Qwen3-1.7B` (base weights come from the Hugging 
 | Data | `trainsets/doclevel/`: train 1,966 samples (86 documents), dev 94 (3 documents, only used to print examples), test 122 (6 documents, scored once). Labels are SILVER (Gemini, partly repaired by GLM) |
 | Training loss | 0.345, 0.125, 0.085, 0.046, 0.019 over the 5 epochs: it falls fast and the model probably overfits; we used no early stopping |
 | Test (122 samples) | all links F1 0.659 (P 0.660, R 0.659); modal 0.778 (430 gold links); temporal 0.619 (408); coref 0.410 (98); same_event 0.087 (21); relation 0 (4) |
-| Baseline with no model, same samples | all 0.547; modal 0.753; temporal 0.394; coref, same_event, relation 0 (`evaluation/eval_baselines.py`) |
+| Baseline with no model, same samples | all 0.547; modal 0.753; temporal 0.394; coref, same_event, relation 0 (`evaluation/scoring/eval_baselines.py`) |
 | Dev (94 samples) | model 0.709, baseline 0.575 |
 
 How we read it: the model clearly adds temporal and coreference links over the baseline; for modal it is inside the noise of "everything full-affirmative" (of the 65 gold modal links that are not full-affirmative it gets 16 right: 8 of 30 neutral-affirmative, 5 of 15 partial-affirmative, 3 of 15 full-negative; it mostly writes full-affirmative). same_event and relation are not learned. 6 test documents, one seed: 1-2 points are noise. The F1 is agreement with silver labels, not correctness. `predictions.jsonl` has the model's lines for dev and test (field `set`).
+
+## Current models since 2026-12-11 (dataset v2; set in `serving/models.json`)
+Both were trained on Kaggle T4 x2 with the same split by document (train 173, dev 9, test 18 documents) and one seed (0). The adapter weights are git-ignored (133 MB each). Older adapters above are kept.
+
+| | sentence parser: `sentence_parser/2026-12-11_v2/` | document level: `doclevel/2026-12-11_v2/` |
+|---|---|---|
+| Data | 3,876 training sentences of dataset v2 (guidelines v1.2) | 3,876 samples (one per sentence) from the v2 document-level labels, window 6 + 14 entity-only |
+| Recipe | LoRA r32, lr 2e-4, 5 epochs (best epoch 5), reduced output vocabulary, constrained greedy decoding | LoRA r32, lr 2e-4, 4 epochs of about 92 min (best epoch 4 by dev F1, decoded from epoch 2), 7.3 h in total |
+| Test | Smatch 0.8016 on 311 sentences (180 frozen + 131 extra), valid 0.990, concept F1 0.828, role violations 1.4%, unknown predicates 4.4%; dev 0.8075 | all links F1 0.833 (P 0.838, R 0.827) on 2,732 gold links; frozen 0.840, extra 0.824; dev 0.823 |
+| By type | | modal 0.932, temporal 0.791, coref 0.705, same_event 0.480 (43 gold), relation 0.444 (10 gold) |
+| Files | `metrics.json`, `predictions.jsonl`, `keep_tokens.json`, `dev_evolution.jsonl` | `metrics.json`, `predictions.jsonl`, `keep_tokens.json`, `kaggle_log.json` |
+
+Read with care: the document-level labels are model-written and checked by rules and a model, not by people, so the F1 is agreement with them. The test documents and the labels differ from those of the 2026-12-08 model, so its 0.659 is not comparable. We have not computed a no-model baseline for v2 (modal may be close to it). same_event and relation have too few gold links to say anything. The pipeline (`pipeline/document.py`) reads `"format": "v2"` in `serving/models.json` to build the v2 prompts and write the v2 UMR layout; remove that key to run the 2026-12-08 adapter.

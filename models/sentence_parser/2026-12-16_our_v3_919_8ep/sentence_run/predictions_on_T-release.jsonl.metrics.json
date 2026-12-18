@@ -1,0 +1,38 @@
+{
+ "raw": {
+  "n": 61,
+  "valid_rate": 1.0,
+  "smatch": {
+   "p": 0.5577,
+   "r": 0.5193,
+   "f1": 0.5378,
+   "unscored": 0,
+   "unreadable_predictions": 0
+  },
+  "concept_f1": {
+   "p": 0.6115,
+   "r": 0.5254,
+   "f1": 0.5652
+  },
+  "role_violation_rate": 0.0198,
+  "unknown_predicate_rate": 0.0564
+ },
+ "constrained": {
+  "n": 61,
+  "valid_rate": 1.0,
+  "smatch": {
+   "p": 0.5577,
+   "r": 0.5193,
+   "f1": 0.5378,
+   "unscored": 0,
+   "unreadable_predictions": 0
+  },
+  "concept_f1": {
+   "p": 0.6115,
+   "r": 0.5254,
+   "f1": 0.5652
+  },
+  "role_violation_rate": 0.0198,
+  "unknown_predicate_rate": 0.0564
+ }
+}

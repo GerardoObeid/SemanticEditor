@@ -1,0 +1,40 @@
+{
+ "raw": {
+  "n": 61,
+  "valid_rate": 1.0,
+  "smatch": {
+   "p": 0.5548,
+   "r": 0.5045,
+   "f1": 0.5284,
+   "unscored": 0,
+   "unreadable_predictions": 0
+  },
+  "concept_f1": {
+   "p": 0.5938,
+   "r": 0.4964,
+   "f1": 0.5407
+  },
+  "role_violation_rate": 0.0265,
+  "unknown_predicate_rate": 0.0851
+ },
+ "constrained": {
+  "n": 61,
+  "valid_rate": 1.0,
+  "smatch": {
+   "p": 0.5548,
+   "r": 0.5045,
+   "f1": 0.5284,
+   "unscored": 0,
+   "unreadable_predictions": 0
+  },
+  "concept_f1": {
+   "p": 0.5938,
+   "r": 0.4964,
+   "f1": 0.5407
+  },
+  "role_violation_rate": 0.0265,
+  "unknown_predicate_rate": 0.0851
+ },
+ "minutes": 4.3,
+ "beams": 1
+}

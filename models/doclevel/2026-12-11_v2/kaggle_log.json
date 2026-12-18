@@ -1,0 +1,688 @@
+[{"stream_name":"stderr","time":6.978335028,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.978373565,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.978377763,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.978380173,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.536619396,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.536652438,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.536661191,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.5366689430000005,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":30.225809562,"data":"resuming from: nothing (fresh start)\n"}
+,{"stream_name":"stdout","time":30.225844403,"data":"data: /kaggle/input/datasets/gerardoobeidguzmn/umr-v2-doclevel/data_doclevel/data_doclevel\n"}
+,{"stream_name":"stdout","time":39.434934364,"data":"Tesla T4: 14.6 GB\n"}
+,{"stream_name":"stdout","time":39.43496802,"data":"Tesla T4: 14.6 GB\n"}
+,{"stream_name":"stdout","time":39.434972733,"data":"GPUs counted by torch: 2\n"}
+,{"stream_name":"stdout","time":39.44504714,"data":"$ /usr/bin/python3 -m torch.distributed.run --nproc_per_node=2 -m doclevel.train --data /kaggle/input/datasets/gerardoobeidguzmn/umr-v2-doclevel/data_doclevel/data_doclevel --out /kaggle/working/doclevel_run --max-hours 8\n"}
+,{"stream_name":"stdout","time":41.178741511,"data":"\n"}
+,{"stream_name":"stdout","time":41.180332881,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":41.181218976,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stdout","time":41.181932183,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":68.736436855,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":68.739382681,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":71.677155521,"data":"\n"}
+,{"stream_name":"stdout","time":71.739194818,"data":"Fetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":76.868391201,"data":"Fetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":76.876385477,"data":"Fetching 2 files:  50%|█████     | 1/2 [00:05\u003c00:05,  5.19s/it]\n"}
+,{"stream_name":"stdout","time":93.30112017,"data":"Fetching 2 files:  50%|█████     | 1/2 [00:05\u003c00:05,  5.13s/it]\n"}
+,{"stream_name":"stdout","time":93.303642613,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:21\u003c00:00, 11.80s/it]\n"}
+,{"stream_name":"stdout","time":93.305609087,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:21\u003c00:00, 10.81s/it]\n"}
+,{"stream_name":"stdout","time":93.307340499,"data":"\n"}
+,{"stream_name":"stdout","time":93.308213275,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:21\u003c00:00, 11.78s/it]\n"}
+,{"stream_name":"stdout","time":93.309201885,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:21\u003c00:00, 10.78s/it]\n"}
+,{"stream_name":"stdout","time":93.544349781,"data":"\n"}
+,{"stream_name":"stdout","time":93.562787401,"data":"Loading weights:   0%|          | 0/311 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":95.758737536,"data":"Loading weights:   0%|          | 0/311 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":95.760978417,"data":"Loading weights:   0%|          | 1/311 [00:02\u003c11:21,  2.20s/it]\n"}
+,{"stream_name":"stdout","time":95.88939345,"data":"Loading weights:   0%|          | 1/311 [00:02\u003c11:27,  2.22s/it]\n"}
+,{"stream_name":"stdout","time":95.908390514,"data":"Loading weights:  47%|████▋     | 147/311 [00:02\u003c00:01, 87.76it/s]\n"}
+,{"stream_name":"stdout","time":96.396427022,"data":"Loading weights:  47%|████▋     | 147/311 [00:02\u003c00:01, 86.19it/s]\n"}
+,{"stream_name":"stdout","time":96.414771426,"data":"Loading weights:  68%|██████▊   | 212/311 [00:02\u003c00:00, 100.03it/s]\n"}
+,{"stream_name":"stdout","time":96.687977641,"data":"Loading weights:  66%|██████▌   | 205/311 [00:02\u003c00:01, 94.81it/s]\n"}
+,{"stream_name":"stdout","time":96.761521854,"data":"Loading weights:  78%|███████▊  | 242/311 [00:03\u003c00:00, 102.23it/s]\n"}
+,{"stream_name":"stdout","time":96.954027495,"data":"Loading weights:  81%|████████▏ | 253/311 [00:03\u003c00:00, 102.97it/s]\n"}
+,{"stream_name":"stdout","time":97.071106217,"data":"Loading weights:  87%|████████▋ | 270/311 [00:03\u003c00:00, 102.84it/s]\n"}
+,{"stream_name":"stdout","time":97.194009212,"data":"Loading weights:  91%|█████████ | 283/311 [00:03\u003c00:00, 101.74it/s]\n"}
+,{"stream_name":"stdout","time":97.198698538,"data":"Loading weights:  98%|█████████▊| 306/311 [00:03\u003c00:00, 111.04it/s]\n"}
+,{"stream_name":"stdout","time":97.199940018,"data":"Loading weights: 100%|██████████| 311/311 [00:03\u003c00:00, 85.50it/s] \n"}
+,{"stream_name":"stdout","time":97.205923085,"data":"\n"}
+,{"stream_name":"stdout","time":97.256418705,"data":"Loading weights:  94%|█████████▍| 292/311 [00:03\u003c00:00, 99.53it/s] \n"}
+,{"stream_name":"stdout","time":97.25709007,"data":"Loading weights: 100%|██████████| 311/311 [00:03\u003c00:00, 83.70it/s]\n"}
+,{"stream_name":"stdout","time":100.997794604,"data":"[model] Qwen/Qwen3-1.7B device cuda:0 processes 2 trainable 34.9M | train 3876 dev 175 samples\n"}
+,{"stream_name":"stdout","time":111.508022563,"data":"[vocab] output layer over 16186 of 151669 tokens | dev answer tokens outside the list: 0 (diagnostic: the dev answers were not used to build it)\n"}
+,{"stream_name":"stdout","time":121.017892912,"data":"[data] longest sample 4096 tokens (max_len 4096)\n"}
+,{"stream_name":"stdout","time":121.078343438,"data":"[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.\n"}
+,{"stream_name":"stdout","time":121.079510596,"data":"[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.\n"}
+,{"stream_name":"stdout","time":182.33324044,"data":"[train] epoch 1/4 25/1938 samples per process | loss 1.904 | 2.45 s/sample | epoch ends in ~78 min | peak GPU GB per process [5.4, 6.2]\n"}
+,{"stream_name":"stdout","time":262.09069743,"data":"[train] epoch 1/4 50/1938 samples per process | loss 1.790 | 2.82 s/sample | epoch ends in ~89 min | peak GPU GB per process [5.7, 6.2]\n"}
+,{"stream_name":"stdout","time":316.534714284,"data":"[train] epoch 1/4 75/1938 samples per process | loss 1.655 | 2.61 s/sample | epoch ends in ~81 min | peak GPU GB per process [5.7, 6.2]\n"}
+,{"stream_name":"stdout","time":393.233139815,"data":"[train] epoch 1/4 100/1938 samples per process | loss 1.463 | 2.72 s/sample | epoch ends in ~83 min | peak GPU GB per process [5.7, 6.2]\n"}
+,{"stream_name":"stdout","time":458.181961191,"data":"[train] epoch 1/4 125/1938 samples per process | loss 1.374 | 2.70 s/sample | epoch ends in ~81 min | peak GPU GB per process [5.7, 6.2]\n"}
+,{"stream_name":"stdout","time":529.615117058,"data":"[train] epoch 1/4 150/1938 samples per process | loss 1.221 | 2.72 s/sample | epoch ends in ~81 min | peak GPU GB per process [5.7, 6.2]\n"}
+,{"stream_name":"stdout","time":597.361431682,"data":"[train] epoch 1/4 175/1938 samples per process | loss 1.098 | 2.72 s/sample | epoch ends in ~80 min | peak GPU GB per process [5.7, 6.2]\n"}
+,{"stream_name":"stdout","time":676.076097742,"data":"[train] epoch 1/4 200/1938 samples per process | loss 0.992 | 2.78 s/sample | epoch ends in ~80 min | peak GPU GB per process [5.9, 6.9]\n"}
+,{"stream_name":"stdout","time":757.439848928,"data":"[train] epoch 1/4 225/1938 samples per process | loss 0.905 | 2.83 s/sample | epoch ends in ~81 min | peak GPU GB per process [5.9, 6.9]\n"}
+,{"stream_name":"stdout","time":831.088790066,"data":"[train] epoch 1/4 250/1938 samples per process | loss 0.840 | 2.84 s/sample | epoch ends in ~80 min | peak GPU GB per process [5.9, 6.9]\n"}
+,{"stream_name":"stdout","time":903.315981332,"data":"[train] epoch 1/4 275/1938 samples per process | loss 0.782 | 2.84 s/sample | epoch ends in ~79 min | peak GPU GB per process [5.9, 6.9]\n"}
+,{"stream_name":"stdout","time":979.233255078,"data":"[train] epoch 1/4 300/1938 samples per process | loss 0.733 | 2.86 s/sample | epoch ends in ~78 min | peak GPU GB per process [5.9, 6.9]\n"}
+,{"stream_name":"stdout","time":1059.787119901,"data":"[train] epoch 1/4 325/1938 samples per process | loss 0.691 | 2.89 s/sample | epoch ends in ~78 min | peak GPU GB per process [5.9, 6.9]\n"}
+,{"stream_name":"stdout","time":1129.65911844,"data":"[train] epoch 1/4 350/1938 samples per process | loss 0.654 | 2.88 s/sample | epoch ends in ~76 min | peak GPU GB per process [5.9, 6.9]\n"}
+,{"stream_name":"stdout","time":1193.718394563,"data":"[train] epoch 1/4 375/1938 samples per process | loss 0.622 | 2.86 s/sample | epoch ends in ~75 min | peak GPU GB per process [6.5, 6.9]\n"}
+,{"stream_name":"stdout","time":1258.510422383,"data":"[train] epoch 1/4 400/1938 samples per process | loss 0.593 | 2.84 s/sample | epoch ends in ~73 min | peak GPU GB per process [6.5, 6.9]\n"}
+,{"stream_name":"stdout","time":1339.590666086,"data":"[train] epoch 1/4 425/1938 samples per process | loss 0.568 | 2.87 s/sample | epoch ends in ~72 min | peak GPU GB per process [6.5, 8.0]\n"}
+,{"stream_name":"stdout","time":1403.25797809,"data":"[train] epoch 1/4 450/1938 samples per process | loss 0.544 | 2.85 s/sample | epoch ends in ~71 min | peak GPU GB per process [6.5, 8.0]\n"}
+,{"stream_name":"stdout","time":1478.300359474,"data":"[train] epoch 1/4 475/1938 samples per process | loss 0.523 | 2.86 s/sample | epoch ends in ~70 min | peak GPU GB per process [6.5, 8.0]\n"}
+,{"stream_name":"stdout","time":1548.645681098,"data":"[train] epoch 1/4 500/1938 samples per process | loss 0.502 | 2.86 s/sample | epoch ends in ~68 min | peak GPU GB per process [6.5, 8.0]\n"}
+,{"stream_name":"stdout","time":1625.574317577,"data":"[train] epoch 1/4 525/1938 samples per process | loss 0.484 | 2.87 s/sample | epoch ends in ~67 min | peak GPU GB per process [6.5, 8.0]\n"}
+,{"stream_name":"stdout","time":1699.453568048,"data":"[train] epoch 1/4 550/1938 samples per process | loss 0.469 | 2.87 s/sample | epoch ends in ~66 min | peak GPU GB per process [6.7, 8.0]\n"}
+,{"stream_name":"stdout","time":1774.357844753,"data":"[train] epoch 1/4 575/1938 samples per process | loss 0.455 | 2.88 s/sample | epoch ends in ~65 min | peak GPU GB per process [6.7, 8.0]\n"}
+,{"stream_name":"stdout","time":1841.237028599,"data":"[train] epoch 1/4 600/1938 samples per process | loss 0.440 | 2.87 s/sample | epoch ends in ~64 min | peak GPU GB per process [6.7, 8.0]\n"}
+,{"stream_name":"stdout","time":1911.889013379,"data":"[train] epoch 1/4 625/1938 samples per process | loss 0.427 | 2.87 s/sample | epoch ends in ~63 min | peak GPU GB per process [6.7, 8.4]\n"}
+,{"stream_name":"stdout","time":1974.412402865,"data":"[train] epoch 1/4 650/1938 samples per process | loss 0.417 | 2.85 s/sample | epoch ends in ~61 min | peak GPU GB per process [6.7, 8.4]\n"}
+,{"stream_name":"stdout","time":2058.351060837,"data":"[train] epoch 1/4 675/1938 samples per process | loss 0.406 | 2.87 s/sample | epoch ends in ~60 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2120.986763285,"data":"[train] epoch 1/4 700/1938 samples per process | loss 0.395 | 2.86 s/sample | epoch ends in ~59 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2183.016387462,"data":"[train] epoch 1/4 725/1938 samples per process | loss 0.385 | 2.84 s/sample | epoch ends in ~57 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2260.106413786,"data":"[train] epoch 1/4 750/1938 samples per process | loss 0.377 | 2.85 s/sample | epoch ends in ~56 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2325.609612913,"data":"[train] epoch 1/4 775/1938 samples per process | loss 0.369 | 2.84 s/sample | epoch ends in ~55 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2403.448694996,"data":"[train] epoch 1/4 800/1938 samples per process | loss 0.361 | 2.85 s/sample | epoch ends in ~54 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2483.140767201,"data":"[train] epoch 1/4 825/1938 samples per process | loss 0.353 | 2.86 s/sample | epoch ends in ~53 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2560.875240099,"data":"[train] epoch 1/4 850/1938 samples per process | loss 0.346 | 2.87 s/sample | epoch ends in ~52 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2631.687532273,"data":"[train] epoch 1/4 875/1938 samples per process | loss 0.339 | 2.87 s/sample | epoch ends in ~51 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2706.329180048,"data":"[train] epoch 1/4 900/1938 samples per process | loss 0.334 | 2.87 s/sample | epoch ends in ~50 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2772.05724401,"data":"[train] epoch 1/4 925/1938 samples per process | loss 0.328 | 2.87 s/sample | epoch ends in ~48 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2831.604799635,"data":"[train] epoch 1/4 950/1938 samples per process | loss 0.322 | 2.85 s/sample | epoch ends in ~47 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2908.643178153,"data":"[train] epoch 1/4 975/1938 samples per process | loss 0.316 | 2.86 s/sample | epoch ends in ~46 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":2983.062304078,"data":"[train] epoch 1/4 1000/1938 samples per process | loss 0.317 | 2.86 s/sample | epoch ends in ~45 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3048.536002485,"data":"[train] epoch 1/4 1025/1938 samples per process | loss 0.312 | 2.86 s/sample | epoch ends in ~43 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3121.895532182,"data":"[train] epoch 1/4 1050/1938 samples per process | loss 0.307 | 2.86 s/sample | epoch ends in ~42 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3187.045887525,"data":"[train] epoch 1/4 1075/1938 samples per process | loss 0.302 | 2.85 s/sample | epoch ends in ~41 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3266.91271021,"data":"[train] epoch 1/4 1100/1938 samples per process | loss 0.297 | 2.86 s/sample | epoch ends in ~40 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3324.275602967,"data":"[train] epoch 1/4 1125/1938 samples per process | loss 0.293 | 2.85 s/sample | epoch ends in ~39 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3391.704290973,"data":"[train] epoch 1/4 1150/1938 samples per process | loss 0.288 | 2.84 s/sample | epoch ends in ~37 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3465.395487751,"data":"[train] epoch 1/4 1175/1938 samples per process | loss 0.284 | 2.85 s/sample | epoch ends in ~36 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3536.90707675,"data":"[train] epoch 1/4 1200/1938 samples per process | loss 0.281 | 2.85 s/sample | epoch ends in ~35 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3610.086882853,"data":"[train] epoch 1/4 1225/1938 samples per process | loss 0.276 | 2.85 s/sample | epoch ends in ~34 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3690.68115485,"data":"[train] epoch 1/4 1250/1938 samples per process | loss 0.272 | 2.86 s/sample | epoch ends in ~33 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3763.715855723,"data":"[train] epoch 1/4 1275/1938 samples per process | loss 0.269 | 2.86 s/sample | epoch ends in ~32 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3837.148856614,"data":"[train] epoch 1/4 1300/1938 samples per process | loss 0.265 | 2.86 s/sample | epoch ends in ~30 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3912.216646255,"data":"[train] epoch 1/4 1325/1938 samples per process | loss 0.262 | 2.86 s/sample | epoch ends in ~29 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":3995.118552691,"data":"[train] epoch 1/4 1350/1938 samples per process | loss 0.259 | 2.87 s/sample | epoch ends in ~28 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4064.062252505,"data":"[train] epoch 1/4 1375/1938 samples per process | loss 0.256 | 2.87 s/sample | epoch ends in ~27 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4142.599924618,"data":"[train] epoch 1/4 1400/1938 samples per process | loss 0.253 | 2.87 s/sample | epoch ends in ~26 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4217.919899884,"data":"[train] epoch 1/4 1425/1938 samples per process | loss 0.250 | 2.88 s/sample | epoch ends in ~25 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4285.049606883,"data":"[train] epoch 1/4 1450/1938 samples per process | loss 0.247 | 2.87 s/sample | epoch ends in ~23 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4353.591143045,"data":"[train] epoch 1/4 1475/1938 samples per process | loss 0.245 | 2.87 s/sample | epoch ends in ~22 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4427.875617443,"data":"[train] epoch 1/4 1500/1938 samples per process | loss 0.242 | 2.87 s/sample | epoch ends in ~21 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4504.966966598,"data":"[train] epoch 1/4 1525/1938 samples per process | loss 0.240 | 2.87 s/sample | epoch ends in ~20 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4582.867573939,"data":"[train] epoch 1/4 1550/1938 samples per process | loss 0.237 | 2.88 s/sample | epoch ends in ~19 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4651.156841232,"data":"[train] epoch 1/4 1575/1938 samples per process | loss 0.235 | 2.88 s/sample | epoch ends in ~17 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4731.795805035,"data":"[train] epoch 1/4 1600/1938 samples per process | loss 0.232 | 2.88 s/sample | epoch ends in ~16 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4801.24536704,"data":"[train] epoch 1/4 1625/1938 samples per process | loss 0.230 | 2.88 s/sample | epoch ends in ~15 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4858.882018078,"data":"[train] epoch 1/4 1650/1938 samples per process | loss 0.228 | 2.87 s/sample | epoch ends in ~14 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":4936.907157225,"data":"[train] epoch 1/4 1675/1938 samples per process | loss 0.226 | 2.88 s/sample | epoch ends in ~13 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5002.91717017,"data":"[train] epoch 1/4 1700/1938 samples per process | loss 0.224 | 2.87 s/sample | epoch ends in ~11 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5070.690012152,"data":"[train] epoch 1/4 1725/1938 samples per process | loss 0.222 | 2.87 s/sample | epoch ends in ~10 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5149.889807297,"data":"[train] epoch 1/4 1750/1938 samples per process | loss 0.220 | 2.87 s/sample | epoch ends in ~9 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5214.683531258,"data":"[train] epoch 1/4 1775/1938 samples per process | loss 0.218 | 2.87 s/sample | epoch ends in ~8 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5283.690841561,"data":"[train] epoch 1/4 1800/1938 samples per process | loss 0.216 | 2.87 s/sample | epoch ends in ~7 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5350.739455653,"data":"[train] epoch 1/4 1825/1938 samples per process | loss 0.214 | 2.87 s/sample | epoch ends in ~5 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5412.249414839,"data":"[train] epoch 1/4 1850/1938 samples per process | loss 0.212 | 2.86 s/sample | epoch ends in ~4 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5490.116599268,"data":"[train] epoch 1/4 1875/1938 samples per process | loss 0.210 | 2.86 s/sample | epoch ends in ~3 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5570.385609133,"data":"[train] epoch 1/4 1900/1938 samples per process | loss 0.208 | 2.87 s/sample | epoch ends in ~2 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5646.990093289,"data":"[train] epoch 1/4 1925/1938 samples per process | loss 0.207 | 2.87 s/sample | epoch ends in ~1 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5684.641703656,"data":"[train] epoch 1/4 1938/1938 samples per process | loss 0.208 | 2.87 s/sample | epoch ends in ~0 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5685.790269252,"data":"[epoch] {'epoch': 1, 'train_loss': 0.2082, 'minutes': 92.7}\n"}
+,{"stream_name":"stdout","time":5708.594939455,"data":"--- [epoch 1] dev d0064 sentence 1: 1 of 9 gold links found, 1 extra\n"}
+,{"stream_name":"stdout","time":5708.598515248,"data":"   = modal author full-affirmative s1p\n"}
+,{"stream_name":"stdout","time":5708.599734386,"data":"   - missing modal author full-affirmative s1l\n"}
+,{"stream_name":"stdout","time":5708.600764491,"data":"   - missing modal author neutral-affirmative s1s3\n"}
+,{"stream_name":"stdout","time":5708.601739844,"data":"   - missing modal author partial-affirmative s1a\n"}
+,{"stream_name":"stdout","time":5708.602939432,"data":"   - missing modal author partial-affirmative s1e2\n"}
+,{"stream_name":"stdout","time":5708.603732133,"data":"   - missing temporal s1a after s1p\n"}
+,{"stream_name":"stdout","time":5708.604719869,"data":"   - missing temporal s1e2 overlap s1a\n"}
+,{"stream_name":"stdout","time":5708.605753379,"data":"   - missing temporal s1l overlap s1a\n"}
+,{"stream_name":"stdout","time":5708.606745889,"data":"   - missing temporal s1s3 before s1e2\n"}
+,{"stream_name":"stdout","time":5708.607530762,"data":"   + extra modal author full-affirmative s1p2\n"}
+,{"stream_name":"stdout","time":5714.050375226,"data":"--- [epoch 1] dev d0251 sentence 12: 5 of 5 gold links found, 0 extra\n"}
+,{"stream_name":"stdout","time":5714.051377599,"data":"   = coref s12p s11p\n"}
+,{"stream_name":"stdout","time":5714.052871246,"data":"   = modal author full-affirmative s12c\n"}
+,{"stream_name":"stdout","time":5714.05410103,"data":"   = modal author full-affirmative s12h\n"}
+,{"stream_name":"stdout","time":5714.055204621,"data":"   = temporal s12c overlap s12h\n"}
+,{"stream_name":"stdout","time":5714.05639682,"data":"   = temporal s12h after s11d\n"}
+,{"stream_name":"stdout","time":5719.746431005,"data":"--- [epoch 1] dev d0321 sentence 9: 3 of 5 gold links found, 3 extra\n"}
+,{"stream_name":"stdout","time":5719.747658501,"data":"   = modal author full-affirmative s9a\n"}
+,{"stream_name":"stdout","time":5719.748691757,"data":"   = modal author full-affirmative s9i\n"}
+,{"stream_name":"stdout","time":5719.749622593,"data":"   = temporal s9a overlap s9i\n"}
+,{"stream_name":"stdout","time":5719.750561428,"data":"   - missing coref s9m s6m\n"}
+,{"stream_name":"stdout","time":5719.751458095,"data":"   - missing temporal s9i overlap s8h\n"}
+,{"stream_name":"stdout","time":5719.752356296,"data":"   + extra coref s9c s8c\n"}
+,{"stream_name":"stdout","time":5719.753261603,"data":"   + extra coref s9m s8m\n"}
+,{"stream_name":"stdout","time":5719.754220095,"data":"   + extra temporal s9i after s8h\n"}
+,{"stream_name":"stdout","time":5719.944100066,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stdout","time":5719.945780876,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":5796.103692371,"data":"[train] epoch 2/4 25/1938 samples per process | loss 0.070 | 3.05 s/sample | epoch ends in ~97 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5856.419494746,"data":"[train] epoch 2/4 50/1938 samples per process | loss 0.070 | 2.73 s/sample | epoch ends in ~86 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":5936.320704241,"data":"[train] epoch 2/4 75/1938 samples per process | loss 0.067 | 2.88 s/sample | epoch ends in ~90 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6002.202481286,"data":"[train] epoch 2/4 100/1938 samples per process | loss 0.065 | 2.82 s/sample | epoch ends in ~86 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6079.721662194,"data":"[train] epoch 2/4 125/1938 samples per process | loss 0.062 | 2.88 s/sample | epoch ends in ~87 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6145.865395919,"data":"[train] epoch 2/4 150/1938 samples per process | loss 0.063 | 2.84 s/sample | epoch ends in ~85 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6217.259409512,"data":"[train] epoch 2/4 175/1938 samples per process | loss 0.060 | 2.84 s/sample | epoch ends in ~83 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6284.295397212,"data":"[train] epoch 2/4 200/1938 samples per process | loss 0.058 | 2.82 s/sample | epoch ends in ~82 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6367.481635572,"data":"[train] epoch 2/4 225/1938 samples per process | loss 0.058 | 2.88 s/sample | epoch ends in ~82 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6438.978899079,"data":"[train] epoch 2/4 250/1938 samples per process | loss 0.058 | 2.88 s/sample | epoch ends in ~81 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6509.445254613,"data":"[train] epoch 2/4 275/1938 samples per process | loss 0.058 | 2.87 s/sample | epoch ends in ~80 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6575.267674123,"data":"[train] epoch 2/4 300/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~78 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6650.4822958,"data":"[train] epoch 2/4 325/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~77 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6734.99410703,"data":"[train] epoch 2/4 350/1938 samples per process | loss 0.058 | 2.90 s/sample | epoch ends in ~77 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6816.513155443,"data":"[train] epoch 2/4 375/1938 samples per process | loss 0.058 | 2.92 s/sample | epoch ends in ~76 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6886.26691343,"data":"[train] epoch 2/4 400/1938 samples per process | loss 0.057 | 2.92 s/sample | epoch ends in ~75 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":6948.82376004,"data":"[train] epoch 2/4 425/1938 samples per process | loss 0.057 | 2.89 s/sample | epoch ends in ~73 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7015.802788758,"data":"[train] epoch 2/4 450/1938 samples per process | loss 0.057 | 2.88 s/sample | epoch ends in ~71 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7092.813273856,"data":"[train] epoch 2/4 475/1938 samples per process | loss 0.057 | 2.89 s/sample | epoch ends in ~70 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7150.230085668,"data":"[train] epoch 2/4 500/1938 samples per process | loss 0.058 | 2.86 s/sample | epoch ends in ~69 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7218.591954486,"data":"[train] epoch 2/4 525/1938 samples per process | loss 0.058 | 2.85 s/sample | epoch ends in ~67 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7279.537052342,"data":"[train] epoch 2/4 550/1938 samples per process | loss 0.058 | 2.84 s/sample | epoch ends in ~66 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7347.950784283,"data":"[train] epoch 2/4 575/1938 samples per process | loss 0.058 | 2.83 s/sample | epoch ends in ~64 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7416.801964839,"data":"[train] epoch 2/4 600/1938 samples per process | loss 0.058 | 2.83 s/sample | epoch ends in ~63 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7486.917849157,"data":"[train] epoch 2/4 625/1938 samples per process | loss 0.057 | 2.83 s/sample | epoch ends in ~62 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7566.500582723,"data":"[train] epoch 2/4 650/1938 samples per process | loss 0.058 | 2.84 s/sample | epoch ends in ~61 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7645.699707631,"data":"[train] epoch 2/4 675/1938 samples per process | loss 0.058 | 2.85 s/sample | epoch ends in ~60 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7712.361414605,"data":"[train] epoch 2/4 700/1938 samples per process | loss 0.058 | 2.85 s/sample | epoch ends in ~59 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7786.267364491,"data":"[train] epoch 2/4 725/1938 samples per process | loss 0.058 | 2.85 s/sample | epoch ends in ~58 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7859.348684091,"data":"[train] epoch 2/4 750/1938 samples per process | loss 0.059 | 2.85 s/sample | epoch ends in ~56 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":7936.598242633,"data":"[train] epoch 2/4 775/1938 samples per process | loss 0.058 | 2.86 s/sample | epoch ends in ~55 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8005.119416968,"data":"[train] epoch 2/4 800/1938 samples per process | loss 0.059 | 2.86 s/sample | epoch ends in ~54 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8072.626773116,"data":"[train] epoch 2/4 825/1938 samples per process | loss 0.059 | 2.85 s/sample | epoch ends in ~53 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8149.929727015,"data":"[train] epoch 2/4 850/1938 samples per process | loss 0.059 | 2.86 s/sample | epoch ends in ~52 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8221.938585494,"data":"[train] epoch 2/4 875/1938 samples per process | loss 0.059 | 2.86 s/sample | epoch ends in ~51 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8299.247833072,"data":"[train] epoch 2/4 900/1938 samples per process | loss 0.059 | 2.87 s/sample | epoch ends in ~50 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8370.637689173,"data":"[train] epoch 2/4 925/1938 samples per process | loss 0.058 | 2.87 s/sample | epoch ends in ~48 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8447.629868638,"data":"[train] epoch 2/4 950/1938 samples per process | loss 0.058 | 2.87 s/sample | epoch ends in ~47 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8518.856501209,"data":"[train] epoch 2/4 975/1938 samples per process | loss 0.057 | 2.87 s/sample | epoch ends in ~46 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8595.518649028,"data":"[train] epoch 2/4 1000/1938 samples per process | loss 0.057 | 2.88 s/sample | epoch ends in ~45 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8671.405900482,"data":"[train] epoch 2/4 1025/1938 samples per process | loss 0.058 | 2.88 s/sample | epoch ends in ~44 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8734.767357508,"data":"[train] epoch 2/4 1050/1938 samples per process | loss 0.057 | 2.87 s/sample | epoch ends in ~42 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8802.959228404,"data":"[train] epoch 2/4 1075/1938 samples per process | loss 0.057 | 2.87 s/sample | epoch ends in ~41 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8873.207622776,"data":"[train] epoch 2/4 1100/1938 samples per process | loss 0.057 | 2.87 s/sample | epoch ends in ~40 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":8933.396736021,"data":"[train] epoch 2/4 1125/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~39 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9007.569892932,"data":"[train] epoch 2/4 1150/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~38 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9080.790524242,"data":"[train] epoch 2/4 1175/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~36 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9156.735427214,"data":"[train] epoch 2/4 1200/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~35 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9220.179951962,"data":"[train] epoch 2/4 1225/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~34 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9291.942027808,"data":"[train] epoch 2/4 1250/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~33 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9361.153665752,"data":"[train] epoch 2/4 1275/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~32 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9427.106233396,"data":"[train] epoch 2/4 1300/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~30 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9503.82019467,"data":"[train] epoch 2/4 1325/1938 samples per process | loss 0.057 | 2.86 s/sample | epoch ends in ~29 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9570.608659938,"data":"[train] epoch 2/4 1350/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~28 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9641.77989984,"data":"[train] epoch 2/4 1375/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~27 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9711.750375132,"data":"[train] epoch 2/4 1400/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~26 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9772.139405392,"data":"[train] epoch 2/4 1425/1938 samples per process | loss 0.057 | 2.84 s/sample | epoch ends in ~24 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9851.89778617,"data":"[train] epoch 2/4 1450/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~23 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9914.445204813,"data":"[train] epoch 2/4 1475/1938 samples per process | loss 0.057 | 2.84 s/sample | epoch ends in ~22 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":9983.389249405,"data":"[train] epoch 2/4 1500/1938 samples per process | loss 0.057 | 2.84 s/sample | epoch ends in ~21 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10060.399045919,"data":"[train] epoch 2/4 1525/1938 samples per process | loss 0.058 | 2.85 s/sample | epoch ends in ~20 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10129.147127885,"data":"[train] epoch 2/4 1550/1938 samples per process | loss 0.058 | 2.84 s/sample | epoch ends in ~18 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10194.640333198,"data":"[train] epoch 2/4 1575/1938 samples per process | loss 0.058 | 2.84 s/sample | epoch ends in ~17 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10263.173767154,"data":"[train] epoch 2/4 1600/1938 samples per process | loss 0.058 | 2.84 s/sample | epoch ends in ~16 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10329.775064709,"data":"[train] epoch 2/4 1625/1938 samples per process | loss 0.058 | 2.84 s/sample | epoch ends in ~15 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10413.486714112,"data":"[train] epoch 2/4 1650/1938 samples per process | loss 0.057 | 2.84 s/sample | epoch ends in ~14 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10480.502075015,"data":"[train] epoch 2/4 1675/1938 samples per process | loss 0.057 | 2.84 s/sample | epoch ends in ~12 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10551.755799937,"data":"[train] epoch 2/4 1700/1938 samples per process | loss 0.057 | 2.84 s/sample | epoch ends in ~11 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10621.954927699,"data":"[train] epoch 2/4 1725/1938 samples per process | loss 0.057 | 2.84 s/sample | epoch ends in ~10 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10702.696899488,"data":"[train] epoch 2/4 1750/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~9 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10777.969394931,"data":"[train] epoch 2/4 1775/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~8 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10854.625165433,"data":"[train] epoch 2/4 1800/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~7 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10919.698083382,"data":"[train] epoch 2/4 1825/1938 samples per process | loss 0.057 | 2.85 s/sample | epoch ends in ~5 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":10986.425120921,"data":"[train] epoch 2/4 1850/1938 samples per process | loss 0.056 | 2.85 s/sample | epoch ends in ~4 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":11066.049313671,"data":"[train] epoch 2/4 1875/1938 samples per process | loss 0.056 | 2.85 s/sample | epoch ends in ~3 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":11143.460625543,"data":"[train] epoch 2/4 1900/1938 samples per process | loss 0.056 | 2.85 s/sample | epoch ends in ~2 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":11219.844238372,"data":"[train] epoch 2/4 1925/1938 samples per process | loss 0.056 | 2.86 s/sample | epoch ends in ~1 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":11264.447304158,"data":"[train] epoch 2/4 1938/1938 samples per process | loss 0.056 | 2.86 s/sample | epoch ends in ~0 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":11264.503797942,"data":"[decode dev epoch 2] 0/88 samples per process\n"}
+,{"stream_name":"stdout","time":11327.523837188,"data":"[decode dev epoch 2] 10/88 samples per process\n"}
+,{"stream_name":"stdout","time":11424.446105592,"data":"[decode dev epoch 2] 20/88 samples per process\n"}
+,{"stream_name":"stdout","time":11477.988582831,"data":"[decode dev epoch 2] 30/88 samples per process\n"}
+,{"stream_name":"stdout","time":11555.202412195,"data":"[decode dev epoch 2] 40/88 samples per process\n"}
+,{"stream_name":"stdout","time":11669.988852001,"data":"[decode dev epoch 2] 50/88 samples per process\n"}
+,{"stream_name":"stdout","time":11791.499609723,"data":"[decode dev epoch 2] 60/88 samples per process\n"}
+,{"stream_name":"stdout","time":11868.246618571,"data":"[decode dev epoch 2] 70/88 samples per process\n"}
+,{"stream_name":"stdout","time":11938.969355485,"data":"[decode dev epoch 2] 80/88 samples per process\n"}
+,{"stream_name":"stdout","time":12026.530069982,"data":"[best] epoch 2 dev F1 0.806\n"}
+,{"stream_name":"stdout","time":12027.494367165,"data":"[epoch] {'epoch': 2, 'train_loss': 0.0559, 'minutes': 92.4, 'dev_f1': 0.806, 'dev_by_type': {'coref': 0.714, 'modal': 0.848, 'relation': 0.5, 'same_event': 0.0, 'temporal': 0.814}}\n"}
+,{"stream_name":"stdout","time":12092.216640831,"data":"[train] epoch 3/4 25/1938 samples per process | loss 0.034 | 2.59 s/sample | epoch ends in ~83 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12161.399416314,"data":"[train] epoch 3/4 50/1938 samples per process | loss 0.026 | 2.68 s/sample | epoch ends in ~84 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12229.338566834,"data":"[train] epoch 3/4 75/1938 samples per process | loss 0.028 | 2.69 s/sample | epoch ends in ~84 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12299.656511357,"data":"[train] epoch 3/4 100/1938 samples per process | loss 0.029 | 2.72 s/sample | epoch ends in ~83 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12371.311810174,"data":"[train] epoch 3/4 125/1938 samples per process | loss 0.030 | 2.75 s/sample | epoch ends in ~83 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12440.95395559,"data":"[train] epoch 3/4 150/1938 samples per process | loss 0.030 | 2.76 s/sample | epoch ends in ~82 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12503.514944131,"data":"[train] epoch 3/4 175/1938 samples per process | loss 0.030 | 2.72 s/sample | epoch ends in ~80 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12572.269063693,"data":"[train] epoch 3/4 200/1938 samples per process | loss 0.030 | 2.72 s/sample | epoch ends in ~79 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12643.298337695,"data":"[train] epoch 3/4 225/1938 samples per process | loss 0.030 | 2.74 s/sample | epoch ends in ~78 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12722.300360065,"data":"[train] epoch 3/4 250/1938 samples per process | loss 0.031 | 2.78 s/sample | epoch ends in ~78 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12795.189377745,"data":"[train] epoch 3/4 275/1938 samples per process | loss 0.030 | 2.79 s/sample | epoch ends in ~77 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12863.776085654,"data":"[train] epoch 3/4 300/1938 samples per process | loss 0.030 | 2.79 s/sample | epoch ends in ~76 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":12936.567827077,"data":"[train] epoch 3/4 325/1938 samples per process | loss 0.030 | 2.80 s/sample | epoch ends in ~75 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13011.366786575,"data":"[train] epoch 3/4 350/1938 samples per process | loss 0.030 | 2.81 s/sample | epoch ends in ~74 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13087.708582501,"data":"[train] epoch 3/4 375/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~74 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13165.790659925,"data":"[train] epoch 3/4 400/1938 samples per process | loss 0.030 | 2.85 s/sample | epoch ends in ~73 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13242.585398697,"data":"[train] epoch 3/4 425/1938 samples per process | loss 0.030 | 2.86 s/sample | epoch ends in ~72 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13315.734991997,"data":"[train] epoch 3/4 450/1938 samples per process | loss 0.030 | 2.86 s/sample | epoch ends in ~71 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13395.967388978,"data":"[train] epoch 3/4 475/1938 samples per process | loss 0.030 | 2.88 s/sample | epoch ends in ~70 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13463.143619999,"data":"[train] epoch 3/4 500/1938 samples per process | loss 0.030 | 2.87 s/sample | epoch ends in ~69 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13533.374739093,"data":"[train] epoch 3/4 525/1938 samples per process | loss 0.030 | 2.87 s/sample | epoch ends in ~68 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13599.413179282,"data":"[train] epoch 3/4 550/1938 samples per process | loss 0.030 | 2.86 s/sample | epoch ends in ~66 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13665.13341955,"data":"[train] epoch 3/4 575/1938 samples per process | loss 0.030 | 2.85 s/sample | epoch ends in ~65 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13731.34186673,"data":"[train] epoch 3/4 600/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~63 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13803.109025455,"data":"[train] epoch 3/4 625/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~62 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13866.98019781,"data":"[train] epoch 3/4 650/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~61 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":13947.916448557,"data":"[train] epoch 3/4 675/1938 samples per process | loss 0.031 | 2.85 s/sample | epoch ends in ~60 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14012.675645712,"data":"[train] epoch 3/4 700/1938 samples per process | loss 0.031 | 2.84 s/sample | epoch ends in ~59 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14077.982116081,"data":"[train] epoch 3/4 725/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~57 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14150.054472331,"data":"[train] epoch 3/4 750/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~56 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14223.553513126,"data":"[train] epoch 3/4 775/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~55 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14299.086407795,"data":"[train] epoch 3/4 800/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~54 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14366.833495016,"data":"[train] epoch 3/4 825/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~53 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14431.318078713,"data":"[train] epoch 3/4 850/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~51 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14510.739432303,"data":"[train] epoch 3/4 875/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~50 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14573.271640955,"data":"[train] epoch 3/4 900/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~49 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14633.64761063,"data":"[train] epoch 3/4 925/1938 samples per process | loss 0.030 | 2.82 s/sample | epoch ends in ~48 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14711.493729633,"data":"[train] epoch 3/4 950/1938 samples per process | loss 0.030 | 2.83 s/sample | epoch ends in ~47 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14793.529078798,"data":"[train] epoch 3/4 975/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~46 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14864.97612638,"data":"[train] epoch 3/4 1000/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~44 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":14940.915846436,"data":"[train] epoch 3/4 1025/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~43 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15009.011160775,"data":"[train] epoch 3/4 1050/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~42 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15079.631381827,"data":"[train] epoch 3/4 1075/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~41 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15155.018888659,"data":"[train] epoch 3/4 1100/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~40 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15224.507376313,"data":"[train] epoch 3/4 1125/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~39 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15304.725995606,"data":"[train] epoch 3/4 1150/1938 samples per process | loss 0.030 | 2.85 s/sample | epoch ends in ~37 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15381.160090551,"data":"[train] epoch 3/4 1175/1938 samples per process | loss 0.030 | 2.85 s/sample | epoch ends in ~36 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15452.501675501,"data":"[train] epoch 3/4 1200/1938 samples per process | loss 0.030 | 2.85 s/sample | epoch ends in ~35 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15518.535069137,"data":"[train] epoch 3/4 1225/1938 samples per process | loss 0.030 | 2.85 s/sample | epoch ends in ~34 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15579.084005763,"data":"[train] epoch 3/4 1250/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~33 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15652.236618007,"data":"[train] epoch 3/4 1275/1938 samples per process | loss 0.030 | 2.84 s/sample | epoch ends in ~31 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15730.131552846,"data":"[train] epoch 3/4 1300/1938 samples per process | loss 0.030 | 2.85 s/sample | epoch ends in ~30 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15803.78514914,"data":"[train] epoch 3/4 1325/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~29 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15868.300891676,"data":"[train] epoch 3/4 1350/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~28 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":15940.506080745,"data":"[train] epoch 3/4 1375/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~27 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16006.930058778,"data":"[train] epoch 3/4 1400/1938 samples per process | loss 0.029 | 2.84 s/sample | epoch ends in ~25 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16078.290403581,"data":"[train] epoch 3/4 1425/1938 samples per process | loss 0.029 | 2.84 s/sample | epoch ends in ~24 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16142.641267812,"data":"[train] epoch 3/4 1450/1938 samples per process | loss 0.029 | 2.84 s/sample | epoch ends in ~23 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16209.108910227,"data":"[train] epoch 3/4 1475/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~22 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16273.7771548,"data":"[train] epoch 3/4 1500/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~21 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16334.405933056,"data":"[train] epoch 3/4 1525/1938 samples per process | loss 0.029 | 2.82 s/sample | epoch ends in ~19 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16402.747983422,"data":"[train] epoch 3/4 1550/1938 samples per process | loss 0.029 | 2.82 s/sample | epoch ends in ~18 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16480.537374,"data":"[train] epoch 3/4 1575/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~17 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16550.90326642,"data":"[train] epoch 3/4 1600/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~16 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16616.341433111,"data":"[train] epoch 3/4 1625/1938 samples per process | loss 0.029 | 2.82 s/sample | epoch ends in ~15 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16691.746383021,"data":"[train] epoch 3/4 1650/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~14 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16762.538913342,"data":"[train] epoch 3/4 1675/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~12 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16838.162046034,"data":"[train] epoch 3/4 1700/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~11 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16910.530011241,"data":"[train] epoch 3/4 1725/1938 samples per process | loss 0.029 | 2.83 s/sample | epoch ends in ~10 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":16988.967795154,"data":"[train] epoch 3/4 1750/1938 samples per process | loss 0.029 | 2.84 s/sample | epoch ends in ~9 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17064.26123194,"data":"[train] epoch 3/4 1775/1938 samples per process | loss 0.029 | 2.84 s/sample | epoch ends in ~8 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17140.533100051,"data":"[train] epoch 3/4 1800/1938 samples per process | loss 0.029 | 2.84 s/sample | epoch ends in ~7 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17222.624196785,"data":"[train] epoch 3/4 1825/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~5 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17302.34155696,"data":"[train] epoch 3/4 1850/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~4 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17368.686167213,"data":"[train] epoch 3/4 1875/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~3 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17446.542724293,"data":"[train] epoch 3/4 1900/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~2 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17518.7157822,"data":"[train] epoch 3/4 1925/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~1 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17553.117306376,"data":"[train] epoch 3/4 1938/1938 samples per process | loss 0.029 | 2.85 s/sample | epoch ends in ~0 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":17553.171196016,"data":"[decode dev epoch 3] 0/88 samples per process\n"}
+,{"stream_name":"stdout","time":17617.99811296,"data":"[decode dev epoch 3] 10/88 samples per process\n"}
+,{"stream_name":"stdout","time":17716.743933791,"data":"[decode dev epoch 3] 20/88 samples per process\n"}
+,{"stream_name":"stdout","time":17773.871873265,"data":"[decode dev epoch 3] 30/88 samples per process\n"}
+,{"stream_name":"stdout","time":17852.010864165,"data":"[decode dev epoch 3] 40/88 samples per process\n"}
+,{"stream_name":"stdout","time":17967.673835077,"data":"[decode dev epoch 3] 50/88 samples per process\n"}
+,{"stream_name":"stdout","time":18090.449987421,"data":"[decode dev epoch 3] 60/88 samples per process\n"}
+,{"stream_name":"stdout","time":18171.49295318,"data":"[decode dev epoch 3] 70/88 samples per process\n"}
+,{"stream_name":"stdout","time":18243.646883139,"data":"[decode dev epoch 3] 80/88 samples per process\n"}
+,{"stream_name":"stdout","time":18344.466563166,"data":"[best] epoch 3 dev F1 0.816\n"}
+,{"stream_name":"stdout","time":18345.437475285,"data":"[epoch] {'epoch': 3, 'train_loss': 0.0288, 'minutes': 92.1, 'dev_f1': 0.816, 'dev_by_type': {'coref': 0.736, 'modal': 0.871, 'relation': 0.471, 'same_event': 0.077, 'temporal': 0.809}}\n"}
+,{"stream_name":"stdout","time":18407.06544178,"data":"[train] epoch 4/4 25/1938 samples per process | loss 0.017 | 2.46 s/sample | epoch ends in ~79 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":18489.419663033,"data":"[train] epoch 4/4 50/1938 samples per process | loss 0.017 | 2.88 s/sample | epoch ends in ~91 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":18571.414537397,"data":"[train] epoch 4/4 75/1938 samples per process | loss 0.019 | 3.01 s/sample | epoch ends in ~94 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":18652.291610645,"data":"[train] epoch 4/4 100/1938 samples per process | loss 0.017 | 3.07 s/sample | epoch ends in ~94 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":18729.016565577,"data":"[train] epoch 4/4 125/1938 samples per process | loss 0.016 | 3.07 s/sample | epoch ends in ~93 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":18795.787604023,"data":"[train] epoch 4/4 150/1938 samples per process | loss 0.016 | 3.00 s/sample | epoch ends in ~89 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":18869.110124097,"data":"[train] epoch 4/4 175/1938 samples per process | loss 0.016 | 2.99 s/sample | epoch ends in ~88 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":18943.716770981,"data":"[train] epoch 4/4 200/1938 samples per process | loss 0.017 | 2.99 s/sample | epoch ends in ~87 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19015.109399728,"data":"[train] epoch 4/4 225/1938 samples per process | loss 0.017 | 2.98 s/sample | epoch ends in ~85 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19084.774612312,"data":"[train] epoch 4/4 250/1938 samples per process | loss 0.016 | 2.96 s/sample | epoch ends in ~83 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19161.424393257,"data":"[train] epoch 4/4 275/1938 samples per process | loss 0.016 | 2.97 s/sample | epoch ends in ~82 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19242.242002607,"data":"[train] epoch 4/4 300/1938 samples per process | loss 0.015 | 2.99 s/sample | epoch ends in ~82 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19317.445716854,"data":"[train] epoch 4/4 325/1938 samples per process | loss 0.016 | 2.99 s/sample | epoch ends in ~80 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19384.663030951,"data":"[train] epoch 4/4 350/1938 samples per process | loss 0.015 | 2.97 s/sample | epoch ends in ~79 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19455.63256425,"data":"[train] epoch 4/4 375/1938 samples per process | loss 0.015 | 2.96 s/sample | epoch ends in ~77 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19535.742031906,"data":"[train] epoch 4/4 400/1938 samples per process | loss 0.015 | 2.98 s/sample | epoch ends in ~76 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19592.118040114,"data":"[train] epoch 4/4 425/1938 samples per process | loss 0.015 | 2.93 s/sample | epoch ends in ~74 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19667.940318679,"data":"[train] epoch 4/4 450/1938 samples per process | loss 0.015 | 2.94 s/sample | epoch ends in ~73 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19744.18883784,"data":"[train] epoch 4/4 475/1938 samples per process | loss 0.015 | 2.94 s/sample | epoch ends in ~72 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19809.871817402,"data":"[train] epoch 4/4 500/1938 samples per process | loss 0.015 | 2.93 s/sample | epoch ends in ~70 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19878.040222981,"data":"[train] epoch 4/4 525/1938 samples per process | loss 0.015 | 2.92 s/sample | epoch ends in ~69 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":19944.557424466,"data":"[train] epoch 4/4 550/1938 samples per process | loss 0.015 | 2.91 s/sample | epoch ends in ~67 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20016.03506543,"data":"[train] epoch 4/4 575/1938 samples per process | loss 0.014 | 2.91 s/sample | epoch ends in ~66 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20083.657100493,"data":"[train] epoch 4/4 600/1938 samples per process | loss 0.014 | 2.90 s/sample | epoch ends in ~65 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20157.751803554,"data":"[train] epoch 4/4 625/1938 samples per process | loss 0.014 | 2.90 s/sample | epoch ends in ~63 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20218.621559661,"data":"[train] epoch 4/4 650/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~62 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20288.100042749,"data":"[train] epoch 4/4 675/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~61 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20372.513466223,"data":"[train] epoch 4/4 700/1938 samples per process | loss 0.014 | 2.90 s/sample | epoch ends in ~60 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20449.619636136,"data":"[train] epoch 4/4 725/1938 samples per process | loss 0.014 | 2.90 s/sample | epoch ends in ~59 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20541.275833665,"data":"[train] epoch 4/4 750/1938 samples per process | loss 0.014 | 2.93 s/sample | epoch ends in ~58 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20604.761954577,"data":"[train] epoch 4/4 775/1938 samples per process | loss 0.014 | 2.92 s/sample | epoch ends in ~57 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20672.198055983,"data":"[train] epoch 4/4 800/1938 samples per process | loss 0.014 | 2.91 s/sample | epoch ends in ~55 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20738.133671817,"data":"[train] epoch 4/4 825/1938 samples per process | loss 0.014 | 2.90 s/sample | epoch ends in ~54 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20808.164136082,"data":"[train] epoch 4/4 850/1938 samples per process | loss 0.015 | 2.90 s/sample | epoch ends in ~53 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20872.110020921,"data":"[train] epoch 4/4 875/1938 samples per process | loss 0.015 | 2.89 s/sample | epoch ends in ~51 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":20946.288555062,"data":"[train] epoch 4/4 900/1938 samples per process | loss 0.015 | 2.89 s/sample | epoch ends in ~50 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21015.060407296,"data":"[train] epoch 4/4 925/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~49 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21086.847849473,"data":"[train] epoch 4/4 950/1938 samples per process | loss 0.015 | 2.89 s/sample | epoch ends in ~48 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21151.235009952,"data":"[train] epoch 4/4 975/1938 samples per process | loss 0.015 | 2.88 s/sample | epoch ends in ~46 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21217.685343335,"data":"[train] epoch 4/4 1000/1938 samples per process | loss 0.014 | 2.87 s/sample | epoch ends in ~45 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21294.625756945,"data":"[train] epoch 4/4 1025/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~44 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21368.800669661,"data":"[train] epoch 4/4 1050/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~43 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21445.124082901,"data":"[train] epoch 4/4 1075/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~41 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21534.471444166,"data":"[train] epoch 4/4 1100/1938 samples per process | loss 0.014 | 2.90 s/sample | epoch ends in ~40 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21602.178313189,"data":"[train] epoch 4/4 1125/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~39 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21668.63920554,"data":"[train] epoch 4/4 1150/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~38 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21740.157305692,"data":"[train] epoch 4/4 1175/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~37 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21813.724888559,"data":"[train] epoch 4/4 1200/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~36 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21883.614518919,"data":"[train] epoch 4/4 1225/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~34 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":21959.495245697,"data":"[train] epoch 4/4 1250/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~33 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22023.495508453,"data":"[train] epoch 4/4 1275/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~32 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22095.101198007,"data":"[train] epoch 4/4 1300/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~31 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22165.636025055,"data":"[train] epoch 4/4 1325/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~29 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22242.55990956,"data":"[train] epoch 4/4 1350/1938 samples per process | loss 0.014 | 2.89 s/sample | epoch ends in ~28 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22311.882199786,"data":"[train] epoch 4/4 1375/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~27 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22373.185559465,"data":"[train] epoch 4/4 1400/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~26 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22444.349450157,"data":"[train] epoch 4/4 1425/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~25 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22505.187143063,"data":"[train] epoch 4/4 1450/1938 samples per process | loss 0.014 | 2.87 s/sample | epoch ends in ~23 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22576.673972099,"data":"[train] epoch 4/4 1475/1938 samples per process | loss 0.014 | 2.87 s/sample | epoch ends in ~22 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22643.6738369,"data":"[train] epoch 4/4 1500/1938 samples per process | loss 0.014 | 2.87 s/sample | epoch ends in ~21 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22703.286114079,"data":"[train] epoch 4/4 1525/1938 samples per process | loss 0.014 | 2.86 s/sample | epoch ends in ~20 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22780.882599638,"data":"[train] epoch 4/4 1550/1938 samples per process | loss 0.014 | 2.86 s/sample | epoch ends in ~19 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22851.137225808,"data":"[train] epoch 4/4 1575/1938 samples per process | loss 0.014 | 2.86 s/sample | epoch ends in ~17 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22929.79086665,"data":"[train] epoch 4/4 1600/1938 samples per process | loss 0.014 | 2.87 s/sample | epoch ends in ~16 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":22999.059758963,"data":"[train] epoch 4/4 1625/1938 samples per process | loss 0.014 | 2.86 s/sample | epoch ends in ~15 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23069.787729993,"data":"[train] epoch 4/4 1650/1938 samples per process | loss 0.014 | 2.86 s/sample | epoch ends in ~14 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23142.23887506,"data":"[train] epoch 4/4 1675/1938 samples per process | loss 0.014 | 2.86 s/sample | epoch ends in ~13 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23225.992466226,"data":"[train] epoch 4/4 1700/1938 samples per process | loss 0.014 | 2.87 s/sample | epoch ends in ~11 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23311.562897451,"data":"[train] epoch 4/4 1725/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~10 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23384.120429435,"data":"[train] epoch 4/4 1750/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~9 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23450.617720724,"data":"[train] epoch 4/4 1775/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~8 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23526.852983959,"data":"[train] epoch 4/4 1800/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~7 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23594.545713896,"data":"[train] epoch 4/4 1825/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~5 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23665.045870291,"data":"[train] epoch 4/4 1850/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~4 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23740.843367975,"data":"[train] epoch 4/4 1875/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~3 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23805.567497854,"data":"[train] epoch 4/4 1900/1938 samples per process | loss 0.014 | 2.87 s/sample | epoch ends in ~2 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23892.557948817,"data":"[train] epoch 4/4 1925/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~1 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23929.558859845,"data":"[train] epoch 4/4 1938/1938 samples per process | loss 0.014 | 2.88 s/sample | epoch ends in ~0 min | peak GPU GB per process [8.4, 8.4]\n"}
+,{"stream_name":"stdout","time":23929.606372021,"data":"[decode dev epoch 4] 0/88 samples per process\n"}
+,{"stream_name":"stdout","time":23994.789982333,"data":"[decode dev epoch 4] 10/88 samples per process\n"}
+,{"stream_name":"stdout","time":24094.466114405,"data":"[decode dev epoch 4] 20/88 samples per process\n"}
+,{"stream_name":"stdout","time":24153.256148852,"data":"[decode dev epoch 4] 30/88 samples per process\n"}
+,{"stream_name":"stdout","time":24232.578116773,"data":"[decode dev epoch 4] 40/88 samples per process\n"}
+,{"stream_name":"stdout","time":24353.151099455,"data":"[decode dev epoch 4] 50/88 samples per process\n"}
+,{"stream_name":"stdout","time":24480.513375272,"data":"[decode dev epoch 4] 60/88 samples per process\n"}
+,{"stream_name":"stdout","time":24565.703907194,"data":"[decode dev epoch 4] 70/88 samples per process\n"}
+,{"stream_name":"stdout","time":24639.821843969,"data":"[decode dev epoch 4] 80/88 samples per process\n"}
+,{"stream_name":"stdout","time":24724.273157478,"data":"[best] epoch 4 dev F1 0.823\n"}
+,{"stream_name":"stdout","time":24725.223813832,"data":"[epoch] {'epoch': 4, 'train_loss': 0.0136, 'minutes': 93.1, 'dev_f1': 0.823, 'dev_by_type': {'coref': 0.72, 'modal': 0.884, 'relation': 0.333, 'same_event': 0.138, 'temporal': 0.821}}\n"}
+,{"stream_name":"stdout","time":24733.896904004,"data":"--- [epoch 4] dev d0064 sentence 1: 9 of 9 gold links found, 0 extra\n"}
+,{"stream_name":"stdout","time":24733.897822445,"data":"   = modal author full-affirmative s1l\n"}
+,{"stream_name":"stdout","time":24733.898841838,"data":"   = modal author full-affirmative s1p\n"}
+,{"stream_name":"stdout","time":24733.899849714,"data":"   = modal author neutral-affirmative s1s3\n"}
+,{"stream_name":"stdout","time":24733.900846472,"data":"   = modal author partial-affirmative s1a\n"}
+,{"stream_name":"stdout","time":24733.901800746,"data":"   = modal author partial-affirmative s1e2\n"}
+,{"stream_name":"stdout","time":24733.90271499,"data":"   = temporal s1a after s1p\n"}
+,{"stream_name":"stdout","time":24733.903718926,"data":"   = temporal s1e2 overlap s1a\n"}
+,{"stream_name":"stdout","time":24733.904894514,"data":"   = temporal s1l overlap s1a\n"}
+,{"stream_name":"stdout","time":24733.905871274,"data":"   = temporal s1s3 before s1e2\n"}
+,{"stream_name":"stdout","time":24739.406683524,"data":"--- [epoch 4] dev d0251 sentence 12: 5 of 5 gold links found, 0 extra\n"}
+,{"stream_name":"stdout","time":24739.407693953,"data":"   = coref s12p s11p\n"}
+,{"stream_name":"stdout","time":24739.408561432,"data":"   = modal author full-affirmative s12c\n"}
+,{"stream_name":"stdout","time":24739.409480354,"data":"   = modal author full-affirmative s12h\n"}
+,{"stream_name":"stdout","time":24739.410336171,"data":"   = temporal s12c overlap s12h\n"}
+,{"stream_name":"stdout","time":24739.411204631,"data":"   = temporal s12h after s11d\n"}
+,{"stream_name":"stdout","time":24744.966572379,"data":"--- [epoch 4] dev d0321 sentence 9: 4 of 5 gold links found, 2 extra\n"}
+,{"stream_name":"stdout","time":24744.971377681,"data":"   = modal author full-affirmative s9a\n"}
+,{"stream_name":"stdout","time":24744.971417527,"data":"   = modal author full-affirmative s9i\n"}
+,{"stream_name":"stdout","time":24744.971422053,"data":"   = temporal s9a overlap s9i\n"}
+,{"stream_name":"stdout","time":24744.972181439,"data":"   = temporal s9i overlap s8h\n"}
+,{"stream_name":"stdout","time":24744.973190217,"data":"   - missing coref s9m s6m\n"}
+,{"stream_name":"stdout","time":24744.974153842,"data":"   + extra coref s9c s8c\n"}
+,{"stream_name":"stdout","time":24744.975083086,"data":"   + extra coref s9m s8m\n"}
+,{"stream_name":"stdout","time":24746.447336612,"data":"[best] using the weights of epoch 4 for the final scores\n"}
+,{"stream_name":"stdout","time":24746.455088006,"data":"[decode test] 0/156 samples per process\n"}
+,{"stream_name":"stdout","time":24849.715841787,"data":"[decode test] 10/156 samples per process\n"}
+,{"stream_name":"stdout","time":24954.879684332,"data":"[decode test] 20/156 samples per process\n"}
+,{"stream_name":"stdout","time":25037.391910728,"data":"[decode test] 30/156 samples per process\n"}
+,{"stream_name":"stdout","time":25121.895338059,"data":"[decode test] 40/156 samples per process\n"}
+,{"stream_name":"stdout","time":25232.655094778,"data":"[decode test] 50/156 samples per process\n"}
+,{"stream_name":"stdout","time":25315.61517232,"data":"[decode test] 60/156 samples per process\n"}
+,{"stream_name":"stdout","time":25408.521253062,"data":"[decode test] 70/156 samples per process\n"}
+,{"stream_name":"stdout","time":25524.887852449,"data":"[decode test] 80/156 samples per process\n"}
+,{"stream_name":"stdout","time":25588.394428981,"data":"[decode test] 90/156 samples per process\n"}
+,{"stream_name":"stdout","time":25666.693139726,"data":"[decode test] 100/156 samples per process\n"}
+,{"stream_name":"stdout","time":25735.756299101,"data":"[decode test] 110/156 samples per process\n"}
+,{"stream_name":"stdout","time":25816.961658075,"data":"[decode test] 120/156 samples per process\n"}
+,{"stream_name":"stdout","time":25905.627595033,"data":"[decode test] 130/156 samples per process\n"}
+,{"stream_name":"stdout","time":26003.393955032,"data":"[decode test] 140/156 samples per process\n"}
+,{"stream_name":"stdout","time":26109.188722793,"data":"[decode test] 150/156 samples per process\n"}
+,{"stream_name":"stdout","time":26172.366345458,"data":"{\n"}
+,{"stream_name":"stdout","time":26172.36720179,"data":" \"dev\": {\n"}
+,{"stream_name":"stdout","time":26172.367988638,"data":"  \"coref\": {\n"}
+,{"stream_name":"stdout","time":26172.368804268,"data":"   \"gold\": 229,\n"}
+,{"stream_name":"stdout","time":26172.369713133,"data":"   \"predicted\": 224,\n"}
+,{"stream_name":"stdout","time":26172.370706828,"data":"   \"correct\": 163,\n"}
+,{"stream_name":"stdout","time":26172.371492802,"data":"   \"precision\": 0.728,\n"}
+,{"stream_name":"stdout","time":26172.372415831,"data":"   \"recall\": 0.712,\n"}
+,{"stream_name":"stdout","time":26172.373201784,"data":"   \"f1\": 0.72\n"}
+,{"stream_name":"stdout","time":26172.374222645,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.374947837,"data":"  \"modal\": {\n"}
+,{"stream_name":"stdout","time":26172.37577383,"data":"   \"gold\": 635,\n"}
+,{"stream_name":"stdout","time":26172.376614635,"data":"   \"predicted\": 630,\n"}
+,{"stream_name":"stdout","time":26172.37838556,"data":"   \"correct\": 559,\n"}
+,{"stream_name":"stdout","time":26172.378402555,"data":"   \"precision\": 0.887,\n"}
+,{"stream_name":"stdout","time":26172.379067555,"data":"   \"recall\": 0.88,\n"}
+,{"stream_name":"stdout","time":26172.379833262,"data":"   \"f1\": 0.884\n"}
+,{"stream_name":"stdout","time":26172.380815504,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.381823022,"data":"  \"relation\": {\n"}
+,{"stream_name":"stdout","time":26172.382680158,"data":"   \"gold\": 9,\n"}
+,{"stream_name":"stdout","time":26172.383488887,"data":"   \"predicted\": 9,\n"}
+,{"stream_name":"stdout","time":26172.384200688,"data":"   \"correct\": 3,\n"}
+,{"stream_name":"stdout","time":26172.384919326,"data":"   \"precision\": 0.333,\n"}
+,{"stream_name":"stdout","time":26172.385810924,"data":"   \"recall\": 0.333,\n"}
+,{"stream_name":"stdout","time":26172.386711066,"data":"   \"f1\": 0.333\n"}
+,{"stream_name":"stdout","time":26172.387584653,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.388459224,"data":"  \"same_event\": {\n"}
+,{"stream_name":"stdout","time":26172.389384907,"data":"   \"gold\": 19,\n"}
+,{"stream_name":"stdout","time":26172.390080007,"data":"   \"predicted\": 10,\n"}
+,{"stream_name":"stdout","time":26172.390988442,"data":"   \"correct\": 2,\n"}
+,{"stream_name":"stdout","time":26172.391806776,"data":"   \"precision\": 0.2,\n"}
+,{"stream_name":"stdout","time":26172.392651899,"data":"   \"recall\": 0.105,\n"}
+,{"stream_name":"stdout","time":26172.393525847,"data":"   \"f1\": 0.138\n"}
+,{"stream_name":"stdout","time":26172.394450786,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.395335701,"data":"  \"temporal\": {\n"}
+,{"stream_name":"stdout","time":26172.39626008,"data":"   \"gold\": 589,\n"}
+,{"stream_name":"stdout","time":26172.397125175,"data":"   \"predicted\": 588,\n"}
+,{"stream_name":"stdout","time":26172.398103822,"data":"   \"correct\": 483,\n"}
+,{"stream_name":"stdout","time":26172.399021108,"data":"   \"precision\": 0.821,\n"}
+,{"stream_name":"stdout","time":26172.399833735,"data":"   \"recall\": 0.82,\n"}
+,{"stream_name":"stdout","time":26172.400651108,"data":"   \"f1\": 0.821\n"}
+,{"stream_name":"stdout","time":26172.401543577,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.40234427,"data":"  \"ALL\": {\n"}
+,{"stream_name":"stdout","time":26172.403220961,"data":"   \"gold\": 1481,\n"}
+,{"stream_name":"stdout","time":26172.404046167,"data":"   \"predicted\": 1461,\n"}
+,{"stream_name":"stdout","time":26172.404886133,"data":"   \"correct\": 1210,\n"}
+,{"stream_name":"stdout","time":26172.405762306,"data":"   \"precision\": 0.828,\n"}
+,{"stream_name":"stdout","time":26172.406572648,"data":"   \"recall\": 0.817,\n"}
+,{"stream_name":"stdout","time":26172.407232366,"data":"   \"f1\": 0.823\n"}
+,{"stream_name":"stdout","time":26172.407956657,"data":"  }\n"}
+,{"stream_name":"stdout","time":26172.408713353,"data":" },\n"}
+,{"stream_name":"stdout","time":26172.40981017,"data":" \"test\": {\n"}
+,{"stream_name":"stdout","time":26172.410928228,"data":"  \"coref\": {\n"}
+,{"stream_name":"stdout","time":26172.411937572,"data":"   \"gold\": 430,\n"}
+,{"stream_name":"stdout","time":26172.412766487,"data":"   \"predicted\": 415,\n"}
+,{"stream_name":"stdout","time":26172.413739197,"data":"   \"correct\": 298,\n"}
+,{"stream_name":"stdout","time":26172.414435089,"data":"   \"precision\": 0.718,\n"}
+,{"stream_name":"stdout","time":26172.415421695,"data":"   \"recall\": 0.693,\n"}
+,{"stream_name":"stdout","time":26172.416114522,"data":"   \"f1\": 0.705\n"}
+,{"stream_name":"stdout","time":26172.416909373,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.417686638,"data":"  \"modal\": {\n"}
+,{"stream_name":"stdout","time":26172.41869777,"data":"   \"gold\": 1164,\n"}
+,{"stream_name":"stdout","time":26172.419593073,"data":"   \"predicted\": 1155,\n"}
+,{"stream_name":"stdout","time":26172.420359471,"data":"   \"correct\": 1081,\n"}
+,{"stream_name":"stdout","time":26172.421141021,"data":"   \"precision\": 0.936,\n"}
+,{"stream_name":"stdout","time":26172.422243162,"data":"   \"recall\": 0.929,\n"}
+,{"stream_name":"stdout","time":26172.423297566,"data":"   \"f1\": 0.932\n"}
+,{"stream_name":"stdout","time":26172.424269346,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.425231813,"data":"  \"relation\": {\n"}
+,{"stream_name":"stdout","time":26172.426173726,"data":"   \"gold\": 10,\n"}
+,{"stream_name":"stdout","time":26172.427163303,"data":"   \"predicted\": 8,\n"}
+,{"stream_name":"stdout","time":26172.427955069,"data":"   \"correct\": 4,\n"}
+,{"stream_name":"stdout","time":26172.42870886,"data":"   \"precision\": 0.5,\n"}
+,{"stream_name":"stdout","time":26172.429492343,"data":"   \"recall\": 0.4,\n"}
+,{"stream_name":"stdout","time":26172.430185601,"data":"   \"f1\": 0.444\n"}
+,{"stream_name":"stdout","time":26172.43099484,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.431920819,"data":"  \"same_event\": {\n"}
+,{"stream_name":"stdout","time":26172.432850141,"data":"   \"gold\": 43,\n"}
+,{"stream_name":"stdout","time":26172.433745286,"data":"   \"predicted\": 32,\n"}
+,{"stream_name":"stdout","time":26172.434674865,"data":"   \"correct\": 18,\n"}
+,{"stream_name":"stdout","time":26172.435587104,"data":"   \"precision\": 0.562,\n"}
+,{"stream_name":"stdout","time":26172.436306581,"data":"   \"recall\": 0.419,\n"}
+,{"stream_name":"stdout","time":26172.437115844,"data":"   \"f1\": 0.48\n"}
+,{"stream_name":"stdout","time":26172.438082135,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.439069635,"data":"  \"temporal\": {\n"}
+,{"stream_name":"stdout","time":26172.440071498,"data":"   \"gold\": 1085,\n"}
+,{"stream_name":"stdout","time":26172.441121607,"data":"   \"predicted\": 1085,\n"}
+,{"stream_name":"stdout","time":26172.442234691,"data":"   \"correct\": 858,\n"}
+,{"stream_name":"stdout","time":26172.443294354,"data":"   \"precision\": 0.791,\n"}
+,{"stream_name":"stdout","time":26172.44426429,"data":"   \"recall\": 0.791,\n"}
+,{"stream_name":"stdout","time":26172.445328821,"data":"   \"f1\": 0.791\n"}
+,{"stream_name":"stdout","time":26172.446189349,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.447134576,"data":"  \"ALL\": {\n"}
+,{"stream_name":"stdout","time":26172.44811104,"data":"   \"gold\": 2732,\n"}
+,{"stream_name":"stdout","time":26172.4490538,"data":"   \"predicted\": 2695,\n"}
+,{"stream_name":"stdout","time":26172.449996505,"data":"   \"correct\": 2259,\n"}
+,{"stream_name":"stdout","time":26172.451055682,"data":"   \"precision\": 0.838,\n"}
+,{"stream_name":"stdout","time":26172.452032685,"data":"   \"recall\": 0.827,\n"}
+,{"stream_name":"stdout","time":26172.452972273,"data":"   \"f1\": 0.833\n"}
+,{"stream_name":"stdout","time":26172.454026913,"data":"  }\n"}
+,{"stream_name":"stdout","time":26172.45506185,"data":" },\n"}
+,{"stream_name":"stdout","time":26172.456044074,"data":" \"test_extra\": {\n"}
+,{"stream_name":"stdout","time":26172.456869004,"data":"  \"coref\": {\n"}
+,{"stream_name":"stdout","time":26172.457743684,"data":"   \"gold\": 196,\n"}
+,{"stream_name":"stdout","time":26172.458674432,"data":"   \"predicted\": 193,\n"}
+,{"stream_name":"stdout","time":26172.459531085,"data":"   \"correct\": 147,\n"}
+,{"stream_name":"stdout","time":26172.460502293,"data":"   \"precision\": 0.762,\n"}
+,{"stream_name":"stdout","time":26172.461240794,"data":"   \"recall\": 0.75,\n"}
+,{"stream_name":"stdout","time":26172.461956716,"data":"   \"f1\": 0.756\n"}
+,{"stream_name":"stdout","time":26172.462816042,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.463730754,"data":"  \"modal\": {\n"}
+,{"stream_name":"stdout","time":26172.46451756,"data":"   \"gold\": 552,\n"}
+,{"stream_name":"stdout","time":26172.465244245,"data":"   \"predicted\": 544,\n"}
+,{"stream_name":"stdout","time":26172.465939027,"data":"   \"correct\": 498,\n"}
+,{"stream_name":"stdout","time":26172.46680117,"data":"   \"precision\": 0.915,\n"}
+,{"stream_name":"stdout","time":26172.467582214,"data":"   \"recall\": 0.902,\n"}
+,{"stream_name":"stdout","time":26172.468548131,"data":"   \"f1\": 0.909\n"}
+,{"stream_name":"stdout","time":26172.469394291,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.470370692,"data":"  \"relation\": {\n"}
+,{"stream_name":"stdout","time":26172.471259911,"data":"   \"gold\": 6,\n"}
+,{"stream_name":"stdout","time":26172.472171164,"data":"   \"predicted\": 4,\n"}
+,{"stream_name":"stdout","time":26172.473039131,"data":"   \"correct\": 2,\n"}
+,{"stream_name":"stdout","time":26172.473834973,"data":"   \"precision\": 0.5,\n"}
+,{"stream_name":"stdout","time":26172.474663447,"data":"   \"recall\": 0.333,\n"}
+,{"stream_name":"stdout","time":26172.475545762,"data":"   \"f1\": 0.4\n"}
+,{"stream_name":"stdout","time":26172.476341425,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.477087987,"data":"  \"same_event\": {\n"}
+,{"stream_name":"stdout","time":26172.477849066,"data":"   \"gold\": 32,\n"}
+,{"stream_name":"stdout","time":26172.478629426,"data":"   \"predicted\": 25,\n"}
+,{"stream_name":"stdout","time":26172.479337844,"data":"   \"correct\": 16,\n"}
+,{"stream_name":"stdout","time":26172.480066884,"data":"   \"precision\": 0.64,\n"}
+,{"stream_name":"stdout","time":26172.480852581,"data":"   \"recall\": 0.5,\n"}
+,{"stream_name":"stdout","time":26172.48163255,"data":"   \"f1\": 0.561\n"}
+,{"stream_name":"stdout","time":26172.482338521,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.483085959,"data":"  \"temporal\": {\n"}
+,{"stream_name":"stdout","time":26172.483863489,"data":"   \"gold\": 502,\n"}
+,{"stream_name":"stdout","time":26172.484650222,"data":"   \"predicted\": 503,\n"}
+,{"stream_name":"stdout","time":26172.485351442,"data":"   \"correct\": 391,\n"}
+,{"stream_name":"stdout","time":26172.486076711,"data":"   \"precision\": 0.777,\n"}
+,{"stream_name":"stdout","time":26172.486883053,"data":"   \"recall\": 0.779,\n"}
+,{"stream_name":"stdout","time":26172.487786425,"data":"   \"f1\": 0.778\n"}
+,{"stream_name":"stdout","time":26172.488613565,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.48931231,"data":"  \"ALL\": {\n"}
+,{"stream_name":"stdout","time":26172.490034351,"data":"   \"gold\": 1288,\n"}
+,{"stream_name":"stdout","time":26172.49087039,"data":"   \"predicted\": 1269,\n"}
+,{"stream_name":"stdout","time":26172.491651201,"data":"   \"correct\": 1054,\n"}
+,{"stream_name":"stdout","time":26172.492368564,"data":"   \"precision\": 0.831,\n"}
+,{"stream_name":"stdout","time":26172.493090739,"data":"   \"recall\": 0.818,\n"}
+,{"stream_name":"stdout","time":26172.493867417,"data":"   \"f1\": 0.824\n"}
+,{"stream_name":"stdout","time":26172.494685588,"data":"  }\n"}
+,{"stream_name":"stdout","time":26172.495452811,"data":" },\n"}
+,{"stream_name":"stdout","time":26172.496156991,"data":" \"test_frozen\": {\n"}
+,{"stream_name":"stdout","time":26172.496895991,"data":"  \"coref\": {\n"}
+,{"stream_name":"stdout","time":26172.497655932,"data":"   \"gold\": 234,\n"}
+,{"stream_name":"stdout","time":26172.498392548,"data":"   \"predicted\": 222,\n"}
+,{"stream_name":"stdout","time":26172.499076191,"data":"   \"correct\": 151,\n"}
+,{"stream_name":"stdout","time":26172.499858114,"data":"   \"precision\": 0.68,\n"}
+,{"stream_name":"stdout","time":26172.500682439,"data":"   \"recall\": 0.645,\n"}
+,{"stream_name":"stdout","time":26172.501448596,"data":"   \"f1\": 0.662\n"}
+,{"stream_name":"stdout","time":26172.502143767,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.50297359,"data":"  \"modal\": {\n"}
+,{"stream_name":"stdout","time":26172.503765407,"data":"   \"gold\": 612,\n"}
+,{"stream_name":"stdout","time":26172.504544457,"data":"   \"predicted\": 611,\n"}
+,{"stream_name":"stdout","time":26172.505252563,"data":"   \"correct\": 583,\n"}
+,{"stream_name":"stdout","time":26172.505947702,"data":"   \"precision\": 0.954,\n"}
+,{"stream_name":"stdout","time":26172.506751729,"data":"   \"recall\": 0.953,\n"}
+,{"stream_name":"stdout","time":26172.507497124,"data":"   \"f1\": 0.953\n"}
+,{"stream_name":"stdout","time":26172.508206356,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.508933289,"data":"  \"relation\": {\n"}
+,{"stream_name":"stdout","time":26172.509763012,"data":"   \"gold\": 4,\n"}
+,{"stream_name":"stdout","time":26172.510588811,"data":"   \"predicted\": 4,\n"}
+,{"stream_name":"stdout","time":26172.511329988,"data":"   \"correct\": 2,\n"}
+,{"stream_name":"stdout","time":26172.512039716,"data":"   \"precision\": 0.5,\n"}
+,{"stream_name":"stdout","time":26172.512824849,"data":"   \"recall\": 0.5,\n"}
+,{"stream_name":"stdout","time":26172.513633985,"data":"   \"f1\": 0.5\n"}
+,{"stream_name":"stdout","time":26172.514378574,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.515056538,"data":"  \"same_event\": {\n"}
+,{"stream_name":"stdout","time":26172.51583427,"data":"   \"gold\": 11,\n"}
+,{"stream_name":"stdout","time":26172.516608176,"data":"   \"predicted\": 7,\n"}
+,{"stream_name":"stdout","time":26172.517322189,"data":"   \"correct\": 2,\n"}
+,{"stream_name":"stdout","time":26172.518042152,"data":"   \"precision\": 0.286,\n"}
+,{"stream_name":"stdout","time":26172.518824189,"data":"   \"recall\": 0.182,\n"}
+,{"stream_name":"stdout","time":26172.519604023,"data":"   \"f1\": 0.222\n"}
+,{"stream_name":"stdout","time":26172.52032789,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.521088045,"data":"  \"temporal\": {\n"}
+,{"stream_name":"stdout","time":26172.521887535,"data":"   \"gold\": 583,\n"}
+,{"stream_name":"stdout","time":26172.52271512,"data":"   \"predicted\": 582,\n"}
+,{"stream_name":"stdout","time":26172.523531563,"data":"   \"correct\": 467,\n"}
+,{"stream_name":"stdout","time":26172.52425701,"data":"   \"precision\": 0.802,\n"}
+,{"stream_name":"stdout","time":26172.524991176,"data":"   \"recall\": 0.801,\n"}
+,{"stream_name":"stdout","time":26172.525796796,"data":"   \"f1\": 0.802\n"}
+,{"stream_name":"stdout","time":26172.526581809,"data":"  },\n"}
+,{"stream_name":"stdout","time":26172.527287816,"data":"  \"ALL\": {\n"}
+,{"stream_name":"stdout","time":26172.528009004,"data":"   \"gold\": 1444,\n"}
+,{"stream_name":"stdout","time":26172.528787438,"data":"   \"predicted\": 1426,\n"}
+,{"stream_name":"stdout","time":26172.529586212,"data":"   \"correct\": 1205,\n"}
+,{"stream_name":"stdout","time":26172.530311595,"data":"   \"precision\": 0.845,\n"}
+,{"stream_name":"stdout","time":26172.531047525,"data":"   \"recall\": 0.834,\n"}
+,{"stream_name":"stdout","time":26172.531859526,"data":"   \"f1\": 0.84\n"}
+,{"stream_name":"stdout","time":26172.532639887,"data":"  }\n"}
+,{"stream_name":"stdout","time":26172.53350548,"data":" },\n"}
+,{"stream_name":"stdout","time":26172.534124491,"data":" \"best_epoch\": 4\n"}
+,{"stream_name":"stdout","time":26172.534876569,"data":"}\n"}
+,{"stream_name":"stdout","time":26183.426984795,"data":"/kaggle/working/doclevel_outputs.zip: 123.1 MB\n"}
+,{"stream_name":"stdout","time":26201.769845501,"data":"/kaggle/working/doclevel_outputs_ckpt.zip: 367.5 MB\n"}
+,{"stream_name":"stdout","time":26201.815928248,"data":"epoch {'epoch': 1, 'train_loss': 0.2082, 'minutes': 92.7}\n"}
+,{"stream_name":"stdout","time":26201.815947362,"data":"epoch {'epoch': 2, 'train_loss': 0.0559, 'minutes': 92.4, 'dev_f1': 0.806, 'dev_by_type': {'coref': 0.714, 'modal': 0.848, 'relation': 0.5, 'same_event': 0.0, 'temporal': 0.814}}\n"}
+,{"stream_name":"stdout","time":26201.815952183,"data":"epoch {'epoch': 3, 'train_loss': 0.0288, 'minutes': 92.1, 'dev_f1': 0.816, 'dev_by_type': {'coref': 0.736, 'modal': 0.871, 'relation': 0.471, 'same_event': 0.077, 'temporal': 0.809}}\n"}
+,{"stream_name":"stdout","time":26201.815955954,"data":"epoch {'epoch': 4, 'train_loss': 0.0136, 'minutes': 93.1, 'dev_f1': 0.823, 'dev_by_type': {'coref': 0.72, 'modal': 0.884, 'relation': 0.333, 'same_event': 0.138, 'temporal': 0.821}}\n"}
+,{"stream_name":"stdout","time":26201.815959882,"data":"dev {\"gold\": 1481, \"predicted\": 1461, \"correct\": 1210, \"precision\": 0.828, \"recall\": 0.817, \"f1\": 0.823}\n"}
+,{"stream_name":"stdout","time":26201.815963981,"data":"test {\"gold\": 2732, \"predicted\": 2695, \"correct\": 2259, \"precision\": 0.838, \"recall\": 0.827, \"f1\": 0.833}\n"}
+,{"stream_name":"stderr","time":26204.817980222,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26204.818010702,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":26204.956455537,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":26204.956482283,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26205.683631541,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26205.828421237,"data":"[NbConvertApp] Writing 71592 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":26208.324249098,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":26208.815808778,"data":"[NbConvertApp] Writing 340544 bytes to __results__.html\n"}
+]

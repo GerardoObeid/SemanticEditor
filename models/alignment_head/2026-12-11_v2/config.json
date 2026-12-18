@@ -1,0 +1,12 @@
+{
+ "layer_hidden_state_index": 16,
+ "dim": 2048,
+ "hidden": 256,
+ "max_len": 12,
+ "ctx": true,
+ "dropout": 0.3,
+ "base": "Qwen/Qwen3-1.7B",
+ "adapter": "models/sentence_parser/2026-12-11_v2/adapter",
+ "tokens": "pipeline/sentences.words",
+ "labels": "dataset/data/v2/sentences.jsonl (alignment_source rule+review)"
+}

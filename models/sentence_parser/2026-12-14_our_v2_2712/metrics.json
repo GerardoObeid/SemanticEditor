@@ -1,0 +1,252 @@
+{
+ "config": {
+  "data_dir": "/kaggle/input/datasets/gerardoobeidguzmn/umr-our-v2-2712/data_our_v2_2712/data_our_v2_2712",
+  "out_dir": "/kaggle/working/sentence_run",
+  "model": "Qwen/Qwen3-1.7B",
+  "epochs": 5,
+  "lr": 0.0002,
+  "lora_r": 32,
+  "lora_dropout": 0.05,
+  "batch_size": 4,
+  "accum": 2,
+  "warmup_ratio": 0.05,
+  "weight_decay": 0.01,
+  "max_len": 2048,
+  "max_new_tokens": 1100,
+  "gen_batch": 16,
+  "beams": 1,
+  "seed": 0,
+  "max_hours": 8.0,
+  "resume": "",
+  "log_every": 25,
+  "smoke": false,
+  "device": "",
+  "lora_alpha": 64
+ },
+ "processes": 2,
+ "epochs": [
+  {
+   "epoch": 1,
+   "loss": 0.3859,
+   "dev_loss": 0.1523,
+   "dev_smatch": 0.7427,
+   "dev_valid": 0.9886,
+   "minutes": 10.2
+  },
+  {
+   "epoch": 2,
+   "loss": 0.0896,
+   "dev_loss": 0.1305,
+   "dev_smatch": 0.7638,
+   "dev_valid": 0.9943,
+   "minutes": 10.6
+  },
+  {
+   "epoch": 3,
+   "loss": 0.0494,
+   "dev_loss": 0.1417,
+   "dev_smatch": 0.7836,
+   "dev_valid": 1.0,
+   "minutes": 10.5
+  },
+  {
+   "epoch": 4,
+   "loss": 0.0221,
+   "dev_loss": 0.1523,
+   "dev_smatch": 0.798,
+   "dev_valid": 1.0,
+   "minutes": 10.1
+  },
+  {
+   "epoch": 5,
+   "loss": 0.0092,
+   "dev_loss": 0.1814,
+   "dev_smatch": 0.7975,
+   "dev_valid": 1.0,
+   "minutes": 10.5
+  }
+ ],
+ "best_epoch": 4,
+ "train_stats": {
+  "n": 2712,
+  "kept": 2712,
+  "dropped_too_long": 0,
+  "longest_tokens": 1658
+ },
+ "eval_stats": {
+  "n": 311,
+  "kept": 311,
+  "dropped_too_long": 0,
+  "longest_tokens": 465
+ },
+ "metrics": {
+  "raw": {
+   "n": 311,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.8029,
+    "r": 0.7918,
+    "f1": 0.7973,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.8234,
+    "r": 0.8117,
+    "f1": 0.8175
+   },
+   "role_violation_rate": 0.0198,
+   "unknown_predicate_rate": 0.0533
+  },
+  "constrained": {
+   "n": 311,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.8029,
+    "r": 0.7918,
+    "f1": 0.7973,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.8234,
+    "r": 0.8117,
+    "f1": 0.8175
+   },
+   "role_violation_rate": 0.0198,
+   "unknown_predicate_rate": 0.0533
+  },
+  "rare": {
+   "n": 29,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.7629,
+    "r": 0.7673,
+    "f1": 0.7651,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.7876,
+    "r": 0.7876,
+    "f1": 0.7876
+   },
+   "role_violation_rate": 0.01,
+   "unknown_predicate_rate": 0.037,
+   "n_sentences": 29
+  },
+  "no_modal": {
+   "n": 311,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.7996,
+    "r": 0.7894,
+    "f1": 0.7945,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.8234,
+    "r": 0.8117,
+    "f1": 0.8175
+   },
+   "role_violation_rate": 0.0198,
+   "unknown_predicate_rate": 0.0533
+  },
+  "modal": {
+   "p": 0.7004,
+   "r": 0.6839,
+   "f1": 0.692
+  },
+  "modal_baseline": {
+   "p": 0.5705,
+   "r": 0.5571,
+   "f1": 0.5637
+  }
+ },
+ "dev_metrics": {
+  "raw": {
+   "n": 175,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.8,
+    "r": 0.7959,
+    "f1": 0.798,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.8129,
+    "r": 0.8136,
+    "f1": 0.8133
+   },
+   "role_violation_rate": 0.0219,
+   "unknown_predicate_rate": 0.0495
+  },
+  "constrained": {
+   "n": 175,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.8,
+    "r": 0.7959,
+    "f1": 0.798,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.8129,
+    "r": 0.8136,
+    "f1": 0.8133
+   },
+   "role_violation_rate": 0.0219,
+   "unknown_predicate_rate": 0.0495
+  },
+  "rare": {
+   "n": 22,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.7227,
+    "r": 0.7249,
+    "f1": 0.7238,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.726,
+    "r": 0.7471,
+    "f1": 0.7364
+   },
+   "role_violation_rate": 0.068,
+   "unknown_predicate_rate": 0.0633,
+   "n_sentences": 22
+  },
+  "no_modal": {
+   "n": 175,
+   "valid_rate": 1.0,
+   "smatch": {
+    "p": 0.7917,
+    "r": 0.7871,
+    "f1": 0.7894,
+    "unscored": 0,
+    "unreadable_predictions": 0
+   },
+   "concept_f1": {
+    "p": 0.8129,
+    "r": 0.8136,
+    "f1": 0.8133
+   },
+   "role_violation_rate": 0.0219,
+   "unknown_predicate_rate": 0.0495
+  },
+  "modal": {
+   "p": 0.7045,
+   "r": 0.7057,
+   "f1": 0.7051
+  },
+  "modal_baseline": {
+   "p": 0.6511,
+   "r": 0.6522,
+   "f1": 0.6516
+  }
+ }
+}

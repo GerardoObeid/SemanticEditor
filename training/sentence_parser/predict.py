@@ -25,7 +25,7 @@ from pathlib import Path
 
 
 from umr_training import devices, jsonl
-from umr_training.graphs import Inventory
+from umr_training.graphs import Inventory, duplicate_variables, repair
 
 from . import data, model as model_lib
 from .config import Config
@@ -87,6 +87,10 @@ def make_record(row, graph, generated, aligner):
         "align": None,
         "raw_text": generated,  # what the model wrote, before any repair
     }
+    if graph is not None and duplicate_variables(repair(generated)):
+        # the model wrote a variable as the instance of two nodes: the decoder renamed the later one
+        # (counted from the beam it generated first; with greedy decoding that is the only beam)
+        record["repaired"] = ["duplicate_variable"]
     if aligner and graph is not None:
         record["align"], error = align_graph(aligner, graph, tokens)
         if error:

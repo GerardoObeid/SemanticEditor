@@ -126,3 +126,87 @@ def test_two_process_gradient_average_and_shard(tmp_path):
         for r in range(2)
     ]
     assert [p.wait(timeout=120) for p in procs] == [0, 0]
+
+
+TIME_GRAPH = """(s4s / start-01
+    :ARG1 (s4s2 / show)
+    :temporal (s4r / range
+        :op1 (s4d / date-entity :weekday (s4s3 / sunday) :dayperiod (s4n / night) :time "21:00")
+        :op2 (s4d2 / date-entity :weekday (s4s4 / sunday) :dayperiod (s4n2 / night) :time "22:00"))
+    :aspect performance
+    :modal-strength full-affirmative)"""  # d0321-s004: a colon inside a quoted value
+
+
+def test_smatch_reads_a_colon_inside_a_quoted_value():
+    res = metrics.smatch_corpus([TIME_GRAPH], [TIME_GRAPH])
+    assert res["f1"] == 1.0 and res["unscored"] == 0
+
+
+def test_smatch_tells_two_different_times_apart():
+    other = TIME_GRAPH.replace('"21:00"', '"20:00"')
+    res = metrics.smatch_corpus([other], [TIME_GRAPH])
+    assert 0.9 < res["f1"] < 1.0 and res["unscored"] == 0
+
+
+def test_smatch_renames_a_variable_that_is_defined_twice():
+    twice = "(a / go-02 :ARG0 (a / boy) :aspect activity)"
+    res = metrics.smatch_corpus([twice], [twice])
+    assert res["f1"] == 1.0 and res["unscored"] == 0
+
+
+def test_smatch_counts_an_unreadable_prediction_as_lost_recall_and_reports_it():
+    res = metrics.smatch_corpus(["(a / go-02 :ARG0"], [G])
+    assert res["f1"] == 0.0 and res["unreadable_predictions"] == 1 and res["unscored"] == 1
+
+
+def test_role_agnostic_smatch_ignores_which_participant_role_is_used():
+    arg = "(a / eat-01 :ARG0 (b / boy) :ARG1 (c / cake))"
+    actor = "(a / eat-01 :actor (b / boy) :theme (c / cake))"
+    assert metrics.smatch_corpus([actor], [arg])["f1"] < 1.0
+    assert metrics.smatch_corpus([actor], [arg], agnostic=True)["f1"] == 1.0
+
+
+def test_role_agnostic_smatch_keeps_the_other_relations_and_the_inverses():
+    gold = "(a / boy :ARG0-of (b / run-02) :mod (c / small))"
+    other = "(a / boy :actor-of (b / run-02) :manner (c / small))"
+    res = metrics.smatch_corpus([other], [gold], agnostic=True)
+    assert 0.5 < res["f1"] < 1.0
+
+
+def test_release_view_drops_wiki_and_writes_poss_as_possessor():
+    gold = '(a / person :name (n / name :op1 "Ann") :wiki "Ann" :possessor (d / dog))'
+    pred = '(a / person :name (n / name :op1 "Ann") :poss (d / dog))'
+    assert metrics.smatch_corpus([pred], [gold])["f1"] < 1.0
+    assert metrics.smatch_corpus([pred], [gold], release=True)["f1"] == 1.0
+
+
+class _NoRoles:
+    source_of, roles_of = {}, {}
+
+
+def test_a_graph_with_a_variable_defined_twice_comes_out_with_unique_variables():
+    from umr_training.graphs import duplicate_variables, unique_variables
+
+    twice = "(a1 / go-02 :ARG0 (a1 / boy) :ARG1 a1)"
+    assert duplicate_variables(twice) == ["a1"]
+    fixed = unique_variables(twice)
+    assert duplicate_variables(fixed) == [] and "(a1_2 / boy)" in fixed
+    assert ":ARG1 a1)" in fixed  # the re-entrant reference stays on the first node
+    assert unique_variables("(a / go-02 :ARG0 (b / boy))") == "(a / go-02 :ARG0 (b / boy))"
+
+
+def test_select_prefers_a_clean_beam_and_repairs_when_none_is_clean():
+    twice = "(a / go-02 :ARG0 (a / boy))"
+    clean = "(a / go-02 :ARG0 (b / boy))"
+    raw, chosen = metrics.select([twice, clean], _NoRoles())
+    assert chosen == clean and raw is not None and "a_2" in raw
+    raw, chosen = metrics.select([twice], _NoRoles())
+    assert chosen is not None and "(a_2 / boy)" in chosen
+    assert metrics.smatch_corpus([chosen], [clean])["f1"] == 1.0
+
+
+def test_role_agnostic_collapse_keeps_self_match_at_one():
+    graph = "(a / see-01 :ARG0 (p / person) :ARG1 p :ARG1 (b / book))"
+    twice = "(a / see-01 :ARG0 (p / person) :ARG1 p :ARG1 (b / book))"
+    result = metrics.smatch_corpus([twice], [graph], agnostic=True)
+    assert result["f1"] <= 1.0 and abs(result["f1"] - 1.0) < 1e-9

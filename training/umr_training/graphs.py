@@ -122,6 +122,64 @@ def repair(s, max_missing=12):
     return None
 
 
+def unique_tree(tree):
+    """The penman tree with every node that reuses the variable of an earlier node renamed (a1 ->
+    a1_2, a1_3...), so each variable has one instance. A re-entrant reference (a bare variable with
+    no concept) keeps pointing to the first node. Shared by the decoder and by Smatch."""
+    taken = set()
+
+    def collect(node):
+        taken.add(node[0])
+        for _, x in node[1]:
+            if isinstance(x, tuple):
+                collect(x)
+
+    collect(tree.node)
+    seen = set()
+
+    def fresh(var):
+        k = 2
+        while f"{var}_{k}" in taken:
+            k += 1
+        taken.add(f"{var}_{k}")
+        return f"{var}_{k}"
+
+    def walk(node):
+        var, branches = node
+        if var in seen:
+            var = fresh(var)
+        seen.add(var)
+        return var, [(r, walk(x) if isinstance(x, tuple) else x) for r, x in branches]
+
+    return penman.Tree(walk(tree.node), metadata=tree.metadata)
+
+
+def duplicate_variables(graph):
+    """Variables that have more than one instance in the graph ([] when it has none or cannot be
+    read)."""
+    try:
+        tree = penman.parse(graph)
+    except Exception:
+        return []
+    counts = collections.Counter()
+
+    def walk(node):
+        counts[node[0]] += 1
+        for _, x in node[1]:
+            if isinstance(x, tuple):
+                walk(x)
+
+    walk(tree.node)
+    return sorted(v for v, n in counts.items() if n > 1)
+
+
+def unique_variables(graph):
+    """The graph with duplicated variables renamed (unchanged text when there are none)."""
+    if not duplicate_variables(graph):
+        return graph
+    return penman.format(unique_tree(penman.parse(graph)), indent=None)
+
+
 def instances(graph):
     g = penman.decode(graph)
     return [(s, t) for s, r, t in g.triples if r == ":instance" and isinstance(t, str)]

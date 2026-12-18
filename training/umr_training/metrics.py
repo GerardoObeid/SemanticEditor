@@ -6,10 +6,21 @@ import collections
 import contextlib
 import io
 import random
+import re
 
+import penman
 import smatch
 
-from .graphs import PREDICATE_RE, align_pairs, instances, predicate_roles, repair
+from .graphs import (
+    PREDICATE_RE,
+    align_pairs,
+    duplicate_variables,
+    instances,
+    predicate_roles,
+    repair,
+    unique_tree,
+    unique_variables,
+)
 
 
 class _DeterministicRandom(random.Random):
@@ -41,6 +52,58 @@ def _prf(match, test, gold):
     return {"p": round(p, 4), "r": round(r, 4), "f1": round(f, 4)}
 
 
+QUOTED = re.compile(r'"[^"]*"')
+
+
+PARTICIPANT = re.compile(
+    r"^:(?:ARG\d|actor|theme|undergoer|experiencer|stimulus|goal|recipient)(?:-of)?$"
+)
+
+
+def _rewrite_roles(tree, release, agnostic):
+    """The tree with its relations changed: `release` drops :wiki and writes :poss as :possessor
+    (the release data); `agnostic` writes every participant relation (:ARG0-:ARG9, :actor, :theme,
+    :undergoer, :experiencer, :stimulus, :goal, :recipient and their -of inverses) as :ROLE. Two
+    :ROLE branches to the same child (a node with :ARG0 and :ARG1 to one variable) become one,
+    otherwise a graph would match itself more than once and score above 1."""
+
+    def role(name):
+        if release and name == ":poss":
+            return ":possessor"
+        if agnostic and PARTICIPANT.match(name):
+            return ":ROLE"
+        return name
+
+    def walk(node):
+        var, branches = node
+        kept = [(r, x) for r, x in branches if not (release and r == ":wiki")]
+        out, seen = [], set()
+        for r, x in kept:
+            r2 = role(r)
+            if agnostic and r2 == ":ROLE":
+                key = x[0] if isinstance(x, tuple) else x
+                if key in seen:
+                    continue
+                seen.add(key)
+            out.append((r2, walk(x) if isinstance(x, tuple) else x))
+        return var, out
+
+    return penman.Tree(walk(tree.node), metadata=tree.metadata)
+
+
+def prepare(graph, release=False, agnostic=False):
+    """The graph in a form Smatch reads: re-encoded through penman with duplicated variables
+    renamed, and the colons inside quoted strings ("21:00") replaced by a placeholder (Smatch's old
+    reader splits on every colon). It is applied to prediction and gold alike, so both strings stay
+    equal. With `release` and `agnostic` the relations are rewritten first (see `_rewrite_roles`).
+    Raises when penman cannot read the graph."""
+    tree = penman.parse(graph)
+    if release or agnostic:
+        tree = _rewrite_roles(tree, release, agnostic)
+    text = penman.format(unique_tree(tree), indent=None)
+    return QUOTED.sub(lambda m: m.group(0).replace(":", "_COLON_"), text)
+
+
 def _match(pred, gold, i):
     # smatch caches by node mapping only: without clearing, scores leak between pairs
     smatch.match_triple_dict.clear()
@@ -52,12 +115,17 @@ def _match(pred, gold, i):
         smatch.match_triple_dict.clear()
 
 
-def smatch_corpus(preds, golds):
-    """Micro P/R/F1. An invalid prediction (None) contributes 0 matches and 0 predicted triples: it
-    only costs recall."""
-    m = t = g = failures = 0
+def smatch_corpus(preds, golds, release=False, agnostic=False):
+    """Micro P/R/F1. An invalid prediction (None), or one that Smatch cannot read, contributes 0
+    matches and 0 predicted triples: it only costs recall. `unreadable_predictions` counts the
+    second kind; `unscored` counts every sentence that failed (a gold that cannot be read is left
+    out of the totals). `agnostic=True` scores with every participant role written as one label
+    (guidelines section 10); `release=True` first drops :wiki and maps :poss to :possessor, for
+    comparison with the release data."""
+    m = t = g = failures = unreadable = 0
     for i, (p, gold) in enumerate(zip(preds, golds)):
         try:
+            gold = prepare(gold, release, agnostic)
             gold_n = _match(gold, gold, i)[2]
         except Exception:
             failures += 1
@@ -66,15 +134,16 @@ def smatch_corpus(preds, golds):
             g += gold_n
             continue
         try:
-            a, b, c = _match(p, gold, i)
+            a, b, c = _match(prepare(p, release, agnostic), gold, i)
         except Exception:
             failures += 1
+            unreadable += 1
             g += gold_n
             continue
         m += a
         t += b
         g += c
-    return {**_prf(m, t, g), "unscored": failures}
+    return {**_prf(m, t, g), "unscored": failures, "unreadable_predictions": unreadable}
 
 
 def violations(graph, inv):
@@ -146,19 +215,22 @@ def headline(res):
 
 
 def select(beams, inv):
-    """beams best-first -> (raw, constrained). raw = top beam if strictly valid as generated;
-    constrained = first beam that parses
-    (after adding missing closing parentheses) AND uses only PropBank-allowed roles; else the first
-    parseable beam; else None.
-    """
+    """beams best-first -> (raw, constrained). A beam is clean when every variable has one instance.
+    raw = the top beam if strictly valid as generated (duplicated variables renamed).
+    constrained = the first beam that parses (after adding missing closing parentheses), is clean
+    AND uses only PropBank-allowed roles; else the first clean parseable beam; else the first
+    parseable beam with its duplicated variables renamed; else None."""
     raw = beams[0].strip() if beams else None
-    raw = raw if raw and repair(raw) == raw else None
+    raw = unique_variables(raw) if raw and repair(raw) == raw else None
     parseable = []
     for b in beams:
         r = repair(b)
         if r is None:
             continue
         parseable.append(r)
-        if violations(r, inv) == 0:
+        if not duplicate_variables(r) and violations(r, inv) == 0:
             return raw, r
-    return raw, (parseable[0] if parseable else None)
+    clean = [r for r in parseable if not duplicate_variables(r)]
+    if clean:
+        return raw, clean[0]
+    return raw, (unique_variables(parseable[0]) if parseable else None)

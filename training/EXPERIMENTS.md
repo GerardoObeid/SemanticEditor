@@ -45,6 +45,8 @@ command line wins over the file; an unknown key is an error):
 | `epochs` | epochs | 5 on SHORT; 8 was used on the 19k-sentence data |
 | `max-len` | longest example (prompt + graph) in tokens; longer training examples are dropped and counted | 2048 |
 | `batch-size`, `accum` | per-process batch and gradient accumulation; effective batch = batch x accum (accum is divided by the number of GPUs) | |
+| `patience` | early stopping on the gold-validation score: stop after N epochs without improvement (0 = off); the best epoch is still restored and scored | e.g. `epochs 10`, `patience 2` |
+| `progress`, `tensorboard` | `auto` (bar on a terminal, lines in a log file), `bar`, `lines`; TensorBoard folder (optional) | |
 | `save-every` | checkpoint every N epochs (resumes automatically from `OUT/ckpt`) | 1 |
 
 **A model already on disk (no download):** `configs/offline_local_model.json` has `model` (a folder),
@@ -87,7 +89,7 @@ The trainer keeps the epoch with the best Smatch on the **gold validation** (`de
 test once with that checkpoint, and (FULL data only) also decodes `silver_dev` and `silver_test`. It writes in
 `OUT`: `metrics.json`, `predictions.jsonl` (gold test), `silver_dev_predictions.jsonl`,
 `silver_test_predictions.jsonl`, `metrics_silver.json`, `run_config.json` (the exact options), `adapter/` and
-`best_adapter/`. `report` then writes `OUT/report.md` and `OUT/report.json`: the table you send back.
+`best_adapter/`, `train_log.jsonl` (loss, learning rate and grad norm every `log-every` samples) and, in `metrics.json`, `run_stats` (start/end time, wall minutes, GPU, minutes per epoch, samples/s, tokens/s). `report` then writes `OUT/report.md` and `OUT/report.json`: the table you send back.
 
 | split | Smatch F1 | sentences | invalid graphs |
 |---|---|---|---|

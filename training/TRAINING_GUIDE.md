@@ -61,7 +61,10 @@ sentence / document-level.
 | `--save-every N` | 1 | write a checkpoint every N epochs and after the last (0 = never) |
 | `--resume DIR` | `OUT` | earlier output folder with `ckpt/state.pt` |
 | `--max-hours H` | 0 | do not start an epoch that would end after H hours (0 = no limit) |
-| `--log-every N` | 25 | progress line every N samples |
+| `--log-every N` | 25 | progress line (and one row of `train_log.jsonl`) every N samples per process |
+| `--progress auto\|bar\|lines` | auto | auto: a tqdm bar when stdout is a terminal, plain lines (one per `--log-every`) when it is a file (srun/sbatch logs, Kaggle); or force one |
+| `--patience N` | 0 (off) | early stopping: stop when the gold-validation score (Smatch for the sentence parser, link F1 for document level) has not improved for N epochs; the best epoch is still restored and scored. Example: `--epochs 10 --patience 2` |
+| `--tensorboard DIR` | none | also write the step history as TensorBoard scalars (needs the `tensorboard` package; without it a warning is printed and the option is ignored) |
 | `--device cpu` | auto | sentence parser only; document level picks the GPU, then MPS, then CPU |
 | `--smoke` | off | 8 train, 2 dev, 2 test examples: checks that everything runs |
 | `--dev-from E` | 2 | document level: decode dev from epoch E on and keep the best epoch |
@@ -203,7 +206,15 @@ First check that everything runs (a few minutes on CPU): add `--smoke`.
 `predictions.jsonl`, `adapter/` (last epoch), `best_adapter/` (best dev epoch, used for the final
 scores), `keep_tokens.json` (the reduced output vocabulary, needed to use the adapter), `ckpt/state.pt`.
 
-## 7. SLURM example
+## 7. SLURM
+
+Process ids: `torchrun` sets `RANK`, `WORLD_SIZE` and `LOCAL_RANK` and the trainers read them (this also covers
+`srun torchrun`). With a plain `srun` (one task per GPU) there is no `torchrun`: if those variables are absent the
+trainers read `SLURM_PROCID`, `SLURM_NTASKS` and `SLURM_LOCALID`, and when more than one task runs they fill in
+`MASTER_ADDR` (first node of `SLURM_JOB_NODELIST`) and `MASTER_PORT` (10000 + job id mod 20000) if you did not set
+them. If SLURM binds one GPU to each task (`--gpus-per-task=1`), the process uses the GPU it sees as `cuda:0`.
+
+**Option A: one node, `torchrun` (the whole job is one task)**
 
 ```
 #!/bin/bash
@@ -212,6 +223,7 @@ scores), `keep_tokens.json` (the reduced output vocabulary, needed to use the ad
 #SBATCH --gres=gpu:4
 #SBATCH --cpus-per-task=16
 #SBATCH --time=12:00:00
+#SBATCH --output=logs/%x-%j.out
 
 module load cuda   # whatever your site uses
 source /path/to/venv/bin/activate
@@ -224,11 +236,43 @@ torchrun --standalone --nproc_per_node=4 -m sentence_parser.train \
     --config configs/sentence_qwen3-1.7b.json \
     --data runs/data_sentence --out runs/sentence \
     --model /shared/models/Qwen3-1.7B --offline \
-    --batch-size 4 --accum 8 --max-hours 11.5
+    --batch-size 4 --accum 8 --max-hours 11.5 --epochs 10 --patience 2
 ```
+
+**Option B: plain `srun`, one task per GPU (one or more nodes)**
+
+```
+#!/bin/bash
+#SBATCH --job-name=umr-sentence
+#SBATCH --nodes=2
+#SBATCH --ntasks-per-node=4
+#SBATCH --gpus-per-task=1
+#SBATCH --cpus-per-task=8
+#SBATCH --time=12:00:00
+#SBATCH --output=logs/%x-%j.out
+
+source /path/to/venv/bin/activate
+export HF_HUB_OFFLINE=1 OMP_NUM_THREADS=4
+cd /path/to/SEMPROJ/training
+
+srun python -m sentence_parser.train \
+    --config configs/sentence_qwen3-1.7b.json --data runs/data_sentence --out runs/sentence \
+    --model /shared/models/Qwen3-1.7B --offline --batch-size 4 --accum 8 --max-hours 11.5
+```
+
+`srun torchrun --nnodes=$SLURM_NNODES --nproc_per_node=4 --rdzv-backend=c10d --rdzv-endpoint=$HEAD:29500 -m ...`
+(one task per node) works too. The log file of a job is not a terminal, so `--progress auto` writes plain lines;
+add `--progress bar` only for an interactive `srun --pty`.
 
 On the first submission there is no checkpoint and it starts at epoch 1; resubmitting the same script
 continues from `runs/sentence/ckpt`.
+
+What a run records in `OUT` besides the results: `train_log.jsonl` (one row per `--log-every` samples of the main
+process: `epoch`, `step`, `samples`, `loss` (mean since the previous row), `lr`, `grad_norm`, `elapsed_s`) and in
+`metrics.json` a `run_stats` section: start and end time, wall minutes, GPU name and visible GPUs, number of
+processes, and per epoch the minutes of training and of the dev decoding, samples/s and tokens/s (all processes
+together; tokens are the prompt + answer tokens of the examples seen). The epoch rows of `metrics.json` carry the
+same numbers.
 
 ## 8. What is and is not verified
 
@@ -236,7 +280,7 @@ Verified (2026-12-16, one Mac, CPU): `--smoke` run of the sentence parser with a
 model name and `--offline`; JSON config parsing for both trainers; the split tool; the checkpoint
 schedule; the existing CPU tests plus `tests/test_cluster_options.py`.
 
-Not verified: any run on CUDA with these changes, several GPUs or several nodes (for more than one node
+Not verified: the progress bars, early stopping, step log and SLURM variables were tested on CPU and with unit tests only (not under SLURM, not with several processes or on CUDA); any run on CUDA with these changes, several GPUs or several nodes (for more than one node
 use `torchrun --nnodes N --rdzv-backend c10d --rdzv-endpoint HOST:PORT`; the code reads `RANK`,
 `WORLD_SIZE` and `LOCAL_RANK` but we never ran it), `--attn-impl flash_attention_2`, models other than
 Qwen3, and `--lora-targets` with another architecture. The model is replicated on every GPU

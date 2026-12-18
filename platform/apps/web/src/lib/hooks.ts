@@ -1,6 +1,20 @@
-import type { PreviewEditInput } from "@semproj/contracts";
+import type {
+  ApplyEditsInput,
+  CreateReviewComment,
+  PreviewEditInput,
+  ReviewDecision,
+} from "@semproj/contracts";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { accessApi, authApi, datasetApi, editorApi, queryKeys, usersApi } from "../lib/editor-api";
+import {
+  accessApi,
+  authApi,
+  datasetApi,
+  editorApi,
+  framesApi,
+  queryKeys,
+  reviewApi,
+  usersApi,
+} from "../lib/editor-api";
 import { ApiError, setCsrfToken } from "../lib/api";
 
 export function useProfile() {
@@ -54,6 +68,17 @@ export function useCreateDocument() {
   return useMutation({
     mutationFn: editorApi.create,
     onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.documents }),
+  });
+}
+
+export function useDeleteDocument() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => editorApi.remove(id),
+    onSuccess: (_data, id) => {
+      queryClient.removeQueries({ queryKey: queryKeys.document(id) });
+      return queryClient.invalidateQueries({ queryKey: queryKeys.documents });
+    },
   });
 }
 
@@ -218,6 +243,22 @@ export function useDatasetCatalog() {
   });
 }
 
+export function useDatasetExpansion() {
+  return useQuery({
+    queryKey: queryKeys.datasetExpansion,
+    queryFn: datasetApi.expansion,
+    staleTime: 5 * 60_000,
+  });
+}
+
+export function useDatasetStats() {
+  return useQuery({
+    queryKey: queryKeys.datasetStats,
+    queryFn: datasetApi.stats,
+    staleTime: 5 * 60_000,
+  });
+}
+
 export function useDatasetGuidelines() {
   return useQuery({
     queryKey: queryKeys.guidelines,
@@ -232,5 +273,99 @@ export function useDatasetDocument(id: string | null) {
     queryFn: () => datasetApi.document(id!),
     enabled: id !== null,
     staleTime: 5 * 60_000,
+  });
+}
+
+// PropBank frames for a lemma and/or a free text; off until there is something to look up.
+export function useFrames(lemma: string, text: string) {
+  return useQuery({
+    queryKey: queryKeys.frames(lemma, text),
+    queryFn: () => framesApi.lookup({ lemma: lemma || undefined, text: text || undefined, k: 6 }),
+    enabled: Boolean(lemma || text),
+    staleTime: 10 * 60_000,
+  });
+}
+
+// Review comments. `mine` lists the signed-in reviewer's own; `all` and the decisions are for the
+// administrator.
+export function useMyReviewComments(sentenceId?: string) {
+  return useQuery({
+    queryKey: [...queryKeys.review, "mine", sentenceId ?? "all"],
+    queryFn: () => reviewApi.mine(sentenceId),
+  });
+}
+
+export function useAllReviewComments(status: string, enabled: boolean) {
+  return useQuery({
+    queryKey: [...queryKeys.review, "all", status],
+    queryFn: () => reviewApi.all(status || undefined),
+    enabled,
+  });
+}
+
+export function useCreateReviewComment() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (input: CreateReviewComment) => reviewApi.create(input),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.review }),
+  });
+}
+
+export function useDeleteReviewComment() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => reviewApi.remove(id),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.review }),
+  });
+}
+
+export function useDecideReviewComment() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (v: { id: string; input: ReviewDecision }) => reviewApi.decide(v.id, v.input),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.review }),
+  });
+}
+
+export function useExportReviewComments() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: () => reviewApi.exportAccepted(),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.review }),
+  });
+}
+
+// Applying accepted changes, the history of those steps, and going back to an earlier step.
+export function useApplyEdits(documentId: string | null) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (input: ApplyEditsInput) => editorApi.applyEdits(documentId!, input),
+    retry: false,
+    onSuccess: () => {
+      void queryClient.invalidateQueries({ queryKey: queryKeys.document(documentId!) });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.editHistory(documentId!) });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.documents });
+    },
+  });
+}
+
+export function useEditHistory(documentId: string | null) {
+  return useQuery({
+    queryKey: queryKeys.editHistory(documentId ?? ""),
+    queryFn: () => editorApi.editHistory(documentId!),
+    enabled: documentId !== null,
+  });
+}
+
+export function useUndoEdit(documentId: string | null) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (editId: string) => editorApi.undoEdit(documentId!, editId),
+    retry: false,
+    onSuccess: (history) => {
+      queryClient.setQueryData(queryKeys.editHistory(documentId!), history);
+      void queryClient.invalidateQueries({ queryKey: queryKeys.document(documentId!) });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.documents });
+    },
   });
 }

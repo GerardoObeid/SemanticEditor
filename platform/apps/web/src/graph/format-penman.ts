@@ -59,20 +59,29 @@ function head(node: PenmanNode): string {
   return `(${node.variable}${node.concept !== undefined ? ` / ${node.concept}` : ""}`;
 }
 
-function inline(value: Value): string {
-  if (typeof value === "string") return value;
-  if (value.pairs.length === 0) return head(value) + ")";
-  return head(value) + value.pairs.map((p) => ` ${p.role} ${inline(p.value)}`).join("") + ")";
-}
-
+// One relation per line, one indent step (four spaces) per level.
 function render(node: PenmanNode, depth: number): string {
   if (node.pairs.length === 0) return head(node) + ")";
-  const nested = node.pairs.some((p) => typeof p.value !== "string" && p.value.pairs.length > 0);
-  if (!nested) return inline(node);
-  const pad = "   ".repeat(depth + 1);
+  const pad = "    ".repeat(depth + 1);
   const lines = node.pairs.map((p) => {
     const value = typeof p.value === "string" ? p.value : render(p.value, depth + 1);
     return `${pad}${p.role} ${value}`;
   });
   return `${head(node)}\n${lines.join("\n")})`;
+}
+
+// The same text with a narrower indent: every nesting level moves in by `step` spaces instead of
+// the layout's own width. For narrow columns, where the full layout runs off the edge.
+export function compactPenman(text: string, step = 2): string {
+  const lines = text.split("\n");
+  const widths = [
+    ...new Set(lines.filter((l) => l.trim()).map((l) => l.length - l.trimStart().length)),
+  ].sort((a, b) => a - b);
+  const level = new Map(widths.map((w, i) => [w, i]));
+  return lines
+    .map((l) => {
+      if (!l.trim()) return l;
+      return " ".repeat((level.get(l.length - l.trimStart().length) ?? 0) * step) + l.trimStart();
+    })
+    .join("\n");
 }

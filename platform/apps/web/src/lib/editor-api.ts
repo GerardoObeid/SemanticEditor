@@ -5,6 +5,16 @@ import {
   type AccessRequestCreate,
   type AccessRequestDecision,
   type DatasetCatalog,
+  type DatasetDocumentSummary,
+  type DatasetStats,
+  type ApplyEditsInput,
+  type ApplyEditsResult,
+  type EditRecord,
+  type FrameLookup,
+  type CreateReviewComment,
+  type ReviewComment,
+  type ReviewDecision,
+  type ReviewExportResult,
   type StoredAnalysis,
   type EditPreview,
   type PreviewEditInput,
@@ -31,6 +41,11 @@ export const queryKeys = {
   users: ["users"] as const,
   dataset: ["dataset"] as const,
   datasetDocument: (id: string) => ["dataset", id] as const,
+  datasetExpansion: ["dataset", "expansion"] as const,
+  datasetStats: ["dataset", "stats"] as const,
+  review: ["review"] as const,
+  editHistory: (documentId: string) => ["edit-history", documentId] as const,
+  frames: (lemma: string, text: string) => ["frames", lemma, text] as const,
   guidelines: ["guidelines"] as const,
   accessMine: ["access", "mine"] as const,
   accessAll: ["access", "all"] as const,
@@ -41,6 +56,7 @@ export const authApi = {
   updateMe: (input: UpdateMeInput) => api.put<{ displayName: string }>(endpoints.me, input),
   signInUrl: endpoints.signIn,
   logout: () => api.post<{ endSessionUrl: string }>(endpoints.logout),
+  options: () => api.get<{ selfRegister: boolean }>(endpoints.authOptions),
   register: (input: { email: string; displayName: string }) =>
     api.post<{ ok: true }>(endpoints.register, input),
 };
@@ -56,6 +72,14 @@ export const editorApi = {
   // Read-only preview of a prompt: nothing is applied or stored.
   preview: (id: string, input: PreviewEditInput) =>
     api.post<EditPreview>(endpoints.documentPreview.replace(":id", id), input),
+  // Only what the person accepted is applied; every step is kept in the history.
+  applyEdits: (id: string, input: ApplyEditsInput) =>
+    api.post<ApplyEditsResult>(endpoints.documentEdits.replace(":id", id), input),
+  editHistory: (id: string) => api.get<EditRecord[]>(endpoints.documentEdits.replace(":id", id)),
+  undoEdit: (id: string, editId: string) =>
+    api.post<EditRecord[]>(
+      endpoints.documentEditUndo.replace(":id", id).replace(":editId", editId),
+    ),
   // Whole-document analysis: stores graphs, word alignments and document-level links (a prediction).
   analyze: (id: string, input: { confirm?: boolean }) =>
     api.post<StoredAnalysis>(endpoints.documentAnalysis.replace(":id", id), input),
@@ -95,4 +119,36 @@ export const datasetApi = {
   catalog: () => api.get<DatasetCatalog>(endpoints.datasetDocuments),
   document: (id: string) => api.get<DatasetDocument>(endpoints.datasetDocument.replace(":id", id)),
   guidelines: () => api.get<Guidelines>(endpoints.datasetGuidelines),
+  expansion: () => api.get<{ documents: DatasetDocumentSummary[] }>(endpoints.datasetExpansion),
+  stats: () => api.get<DatasetStats>(endpoints.datasetStats),
+};
+
+export const reviewApi = {
+  create: (input: CreateReviewComment) => api.post<ReviewComment>(endpoints.reviewComments, input),
+  mine: (sentenceId?: string) =>
+    api.get<ReviewComment[]>(
+      sentenceId
+        ? `${endpoints.reviewComments}?sentenceId=${encodeURIComponent(sentenceId)}`
+        : endpoints.reviewComments,
+    ),
+  remove: (id: string) => api.delete<void>(endpoints.reviewComment.replace(":id", id)),
+  all: (status?: string) =>
+    api.get<ReviewComment[]>(
+      status
+        ? `${endpoints.reviewAdminComments}?status=${encodeURIComponent(status)}`
+        : endpoints.reviewAdminComments,
+    ),
+  decide: (id: string, input: ReviewDecision) =>
+    api.post<ReviewComment>(endpoints.reviewAdminDecision.replace(":id", id), input),
+  exportAccepted: () => api.post<ReviewExportResult>(endpoints.reviewAdminExport),
+};
+
+export const framesApi = {
+  lookup: (params: { lemma?: string; text?: string; k?: number }) => {
+    const query = new URLSearchParams();
+    if (params.lemma) query.set("lemma", params.lemma);
+    if (params.text) query.set("text", params.text);
+    if (params.k) query.set("k", String(params.k));
+    return api.get<FrameLookup>(`${endpoints.frames}?${query}`);
+  },
 };

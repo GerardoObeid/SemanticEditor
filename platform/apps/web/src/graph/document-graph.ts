@@ -7,7 +7,15 @@ import { formatPenman } from "./format-penman";
 // own graph hangs off its anchor (:root), with node ids prefixed per sentence.
 export function buildDocumentGraph(
   title: string,
-  sentences: Array<{ nodes: GraphNode[]; edges: GraphEdge[]; status?: string }>,
+  sentences: Array<{
+    nodes: GraphNode[];
+    edges: GraphEdge[];
+    status?: string;
+    // the aligned words of each node, from either the editor's or the dataset's form
+    words?: string[];
+    alignment?: Record<string, number[]>;
+    alignments?: Array<{ node: string; words: string }> | null;
+  }>,
 ): { nodes: GraphNode[]; edges: GraphEdge[] } {
   const nodes: GraphNode[] = [{ id: "doc", label: title || "document", kind: "root" }];
   const edges: GraphEdge[] = [];
@@ -28,7 +36,14 @@ export function buildDocumentGraph(
     const sentenceRoot = sentence.nodes.find((n) => n.kind === "root") ?? sentence.nodes[0];
     if (!sentenceRoot) return;
     const prefix = `s${i}:`;
-    for (const node of sentence.nodes) nodes.push({ ...node, id: prefix + node.id });
+    for (const node of sentence.nodes) {
+      const span = alignedWords(sentence, node.id);
+      nodes.push({
+        ...node,
+        id: prefix + node.id,
+        ...(span ? { meta: { ...node.meta, words: span } } : {}),
+      });
+    }
     for (const edge of sentence.edges) {
       edges.push({ from: prefix + edge.from, to: prefix + edge.to, role: edge.role });
     }
@@ -38,15 +53,98 @@ export function buildDocumentGraph(
   return { nodes, edges };
 }
 
-// PENMAN for the document: each sentence's own PENMAN, in order. Sentences
-// without a graph say so instead of being dropped.
-export function documentPenman(sentences: SentenceGraph[]): string {
+// The document in the layout of the UMR files: per sentence its words, its graph (one relation per
+// line), its word alignments and its document-level block. A link sits in the sentence of its
+// newer end and is written (parent :rel child); temporal links {event, rel, other} become
+// (other :rel event), as in the release. Discourse relations (cause, condition, contrast) have no
+// place in the UMR block and are not written here.
+export function documentPenman(
+  sentences: SentenceGraph[],
+  annotation?: StoredAnalysis["annotation"] | null,
+): string {
+  const sentenceOf = new Map<string, number>();
+  sentences.forEach((s, i) => {
+    for (const node of s.nodes) sentenceOf.set(node.id, i + 1);
+  });
+  const of = (v: string) => sentenceOf.get(v) ?? Number(/^s(\d+)/.exec(v)?.[1] ?? 1);
+  const blocks = new Map<number, Record<"temporal" | "modal" | "coref", string[]>>();
+  const put = (kind: "temporal" | "modal" | "coref", a: string, b: string, line: string) => {
+    const n = Math.max(of(a), of(b));
+    const entry = blocks.get(n) ?? { temporal: [], modal: [], coref: [] };
+    entry[kind].push(line);
+    blocks.set(n, entry);
+  };
+  if (annotation) {
+    for (const t of annotation.temporal ?? [])
+      put("temporal", t.other, t.event, `(${t.other} :${t.rel} ${t.event})`);
+    for (const m of annotation.modal ?? [])
+      put("modal", m.source, m.event, `(${m.source} :${m.strength} ${m.event})`);
+    const chains: Array<[string, string[][]]> = [
+      ["same-entity", annotation.coref ?? []],
+      ["same-event", annotation.sameEvent ?? []],
+    ];
+    for (const [rel, list] of chains) {
+      for (const chain of list) {
+        const ordered = [...chain].sort((x, y) => of(x) - of(y));
+        for (let k = 1; k < ordered.length; k++) {
+          put("coref", ordered[k - 1]!, ordered[k]!, `(${ordered[k - 1]} :${rel} ${ordered[k]})`);
+        }
+      }
+    }
+  }
   return sentences
     .map((s, i) => {
-      const header = `# Sentence ${i + 1}${s.status === "parsed" ? "" : ` (${s.status})`}`;
-      return `${header}\n${s.penman ? formatPenman(s.penman) : "(no graph yet)"}`;
+      const n = i + 1;
+      const out = [`# :: snt${n}${s.status === "parsed" ? "" : ` (${s.status})`}`];
+      if (s.words.length > 0) {
+        out.push(`Index: ${s.words.map((_, k) => k + 1).join(" ")}`);
+        out.push(`Words: ${s.words.join(" ")}`);
+      } else {
+        out.push(`Text: ${s.sentenceText}`);
+      }
+      out.push("", "# sentence level graph:", s.penman ? formatPenman(s.penman) : "(no graph yet)");
+      out.push("", "# alignment:");
+      // In sentence order: by first word, then last word; nodes with no word (0-0) go last.
+      const aligned = Object.entries(s.alignment).sort(([, x], [, y]) => {
+        const [a1 = 0, b1 = 0] = x;
+        const [a2 = 0, b2 = 0] = y;
+        return a1 === 0 || a2 === 0 ? Number(a1 === 0) - Number(a2 === 0) : a1 - a2 || b1 - b2;
+      });
+      out.push(
+        ...(aligned.length > 0
+          ? aligned.map(([v, [a, b]]) => `${v}: ${a}-${b}`)
+          : ["(not computed: analyse the document)"]),
+      );
+      out.push("", "# document level annotation:");
+      if (!annotation) {
+        out.push("(not computed: analyse the document)");
+      } else {
+        const block = blocks.get(n);
+        const body = [`(s${n}s0 / sentence`];
+        for (const kind of ["temporal", "modal", "coref"] as const) {
+          const items = block?.[kind] ?? [];
+          if (items.length > 0) body.push(`    :${kind} (${items.join("\n            ")})`);
+        }
+        out.push(body.join("\n") + ")");
+      }
+      return out.join("\n");
     })
-    .join("\n\n");
+    .join("\n\n\n");
+}
+
+// The words a node is aligned to, as text; "" when it has none.
+function alignedWords(
+  sentence: {
+    words?: string[];
+    alignment?: Record<string, number[]>;
+    alignments?: Array<{ node: string; words: string }> | null;
+  },
+  node: string,
+): string {
+  const stored = sentence.alignments?.find((a) => a.node === node);
+  if (stored) return stored.words;
+  const [start = 0, end = 0] = sentence.alignment?.[node] ?? [];
+  return start > 0 && sentence.words ? sentence.words.slice(start - 1, end).join(" ") : "";
 }
 
 // The document-level links of an analysis, drawn between the nodes of the whole-document graph.

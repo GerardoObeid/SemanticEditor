@@ -1,15 +1,30 @@
 # data: what is here and how it became consistent
 
+**The current data is `v3/`** (`v3/README.md`): `v3/reviewed/` is the 200 revised documents (v2 with every later correction) and `v3/expansion/` the 719 new documents parsed by the models and cleaned (silver, not reviewed by a person); `v3/blind_sample/` measures both. **`v2/` is frozen**: the 200 documents as v2 was built (how it was made and every decision: `v2/DECISIONS.md`). `v1/` and `frozen_40_v0/` are the earlier versions, kept for comparison.
+
+| folder | what |
+|---|---|
+| `v3/` | current: `reviewed/` (200 documents, 4,362 sentences), `expansion/` (719 documents, 15,872 sentences), `blind_sample/` |
+| `v2/` | frozen v2 (200 documents) |
+| `v1/` | v1 (99 documents) and its document level |
+| `frozen_40_v0/` | the first 40 documents as first accepted, read-only |
+| `ATTRIBUTION.jsonl` | source, link and licence of every document in v1, v2 and v3 (919); written by `../code/v2/make_attribution.py`; licence terms in `../LICENSE.md` |
+
+The v2 table below describes `v2/`; v3's files have the same format.
+
 | path | what | counts (from the files) |
 |---|---|---|
-| `v1/clean_docs.jsonl` | **the final sentence graphs**: one row per sentence (`doc_id`, `sent_id`, `set`, `text`, `graph`, `changes`) | 99 documents, 2,271 sentences; all pass the gate |
+| `v2/sentences.jsonl` | **v2 sentence graphs**, all documents in id order: `doc_id`, `sent_id`, `set`, `text` (original spelling), `graph`, `source_id`, `v2_changes`, `text_changes` | 200 documents, 4,362 sentences; all pass the v1.1 gate |
+| `v2/documents.jsonl` | **v2 document level**, one row per document in id order: `doc_id`, `set`, `source`, `sentence_ids`, `doclevel` (temporal, anchor_overrides, modal, coref, same_event, relations) | 200 documents; all pass `code/v2/validate_doc_v2.py` |
+| `v2/provenance/` | the records of how v2 was made: the first parse of the 102 new documents, the text-cleaning report of the 98 old ones, one ledger per level, the review samples | |
+| `v1/clean_docs.jsonl` | v1: the sentence graphs: one row per sentence (`doc_id`, `sent_id`, `set`, `text`, `graph`, `changes`) | 99 documents, 2,271 sentences; all pass the gate |
 | `v1/old40/`, `v1/new20/`, `v1/new40/` | the three sets behind it, plus `review_changes.tsv` (before and after of the sentences changed by the audit-and-fix pass) | old40 628 + 66 + 170 (train, dev, ours_test); new20 524; new40 883 |
-| `doclevel/d*.json` | the document-level links of each document (temporal, modal, coreference, same-event, relations) | 99 files |
+| `v1/doclevel/d*.json` | v1: the document-level links of each document (temporal, modal, coreference, same-event, relations) | 99 files |
 | `frozen_40_v0/` | the first 40 documents as we first accepted them, **read-only** (`SHA256SUMS`); the reference for comparing with the first parser | 628 + 66 + 170 |
 
 The texts come from `../corpus/` (all downloaded texts). Trainer-ready copies are in `../../trainsets/`.
 
-## What we iterated (in order)
+## What we iterated for v1 (in order; v2: `v2/DECISIONS.md`)
 Every row says what we did, with which tool, and what the files show. Our scripts are in `../code/`; the ones that need intermediate files that are no longer in the repository are marked historical in `../code/README.md`.
 
 | # | iteration | tool | what the files show |

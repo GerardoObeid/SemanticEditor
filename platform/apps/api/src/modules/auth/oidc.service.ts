@@ -61,14 +61,22 @@ export class OidcService {
     if (!claims?.sub) throw new Error("OIDC response has no subject");
     let email = String(claims.sub);
     let name = email;
+    let emailVerified = false;
     try {
       const userinfo = await oidc.fetchUserInfo(conf, tokens.access_token, claims.sub);
       email = String(userinfo.email ?? claims.sub);
       name = String(userinfo.name ?? email);
+      emailVerified = userinfo.email_verified === true;
     } catch {
       // claims-only fallback is fine for the local mock provider
     }
-    return { subject: String(claims.sub), email, name, idToken: tokens.id_token ?? null };
+    return {
+      subject: String(claims.sub),
+      email,
+      name,
+      emailVerified,
+      idToken: tokens.id_token ?? null,
+    };
   }
 
   // RP-initiated logout: sending the id_token_hint lets the provider end its

@@ -16,6 +16,7 @@ import type { Request, Response } from "express";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import {
   PERMISSIONS,
+  type Permission,
   profileSchema,
   registerSchema,
   updateMeSchema,
@@ -63,7 +64,7 @@ export class AuthController {
     const redirectUri = `${this.config.API_PUBLIC_ORIGIN}/api/auth/callback`;
     const url = await this.oidc.authorizationUrl(transaction, redirectUri);
     response.cookie(OAUTH_TX_COOKIE, signTx(transaction, this.config.SESSION_SECRET), {
-      ...sessionCookieOptions(false),
+      ...sessionCookieOptions(this.config.NODE_ENV === "production"),
       maxAge: OAUTH_TX_MINUTES * 60 * 1000,
     });
     response.redirect(url.toString());
@@ -98,9 +99,44 @@ export class AuthController {
       )
       .limit(1);
     let user = found[0];
+    // Only the accounts the operator allows may sign in (production: set the domains).
+    const domains = (this.config.AUTH_ALLOWED_EMAIL_DOMAINS ?? "")
+      .split(",")
+      .map((d) => d.trim().toLowerCase())
+      .filter(Boolean);
+    if (domains.length > 0) {
+      const domain = identity.email.split("@")[1]?.toLowerCase() ?? "";
+      if (!domains.includes(domain) || !identity.emailVerified) {
+        throw new HttpException(
+          { code: "DOMAIN_NOT_ALLOWED", message: "This account is not allowed to sign in" },
+          403,
+        );
+      }
+    }
+    if (!user && identity.emailVerified) {
+      // An administrator may have created the account by email before the first sign-in: it
+      // holds the email as a placeholder subject. The provider vouches for the email, so bind
+      // the account to the real subject once; from then on the subject is the key.
+      const placeholder = await this.db
+        .select()
+        .from(schema.users)
+        .where(
+          and(eq(schema.users.oidcIssuer, issuer), eq(schema.users.oidcSubject, identity.email)),
+        )
+        .limit(1);
+      if (placeholder[0]) {
+        await this.db
+          .update(schema.users)
+          .set({ oidcSubject: identity.subject })
+          .where(eq(schema.users.id, placeholder[0].id));
+        user = { ...placeholder[0], oidcSubject: identity.subject };
+      }
+    }
     if (!user) {
-      // Every new account can use the editor right away; limits (quotas) can be
-      // assigned later through the permission rows.
+      // A new account starts with the permissions the operator configured (default: the editor).
+      const starting = this.config.AUTH_NEW_ACCOUNT_PERMISSIONS.split(",")
+        .map((p) => p.trim())
+        .filter((p): p is Permission => (PERMISSIONS as readonly string[]).includes(p));
       user = await this.db.transaction(async (tx) => {
         const inserted = await tx
           .insert(schema.users)
@@ -112,9 +148,9 @@ export class AuthController {
           })
           .returning();
         const created = inserted[0]!;
-        await tx
-          .insert(schema.userPermissions)
-          .values({ userId: created.id, permission: "editor" });
+        for (const permission of starting) {
+          await tx.insert(schema.userPermissions).values({ userId: created.id, permission });
+        }
         return created;
       });
     }
@@ -127,11 +163,22 @@ export class AuthController {
 
     const { token, csrfToken } = await this.sessions.create(user.id, identity.idToken);
     response.cookie(SESSION_COOKIE, token, {
-      ...sessionCookieOptions(false),
+      ...sessionCookieOptions(this.config.NODE_ENV === "production"),
       maxAge: 8 * 3600 * 1000,
     });
     // Always the configured origin; no return URL from the request is honored.
     response.redirect(this.config.API_PUBLIC_ORIGIN + "/");
+  }
+
+  // What the sign-in page may offer. Public: it is read before anybody is signed in.
+  @Get("options")
+  @Public()
+  options() {
+    return { selfRegister: this.selfRegister() };
+  }
+
+  private selfRegister(): boolean {
+    return this.config.AUTH_SELF_REGISTER !== "false" && this.config.NODE_ENV !== "production";
   }
 
   // Self-registration from the landing page: the account exists before the first
@@ -143,6 +190,14 @@ export class AuthController {
   @Public()
   @HttpCode(201)
   async register(@Body(new ZodValidationPipe(registerSchema)) body: RegisterInput) {
+    // The form only makes sense with the mock provider (subject = email). With a real provider,
+    // accounts appear at the first sign-in, so the endpoint stays shut.
+    if (!this.selfRegister()) {
+      throw new HttpException(
+        { code: "REGISTER_DISABLED", message: "Accounts are created when you sign in" },
+        403,
+      );
+    }
     const created = await this.db.transaction(async (tx) => {
       const inserted = await tx
         .insert(schema.users)

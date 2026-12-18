@@ -1,0 +1,27 @@
+# v3: the current data (2026-12-14)
+
+v3 has two parts with different quality, kept apart on purpose. `../v2/` is frozen (unchanged since it was
+built); v3 starts from it.
+
+| folder | what | quality | counts |
+|---|---|---|---|
+| `reviewed/` | the 200 documents of v2 with every correction made after it (`reviewed/README.md`) | fully revised (two reviews, repair, verification, judge, document level; validated by sample by a person); blind samples: 7% of 100, 12% of 50 and 8% of 50 sentences with a major error | 200 documents, 4,362 sentences; 532 graphs differ from v2 |
+| `expansion/` | 719 new documents parsed by the trained models and cleaned by rules and targeted agents (`expansion/README.md`, `expansion/model_output/README.md`) | silver, NOT reviewed by a person; 17% of 200 sentences with a major error in the two blind samples of 2026-12-17 (16% and 18%; 95% CI 12-23; 25% before the long-sentence review) | 719 documents, 15,872 sentences kept (138 excluded: damaged source text) |
+| `blind_sample/` | the blind sample that measures both (`blind_sample/README.md`) | | 100 + 100 sentences |
+
+The six sources reach about 3,400 sentences each when both parts are counted (20,235 sentences).
+
+## Where things are
+- `reviewed/sentences.jsonl`, `reviewed/documents.jsonl`, `reviewed/splits.json`: the 200 documents (splits are v2's).
+- `expansion/model_output/{sentences,documents}.jsonl`: the 719 documents; `expansion/doc_ids.json`: source,
+  licence and selection of each document; `expansion/excluded_source_damaged.json`: the 138 excluded sentences.
+- `blind_sample/`: the measurement (page, keys, judges, adjudication, results).
+
+Only the current data is kept here. The backups before each correction (`history/`), the work files of every
+cleaning pass (`expansion/work/`), the first selection (`b100/`) and the parser input and cleaning records of the
+expansion were moved on 2026-12-14 out of the repository, to `~/Desktop/SEMPROJ_archive/2026-12-14_v3/`
+(its `MANIFEST.md` lists every file with its md5 and its old path). The READMEs below still name those
+files where they tell how the data was made. Scripts that write a backup create `history/` again.
+
+Scripts that write this data: `dataset/code/v2/` (paths updated on 2026-12-14, when `../expansion`,
+`../expansion_b100` and `../blind_sample` were moved here and v3's own files into `reviewed/`).

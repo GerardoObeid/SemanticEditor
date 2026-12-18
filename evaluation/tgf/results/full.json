@@ -1,0 +1,273 @@
+{
+ "weights": {
+  "NAME": 0.141,
+  "NUM": 0.204,
+  "NEG": 0.312,
+  "EVT": 0.041,
+  "SAY": 0.302
+ },
+ "text_anchor_shares": {
+  "NAME": 0.204,
+  "NUM": 0.1,
+  "NEG": 0.03,
+  "EVT": 0.633,
+  "SAY": 0.033
+ },
+ "sentences": {
+  "release gold, all": 414,
+  "release gold, without the spoken narrative (file 0004)": 275,
+  "project v1, all": 2271,
+  "project v2, all": 4362,
+  "project v2, documents shared with v1": 2303
+ },
+ "release gold, all": {
+  "NAME": {
+   "text": 194,
+   "graph": 251,
+   "R": 0.814,
+   "S": 0.956,
+   "F": 0.88
+  },
+  "NUM": {
+   "text": 134,
+   "graph": 153,
+   "R": 0.806,
+   "S": 0.706,
+   "F": 0.753
+  },
+  "NEG": {
+   "text": 91,
+   "graph": 96,
+   "R": 0.835,
+   "S": 0.792,
+   "F": 0.813
+  },
+  "EVT": {
+   "text": 754,
+   "graph": 1341,
+   "R": 0.826,
+   "S": 0.841,
+   "F": 0.834
+  },
+  "SAY": {
+   "text": 69,
+   "graph": 103,
+   "R": 0.986,
+   "S": 0.66,
+   "F": 0.791
+  },
+  "TGF": 0.803,
+  "validity": {
+   "senses": 0.934,
+   "roles": 0.996
+  },
+  "completeness": {
+   "aspect": 0.574,
+   "modal": 0.283
+  },
+  "TGF_95": [
+   0.77,
+   0.833
+  ]
+ },
+ "release gold, without the spoken narrative (file 0004)": {
+  "NAME": {
+   "text": 194,
+   "graph": 250,
+   "R": 0.814,
+   "S": 0.956,
+   "F": 0.88
+  },
+  "NUM": {
+   "text": 121,
+   "graph": 139,
+   "R": 0.785,
+   "S": 0.683,
+   "F": 0.731
+  },
+  "NEG": {
+   "text": 70,
+   "graph": 80,
+   "R": 0.857,
+   "S": 0.75,
+   "F": 0.8
+  },
+  "EVT": {
+   "text": 601,
+   "graph": 1189,
+   "R": 0.84,
+   "S": 0.829,
+   "F": 0.835
+  },
+  "SAY": {
+   "text": 65,
+   "graph": 99,
+   "R": 0.985,
+   "S": 0.646,
+   "F": 0.78
+  },
+  "TGF": 0.791,
+  "validity": {
+   "senses": 0.939,
+   "roles": 0.997
+  },
+  "completeness": {
+   "aspect": 0.548,
+   "modal": 0.311
+  },
+  "TGF_95": [
+   0.756,
+   0.823
+  ]
+ },
+ "project v1, all": {
+  "NAME": {
+   "text": 1605,
+   "graph": 2150,
+   "R": 0.847,
+   "S": 0.926,
+   "F": 0.885
+  },
+  "NUM": {
+   "text": 935,
+   "graph": 889,
+   "R": 0.63,
+   "S": 0.663,
+   "F": 0.646
+  },
+  "NEG": {
+   "text": 254,
+   "graph": 246,
+   "R": 0.827,
+   "S": 0.854,
+   "F": 0.84
+  },
+  "EVT": {
+   "text": 5756,
+   "graph": 6965,
+   "R": 0.844,
+   "S": 0.94,
+   "F": 0.889
+  },
+  "SAY": {
+   "text": 268,
+   "graph": 288,
+   "R": 0.94,
+   "S": 0.875,
+   "F": 0.906
+  },
+  "TGF": 0.822,
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.987,
+   "modal": 0.933
+  },
+  "TGF_95": [
+   0.805,
+   0.836
+  ]
+ },
+ "project v2, all": {
+  "NAME": {
+   "text": 3793,
+   "graph": 4879,
+   "R": 0.897,
+   "S": 0.964,
+   "F": 0.929
+  },
+  "NUM": {
+   "text": 1665,
+   "graph": 1946,
+   "R": 0.787,
+   "S": 0.673,
+   "F": 0.726
+  },
+  "NEG": {
+   "text": 469,
+   "graph": 465,
+   "R": 0.93,
+   "S": 0.938,
+   "F": 0.934
+  },
+  "EVT": {
+   "text": 10824,
+   "graph": 13502,
+   "R": 0.873,
+   "S": 0.945,
+   "F": 0.908
+  },
+  "SAY": {
+   "text": 574,
+   "graph": 630,
+   "R": 0.976,
+   "S": 0.889,
+   "F": 0.93
+  },
+  "TGF": 0.884,
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.984,
+   "modal": 0.984
+  },
+  "TGF_95": [
+   0.876,
+   0.892
+  ]
+ },
+ "project v2, documents shared with v1": {
+  "NAME": {
+   "text": 1592,
+   "graph": 2203,
+   "R": 0.91,
+   "S": 0.95,
+   "F": 0.929
+  },
+  "NUM": {
+   "text": 824,
+   "graph": 991,
+   "R": 0.833,
+   "S": 0.692,
+   "F": 0.756
+  },
+  "NEG": {
+   "text": 245,
+   "graph": 244,
+   "R": 0.935,
+   "S": 0.939,
+   "F": 0.937
+  },
+  "EVT": {
+   "text": 5773,
+   "graph": 7192,
+   "R": 0.875,
+   "S": 0.944,
+   "F": 0.908
+  },
+  "SAY": {
+   "text": 268,
+   "graph": 295,
+   "R": 0.978,
+   "S": 0.888,
+   "F": 0.931
+  },
+  "TGF": 0.893,
+  "validity": {
+   "senses": 1.0,
+   "roles": 1.0
+  },
+  "completeness": {
+   "aspect": 0.985,
+   "modal": 0.985
+  },
+  "TGF_95": [
+   0.881,
+   0.904
+  ]
+ }
+}

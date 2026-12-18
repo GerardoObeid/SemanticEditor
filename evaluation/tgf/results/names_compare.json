@@ -1,0 +1,146 @@
+{
+ "release english_umr-0001.umr": {
+  "entities": 32,
+  "recall": 0.90625,
+  "graph_names": 33,
+  "support": 0.9696969696969697,
+  "unparsed_graphs": 0,
+  "sentences": 28
+ },
+ "release english_umr-0003.umr": {
+  "entities": 10,
+  "recall": 1.0,
+  "graph_names": 17,
+  "support": 1.0,
+  "unparsed_graphs": 0,
+  "sentences": 9
+ },
+ "release english_umr-0005.umr": {
+  "entities": 32,
+  "recall": 0.90625,
+  "graph_names": 40,
+  "support": 1.0,
+  "unparsed_graphs": 0,
+  "sentences": 29
+ },
+ "release english_umr-0010.umr": {
+  "entities": 1,
+  "recall": 1.0,
+  "graph_names": 1,
+  "support": 1.0,
+  "unparsed_graphs": 0,
+  "sentences": 10
+ },
+ "release english_umr-0014.umr": {
+  "entities": 8,
+  "recall": 1.0,
+  "graph_names": 9,
+  "support": 0.8888888888888888,
+  "unparsed_graphs": 0,
+  "sentences": 7
+ },
+ "RELEASE (5 docs)": {
+  "entities": 83,
+  "recall": 0.927710843373494,
+  "graph_names": 100,
+  "support": 0.98,
+  "unparsed_graphs": 0,
+  "sentences": 83
+ },
+ "v1 d0036": {
+  "entities": 43,
+  "recall": 0.7906976744186046,
+  "graph_names": 52,
+  "support": 0.8653846153846154,
+  "unparsed_graphs": 0,
+  "sentences": 29
+ },
+ "v2 d0036": {
+  "entities": 44,
+  "recall": 0.8636363636363636,
+  "graph_names": 53,
+  "support": 0.9622641509433962,
+  "unparsed_graphs": 0,
+  "sentences": 30
+ },
+ "v1 d0045": {
+  "entities": 37,
+  "recall": 0.7027027027027027,
+  "graph_names": 74,
+  "support": 0.9459459459459459,
+  "unparsed_graphs": 0,
+  "sentences": 19
+ },
+ "v2 d0045": {
+  "entities": 37,
+  "recall": 0.7837837837837838,
+  "graph_names": 77,
+  "support": 0.935064935064935,
+  "unparsed_graphs": 0,
+  "sentences": 19
+ },
+ "v1 d0053": {
+  "entities": 44,
+  "recall": 0.7727272727272727,
+  "graph_names": 52,
+  "support": 0.9230769230769231,
+  "unparsed_graphs": 0,
+  "sentences": 33
+ },
+ "v2 d0053": {
+  "entities": 44,
+  "recall": 0.9090909090909091,
+  "graph_names": 52,
+  "support": 0.9807692307692307,
+  "unparsed_graphs": 0,
+  "sentences": 33
+ },
+ "v1 d0180": {
+  "entities": 66,
+  "recall": 0.8939393939393939,
+  "graph_names": 73,
+  "support": 0.9315068493150684,
+  "unparsed_graphs": 0,
+  "sentences": 28
+ },
+ "v2 d0180": {
+  "entities": 81,
+  "recall": 0.9753086419753086,
+  "graph_names": 97,
+  "support": 1.0,
+  "unparsed_graphs": 0,
+  "sentences": 34
+ },
+ "v1 d0276": {
+  "entities": 56,
+  "recall": 0.8392857142857143,
+  "graph_names": 56,
+  "support": 0.9464285714285714,
+  "unparsed_graphs": 0,
+  "sentences": 22
+ },
+ "v2 d0276": {
+  "entities": 56,
+  "recall": 0.9285714285714286,
+  "graph_names": 57,
+  "support": 1.0,
+  "unparsed_graphs": 0,
+  "sentences": 22
+ },
+ "OURS v1 (5 docs)": {
+  "entities": 246,
+  "recall": 0.8130081300813008,
+  "graph_names": 307,
+  "support": 0.9250814332247557,
+  "unparsed_graphs": 0,
+  "sentences": 131
+ },
+ "OURS v2 (5 docs)": {
+  "entities": 262,
+  "recall": 0.9083969465648855,
+  "graph_names": 336,
+  "support": 0.9761904761904762,
+  "unparsed_graphs": 0,
+  "sentences": 138
+ }
+}

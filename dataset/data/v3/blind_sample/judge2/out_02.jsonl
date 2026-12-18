@@ -1,0 +1,25 @@
+{"item": "K051", "verdict": "correct", "errors": []}
+{"item": "K052", "verdict": "correct", "errors": []}
+{"item": "K053", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "second capture-01 of long-term deviations (and have-degree-91 over it) is not in the sentence; 'rather than long-term equilibrium' duplicated as other-role and as a invented event", "rule": "structure/C-faithful"}]}
+{"item": "K054", "verdict": "correct", "errors": []}
+{"item": "K055", "verdict": "correct", "errors": []}
+{"item": "K056", "verdict": "correct", "errors": []}
+{"item": "K057", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "James is never named: the possessor/ARG0 'person' of the exit storyline and departure has no :name James", "rule": "C20/names"}]}
+{"item": "K058", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'minimal pay' hangs as :mod of week, 'weeks of work' made week an ARG1 of work-01 with a spurious work-01 purpose; pay should be a participant of work (for pay)", "rule": "relation attachment"}]}
+{"item": "K059", "verdict": "correct", "errors": []}
+{"item": "K060", "verdict": "correct", "errors": []}
+{"item": "K061", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'a song by Little Boots': the artist's authorship of the song is not expressed (she only appears as possessor of the album)", "rule": "PropBank/A-roles"}]}
+{"item": "K062", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'when it comes to' (come-12 topic marker) attached as :temporal rather than :topic", "rule": "4.2"}]}
+{"item": "K063", "verdict": "correct", "errors": []}
+{"item": "K064", "verdict": "correct", "errors": []}
+{"item": "K065", "verdict": "correct", "errors": []}
+{"item": "K066", "verdict": "correct", "errors": []}
+{"item": "K067", "verdict": "correct", "errors": []}
+{"item": "K068", "verdict": "correct", "errors": []}
+{"item": "K069", "verdict": "correct", "errors": []}
+{"item": "K070", "verdict": "correct", "errors": []}
+{"item": "K071", "verdict": "correct", "errors": []}
+{"item": "K072", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "kidnapping-00 used although kidnap-01 exists", "rule": "C11"}]}
+{"item": "K073", "verdict": "correct", "errors": []}
+{"item": "K074", "verdict": "correct", "errors": []}
+{"item": "K075", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "end-01 of the day with smaller loss attached as :purpose of the rebound; result/manner-like, not purpose", "rule": "4.2"}]}

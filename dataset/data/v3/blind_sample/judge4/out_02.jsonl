@@ -1,0 +1,25 @@
+{"item": "M051", "verdict": "correct", "errors": []}
+{"item": "M052", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'western side of the basin' hangs from between via :path; it locates the plain, :place would fit better", "rule": "4.2"}]}
+{"item": "M053", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "believe-01 is a stative verb but has :aspect performance", "rule": "A5 step 3"}]}
+{"item": "M054", "verdict": "correct", "errors": []}
+{"item": "M055", "verdict": "correct", "errors": []}
+{"item": "M056", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "'non' written as a separate :mod node; affixal negation is not annotated, stays lexical", "rule": "A9"}]}
+{"item": "M057", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'popular as a powerful tool' attached with :topic", "rule": "4.2"}]}
+{"item": "M058", "verdict": "correct", "errors": []}
+{"item": "M059", "verdict": "correct", "errors": []}
+{"item": "M060", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "reflexive 'introduced myself' uses two separate person nodes instead of one variable under ARG0 and ARG1", "rule": "R6"}]}
+{"item": "M061", "verdict": "correct", "errors": []}
+{"item": "M062", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "learn-01 and create-01 :ARG0 is the children, but the interested onlookers are the learners", "rule": "R2"}, {"severity": "major", "kind": "extra", "what": "onlookers :ARG0-of watch-01 :ARG1 children is not supported by the sentence", "rule": "C8/R10"}, {"severity": "minor", "kind": "missing", "what": "'all' of 'all three children' missing", "rule": "C30"}]}
+{"item": "M063", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "listening given an implicit ARG1 person (her); not expressed, only needed to host the possessor", "rule": "R10"}]}
+{"item": "M064", "verdict": "correct", "errors": []}
+{"item": "M065", "verdict": "correct", "errors": []}
+{"item": "M066", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "investigate-01 :ARG0 is 'we', but the investigations presented are other researchers' work", "rule": "R2/R10"}, {"severity": "minor", "kind": "missing", "what": "comparative 'more recent' reduced to plain :mod recent", "rule": "3.5"}]}
+{"item": "M067", "verdict": "correct", "errors": []}
+{"item": "M068", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "have-mod-91 :ARG2 is the instance, but the question asks for the optimal time; the given instance is not a property of the time", "rule": "C24/3.5"}, {"severity": "minor", "kind": "non-core relation", "what": "allocate-01 attached with :topic instead of :purpose", "rule": "4.2"}]}
+{"item": "M069", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'so' joined by plain and instead of :cause on the effect clause", "rule": "R14"}]}
+{"item": "M070", "verdict": "correct", "errors": []}
+{"item": "M071", "verdict": "correct", "errors": []}
+{"item": "M072", "verdict": "correct", "errors": []}
+{"item": "M073", "verdict": "correct", "errors": []}
+{"item": "M074", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "disappoint-01 given an invented 3rd plural experiencer not expressed in the text", "rule": "R10"}]}
+{"item": "M075", "verdict": "correct", "errors": []}

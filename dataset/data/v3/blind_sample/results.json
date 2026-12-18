@@ -1,0 +1,32 @@
+{
+ "expansion": {
+  "n": 13,
+  "correct": 3,
+  "minor": 3,
+  "major": 7,
+  "kinds": {
+   "structure": 7,
+   "missing/extra": 7,
+   "aspect/modal": 7,
+   "name/entity": 2,
+   "sense/frame": 3,
+   "negation/number/date": 2,
+   "non-core relation": 1
+  }
+ },
+ "v3": {
+  "n": 17,
+  "correct": 7,
+  "minor": 6,
+  "major": 4,
+  "kinds": {
+   "non-core relation": 1,
+   "missing/extra": 10,
+   "aspect/modal": 8,
+   "numbered role": 2,
+   "structure": 4,
+   "negation/number/date": 1,
+   "sense/frame": 4
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{"item": "M076", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "the whether-intended-or-serendipitous clause hangs as :manner of bring-01, but it qualifies the discovery", "rule": "R14"}, {"severity": "minor", "kind": "sense/frame", "what": "participle 'coded' kept as lexical :mod although code-01 exists", "rule": "C14"}]}
+{"item": "M077", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "'Spanish Civil War' written as event war-01 with :name instead of entity type war", "rule": "C20/C21"}, {"severity": "minor", "kind": "numbered role", "what": "imprison-01 term and misdeed written as :duration and :cause instead of ARG2 and ARG3", "rule": "R1"}]}
+{"item": "M078", "verdict": "correct", "errors": []}
+{"item": "M079", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "'US Digital Millennium Copyright Act' typed as 'act', which is not in the type list (law)", "rule": "C21"}, {"severity": "minor", "kind": "non-core relation", "what": "infringe-01 has 'copyright' as :mod instead of ARG1 (thing infringed upon); 'under the Act' as :source is weak", "rule": "R1"}]}
+{"item": "M080", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "profitable-02: the business is the entity making money (ARG0), written as ARG1 (source)", "rule": "profitable-02"}]}
+{"item": "M081", "verdict": "correct", "errors": []}
+{"item": "M082", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "ban-01: the law is written as ARG2 (entity banned) although it is the lawgiver/legal basis (ARG0 or other relation)", "rule": "ban-01"}, {"severity": "minor", "kind": "negation/number/date", "what": "'dozens' written as :quant several-dozen, not a number or listed quantifier", "rule": "C30/C34"}]}
+{"item": "M083", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "possessive 'my' on 'posts' not linked (no :possessor)", "rule": "C-POSS"}, {"severity": "minor", "kind": "non-core relation", "what": "'through my posts' as :path, better :instrument or :manner", "rule": "R4.2"}]}
+{"item": "M084", "verdict": "minor", "errors": [{"severity": "minor", "kind": "sense/frame", "what": "'praise' is an event nominal (praise-01) but left as a bare noun", "rule": "C3"}]}
+{"item": "M085", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "the :example list (aerators, showerheads, toilet) hangs from install-01, but it exemplifies the devices", "rule": "R4.2"}]}
+{"item": "M086", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "amaze-01 :ARG0 is Jamie, but the cause of Alex's amazement is the poem capturing the essence, not Jamie", "rule": "amaze-01"}, {"severity": "major", "kind": "structure", "what": "the essence node is re-used as op2 of the :temporal coordination with add-02; 'while adding' is only the add-02 clause", "rule": "R14"}, {"severity": "minor", "kind": "non-core relation", "what": "'To Alex's amazement' as :manner of capture-01", "rule": "R4.2"}]}
+{"item": "M087", "verdict": "correct", "errors": []}
+{"item": "M088", "verdict": "correct", "errors": []}
+{"item": "M089", "verdict": "correct", "errors": []}
+{"item": "M090", "verdict": "correct", "errors": []}
+{"item": "M091", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "the date hangs on broadcast-01, but it is the beginning that happened on 1 December 1958", "rule": "R4.2"}]}
+{"item": "M092", "verdict": "correct", "errors": []}
+{"item": "M093", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'especially knowing that ...' as :manner of daunt-01; weak relation", "rule": "R4.2"}]}
+{"item": "M094", "verdict": "major", "errors": [{"severity": "major", "kind": "negation/number/date", "what": "'percussion (4)' written as :quant 4 (four percussions); 4 is a track number, and track lists are encoded inconsistently", "rule": "C30"}]}
+{"item": "M095", "verdict": "correct", "errors": []}
+{"item": "M096", "verdict": "correct", "errors": []}
+{"item": "M097", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "the quoted title 'Empty Room' is not in the graph", "rule": "C20"}, {"severity": "minor", "kind": "extra", "what": "'musician' is invented; the text gives only the instrument", "rule": "R10"}]}
+{"item": "M098", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "'riffing' (comedy improvisation) is riffle-01 (ruffle); riff-01 fits", "rule": "C10"}]}
+{"item": "M099", "verdict": "correct", "errors": []}
+{"item": "M100", "verdict": "correct", "errors": []}

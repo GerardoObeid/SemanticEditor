@@ -1,0 +1,25 @@
+{"item": "L026", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "':temporal throughout' hangs from understand-01 instead of scoping over the prototyping/testing/refining coordination", "rule": "R14"}]}
+{"item": "L027", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'Together' missing", "rule": "X5"}]}
+{"item": "L028", "verdict": "correct", "errors": []}
+{"item": "L029", "verdict": "correct", "errors": []}
+{"item": "L030", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'for the talent show' is missing from the graph", "rule": "R4"}, {"severity": "minor", "kind": "missing", "what": "'best' (degree of suiting) missing", "rule": "C17"}]}
+{"item": "L031", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'naturally' is :manner of start-01 but modifies 'be funny'", "rule": "R14"}]}
+{"item": "L032", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "quant 2500 repeated on both pupil and student, reads as 2500 each", "rule": "C30"}]}
+{"item": "L033", "verdict": "correct", "errors": []}
+{"item": "L034", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'Australian' (state of Australia) dropped", "rule": "C18"}]}
+{"item": "L035", "verdict": "correct", "errors": []}
+{"item": "L036", "verdict": "correct", "errors": []}
+{"item": "L037", "verdict": "correct", "errors": []}
+{"item": "L038", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'Two years later' attached inside the star-01 manner clause instead of the main event", "rule": "R14"}]}
+{"item": "L039", "verdict": "correct", "errors": []}
+{"item": "L040", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'on the stove' written as :instrument, better :place", "rule": "R14"}]}
+{"item": "L041", "verdict": "correct", "errors": []}
+{"item": "L042", "verdict": "correct", "errors": []}
+{"item": "L043", "verdict": "correct", "errors": []}
+{"item": "L044", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "tradition as :ARG0-of provide-01 makes the tradition the provider", "rule": "R4"}]}
+{"item": "L045", "verdict": "correct", "errors": []}
+{"item": "L046", "verdict": "correct", "errors": []}
+{"item": "L047", "verdict": "correct", "errors": []}
+{"item": "L048", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'Here' (place) missing", "rule": "R14"}, {"severity": "minor", "kind": "negation/number/date", "what": "refer-number plural on 'their community' (singular)", "rule": "A10"}]}
+{"item": "L049", "verdict": "correct", "errors": []}
+{"item": "L050", "verdict": "correct", "errors": []}

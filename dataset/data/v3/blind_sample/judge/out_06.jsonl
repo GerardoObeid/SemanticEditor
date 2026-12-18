@@ -1,0 +1,25 @@
+{"item": "J151", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "slide-01 duplicated: appears under motion :mod and again in the temporal clause", "rule": "X-structure"}]}
+{"item": "J152", "verdict": "correct", "errors": []}
+{"item": "J153", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "help-01 ARG0 is 2nd person but the speaker is the helper; happy-01 ARG1 experiencer (speaker) missing", "rule": "happy-01/help-01"}]}
+{"item": "J154", "verdict": "correct", "errors": []}
+{"item": "J155", "verdict": "correct", "errors": []}
+{"item": "J156", "verdict": "correct", "errors": []}
+{"item": "J157", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "strict attached as :mod of the regulate-01 event; 'when it comes to' as temporal come-12", "rule": "non-core"}]}
+{"item": "J158", "verdict": "major", "errors": [{"severity": "major", "kind": "name/entity", "what": "James is not named: person node for 'his'/James lacks :name James", "rule": "named entities"}]}
+{"item": "J159", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "extra :mod our besides :possessor", "rule": "X-dup"}, {"severity": "minor", "kind": "aspect/modal", "what": "compare-01 marked habitual instead of performance", "rule": "A5"}]}
+{"item": "J160", "verdict": "correct", "errors": []}
+{"item": "J161", "verdict": "correct", "errors": []}
+{"item": "J162", "verdict": "correct", "errors": []}
+{"item": "J163", "verdict": "correct", "errors": []}
+{"item": "J164", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'the right thing to do' lacks the do-02 event under the thing", "rule": "structure"}]}
+{"item": "J165", "verdict": "correct", "errors": []}
+{"item": "J166", "verdict": "correct", "errors": []}
+{"item": "J167", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'just as much as' encoded with :extent much/:companion instead of equal degree comparison", "rule": "comparison"}, {"severity": "minor", "kind": "structure", "what": "'lowering part' encoded as :part-of lower-05", "rule": "apposition"}]}
+{"item": "J168", "verdict": "correct", "errors": []}
+{"item": "J169", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "'United States Supreme Court' split as supreme-court :mod country United States", "rule": "named entities"}]}
+{"item": "J170", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "track node has both :mod racetrack and name, duplicating the ARG3 racetrack", "rule": "structure"}]}
+{"item": "J171", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'with 1,718 delegates' attached to trail-01 as :extent; it is Obama who has 1,718 delegates (meaning changes); have-91 misused", "rule": "attachment"}]}
+{"item": "J172", "verdict": "correct", "errors": []}
+{"item": "J173", "verdict": "correct", "errors": []}
+{"item": "J174", "verdict": "minor", "errors": [{"severity": "minor", "kind": "sense/frame", "what": "cause-01 used for 'a major cause for Edwards' (a cause he championed)", "rule": "cause-01"}]}
+{"item": "J175", "verdict": "correct", "errors": []}

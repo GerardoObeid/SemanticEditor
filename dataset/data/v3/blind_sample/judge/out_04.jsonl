@@ -1,0 +1,25 @@
+{"item": "J101", "verdict": "correct", "errors": []}
+{"item": "J102", "verdict": "correct", "errors": []}
+{"item": "J103", "verdict": "correct", "errors": []}
+{"item": "J104", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "method is the thing proposed: should be :ARG1-of propose-01, not :ARG0-of", "rule": "PropBank propose-01"}]}
+{"item": "J105", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'feature' modifier of 'map' missing (feature maps)", "rule": "C-mod"}]}
+{"item": "J106", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "':degree intensifier' for 'as simple as' comparison; 'just' and comparison lost", "rule": "X5"}]}
+{"item": "J107", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "graduate-01 roles swapped: ARG0 should be the person, ARG1 the university", "rule": "PropBank graduate-01"}]}
+{"item": "J108", "verdict": "correct", "errors": []}
+{"item": "J109", "verdict": "correct", "errors": []}
+{"item": "J110", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'by Little Boots' (creator of the song) not linked to the song; artist only possessor of album", "rule": "R-rel"}]}
+{"item": "J111", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'Known for its beautiful settings' modifies the pasture, but know-02 is attached to the species and 'its' = species", "rule": "structure"}]}
+{"item": "J112", "verdict": "correct", "errors": []}
+{"item": "J113", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'ahead of' schedule reduced to :manner schedule + :extent; direction 'ahead' lost", "rule": "R-rel"}]}
+{"item": "J114", "verdict": "correct", "errors": []}
+{"item": "J115", "verdict": "correct", "errors": []}
+{"item": "J116", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "relative clause 'where users share...' attached to discover-01 as :place instead of modifying the subreddit", "rule": "R-rel"}]}
+{"item": "J117", "verdict": "correct", "errors": []}
+{"item": "J118", "verdict": "correct", "errors": []}
+{"item": "J119", "verdict": "correct", "errors": []}
+{"item": "J120", "verdict": "correct", "errors": []}
+{"item": "J121", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "embarrassed-00 invalid: embarrass-01 exists in the inventory", "rule": "C11"}]}
+{"item": "J122", "verdict": "correct", "errors": []}
+{"item": "J123", "verdict": "correct", "errors": []}
+{"item": "J124", "verdict": "correct", "errors": []}
+{"item": "J125", "verdict": "correct", "errors": []}

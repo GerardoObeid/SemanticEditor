@@ -1,0 +1,25 @@
+{"item": "J176", "verdict": "correct", "errors": []}
+{"item": "J177", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "\"language enthusiast\" node not tied to the speaker (no identity/have-role link to s2p); :cause is loose", "rule": "R-structure"}]}
+{"item": "J178", "verdict": "correct", "errors": []}
+{"item": "J179", "verdict": "correct", "errors": []}
+{"item": "J180", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "\"excited\" encoded as excited-00; excite-01 exists (ARG1 excited entity)", "rule": "PropBank excite-01"}, {"severity": "minor", "kind": "non-core relation", "what": "admiring as :manner of wandering; concurrent event better coordinated/temporal", "rule": "A-rel"}]}
+{"item": "J181", "verdict": "correct", "errors": []}
+{"item": "J182", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "baronet title placed in ARG2 (organization slot) of have-org-role-92; titles go in ARG3", "rule": "have-org-role-92"}]}
+{"item": "J183", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "\"located on Thunderbolt Drive\" omitted", "rule": "R-complete"}]}
+{"item": "J184", "verdict": "correct", "errors": []}
+{"item": "J185", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "title \"Families\" given as plain family concept instead of a named entity; dub ARG2 via have-role-91 odd", "rule": "A-name"}]}
+{"item": "J186", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "\"also\" omitted", "rule": "X5"}]}
+{"item": "J187", "verdict": "correct", "errors": []}
+{"item": "J188", "verdict": "correct", "errors": []}
+{"item": "J189", "verdict": "correct", "errors": []}
+{"item": "J190", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "manner \"responsible and orderly\" attached to mean-01 instead of the withdrawal", "rule": "R-attach"}]}
+{"item": "J191", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "\"expressing\" (express-01) event dropped; interest-01 stands in", "rule": "R-complete"}]}
+{"item": "J192", "verdict": "correct", "errors": []}
+{"item": "J193", "verdict": "major", "errors": [{"severity": "major", "kind": "negation/number/date", "what": "\"every day\" encoded as 1 day per 1 week rate and attached to whole coordination (incl. turn-02)", "rule": "A-rate"}, {"severity": "major", "kind": "structure", "what": "\"call or visit\" coordinated with and instead of or", "rule": "R-coord"}]}
+{"item": "J194", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "\"esteem needs\": need concept missing on op3", "rule": "R-complete"}]}
+{"item": "J195", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "\"While ... illustrate\" concessive encoded as :temporal", "rule": "A-rel"}]}
+{"item": "J196", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "\"something makes your body feel unwell\": causer/cause-01 missing; ARG0 of feel is body only", "rule": "R-complete"}, {"severity": "minor", "kind": "name/entity", "what": "\"Dr.\" title omitted", "rule": "A-name"}]}
+{"item": "J197", "verdict": "correct", "errors": []}
+{"item": "J198", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "self-evaluation given invented 2nd-person ARG0; should be reflexive on the model", "rule": "R10"}]}
+{"item": "J199", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "\"where noise is singular\" attached to learn-01 rather than to the systems", "rule": "A-rel"}]}
+{"item": "J200", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "\"numBottles\" mangled into bottle with quant num name \"Bottles\"", "rule": "A-name"}]}

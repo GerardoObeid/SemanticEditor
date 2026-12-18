@@ -1,0 +1,25 @@
+{"item": "K026", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "Title \"Families\" is a work title, encoded as plain common noun family with no name", "rule": "C-names"}]}
+{"item": "K027", "verdict": "correct", "errors": []}
+{"item": "K028", "verdict": "correct", "errors": []}
+{"item": "K029", "verdict": "correct", "errors": []}
+{"item": "K030", "verdict": "correct", "errors": []}
+{"item": "K031", "verdict": "correct", "errors": []}
+{"item": "K032", "verdict": "correct", "errors": []}
+{"item": "K033", "verdict": "correct", "errors": []}
+{"item": "K034", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "companion network on take-01 is odd; network is take's own ARG0", "rule": "PropBank take-01"}]}
+{"item": "K035", "verdict": "correct", "errors": []}
+{"item": "K036", "verdict": "correct", "errors": []}
+{"item": "K037", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "have-role-91 with ARG3 challenge-01 instead of case as the role; case becomes ARG0 of challenge", "rule": "have-role-91"}, {"severity": "minor", "kind": "missing", "what": "citation 547 U.S. 573 omitted", "rule": "R10"}]}
+{"item": "K038", "verdict": "correct", "errors": []}
+{"item": "K039", "verdict": "correct", "errors": []}
+{"item": "K040", "verdict": "correct", "errors": []}
+{"item": "K041", "verdict": "correct", "errors": []}
+{"item": "K042", "verdict": "correct", "errors": []}
+{"item": "K043", "verdict": "correct", "errors": []}
+{"item": "K044", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "manner (responsible and orderly) hangs on mean-01 as :manner and withdrawal is mean's ARG1; the quoted phrase should be ARG1 of mean with withdrawal modifying manner", "rule": "mean-01"}]}
+{"item": "K045", "verdict": "correct", "errors": []}
+{"item": "K046", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'as a language enthusiast' encoded as :cause of bare enthusiast not linked to the speaker (have-role-91)", "rule": "have-role-91"}]}
+{"item": "K047", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "have-degree-91 for 'higher' lacks ARG3 more", "rule": "have-degree-91"}]}
+{"item": "K048", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "PAOCTF alias coded as 'or' of two organizations, head-01 attached only to the first", "rule": "A-alias"}]}
+{"item": "K049", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'where' clause attached to learn-01 as :place instead of to systems", "rule": "structure"}]}
+{"item": "K050", "verdict": "correct", "errors": []}

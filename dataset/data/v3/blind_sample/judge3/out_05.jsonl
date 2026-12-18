@@ -1,0 +1,25 @@
+{"item": "L126", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'their' possessor of 'first Canadian number one' not linked", "rule": "C-POSS"}, {"severity": "minor", "kind": "name/entity", "what": "entity types band/group are not in the C21 list (organization expected)", "rule": "C21"}]}
+{"item": "L127", "verdict": "correct", "errors": []}
+{"item": "L128", "verdict": "correct", "errors": []}
+{"item": "L129", "verdict": "correct", "errors": []}
+{"item": "L130", "verdict": "correct", "errors": []}
+{"item": "L131", "verdict": "correct", "errors": []}
+{"item": "L132", "verdict": "correct", "errors": []}
+{"item": "L133", "verdict": "correct", "errors": []}
+{"item": "L134", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "'were for' (destined for/bought for the company) written as identity-91, equating five things with the company", "rule": "C24"}]}
+{"item": "L135", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "sorry-01 appears twice: inside tell-01 ARG1 (what happened and they were sorry) and as the coordinated clause; the told content is only 'what happened'", "rule": "R14"}, {"severity": "minor", "kind": "negation/number/date", "what": "refer-number plural on the single persons mom and dad", "rule": "A10"}]}
+{"item": "L136", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "56 mph and 93 km/h are one speed in two units; graph conjoins them as two quantities and loses 'per hour'", "rule": "C28"}]}
+{"item": "L137", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "time-01 (measure time taken) used for 'it was time to go home'", "rule": "C10"}]}
+{"item": "L138", "verdict": "correct", "errors": []}
+{"item": "L139", "verdict": "minor", "errors": [{"severity": "minor", "kind": "numbered role", "what": "handle-01 :ARG0 is the model, but the thing designed to handle is the modifications", "rule": "R7"}]}
+{"item": "L140", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'extraction methods' written as methods that extract (ARG0-of extract-01); noun should stay lexical or modifier", "rule": "C33"}]}
+{"item": "L141", "verdict": "correct", "errors": []}
+{"item": "L142", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "effectiveness of policy linked with :part-of instead of possessor/argument", "rule": "C-POSS"}]}
+{"item": "L143", "verdict": "correct", "errors": []}
+{"item": "L144", "verdict": "correct", "errors": []}
+{"item": "L145", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'a variety of instruments' written as an empty thing node with include-91 and :mod variety; instrument with quant would do", "rule": "C34"}]}
+{"item": "L146", "verdict": "correct", "errors": []}
+{"item": "L147", "verdict": "correct", "errors": []}
+{"item": "L148", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "the Identifier (our Circular Object Identifier) is never the ARG0 of analyze/categorize", "rule": "R2"}, {"severity": "major", "kind": "structure", "what": "categorize-01 and use-01 duplicated; analyze-01 has categorize and use under :manner while a second categorize is a coordinated op, with items nodes repeated", "rule": "R14"}]}
+{"item": "L149", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'where' clause attached with :mod (face-01) on sector; should be a relative clause or :place", "rule": "R4"}]}
+{"item": "L150", "verdict": "correct", "errors": []}

@@ -1,0 +1,25 @@
+{"item": "K176", "verdict": "correct", "errors": []}
+{"item": "K177", "verdict": "correct", "errors": []}
+{"item": "K178", "verdict": "correct", "errors": []}
+{"item": "K179", "verdict": "correct", "errors": []}
+{"item": "K180", "verdict": "correct", "errors": []}
+{"item": "K181", "verdict": "correct", "errors": []}
+{"item": "K182", "verdict": "correct", "errors": []}
+{"item": "K183", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "parenthetical actor names Claire Parradine and Nicole Nabout not in graph", "rule": "falta contenido"}]}
+{"item": "K184", "verdict": "correct", "errors": []}
+{"item": "K185", "verdict": "correct", "errors": []}
+{"item": "K186", "verdict": "correct", "errors": []}
+{"item": "K187", "verdict": "correct", "errors": []}
+{"item": "K188", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "reassess/redirect each take only one object; sentence has both verbs over both 'paradigm and efforts' (and SBDD scope)", "rule": "R9"}]}
+{"item": "K189", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'Unlike other Balkan states' hung as :mod other on the achieve event; contrast with the others not expressed (:other-role would be better)", "rule": "4.2"}]}
+{"item": "K190", "verdict": "correct", "errors": []}
+{"item": "K191", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'esteem needs' lost the head 'need' (esteem node with refer-number plural instead of need :mod esteem)", "rule": "C15"}]}
+{"item": "K192", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "CEF (abbreviation of the Canadian Expeditionary Force) written as separate organization under ARG3 unit; the Force is put as :part-of of the battalion instead of the reference point (ARG2); name tokens include parentheses; battalion also :mod unit", "rule": "C20/3.5"}]}
+{"item": "K193", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "relative clause 'which often requires...' attached as :cause of challenge-01; the sentence states no cause relation", "rule": "R4/R14"}, {"severity": "minor", "kind": "missing", "what": "'configuration state functions' loses 'state'; :mod or on base instead of part/example", "rule": "C14"}]}
+{"item": "K194", "verdict": "correct", "errors": []}
+{"item": "K195", "verdict": "correct", "errors": []}
+{"item": "K196", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "extend-02 (offer) used; 'extend the value to RAMs' is extend-01 (ARG1 thing extended, ARG4 end point)", "rule": "PropBank extend-01"}]}
+{"item": "K197", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "target-01 :ARG1 is the harm; the sentence targets the individuals and causes harm to them", "rule": "PropBank target-01"}]}
+{"item": "K198", "verdict": "correct", "errors": []}
+{"item": "K199", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'while' link between trying to make ends meet and raising awareness not expressed (:temporal)", "rule": "R14"}]}
+{"item": "K200", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'a bit of' as :quant bit, not a number or allowed vague quantifier (C30)", "rule": "C30"}]}

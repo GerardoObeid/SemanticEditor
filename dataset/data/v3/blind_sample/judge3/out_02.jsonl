@@ -1,0 +1,25 @@
+{"item": "L051", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "remove-01 is negated (no one) but carries full-affirmative modal-strength", "rule": "A9"}]}
+{"item": "L052", "verdict": "minor", "errors": [{"severity": "minor", "kind": "sense/frame", "what": "'election' left as a lexical concept; it names a process, so elect-01 expected", "rule": "C3"}]}
+{"item": "L053", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "learn-01 :ARG0 lesson; ARG0 is the student, the lesson is the subject (ARG1)", "rule": "PropBank learn-01"}, {"severity": "minor", "kind": "aspect/modal", "what": "imperative 'never underestimate' lacks :mode imperative", "rule": "A7/R8"}]}
+{"item": "L054", "verdict": "correct", "errors": []}
+{"item": "L055", "verdict": "correct", "errors": []}
+{"item": "L056", "verdict": "correct", "errors": []}
+{"item": "L057", "verdict": "correct", "errors": []}
+{"item": "L058", "verdict": "correct", "errors": []}
+{"item": "L059", "verdict": "correct", "errors": []}
+{"item": "L060", "verdict": "correct", "errors": []}
+{"item": "L061", "verdict": "correct", "errors": []}
+{"item": "L062", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'efficacy in mitigating forgetting': mitigate-01 attached as :purpose of demonstrate-01 instead of modifying efficacy", "rule": "R4/4.2"}, {"severity": "minor", "kind": "missing", "what": "'the number of' epochs lost: determine-01 :ARG1 epochs instead of their number", "rule": "C28"}]}
+{"item": "L063", "verdict": "correct", "errors": []}
+{"item": "L064", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "become-01 :ARG1 apparent; apparent is the new state (ARG2), the clause is what changes (ARG1)", "rule": "PropBank become-01"}]}
+{"item": "L065", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "comment-01 written twice (top node and ARG3-of on document), duplicated event", "rule": "N1a/C8"}, {"severity": "major", "kind": "extra", "what": "spurious have-org-role-92 with an invented 3rd person ARG3 node for the epoch clause", "rule": "R10/R16"}]}
+{"item": "L066", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'of a female animal' linked only to the uterus, not the ovaries", "rule": "R4/C-POSS"}]}
+{"item": "L067", "verdict": "correct", "errors": []}
+{"item": "L068", "verdict": "correct", "errors": []}
+{"item": "L069", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "abstract predicate have-91 has aspect performance, should be state", "rule": "A5"}]}
+{"item": "L070", "verdict": "correct", "errors": []}
+{"item": "L071", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'enjoys themselves' reflexive: enjoy-01 has no :ARG1 re-using the subject", "rule": "R6"}]}
+{"item": "L072", "verdict": "correct", "errors": []}
+{"item": "L073", "verdict": "correct", "errors": []}
+{"item": "L074", "verdict": "correct", "errors": []}
+{"item": "L075", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "encourage-02 (promote) used for 'encourage X to do Y'; encourage-01 (impelled action) is the sense", "rule": "C10"}, {"severity": "minor", "kind": "missing", "what": "'between them' dropped from the connection", "rule": "R4"}]}

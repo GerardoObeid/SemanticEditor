@@ -1,0 +1,25 @@
+{"item": "J126", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'against the run' / 'against the pass' missing from both finish-07 clauses; 'worst' lacks 'bad' (most only); year 2006 missing", "rule": "completeness"}]}
+{"item": "J127", "verdict": "correct", "errors": []}
+{"item": "J128", "verdict": "correct", "errors": []}
+{"item": "J129", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "identity-91 equating the movement with the protests is not supported (movement organizes protests)", "rule": "PropBank"}]}
+{"item": "J130", "verdict": "correct", "errors": []}
+{"item": "J131", "verdict": "correct", "errors": []}
+{"item": "J132", "verdict": "correct", "errors": []}
+{"item": "J133", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'strong', 'equation', 'diffusion coefficient', 'local times at different levels' missing; 'more general' and 'stochastic differential' modify the solution, not the equation", "rule": "completeness"}]}
+{"item": "J134", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "dismay-01 hung as :manner of repeat-01; better as an event with the repetition as ARG0", "rule": "other-role"}]}
+{"item": "J135", "verdict": "correct", "errors": []}
+{"item": "J136", "verdict": "correct", "errors": []}
+{"item": "J137", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "CEF duplicated: part-of Canadian Expeditionary Force plus ARG3 unit :mod CEF organization", "rule": "structure"}]}
+{"item": "J138", "verdict": "correct", "errors": []}
+{"item": "J139", "verdict": "correct", "errors": []}
+{"item": "J140", "verdict": "correct", "errors": []}
+{"item": "J141", "verdict": "correct", "errors": []}
+{"item": "J142", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'trading signals' (aggregate ARG2) missing", "rule": "completeness"}, {"severity": "major", "kind": "structure", "what": "aggregate-01 clause attached as :mod of 'method' instead of a clause modifier of outperform-01", "rule": "attachment"}]}
+{"item": "J143", "verdict": "correct", "errors": []}
+{"item": "J144", "verdict": "correct", "errors": []}
+{"item": "J145", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "top :part-of Sue; the top is Tim's (possessor) and Sue is only the recipient", "rule": "show-01"}]}
+{"item": "J146", "verdict": "correct", "errors": []}
+{"item": "J147", "verdict": "correct", "errors": []}
+{"item": "J148", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'or' wrongly joins 'fairy' and 'longhorn'; it should join the names Adelidae and 'fairy longhorn moths'", "rule": "attachment"}]}
+{"item": "J149", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "African Americans rendered as group of country 'Africa'", "rule": "entity"}]}
+{"item": "J150", "verdict": "correct", "errors": []}

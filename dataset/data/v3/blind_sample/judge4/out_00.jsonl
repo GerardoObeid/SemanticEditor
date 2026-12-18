@@ -1,0 +1,25 @@
+{"item": "M001", "verdict": "correct", "errors": []}
+{"item": "M002", "verdict": "correct", "errors": []}
+{"item": "M003", "verdict": "correct", "errors": []}
+{"item": "M004", "verdict": "correct", "errors": []}
+{"item": "M005", "verdict": "correct", "errors": []}
+{"item": "M006", "verdict": "correct", "errors": []}
+{"item": "M007", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'still' (second clause) not in the graph", "rule": "C14"}]}
+{"item": "M008", "verdict": "correct", "errors": []}
+{"item": "M009", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'but' between 'not cross' and 'still deliver' is not written as but-91; both are plain ARG0-of on scenario", "rule": "R14"}]}
+{"item": "M010", "verdict": "correct", "errors": []}
+{"item": "M011", "verdict": "correct", "errors": []}
+{"item": "M012", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'as we delved' is a temporal clause of swell-01 but is nested as ARG0 (cause) of excite-01", "rule": "R14"}]}
+{"item": "M013", "verdict": "minor", "errors": [{"severity": "minor", "kind": "numbered role", "what": "take_away-05 ARG0 is the break_out event instead of the fire; 'part of' the territory is missing", "rule": "R2"}]}
+{"item": "M014", "verdict": "correct", "errors": []}
+{"item": "M015", "verdict": "minor", "errors": [{"severity": "minor", "kind": "numbered role", "what": "hatred is :manner of consume-01; it is the consumer (ARG0)", "rule": "PropBank consume-01"}]}
+{"item": "M016", "verdict": "correct", "errors": []}
+{"item": "M017", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "source text damaged (S2a, should be excluded); graph makes 'total' a modifier of speed and rates the turbines at the speed", "rule": "S2a"}]}
+{"item": "M018", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "':direction toward' node for 'at' is not supported; look-01 ARG1 already marks the target", "rule": "C14"}]}
+{"item": "M019", "verdict": "correct", "errors": []}
+{"item": "M020", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'case of multivariate normal returns' is a :condition whose child is a non-event (return)", "rule": "4.2"}]}
+{"item": "M021", "verdict": "correct", "errors": []}
+{"item": "M022", "verdict": "correct", "errors": []}
+{"item": "M023", "verdict": "correct", "errors": []}
+{"item": "M024", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "'signal-to-clutter-plus-noise' written as a :name on ratio, plus a duplicate ratio :mod ratio; it is a term, not a name", "rule": "C20"}]}
+{"item": "M025", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "frequency is ARG1 (thing operated) of operate-01; the frequency is a manner/extent of operation, and the synchrotrons are the thing that operates", "rule": "R2"}, {"severity": "minor", "kind": "negation/number/date", "what": "refer-number plural on a named entity", "rule": "A10"}]}

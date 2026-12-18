@@ -1,0 +1,25 @@
+{"item": "L101", "verdict": "correct", "errors": []}
+{"item": "L102", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'as of 2024' written as :temporal until", "rule": "4.2"}]}
+{"item": "L103", "verdict": "correct", "errors": []}
+{"item": "L104", "verdict": "correct", "errors": []}
+{"item": "L105", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "end-01 wrongly a :cause of thinking; 'ended up having' is end_up-03 on the collaboration, and 'It' (what got me thinking) is missing", "rule": "C10/R2"}, {"severity": "major", "kind": "sense/frame", "what": "end-01 (cause to stop) used for 'ended up' (end_up-03)", "rule": "C12"}]}
+{"item": "L106", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'but' between similar-to-Spells and activate clauses not written as but-91", "rule": "R14"}]}
+{"item": "L107", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "record-01 event invented for the song title (\"Empty Room\"); no recording is stated", "rule": "C8"}]}
+{"item": "L108", "verdict": "correct", "errors": []}
+{"item": "L109", "verdict": "correct", "errors": []}
+{"item": "L110", "verdict": "correct", "errors": []}
+{"item": "L111", "verdict": "correct", "errors": []}
+{"item": "L112", "verdict": "correct", "errors": []}
+{"item": "L113", "verdict": "correct", "errors": []}
+{"item": "L114", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'with Triple-A Durham' as :affectee (team of the batter, ARG4/companion)", "rule": "4.2"}]}
+{"item": "L115", "verdict": "correct", "errors": []}
+{"item": "L116", "verdict": "correct", "errors": []}
+{"item": "L117", "verdict": "correct", "errors": []}
+{"item": "L118", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "rope as :companion; it is the equipment (play-01 ARG2 / instrument)", "rule": "play-01"}]}
+{"item": "L119", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'your ... hat' has no :possessor link to the 2nd person", "rule": "C-POSS"}]}
+{"item": "L120", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'for a specific encryption scheme' as :purpose with an entity (benefactive ARG3 fits)", "rule": "choose-01"}]}
+{"item": "L121", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "grow-01 (increase) for 'grew up'; roleset grow_up-04 exists", "rule": "C10/C12"}]}
+{"item": "L122", "verdict": "correct", "errors": []}
+{"item": "L123", "verdict": "correct", "errors": []}
+{"item": "L124", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "'you ... both' is plural, graph has singular and omits 'both'", "rule": "A10"}]}
+{"item": "L125", "verdict": "correct", "errors": []}

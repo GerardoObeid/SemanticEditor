@@ -1,0 +1,25 @@
+{"item": "J076", "verdict": "correct", "errors": []}
+{"item": "J077", "verdict": "correct", "errors": []}
+{"item": "J078", "verdict": "correct", "errors": []}
+{"item": "J079", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'There' (place) missing", "rule": "X5"}, {"severity": "minor", "kind": "non-core relation", "what": "'thus allowing' is result, graph uses :purpose", "rule": "relations"}]}
+{"item": "J080", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "clause 'when they started the paper' missing", "rule": "clauses"}, {"severity": "major", "kind": "structure", "what": "'so low that they were down to...' consequence rendered as plain and", "rule": "structure"}]}
+{"item": "J081", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "carry_out-03 (with the date) attached to warrant; 'which' refers to the execution", "rule": "attachment"}]}
+{"item": "J082", "verdict": "correct", "errors": []}
+{"item": "J083", "verdict": "correct", "errors": []}
+{"item": "J084", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "press-01 :ARG2 for 'questions about X'; :topic expected", "rule": "relations"}]}
+{"item": "J085", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "non-restrictive 'which often requires' attached as :cause", "rule": "relations"}]}
+{"item": "J086", "verdict": "correct", "errors": []}
+{"item": "J087", "verdict": "correct", "errors": []}
+{"item": "J088", "verdict": "correct", "errors": []}
+{"item": "J089", "verdict": "correct", "errors": []}
+{"item": "J090", "verdict": "correct", "errors": []}
+{"item": "J091", "verdict": "correct", "errors": []}
+{"item": "J092", "verdict": "correct", "errors": []}
+{"item": "J093", "verdict": "correct", "errors": []}
+{"item": "J094", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "two-valued :part-of drift; 'motion with two-valued drift' misrepresented", "rule": "relations"}]}
+{"item": "J095", "verdict": "correct", "errors": []}
+{"item": "J096", "verdict": "correct", "errors": []}
+{"item": "J097", "verdict": "correct", "errors": []}
+{"item": "J098", "verdict": "correct", "errors": []}
+{"item": "J099", "verdict": "correct", "errors": []}
+{"item": "J100", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'dynamic' missing; 'dynamic and responsive' should be the predication of surroundings under make-02 ARG1", "rule": "make-02"}]}

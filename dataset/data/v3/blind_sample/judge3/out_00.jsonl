@@ -1,0 +1,25 @@
+{"item": "L001", "verdict": "correct", "errors": []}
+{"item": "L002", "verdict": "correct", "errors": []}
+{"item": "L003", "verdict": "correct", "errors": []}
+{"item": "L004", "verdict": "correct", "errors": []}
+{"item": "L005", "verdict": "correct", "errors": []}
+{"item": "L006", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'together' not represented", "rule": "X5/R13"}]}
+{"item": "L007", "verdict": "correct", "errors": []}
+{"item": "L008", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "'they' written as a 'dumbbell' node the sentence does not mention; should be a pronoun thing/person node", "rule": "A10/C16/R10"}]}
+{"item": "L009", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "'distance' (Euclidean distance) given distance-01 'cause distance between'; it is a measure noun, not that event", "rule": "C3/C10"}]}
+{"item": "L010", "verdict": "correct", "errors": []}
+{"item": "L011", "verdict": "correct", "errors": []}
+{"item": "L012", "verdict": "correct", "errors": []}
+{"item": "L013", "verdict": "correct", "errors": []}
+{"item": "L014", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "ISAE 3000 is a standard, typed organization", "rule": "C21"}]}
+{"item": "L015", "verdict": "correct", "errors": []}
+{"item": "L016", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "quant many put on all the externalities, but 'many of which' is a subset of them", "rule": "R4"}]}
+{"item": "L017", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "'using' used as a concept; the event should be use-01 with the tools as ARG1", "rule": "C9"}]}
+{"item": "L018", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'seems to have been edited' has no seem-01 event (only partial-affirmative modal)", "rule": "v1.4 seem-01"}]}
+{"item": "L019", "verdict": "correct", "errors": []}
+{"item": "L020", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'the same' response not expressed", "rule": "C14"}]}
+{"item": "L021", "verdict": "correct", "errors": []}
+{"item": "L022", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'This was the start' copular clause reduced to :mod this on start-01", "rule": "C24"}, {"severity": "minor", "kind": "name/entity", "what": "Yo-Yo Contest typed organization; it is an event", "rule": "C21"}]}
+{"item": "L023", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "the name 'Knot' is missing; name-01 has no ARG2/name and have-91 wrapper is unsupported", "rule": "R2/C20"}]}
+{"item": "L024", "verdict": "correct", "errors": []}
+{"item": "L025", "verdict": "correct", "errors": []}

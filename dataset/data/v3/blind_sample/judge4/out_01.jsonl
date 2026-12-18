@@ -1,0 +1,25 @@
+{"item": "M026", "verdict": "correct", "errors": []}
+{"item": "M027", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "use-01 :ARG0 is the showing man (s16p); the users in 'showed them how to use' are 'them' (s16p2), control subject", "rule": "R7"}]}
+{"item": "M028", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'heavy ion beams' hung as :mod of effect, so the effect is modified by a beam; 'especially for heavy ion beams' is a beneficiary/scope, not a modifier of effect", "rule": "R2"}, {"severity": "major", "kind": "extra", "what": "'Among them' written as :place (among :op1 person): 'them' are therapies/methods, not persons, and 'among' is not a place concept (include-91 fits)", "rule": "C16/C21"}, {"severity": "minor", "kind": "missing", "what": "'its' (therapy) not linked to localize-01 (ARG0 missing)", "rule": "C-POSS"}]}
+{"item": "M029", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'reinforcement learning' lost; MARL stuffed as lexical concept 'marl' under network", "rule": "C15"}, {"severity": "minor", "kind": "non-core relation", "what": "comparison 'as compared to baseline heuristics' written with :other-role", "rule": "4.2"}]}
+{"item": "M030", "verdict": "correct", "errors": []}
+{"item": "M031", "verdict": "correct", "errors": []}
+{"item": "M032", "verdict": "correct", "errors": []}
+{"item": "M033", "verdict": "correct", "errors": []}
+{"item": "M034", "verdict": "correct", "errors": []}
+{"item": "M035", "verdict": "correct", "errors": []}
+{"item": "M036", "verdict": "correct", "errors": []}
+{"item": "M037", "verdict": "correct", "errors": []}
+{"item": "M038", "verdict": "correct", "errors": []}
+{"item": "M039", "verdict": "correct", "errors": []}
+{"item": "M040", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'why' (cause asked in the embedded question) has no node; no :cause", "rule": "A-NOUNK"}]}
+{"item": "M041", "verdict": "correct", "errors": []}
+{"item": "M042", "verdict": "correct", "errors": []}
+{"item": "M043", "verdict": "correct", "errors": []}
+{"item": "M044", "verdict": "correct", "errors": []}
+{"item": "M045", "verdict": "correct", "errors": []}
+{"item": "M046", "verdict": "correct", "errors": []}
+{"item": "M047", "verdict": "correct", "errors": []}
+{"item": "M048", "verdict": "correct", "errors": []}
+{"item": "M049", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'though she is not' built as :concession (but-91 (send-01 duplicated) (identity-91 :polarity -)); concession should be the (negated) event directly, send-01 is duplicated and the negation lands on identity with 'Cindy Sr' instead of on the sending", "rule": "R14"}, {"severity": "minor", "kind": "aspect/modal", "what": "content of think-01 (Gina is sending letters) marked full-affirmative although it is Ian's belief", "rule": "X3"}]}
+{"item": "M050", "verdict": "correct", "errors": []}

@@ -1,0 +1,25 @@
+{"item": "K101", "verdict": "correct", "errors": []}
+{"item": "K102", "verdict": "correct", "errors": []}
+{"item": "K103", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'something makes your body feel unwell': causer 'something' / make-02 missing; graph says the body feels unwell by itself", "rule": "PropBank/X"}]}
+{"item": "K104", "verdict": "correct", "errors": []}
+{"item": "K105", "verdict": "correct", "errors": []}
+{"item": "K106", "verdict": "correct", "errors": []}
+{"item": "K107", "verdict": "correct", "errors": []}
+{"item": "K108", "verdict": "correct", "errors": []}
+{"item": "K109", "verdict": "correct", "errors": []}
+{"item": "K110", "verdict": "correct", "errors": []}
+{"item": "K111", "verdict": "correct", "errors": []}
+{"item": "K112", "verdict": "correct", "errors": []}
+{"item": "K113", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'so low that they were down to...' consequence link lost; two clauses just conjoined with 'and'", "rule": ""}]}
+{"item": "K114", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "'1st Baronet' put in have-org-role-92 :ARG2 (organisation slot) instead of :ARG3 title", "rule": "C32"}]}
+{"item": "K115", "verdict": "correct", "errors": []}
+{"item": "K116", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": ":cause for the participial 'not being a source of moral hazard' is not supported", "rule": ""}]}
+{"item": "K117", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "'very' (the very books) kept as :degree intensifier node", "rule": "X5"}]}
+{"item": "K118", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "quant 2500 sits on 'back' instead of on seats; plastic seats attached to the back, not to the steel stand", "rule": ""}]}
+{"item": "K119", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "slide-01 duplicated (as :mod of motion and again under :temporal)", "rule": ""}, {"severity": "minor", "kind": "non-core relation", "what": "heel is :place of strike-01; should be :instrument", "rule": ""}]}
+{"item": "K120", "verdict": "correct", "errors": []}
+{"item": "K121", "verdict": "correct", "errors": []}
+{"item": "K122", "verdict": "major", "errors": [{"severity": "major", "kind": "negation/number/date", "what": "'one third' and 'two thirds' reduced to :quant 1 and :quant 2", "rule": ""}]}
+{"item": "K123", "verdict": "correct", "errors": []}
+{"item": "K124", "verdict": "correct", "errors": []}
+{"item": "K125", "verdict": "correct", "errors": []}

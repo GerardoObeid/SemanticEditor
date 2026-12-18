@@ -1,0 +1,25 @@
+{"item": "K001", "verdict": "correct", "errors": []}
+{"item": "K002", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "relative clause 'in which' written as excitation :ARG1-of have-91 with minimize-01 as possessum; maintain-01 hung by invalid :condition-of from excitation, with a second :condition", "rule": "C23/R4/4.2"}]}
+{"item": "K003", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "have-org-role-92 for advisor has ARG2 = Haman himself; the king is missing as organization/reference", "rule": "C32/3.5"}, {"severity": "major", "kind": "extra", "what": "Mordechai's leader role gets ARG2 kingdom possessed by Haman, unsupported", "rule": "R2/C32"}]}
+{"item": "K004", "verdict": "correct", "errors": []}
+{"item": "K005", "verdict": "minor", "errors": [{"severity": "minor", "kind": "sense/frame", "what": "marriage-00 though marry-01 exists (event nominal takes verb frame)", "rule": "C3/C11"}]}
+{"item": "K006", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "'our' also kept as :mod (our) besides :possessor", "rule": "C-POSS"}]}
+{"item": "K007", "verdict": "correct", "errors": []}
+{"item": "K008", "verdict": "correct", "errors": []}
+{"item": "K009", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'feature' of 'feature maps' missing; 'different-scale' fused as one concept", "rule": "C12"}]}
+{"item": "K010", "verdict": "correct", "errors": []}
+{"item": "K011", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "title name drops 'the' inside 'to the Ball Game'", "rule": "C20"}]}
+{"item": "K012", "verdict": "correct", "errors": []}
+{"item": "K013", "verdict": "correct", "errors": []}
+{"item": "K014", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "embarrassed-00 although embarrass-01 exists (participle keeps its frame, ARG1 experiencer)", "rule": "C11/C14"}]}
+{"item": "K015", "verdict": "correct", "errors": []}
+{"item": "K016", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'ahead of schedule' split into :manner schedule + :extent 8 months; best a degree/temporal offset of schedule", "rule": "4.2"}]}
+{"item": "K017", "verdict": "correct", "errors": []}
+{"item": "K018", "verdict": "correct", "errors": []}
+{"item": "K019", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "commit-01: maintain-01 is ARG1 and 'you' ARG0; should be ARG1 you, ARG2 maintaining", "rule": "PropBank commit-01"}]}
+{"item": "K020", "verdict": "correct", "errors": []}
+{"item": "K021", "verdict": "correct", "errors": []}
+{"item": "K022", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "'authority-organization' is an invented concept", "rule": "C15/C21"}]}
+{"item": "K023", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'There' (place) not in graph", "rule": "4.2 :place"}]}
+{"item": "K024", "verdict": "correct", "errors": []}
+{"item": "K025", "verdict": "correct", "errors": []}

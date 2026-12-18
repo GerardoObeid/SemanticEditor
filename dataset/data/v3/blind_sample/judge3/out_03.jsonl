@@ -1,0 +1,25 @@
+{"item": "L076", "verdict": "correct", "errors": []}
+{"item": "L077", "verdict": "correct", "errors": []}
+{"item": "L078", "verdict": "correct", "errors": []}
+{"item": "L079", "verdict": "minor", "errors": [{"severity": "minor", "kind": "other", "what": "2nd-person person node has refer-person but no refer-number", "rule": "A10"}]}
+{"item": "L080", "verdict": "correct", "errors": []}
+{"item": "L081", "verdict": "correct", "errors": []}
+{"item": "L082", "verdict": "correct", "errors": []}
+{"item": "L083", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'hairless or nearly so' attached as :companion have-mod-91 of the first predicate; the alternative 'or nearly so' (nearly hairless) is lost and companion changes the meaning", "rule": "R9 / C31"}]}
+{"item": "L084", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": ":temporal 'in his first at bat' hangs from home-run instead of the hit-01 event", "rule": "4.2 :temporal"}]}
+{"item": "L085", "verdict": "correct", "errors": []}
+{"item": "L086", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "embedded yes/no question (asked if ...) lacks :mode interrogative on speak-01", "rule": "Amendment 2026-11-24/11-29"}]}
+{"item": "L087", "verdict": "correct", "errors": []}
+{"item": "L088", "verdict": "correct", "errors": []}
+{"item": "L089", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'excessive' modifies phytoplankton instead of the growth (excessive growth)", "rule": "4.2 :mod"}]}
+{"item": "L090", "verdict": "correct", "errors": []}
+{"item": "L091", "verdict": "correct", "errors": []}
+{"item": "L092", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "object coordination split into two give-01 events; second give-01 has no recipient and 'in a bag' scope is narrowed", "rule": "R9"}]}
+{"item": "L093", "verdict": "minor", "errors": [{"severity": "minor", "kind": "other", "what": ":quant (more :op1 some) is not an allowed quant form; 'quantity' concept for 30240 inconsistent with 'thing' for 19", "rule": "C30 / C28"}]}
+{"item": "L094", "verdict": "correct", "errors": []}
+{"item": "L095", "verdict": "correct", "errors": []}
+{"item": "L096", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "serve-01 and remind-01 (single past event) marked habitual", "rule": "A5"}]}
+{"item": "L097", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "embedded wh-question (how much ...) lacks :mode interrogative", "rule": "Amendment 2026-11-24"}, {"severity": "minor", "kind": "extra", "what": "hedge 'even' written as :mod instead of kept out of graph", "rule": "X5"}]}
+{"item": "L098", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "censor-01 :ARG1 Iran makes Iran the censored entity; Iran is the censor (ARG0)", "rule": "censor-01 / R2"}]}
+{"item": "L099", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "sign-01 (affix a signature, ARG1 document) used for signing a player; sign-02 (enter into agreement) fits", "rule": "C10"}]}
+{"item": "L100", "verdict": "correct", "errors": []}

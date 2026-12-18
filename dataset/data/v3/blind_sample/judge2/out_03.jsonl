@@ -1,0 +1,25 @@
+{"item": "K076", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "website as ARG0 of outline-01 for 'where policy is outlined' (location, agentless passive); should be a place relation", "rule": "R3/R10"}]}
+{"item": "K077", "verdict": "correct", "errors": []}
+{"item": "K078", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'not only X but also Y' is additive, written but-91 instead of and", "rule": "R14"}, {"severity": "minor", "kind": "negation/number/date", "what": "refer-number plural on named persons Steegmans/Boonen", "rule": "A10"}, {"severity": "minor", "kind": "name/entity", "what": "named team has no closed-list type (team with :name; sports-organization)", "rule": "C20/C21"}]}
+{"item": "K079", "verdict": "correct", "errors": []}
+{"item": "K080", "verdict": "correct", "errors": []}
+{"item": "K081", "verdict": "correct", "errors": []}
+{"item": "K082", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'the right thing to do' lacks the do-02 event; 'thing :mod right' only", "rule": "C1"}, {"severity": "major", "kind": "extra", "what": "do-02 :ARG1 is an invented 3rd plural thing node instead of re-entering the thing", "rule": "R10/R16"}]}
+{"item": "K083", "verdict": "correct", "errors": []}
+{"item": "K084", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "'that' written as a concept; should be generic thing with refer attributes", "rule": "C16"}]}
+{"item": "K085", "verdict": "correct", "errors": []}
+{"item": "K086", "verdict": "correct", "errors": []}
+{"item": "K087", "verdict": "minor", "errors": [{"severity": "minor", "kind": "extra", "what": "duplicate racetrack node (track :mod racetrack and ARG3 racetrack); 'intermediate' sits on the track instead of the category", "rule": "C20/C25"}, {"severity": "minor", "kind": "name/entity", "what": "named speedway typed 'track' not in closed list (sports-facility)", "rule": "C21"}]}
+{"item": "K088", "verdict": "correct", "errors": []}
+{"item": "K089", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "relative clause 'where users share' hangs from discover-01 as :place instead of from the subreddit", "rule": "R4/R14"}]}
+{"item": "K090", "verdict": "correct", "errors": []}
+{"item": "K091", "verdict": "correct", "errors": []}
+{"item": "K092", "verdict": "correct", "errors": []}
+{"item": "K093", "verdict": "correct", "errors": []}
+{"item": "K094", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'highly efficient' lacks :degree intensifier", "rule": "A12/C17"}]}
+{"item": "K095", "verdict": "correct", "errors": []}
+{"item": "K096", "verdict": "correct", "errors": []}
+{"item": "K097", "verdict": "correct", "errors": []}
+{"item": "K098", "verdict": "correct", "errors": []}
+{"item": "K099", "verdict": "correct", "errors": []}
+{"item": "K100", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "criticize-01 complement of prohibit should be full-negative, is full-affirmative", "rule": "X3"}]}

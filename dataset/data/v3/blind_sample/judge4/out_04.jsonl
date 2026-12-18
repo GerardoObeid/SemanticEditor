@@ -1,0 +1,25 @@
+{"item": "M101", "verdict": "correct", "errors": []}
+{"item": "M102", "verdict": "correct", "errors": []}
+{"item": "M103", "verdict": "correct", "errors": []}
+{"item": "M104", "verdict": "correct", "errors": []}
+{"item": "M105", "verdict": "correct", "errors": []}
+{"item": "M106", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "refer-number plural on 'power' (singular) and missing on 'particle'; '5.49 MeV' written as :quant/:unit on the particle node instead of an energy quantity", "rule": "A10 / C28"}, {"severity": "minor", "kind": "non-core relation", "what": "'power of particles' written as :mod particle instead of :possessor/:part-of", "rule": "C25"}]}
+{"item": "M107", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'To make matters worse' attached as :purpose of the sourcing, which says the ingredients were sourced in order to make matters worse", "rule": "R14"}, {"severity": "minor", "kind": "missing", "what": "comparative 'worse' reduced to 'bad' (no have-degree-91)", "rule": "C14"}]}
+{"item": "M108", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "name 'Republic of the Congo' written without 'the' (op: Republic, of, Congo)", "rule": "C20"}]}
+{"item": "M109", "verdict": "correct", "errors": []}
+{"item": "M110", "verdict": "correct", "errors": []}
+{"item": "M111", "verdict": "correct", "errors": []}
+{"item": "M112", "verdict": "correct", "errors": []}
+{"item": "M113", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "refer-number plural on 'area' (singular 'a ... area')", "rule": "A10"}, {"severity": "minor", "kind": "non-core relation", "what": "hedge 'at worst' written as :mod worst on the area", "rule": "X5"}, {"severity": "minor", "kind": "sense/frame", "what": "'was in a gray area' as have-mod-91 with area as ARG2 property; have-place-91 fits better", "rule": "C24"}]}
+{"item": "M114", "verdict": "correct", "errors": []}
+{"item": "M115", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "wh-word 'where' not represented: have-place-91 has no ARG2 place node", "rule": "A-NOUNK (a)"}, {"severity": "minor", "kind": "extra", "what": "quant 'several' on 'the years' is not in the text", "rule": "C8"}]}
+{"item": "M116", "verdict": "correct", "errors": []}
+{"item": "M117", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'each entry' loses the quantifier each", "rule": "C30"}, {"severity": "minor", "kind": "missing", "what": "'first ... followed by' ordering of the two steps not expressed", "rule": "R14"}]}
+{"item": "M118", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "give-01 lacks ARG2 recipient 'her' (give her a nest egg)", "rule": "give-01 ARG2"}]}
+{"item": "M119", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "invented 2nd-person 'you' node as ARG0 of select-01 and succeed-01; the sentence expresses no agent", "rule": "R10 / R16"}]}
+{"item": "M120", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "frequency (rate :mod full-affirmative) is an invented node with a modal value used as a concept; nothing in the text supports it", "rule": "A1 / R12"}]}
+{"item": "M121", "verdict": "correct", "errors": []}
+{"item": "M122", "verdict": "correct", "errors": []}
+{"item": "M123", "verdict": "correct", "errors": []}
+{"item": "M124", "verdict": "correct", "errors": []}
+{"item": "M125", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "bare concept 'follow' with :op1 and an invented 'thing' node; 'as follows' has the frame follow-04, and should fill structure-01 :ARG2", "rule": "C9 / C10"}]}

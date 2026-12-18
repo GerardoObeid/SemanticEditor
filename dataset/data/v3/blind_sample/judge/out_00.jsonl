@@ -1,0 +1,25 @@
+{"item": "J001", "verdict": "correct", "errors": []}
+{"item": "J002", "verdict": "correct", "errors": []}
+{"item": "J003", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "capture-01 of 'long-term deviations' under have-degree-91 ARG4 is not in the text; the comparison is short-term deviations rather than long-term equilibrium, which is already given by :other-role", "rule": "C31/other-role"}]}
+{"item": "J004", "verdict": "correct", "errors": []}
+{"item": "J005", "verdict": "correct", "errors": []}
+{"item": "J006", "verdict": "correct", "errors": []}
+{"item": "J007", "verdict": "correct", "errors": []}
+{"item": "J008", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "excitation ARG1-of have-91 with minimize-01 as ARG2 ('excitation has minimization') is wrong; minimize and maintain are not coordinated as the relative clause 'in which ... and ...' states; the agent of minimize/maintain is missing", "rule": "C24/3.5"}]}
+{"item": "J009", "verdict": "correct", "errors": []}
+{"item": "J010", "verdict": "correct", "errors": []}
+{"item": "J011", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "refer-number plural on each single person node (Steegmans, Boonen) is wrong; the plural belongs to the coordination", "rule": "refer-number"}]}
+{"item": "J012", "verdict": "correct", "errors": []}
+{"item": "J013", "verdict": "correct", "errors": []}
+{"item": "J014", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'men and women' reduced to 'man' with plural: 'women' is missing; 'brave' also missing", "rule": "C31"}]}
+{"item": "J015", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "':polarity -' / full-negative on the 'rather than' alternative; rather than is not a negator", "rule": "A9/instead-of note"}]}
+{"item": "J016", "verdict": "correct", "errors": []}
+{"item": "J017", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'reassess and redirect' is split between paradigm and efforts; both verbs scope over 'the existing paradigm and efforts'", "rule": "S3"}]}
+{"item": "J018", "verdict": "correct", "errors": []}
+{"item": "J019", "verdict": "correct", "errors": []}
+{"item": "J020", "verdict": "correct", "errors": []}
+{"item": "J021", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "the 'i.e.' apposition (estimated binding affinities of the candidates they generate: generate/estimate events, candidates, affinities) is missing from the graph", "rule": "C-completeness"}]}
+{"item": "J022", "verdict": "correct", "errors": []}
+{"item": "J023", "verdict": "correct", "errors": []}
+{"item": "J024", "verdict": "correct", "errors": []}
+{"item": "J025", "verdict": "major", "errors": [{"severity": "major", "kind": "negation/number/date", "what": "quant 2 / quant 1 placed on the acquit-01 / convict-01 events and re-entrant s4p2 contradicts quant 3; :companion is a wrong relation for 'with two acquittals and one conviction'", "rule": "number"}]}

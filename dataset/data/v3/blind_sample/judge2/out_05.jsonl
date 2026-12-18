@@ -1,0 +1,25 @@
+{"item": "K126", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "mode interrogative on 'let's see' (hortative, not a question)", "rule": "A-MODE"}]}
+{"item": "K127", "verdict": "correct", "errors": []}
+{"item": "K128", "verdict": "correct", "errors": []}
+{"item": "K129", "verdict": "correct", "errors": []}
+{"item": "K130", "verdict": "correct", "errors": []}
+{"item": "K131", "verdict": "correct", "errors": []}
+{"item": "K132", "verdict": "correct", "errors": []}
+{"item": "K133", "verdict": "correct", "errors": []}
+{"item": "K134", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'worst-ranked' lost: rank-01 :ARG2 most does not express worst, contrast with top-ranked is lost", "rule": "C-DEGREE"}, {"severity": "minor", "kind": "missing", "what": "'2006' of 'The 2006 Vikings' missing", "rule": "C27"}]}
+{"item": "K135", "verdict": "correct", "errors": []}
+{"item": "K136", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "redundant nested issue/identity-91/issue for 'two issues by Renato Guedes'", "rule": "C23"}]}
+{"item": "K137", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "'rather than' written as polarity - on second clause instead of lexical/:other-role treatment (v1.4 instead-of)", "rule": "A9"}]}
+{"item": "K138", "verdict": "correct", "errors": []}
+{"item": "K139", "verdict": "correct", "errors": []}
+{"item": "K140", "verdict": "correct", "errors": []}
+{"item": "K141", "verdict": "correct", "errors": []}
+{"item": "K142", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "cause-01 :ARG0 Edwards: 'cause' is a movement/cause for Edwards, not Edwards causing the initiative; roles misrepresent meaning", "rule": "cause-01"}]}
+{"item": "K143", "verdict": "correct", "errors": []}
+{"item": "K144", "verdict": "correct", "errors": []}
+{"item": "K145", "verdict": "correct", "errors": []}
+{"item": "K146", "verdict": "correct", "errors": []}
+{"item": "K147", "verdict": "correct", "errors": []}
+{"item": "K148", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "'which was to be carried out' attaches the date to the warrant; the relative clause refers to the execution", "rule": "R4"}]}
+{"item": "K149", "verdict": "correct", "errors": []}
+{"item": "K150", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "helper is :refer-person 2nd; the speaker (1st) is happy and helps; happy-01 :ARG1 experiencer missing", "rule": "happy-01/help-01"}]}

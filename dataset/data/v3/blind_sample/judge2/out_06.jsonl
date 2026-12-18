@@ -1,0 +1,25 @@
+{"item": "K151", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "create-01 and read-01 not coordinated; placed as ARG1 and ARG2 (instrument) of implement-01", "rule": "R9/R1"}]}
+{"item": "K152", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "':place diagram' hangs from strip instead of from region", "rule": "4.2"}]}
+{"item": "K153", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'in the previous work' written as :temporal, should be :place", "rule": "4.2"}]}
+{"item": "K154", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "mate-01 (pair, join) used; animal mating is mate-02 (copulate)", "rule": "C10"}]}
+{"item": "K155", "verdict": "correct", "errors": []}
+{"item": "K156", "verdict": "correct", "errors": []}
+{"item": "K157", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'adopting' not an event: replaced by approach-02 with ARG1 perturbation; adopt-01 missing; also two-valued :part-of drift odd", "rule": "C10/C8"}]}
+{"item": "K158", "verdict": "correct", "errors": []}
+{"item": "K159", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'Adelidae or fairy longhorn moths' (alternative names) written as :mod or(fairy, longhorn); should coordinate the two names", "rule": "R9"}]}
+{"item": "K160", "verdict": "correct", "errors": []}
+{"item": "K161", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'making ...' result clause as :cause of incorporate (reverses direction)", "rule": "R14"}]}
+{"item": "K162", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "set_limit-00 invented multiword lemma-00 although set-02 exists; should split (C12)", "rule": "C11/C12"}]}
+{"item": "K163", "verdict": "correct", "errors": []}
+{"item": "K164", "verdict": "correct", "errors": []}
+{"item": "K165", "verdict": "correct", "errors": []}
+{"item": "K166", "verdict": "correct", "errors": []}
+{"item": "K167", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'While' contrast written as :temporal, R14 gives contrast-91", "rule": "R14"}]}
+{"item": "K168", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'after which ... will require' hung on impose-01 as :temporal with after op2 require; should be require :temporal after deadline", "rule": "R4/4.2"}]}
+{"item": "K169", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "'Thunderbolt Drive' missing; generic 'location' node invented", "rule": "C20"}]}
+{"item": "K170", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "inquire-01 is ARG1 of call-02 (ARG1 is entity summoned); inquiring should be manner/co-event of call and visit", "rule": "R2"}, {"severity": "major", "kind": "negation/number/date", "what": "frequency 'every day' written as 1 day per 1 week and attached to the top and incl. turn clause", "rule": "4.2"}]}
+{"item": "K171", "verdict": "minor", "errors": [{"severity": "minor", "kind": "name/entity", "what": "'thing :quant 0' means zero things; singular written on thing", "rule": "A10/C30"}]}
+{"item": "K172", "verdict": "correct", "errors": []}
+{"item": "K173", "verdict": "major", "errors": [{"severity": "major", "kind": "extra", "what": "top has :part-of Sue; the top is Tim's (possessor), not part of Sue", "rule": "R2"}]}
+{"item": "K174", "verdict": "correct", "errors": []}
+{"item": "K175", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "let-01 ARG0 is the speaker; 'let me tell you' the allower is the addressee (and imperative missing)", "rule": "R2"}, {"severity": "minor", "kind": "aspect/modal", "what": "'as simple as' degree is equal, not intensifier", "rule": "A12"}]}

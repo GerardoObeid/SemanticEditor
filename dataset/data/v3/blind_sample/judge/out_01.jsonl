@@ -1,0 +1,25 @@
+{"item": "J026", "verdict": "correct", "errors": []}
+{"item": "J027", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "negated clause attached as :cause of 'systemic'; coordination/contrast fits better", "rule": "relations"}]}
+{"item": "J028", "verdict": "correct", "errors": []}
+{"item": "J029", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'In this case' omitted", "rule": "X5"}, {"severity": "minor", "kind": "other", "what": "'controller' is :mod on input but :part-of on output; inconsistent", "rule": "consistency"}]}
+{"item": "J030", "verdict": "correct", "errors": []}
+{"item": "J031", "verdict": "correct", "errors": []}
+{"item": "J032", "verdict": "correct", "errors": []}
+{"item": "J033", "verdict": "correct", "errors": []}
+{"item": "J034", "verdict": "correct", "errors": []}
+{"item": "J035", "verdict": "correct", "errors": []}
+{"item": "J036", "verdict": "correct", "errors": []}
+{"item": "J037", "verdict": "major", "errors": [{"severity": "major", "kind": "negation/number/date", "what": "quant 2500 on 'back straight' instead of its seats (4500 is on room)", "rule": "numbers"}]}
+{"item": "J038", "verdict": "correct", "errors": []}
+{"item": "J039", "verdict": "correct", "errors": []}
+{"item": "J040", "verdict": "correct", "errors": []}
+{"item": "J041", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "Mordechai's have-org-role-92 ARG2 is a 'kingdom' possessed by Haman, a made-up node; Haman's role is self-referential; the king/Jewish org is not properly expressed", "rule": "have-org-role-92"}]}
+{"item": "J042", "verdict": "major", "errors": [{"severity": "major", "kind": "negation/number/date", "what": "'one third'/'two thirds' encoded as quant 1 and 2 (should be fractions)", "rule": "numbers"}]}
+{"item": "J043", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "'minimal pay' attached as :mod of 'week'; duplicated work-01 as :purpose of week; meaning changed", "rule": "attachment"}]}
+{"item": "J044", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "create-01 :ARG0 is the play event instead of the instruments; play event duplicated as :temporal", "rule": "create-01 ARG0"}]}
+{"item": "J045", "verdict": "correct", "errors": []}
+{"item": "J046", "verdict": "correct", "errors": []}
+{"item": "J047", "verdict": "correct", "errors": []}
+{"item": "J048", "verdict": "correct", "errors": []}
+{"item": "J049", "verdict": "correct", "errors": []}
+{"item": "J050", "verdict": "correct", "errors": []}

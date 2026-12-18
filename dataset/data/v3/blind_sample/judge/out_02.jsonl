@@ -1,0 +1,25 @@
+{"item": "J051", "verdict": "correct", "errors": []}
+{"item": "J052", "verdict": "correct", "errors": []}
+{"item": "J053", "verdict": "minor", "errors": [{"severity": "minor", "kind": "aspect/modal", "what": "'let's see' marked :mode interrogative; it is a hortative, not a question", "rule": "A7"}]}
+{"item": "J054", "verdict": "correct", "errors": []}
+{"item": "J055", "verdict": "minor", "errors": [{"severity": "minor", "kind": "negation/number/date", "what": "'my research' reuses the 1st plural node of 'our'; 'my' is 1st singular", "rule": "A10"}]}
+{"item": "J056", "verdict": "correct", "errors": []}
+{"item": "J057", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "create-01 as ARG1 and read-01 as ARG2 (instrument) of implement-01; creating and reading should be coordinated (and) under ARG1", "rule": "PropBank implement-01"}]}
+{"item": "J058", "verdict": "correct", "errors": []}
+{"item": "J059", "verdict": "correct", "errors": []}
+{"item": "J060", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'unlike other Balkan states' encoded as :mod other with :op1 state on the achieve event; contrast relation not expressed", "rule": "C-relations"}]}
+{"item": "J061", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'in the previous work' as :temporal on work; should be place/medium, not a time", "rule": "relations table"}]}
+{"item": "J062", "verdict": "correct", "errors": []}
+{"item": "J063", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'weeks of coding and testing' is a duration of the activities but is written as :quant of the 'after' node (weeks after)", "rule": "relations table"}]}
+{"item": "J064", "verdict": "correct", "errors": []}
+{"item": "J065", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "comparative 'higher' written without :ARG3 more on have-degree-91", "rule": "C24/have-degree-91"}]}
+{"item": "J066", "verdict": "correct", "errors": []}
+{"item": "J067", "verdict": "correct", "errors": []}
+{"item": "J068", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'cover' in 'cover art' is missing", "rule": "C-mod"}, {"severity": "minor", "kind": "structure", "what": "'two issues by Renato Guedes' built as issue identity-91 issue, a redundant duplicate node", "rule": "C8"}]}
+{"item": "J069", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "target-01 :ARG1 is the harm-01 event instead of the individuals; the individuals are the target, harm is caused (and), and the exclusion manner hangs on target", "rule": "PropBank target-01"}]}
+{"item": "J070", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "'significant' dropped: only 'diagnostically' remains as :mod of structures", "rule": "C13/C14"}]}
+{"item": "J071", "verdict": "major", "errors": [{"severity": "major", "kind": "numbered role", "what": "train-01: the model is put as ARG1 (skill) and the judgments as ARG2 (trainee); roles swapped (model = trainee ARG2, judgments = ARG1)", "rule": "PropBank train-01"}, {"severity": "minor", "kind": "aspect/modal", "what": "embedded yes/no question 'whether sycophancy increases' lacks :mode interrogative", "rule": "Embedded questions"}, {"severity": "minor", "kind": "extra", "what": "preference model written as model :mod preference :mod model (extra circular 'model' node)", "rule": "C15"}]}
+{"item": "J072", "verdict": "minor", "errors": [{"severity": "minor", "kind": "missing", "what": "superlative 'most' of 'most commonly' lost; only degree intensifier", "rule": "C17"}]}
+{"item": "J073", "verdict": "major", "errors": [{"severity": "major", "kind": "missing", "what": "actors in parentheses (Claire Parradine, Nicole Nabout) are not in the graph", "rule": "participant omitted"}]}
+{"item": "J074", "verdict": "correct", "errors": []}
+{"item": "J075", "verdict": "correct", "errors": []}

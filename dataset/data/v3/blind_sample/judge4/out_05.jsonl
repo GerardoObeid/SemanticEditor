@@ -1,0 +1,25 @@
+{"item": "M126", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "relative clause 'which may cause stress and harm the plant' attached as :cause of avoid-01 instead of modifying the fluctuations; cause-01 duplicates stress-02/harm-01 (both with ARG0 fluctuate-01) and loops back to the fluctuation", "rule": "R4, R14, N1a"}]}
+{"item": "M127", "verdict": "correct", "errors": []}
+{"item": "M128", "verdict": "correct", "errors": []}
+{"item": "M129", "verdict": "correct", "errors": []}
+{"item": "M130", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'with a thesis titled ...' attached as :manner of earn-01; not the best relation", "rule": "4.2"}, {"severity": "minor", "kind": "name/entity", "what": "concept \"master's\" with apostrophe for 'master's degree' (should be master)", "rule": "N6, C15"}]}
+{"item": "M131", "verdict": "correct", "errors": []}
+{"item": "M132", "verdict": "correct", "errors": []}
+{"item": "M133", "verdict": "correct", "errors": []}
+{"item": "M134", "verdict": "correct", "errors": []}
+{"item": "M135", "verdict": "correct", "errors": []}
+{"item": "M136", "verdict": "minor", "errors": [{"severity": "minor", "kind": "numbered role", "what": "'by strangulation' written as :ARG0 (killer) of kill-01; it is a means (:manner / ARG2 instrument), not the killer", "rule": "R14, kill-01"}]}
+{"item": "M137", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "list of the jellyfish's movements, colors, origins attached as :manner of fascinate-01; it elaborates the stimulus", "rule": "4.2"}, {"severity": "minor", "kind": "sense/frame", "what": "participle 'mesmerizing' written as lexical :mod instead of mesmerize-01 frame", "rule": "C14"}]}
+{"item": "M138", "verdict": "correct", "errors": []}
+{"item": "M139", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'movies for his customers' written as movie :possessor customer (ownership); the customers are beneficiaries (:affectee)", "rule": "4.2, C-POSS"}]}
+{"item": "M140", "verdict": "minor", "errors": [{"severity": "minor", "kind": "non-core relation", "what": "'with both hands' written as :manner of release-01; better :instrument", "rule": "4.2"}]}
+{"item": "M141", "verdict": "correct", "errors": []}
+{"item": "M142", "verdict": "correct", "errors": []}
+{"item": "M143", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "plaque buildup as build-02 (grow) with plaque as ARG1 (substrate); inventory has build_up-05 and plaque is the thing growing", "rule": "C9, C10"}, {"severity": "minor", "kind": "structure", "what": "'while flossing maintains...' flattened into a plain 3-way and; contrast not expressed (contrast-91)", "rule": "R14"}]}
+{"item": "M144", "verdict": "major", "errors": [{"severity": "major", "kind": "sense/frame", "what": "'relationships built on trust' uses build-02 (grow) with relationship as ARG0-of; should be build-01 with the relationship as ARG1 (thing built) and trust etc. as ARG2 material", "rule": "C9, C10, R4"}]}
+{"item": "M145", "verdict": "minor", "errors": [{"severity": "minor", "kind": "structure", "what": "need-01 is repeated for the first two infinitives but 'flee the country' has no need-01 above it", "rule": "R14"}, {"severity": "minor", "kind": "non-core relation", "what": "'from the hideout' written as :place; better :source", "rule": "4.2"}]}
+{"item": "M146", "verdict": "correct", "errors": []}
+{"item": "M147", "verdict": "major", "errors": [{"severity": "major", "kind": "structure", "what": "participial clause 'requiring patience and persistence until mastery' attached as :concession; it is an elaboration, not a concession (the concession is the omitted 'Still/even')", "rule": "R14"}]}
+{"item": "M148", "verdict": "correct", "errors": []}
+{"item": "M149", "verdict": "minor", "errors": [{"severity": "minor", "kind": "sense/frame", "what": "participle 'applied' is a lexical :mod; C14 keeps participles as frame (apply-02 :ARG1-of)", "rule": "C14"}]}
+{"item": "M150", "verdict": "correct", "errors": []}

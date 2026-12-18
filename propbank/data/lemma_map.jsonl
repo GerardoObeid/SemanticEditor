@@ -1746,6 +1746,13 @@
 {"lemma": "cheaper", "frames": ["cheap-02"]}
 {"lemma": "cheat", "frames": ["cheat-01", "cheat-02", "cheat-03"]}
 {"lemma": "cheating", "frames": ["cheat-01", "cheat-02", "cheat-03"]}
+{"lemma": "check", "frames": ["check-01", "check-03", "check-07", "check-08", "check_in-02", "check_out-09"]}
+{"lemma": "check_in", "frames": ["check_in-02", "check_in-04"]}
+{"lemma": "check_out", "frames": ["check_out-05", "check_out-09"]}
+{"lemma": "check_up", "frames": ["check_up-06"]}
+{"lemma": "checkin", "frames": ["check_in-02"]}
+{"lemma": "checking", "frames": ["check-01", "check-03", "check-07", "check_in-02", "check_out-09"]}
+{"lemma": "checkout", "frames": ["check_out-09"]}
 {"lemma": "cheep", "frames": ["cheep-01"]}
 {"lemma": "cheer", "frames": ["cheer-01", "cheer-02"]}
 {"lemma": "cheer_on", "frames": ["cheer_on-04"]}
@@ -10062,6 +10069,7 @@
 {"lemma": "remuneration", "frames": ["remunerate-01"]}
 {"lemma": "rename", "frames": ["rename-01"]}
 {"lemma": "renationalize", "frames": ["renationalize-01"]}
+{"lemma": "rend", "frames": ["rend-01"]}
 {"lemma": "render", "frames": ["render-01", "render-02", "render-03"]}
 {"lemma": "rendering", "frames": ["render-01", "render-02", "render-03"]}
 {"lemma": "rendezvous", "frames": ["rendezvous-01"]}

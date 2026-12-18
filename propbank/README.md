@@ -30,3 +30,15 @@ macOS: faiss and torch in one process segfault unless faiss is imported first (s
 ## Notes
 - Our first design (retrieval loss and hybrid retrieval inside the old BiLAD trainer) is not in the current parser; we now use the index only as a review aid.
 - If we change the file names in `data/`, the consumers above break, so we keep them.
+
+## 2026-12-14: 10 rolesets added (check, rend)
+`frames/check.xml` and `frames/rend.xml` are malformed in the upstream repository (check.xml line 304: an
+`<arg>` closed by `</rel>`; rend.xml line 38: an unquoted `src` attribute), and `extract_frames.py` skips any
+file that does not parse, without a warning. Comparing the repository's file list (GitHub API) with
+`frames.jsonl` gave 81 candidate files; downloaded and parsed, only these two were really missing. After
+repairing the two lines in a copy, their 10 rolesets (check-01/03/07/08, check_in-02/04, check_out-05/09,
+check_up-06, rend-01) were APPENDED to `frames.jsonl` (11,208 lines; the existing rows keep their order),
+added to `lemma_map.jsonl`, and their vectors appended to `frames.faiss` (same strategy `full`; re-embedding an
+existing row gives the stored vector, cosine 1.0). A full re-extraction should repair or report malformed
+files instead of skipping them. Not changed: `umr_curated/data/inventory.jsonl` (the trainers' inventory),
+which also has no `check`. The frozen v2 data has 12 `check-00` nodes that the gate now reports.

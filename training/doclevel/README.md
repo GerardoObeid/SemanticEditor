@@ -25,5 +25,5 @@ Output folder: `metrics.json` (config, epochs, dev, test), `predictions.jsonl` (
 field), `adapter/`, `keep_tokens.json`, `ckpt/state.pt`. To continue a run that stopped, we use `--resume
 <earlier output folder>` (or run the same command again: `<out>/ckpt` is used when it exists).
 We cannot resume checkpoints written by the old `train_doclevel.py`, because they use other key names.
-We score the predictions with `python evaluation/eval_baselines.py --data trainsets/doclevel --pred
+We score the predictions with `venv/bin/python -m evaluation.scoring.eval_baselines --data trainsets/doclevel --pred
 <out>/predictions.jsonl --set test`.

@@ -6,8 +6,11 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "pnpm --filter @semproj/mock-idp start & pnpm parser & pnpm --filter @semproj/api dev & pnpm --filter @semproj/web dev & wait",
+    "dev": "bash tools/dev.sh",
     "parser": "cd .. && exec venv/bin/python -m uvicorn app:app --app-dir serving/parser --host 127.0.0.1 --port 8101 --workers 1",
+    "logs": "bash tools/logs.sh",
+    "dev:tabs": "bash tools/dev-tabs.sh",
+    "dev:stop": "lsof -ti tcp:8101,8102,8103 | xargs -r kill; sleep 2; lsof -ti tcp:8101,8102,8103 | xargs -r kill -9; true",
     "parser:stop": "lsof -ti tcp:8101 | xargs -r kill",
     "dev:api": "pnpm --filter @semproj/api dev",
     "dev:web": "pnpm --filter @semproj/web dev",

@@ -8,7 +8,7 @@ First pass of the v2 dataset on 102 documents of `dataset/corpus/raw.jsonl` that
 | `dropped_pieces.jsonl` | the 269 pieces we did not keep and why: titles, headings, list items, one-word fragments |
 | `parsed.jsonl` | the parser's output, one row per sentence in the order of `sentences.jsonl`: `doc_id`, `sent_id`, `set` = `new102`, `text`, `graph` (`null` when no valid graph came out) |
 
-How we parsed. The current sentence adapter (`models/sentence_parser/adapter`, the 2026-12-05 run), greedy decoding, full output vocabulary, with `sentence_parser.predict` through `training/kaggle/notebooks/parse.ipynb` on Kaggle (60-65 minutes; it used one of the two T4s). The parser tokenises its own input, so `text` keeps the original spelling ("don't", not "do n't").
+How we parsed. The current sentence adapter (`models/sentence_parser/adapter`, the 2026-12-05 run), greedy decoding, full output vocabulary, with `sentence_parser.predict` through `training/kaggle/notebooks/parse.ipynb` on Kaggle (60-65 minutes; it used one of the two T4s). The parser reads the sentence as written, so `text` keeps the original spelling ("don't", not "do n't"); only the word tokens used for alignments are split afterwards.
 
 What the first pass looks like (counted from `parsed.jsonl`; the gate is `dataset/code/gate/check.py`):
 - 2,040 of 2,055 sentences came out as a valid graph; 15 did not (`graph` is `null`).

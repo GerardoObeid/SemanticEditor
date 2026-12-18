@@ -1,0 +1,32 @@
+[
+ {
+  "sent_id": "d0118-s24",
+  "var": "s24e",
+  "old": [
+   0,
+   0
+  ],
+  "new": [
+   1,
+   2
+  ],
+  "rule": "AL5",
+  "note": "Make sure",
+  "why": "unknown sentence"
+ },
+ {
+  "sent_id": "d0112-s015",
+  "var": "s15t2",
+  "old": [
+   0,
+   0
+  ],
+  "new": [
+   7,
+   7
+  ],
+  "rule": "AL4",
+  "note": "two (two subfamilies is quant)",
+  "why": "unknown variable"
+ }
+]

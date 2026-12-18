@@ -1,0 +1,3773 @@
+[
+ {
+  "corrections": [
+   {
+    "sent_id": "d0295-s001",
+    "var": "s1h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     4,
+     4
+    ],
+    "rule": "AL9",
+    "note": "copula be"
+   },
+   {
+    "sent_id": "d0295-s003",
+    "var": "s3p",
+    "old": [
+     27,
+     27
+    ],
+    "new": [
+     2,
+     2
+    ],
+    "rule": "AL7",
+    "note": "introducing you"
+   },
+   {
+    "sent_id": "d0295-s003",
+    "var": "s3h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     34,
+     34
+    ],
+    "rule": "AL9",
+    "note": "copula is"
+   },
+   {
+    "sent_id": "d0295-s004",
+    "var": "s4a",
+    "old": [
+     26,
+     26
+    ],
+    "new": [
+     27,
+     29
+    ],
+    "rule": "AL10",
+    "note": "as well as"
+   },
+   {
+    "sent_id": "d0295-s004",
+    "var": "s4p2",
+    "old": [
+     34,
+     34
+    ],
+    "new": [
+     17,
+     17
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0295-s005",
+    "var": "s5a",
+    "old": [
+     14,
+     14
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL10",
+    "note": "nor"
+   },
+   {
+    "sent_id": "d0295-s005",
+    "var": "s5f",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     17,
+     17
+    ],
+    "rule": "AL4",
+    "note": "unfollow"
+   },
+   {
+    "sent_id": "d0295-s007",
+    "var": "s7p",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     3,
+     3
+    ],
+    "rule": "AL7",
+    "note": "let's = us"
+   },
+   {
+    "sent_id": "d0295-s009",
+    "var": "s9i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     4,
+     4
+    ],
+    "rule": "AL9",
+    "note": "copula is"
+   },
+   {
+    "sent_id": "d0295-s009",
+    "var": "s9o",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     2,
+     2
+    ],
+    "rule": "AL4",
+    "note": "first"
+   },
+   {
+    "sent_id": "d0295-s010",
+    "var": "s10l2",
+    "old": [
+     9,
+     9
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL4",
+    "note": "word lettermark; name node keeps 'f"
+   },
+   {
+    "sent_id": "d0295-s011",
+    "var": "s11l",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     2
+    ],
+    "rule": "AL5",
+    "note": "Sign in"
+   },
+   {
+    "sent_id": "d0295-s012",
+    "var": "s12p",
+    "old": [
+     17,
+     17
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0295-s013",
+    "var": "s13a",
+    "old": [
+     2,
+     2
+    ],
+    "new": [
+     10,
+     11
+    ],
+    "rule": "AL10",
+    "note": "along with"
+   },
+   {
+    "sent_id": "d0295-s013",
+    "var": "s13l",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     15,
+     16
+    ],
+    "rule": "AL5",
+    "note": "sign in"
+   },
+   {
+    "sent_id": "d0295-s016",
+    "var": "s16t2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     3,
+     3
+    ],
+    "rule": "AL7",
+    "note": "it"
+   },
+   {
+    "sent_id": "d0295-s020",
+    "var": "s20h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL9",
+    "note": "with"
+   },
+   {
+    "sent_id": "d0295-s022",
+    "var": "s22h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL9",
+    "note": "copula be"
+   },
+   {
+    "sent_id": "d0295-s023",
+    "var": "s23a",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0295-s023",
+    "var": "s23p",
+    "old": [
+     18,
+     18
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0295-s028",
+    "var": "s28t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     11
+    ],
+    "rule": "AL8",
+    "note": "a few minutes"
+   },
+   {
+    "sent_id": "d0295-s028",
+    "var": "s28a",
+    "old": [
+     3,
+     3
+    ],
+    "new": [
+     0,
+     0
+    ],
+    "rule": "AL12",
+    "note": "comma belongs to After-clause; only a dash joins"
+   },
+   {
+    "sent_id": "d0295-s030",
+    "var": "s30t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7",
+    "note": "It"
+   },
+   {
+    "sent_id": "d0295-s031",
+    "var": "s31r",
+    "old": [
+     6,
+     6
+    ],
+    "new": [
+     12,
+     13
+    ],
+    "rule": "AL15",
+    "note": "do so = rejoin"
+   },
+   {
+    "sent_id": "d0295-s031",
+    "var": "s31r2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0295-s031",
+    "var": "s31g",
+    "old": [
+     17,
+     17
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL15",
+    "note": "object of rejoin"
+   },
+   {
+    "sent_id": "d0295-s032",
+    "var": "s32b2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL4",
+    "note": "previously"
+   },
+   {
+    "sent_id": "d0295-s033",
+    "var": "s33a2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL4",
+    "note": "ability"
+   },
+   {
+    "sent_id": "d0295-s036",
+    "var": "s36t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     8,
+     9
+    ],
+    "rule": "AL8",
+    "note": "30 days"
+   },
+   {
+    "sent_id": "d0295-s036",
+    "var": "s36p2",
+    "old": [
+     18,
+     18
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL7",
+    "note": "first appears as possessor of feed"
+   }
+  ],
+  "graph_issues": [
+   {
+    "sent_id": "d0295-s031",
+    "note": "Top-level rejoin-01 (via 'do so') and the condition's rejoin-01 duplicate the same event; spans assigned per AL15 but graph may be redundant."
+   },
+   {
+    "sent_id": "d0295-s010",
+    "note": "lettermark and its name 'f share no span after the lettermark change; name keeps 'f per request not to touch names."
+   },
+   {
+    "sent_id": "d0295-s003",
+    "note": "person node first appears as implicit ARG0 of stop-01 inside the purpose clause, not at the subject of decide."
+   }
+  ]
+ },
+ {
+  "corrections": [
+   {
+    "sent_id": "d0177-s001",
+    "var": "s1c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     2,
+     2
+    ],
+    "rule": "AL4",
+    "note": "Syrian = country"
+   },
+   {
+    "sent_id": "d0177-s001",
+    "var": "s1n",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     2,
+     2
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s003",
+    "var": "s3t2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     6,
+     7
+    ],
+    "rule": "AL8",
+    "note": "two weeks"
+   },
+   {
+    "sent_id": "d0177-s003",
+    "var": "s3c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL4",
+    "note": "Lebanese"
+   },
+   {
+    "sent_id": "d0177-s003",
+    "var": "s3n2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4o",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     5,
+     6
+    ],
+    "rule": "AL5",
+    "note": "took place"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4d",
+    "old": [
+     8,
+     17
+    ],
+    "new": [
+     8,
+     11
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4e",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     13,
+     13
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4e2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL9",
+    "note": "equivalent"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4m",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     17,
+     18
+    ],
+    "rule": "AL8",
+    "note": "1000 kg"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4a2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL4",
+    "note": "around"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4h",
+    "old": [
+     29,
+     29
+    ],
+    "new": [
+     29,
+     32
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4n3",
+    "old": [
+     29,
+     29
+    ],
+    "new": [
+     29,
+     32
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4c2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     35,
+     35
+    ],
+    "rule": "AL4",
+    "note": "Lebanese"
+   },
+   {
+    "sent_id": "d0177-s004",
+    "var": "s4n5",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     35,
+     35
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s005",
+    "var": "s5c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL4",
+    "note": "Syrian"
+   },
+   {
+    "sent_id": "d0177-s005",
+    "var": "s5n",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s005",
+    "var": "s5i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL9",
+    "note": "copula was"
+   },
+   {
+    "sent_id": "d0177-s006",
+    "var": "s6c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL4",
+    "note": "Syrian"
+   },
+   {
+    "sent_id": "d0177-s006",
+    "var": "s6n",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s006",
+    "var": "s6p3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL4",
+    "note": "national"
+   },
+   {
+    "sent_id": "d0177-s006",
+    "var": "s6t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL7",
+    "note": "it"
+   },
+   {
+    "sent_id": "d0177-s006",
+    "var": "s6e",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     4,
+     5
+    ],
+    "rule": "AL5",
+    "note": "there is"
+   },
+   {
+    "sent_id": "d0177-s006",
+    "var": "s6a",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL10",
+    "note": "and, not comma"
+   },
+   {
+    "sent_id": "d0177-s007",
+    "var": "s7a",
+    "old": [
+     15,
+     15
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0177-s007",
+    "var": "s7a2",
+    "old": [
+     11,
+     11
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL10",
+    "note": "after"
+   },
+   {
+    "sent_id": "d0177-s007",
+    "var": "s7a3",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL4",
+    "note": "afternoon"
+   },
+   {
+    "sent_id": "d0177-s007",
+    "var": "s7t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL4",
+    "note": "this = today"
+   },
+   {
+    "sent_id": "d0177-s009",
+    "var": "s9c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL4",
+    "note": "Lebanese"
+   },
+   {
+    "sent_id": "d0177-s009",
+    "var": "s9n3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s009",
+    "var": "s9o",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     22,
+     25
+    ],
+    "rule": "AL6",
+    "note": "U . N ."
+   },
+   {
+    "sent_id": "d0177-s009",
+    "var": "s9n5",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     22,
+     25
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s011",
+    "var": "s11d",
+    "old": [
+     6,
+     16
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0177-s011",
+    "var": "s11d2",
+    "old": [
+     6,
+     16
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0177-s011",
+    "var": "s11j",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL4",
+    "note": "joined"
+   },
+   {
+    "sent_id": "d0177-s011",
+    "var": "s11c2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0177-s012",
+    "var": "s12p",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL4",
+    "note": "out = published"
+   },
+   {
+    "sent_id": "d0177-s013",
+    "var": "s13c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL4",
+    "note": "Syrian"
+   },
+   {
+    "sent_id": "d0177-s013",
+    "var": "s13n3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0177-s015",
+    "var": "s15o",
+    "old": [
+     25,
+     25
+    ],
+    "new": [
+     13,
+     13
+    ],
+    "rule": "AL15",
+    "note": "others introduced at protect"
+   },
+   {
+    "sent_id": "d0177-s015",
+    "var": "s15a4",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     23,
+     23
+    ],
+    "rule": "AL4",
+    "note": "action"
+   },
+   {
+    "sent_id": "d0105-s001",
+    "var": "s1e",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     6,
+     7
+    ],
+    "rule": "AL5",
+    "note": "there was"
+   },
+   {
+    "sent_id": "d0105-s001",
+    "var": "s1h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL9",
+    "note": "copula"
+   },
+   {
+    "sent_id": "d0105-s002",
+    "var": "s2p",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0105-s004",
+    "var": "s4f",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL4",
+    "note": "afraid"
+   },
+   {
+    "sent_id": "d0105-s006",
+    "var": "s6p",
+    "old": [
+     14,
+     14
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0105-s008",
+    "var": "s8p",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0105-s008",
+    "var": "s8f2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL4",
+    "note": "cornfield shared with corn"
+   },
+   {
+    "sent_id": "d0105-s009",
+    "var": "s9f2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL4",
+    "note": "cornfield shared with corn"
+   },
+   {
+    "sent_id": "d0105-s009",
+    "var": "s9e",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     17
+    ],
+    "rule": "AL5",
+    "note": "come out"
+   },
+   {
+    "sent_id": "d0105-s010",
+    "var": "s10p",
+    "old": [
+     17,
+     17
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0105-s010",
+    "var": "s10s",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL4",
+    "note": "From = since"
+   },
+   {
+    "sent_id": "d0105-s010",
+    "var": "s10d",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     10
+    ],
+    "rule": "AL5",
+    "note": "every day"
+   },
+   {
+    "sent_id": "d0105-s010",
+    "var": "s10a",
+    "old": [
+     4,
+     4
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL10"
+   }
+  ],
+  "graph_issues": [
+   {
+    "sent_id": "d0177-s006",
+    "note": "s6p3 (the Syrian national) is given :mod s6c, the country node reused as a modifier of a person; also s6p has no word of its own."
+   },
+   {
+    "sent_id": "d0105-s004",
+    "note": "s4f fear-01 has :degree intensifier but also :temporal make-19 for 'as he made his way'; fine, but 'so' is only an attribute."
+   },
+   {
+    "sent_id": "d0177-s011",
+    "note": "s11p has refer-person 3rd but the graph reuses it as ARG0 of join-04; fine. Both date-entity nodes are separate years, no issue."
+   }
+  ]
+ },
+ {
+  "corrections": [
+   {
+    "sent_id": "d0020-s002",
+    "var": "s2p3",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     15,
+     15
+    ],
+    "rule": "AL4",
+    "note": "people, not all"
+   },
+   {
+    "sent_id": "d0020-s003",
+    "var": "s3p",
+    "old": [
+     9,
+     9
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0020-s003",
+    "var": "s3p2",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     12,
+     13
+    ],
+    "rule": "AL7",
+    "note": "each other"
+   },
+   {
+    "sent_id": "d0020-s005",
+    "var": "s5t2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL7",
+    "note": "it"
+   },
+   {
+    "sent_id": "d0020-s005",
+    "var": "s5h2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL14",
+    "note": "birdhouses matches house"
+   },
+   {
+    "sent_id": "d0020-s005",
+    "var": "s5b2",
+    "old": [
+     16,
+     16
+    ],
+    "new": [
+     0,
+     0
+    ],
+    "rule": "AL14"
+   },
+   {
+    "sent_id": "d0020-s007",
+    "var": "s7e2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     15,
+     15
+    ],
+    "rule": "AL4",
+    "note": "eating"
+   },
+   {
+    "sent_id": "d0020-s008",
+    "var": "s8t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL4",
+    "note": "things"
+   },
+   {
+    "sent_id": "d0020-s009",
+    "var": "s9p",
+    "old": [
+     9,
+     9
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0020-s009",
+    "var": "s9t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL12",
+    "note": "what is a word"
+   },
+   {
+    "sent_id": "d0020-s010",
+    "var": "s10t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     4,
+     4
+    ],
+    "rule": "AL4",
+    "note": "something"
+   },
+   {
+    "sent_id": "d0020-s012",
+    "var": "s12a",
+    "old": [
+     6,
+     6
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL10",
+    "note": "school and community"
+   },
+   {
+    "sent_id": "d0020-s012",
+    "var": "s12a2",
+    "old": [
+     8,
+     8
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL10",
+    "note": "preparation and collaboration"
+   },
+   {
+    "sent_id": "d0020-s013",
+    "var": "s13p",
+    "old": [
+     18,
+     18
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0020-s013",
+    "var": "s13l",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL4",
+    "note": "beloved"
+   },
+   {
+    "sent_id": "d0020-s013",
+    "var": "s13a",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL10",
+    "note": "parents and teachers"
+   },
+   {
+    "sent_id": "d0020-s014",
+    "var": "s14a2",
+    "old": [
+     4,
+     4
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL10",
+    "note": "sad and scary"
+   },
+   {
+    "sent_id": "d0020-s014",
+    "var": "s14h2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL9",
+    "note": "copula was"
+   },
+   {
+    "sent_id": "d0020-s014",
+    "var": "s14p2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     15,
+     15
+    ],
+    "rule": "AL4",
+    "note": "everyone"
+   },
+   {
+    "sent_id": "d0020-s015",
+    "var": "s15p",
+    "old": [
+     32,
+     32
+    ],
+    "new": [
+     26,
+     26
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0020-s015",
+    "var": "s15b2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     23,
+     23
+    ],
+    "rule": "AL4",
+    "note": "broken"
+   },
+   {
+    "sent_id": "d0020-s015",
+    "var": "s15c",
+    "old": [
+     4,
+     4
+    ],
+    "new": [
+     4,
+     5
+    ],
+    "rule": "AL5",
+    "note": "comes to"
+   },
+   {
+    "sent_id": "d0320-s001",
+    "var": "s1d",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     18,
+     18
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0320-s001",
+    "var": "s1p2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     15,
+     15
+    ],
+    "rule": "AL4",
+    "note": "pre-dawn"
+   },
+   {
+    "sent_id": "d0320-s003",
+    "var": "s3c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL4",
+    "note": "Spanish"
+   },
+   {
+    "sent_id": "d0320-s003",
+    "var": "s3n",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0320-s003",
+    "var": "s3c2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL4",
+    "note": "French"
+   },
+   {
+    "sent_id": "d0320-s003",
+    "var": "s3n2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0320-s004",
+    "var": "s4g",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL4",
+    "note": "Guards"
+   },
+   {
+    "sent_id": "d0320-s005",
+    "var": "s5c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL4",
+    "note": "Spanish"
+   },
+   {
+    "sent_id": "d0320-s005",
+    "var": "s5n",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0320-s005",
+    "var": "s5a",
+    "old": [
+     9,
+     9
+    ],
+    "new": [
+     15,
+     15
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0320-s005",
+    "var": "s5c2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL4",
+    "note": "Spanish"
+   },
+   {
+    "sent_id": "d0320-s005",
+    "var": "s5n4",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0320-s007",
+    "var": "s7c",
+    "old": [
+     10,
+     10
+    ],
+    "new": [
+     25,
+     25
+    ],
+    "rule": "AL15",
+    "note": "French"
+   },
+   {
+    "sent_id": "d0320-s007",
+    "var": "s7n",
+    "old": [
+     10,
+     10
+    ],
+    "new": [
+     25,
+     25
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0320-s007",
+    "var": "s7c3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL15",
+    "note": "France"
+   },
+   {
+    "sent_id": "d0320-s007",
+    "var": "s7n3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0320-s007",
+    "var": "s7t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7",
+    "note": "It"
+   },
+   {
+    "sent_id": "d0320-s007",
+    "var": "s7a3",
+    "old": [
+     19,
+     19
+    ],
+    "new": [
+     0,
+     0
+    ],
+    "rule": "AL12",
+    "note": "reentrant and, no word; comma is not its list"
+   },
+   {
+    "sent_id": "d0320-s007",
+    "var": "s7a4",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     4,
+     5
+    ],
+    "rule": "AL5",
+    "note": "once again"
+   },
+   {
+    "sent_id": "d0320-s008",
+    "var": "s8d",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL4",
+    "note": "deaths"
+   },
+   {
+    "sent_id": "d0320-s008",
+    "var": "s8p",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     13,
+     13
+    ],
+    "rule": "AL4",
+    "note": "people, not the quantity"
+   },
+   {
+    "sent_id": "d0320-s008",
+    "var": "s8r",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     24,
+     25
+    ],
+    "rule": "AL8",
+    "note": "the 1960s"
+   },
+   {
+    "sent_id": "d0320-s008",
+    "var": "s8d2",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     0,
+     0
+    ],
+    "rule": "AL14"
+   },
+   {
+    "sent_id": "d0320-s008",
+    "var": "s8d3",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     0,
+     0
+    ],
+    "rule": "AL14"
+   },
+   {
+    "sent_id": "d0320-s009",
+    "var": "s9d",
+    "old": [
+     14,
+     23
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0320-s009",
+    "var": "s9r",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL4",
+    "note": "rising"
+   },
+   {
+    "sent_id": "d0320-s009",
+    "var": "s9d2",
+    "old": [
+     14,
+     23
+    ],
+    "new": [
+     23,
+     23
+    ],
+    "rule": "AL8"
+   }
+  ],
+  "graph_issues": [
+   {
+    "sent_id": "d0320-s004",
+    "note": "organization/name 'Spanish Civil Guards' (14-16) includes Guards, which is also the guard role node (s4g); both cannot own token 16. Name op3 'Guards' duplicates the role."
+   },
+   {
+    "sent_id": "d0320-s008",
+    "note": "range with two date-entities (1960, 1969) for a single token '1960s'; only the range can carry the span."
+   },
+   {
+    "sent_id": "d0320-s005",
+    "note": "have-degree-91 and its 'more' node have no separate word ('-er' in weaker/stronger goes to weak/strong), so left 0-0."
+   },
+   {
+    "sent_id": "d0020-s001",
+    "note": "s1l2 (second 'local') has no token of its own; 'local' 18 is shared with s1l, left 0-0."
+   }
+  ]
+ },
+ {
+  "corrections": [
+   {
+    "sent_id": "d0213-s001",
+    "var": "s1h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     3,
+     3
+    ],
+    "rule": "AL9",
+    "note": "copula"
+   },
+   {
+    "sent_id": "d0213-s002",
+    "var": "s2i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL9",
+    "note": "including"
+   },
+   {
+    "sent_id": "d0213-s002",
+    "var": "s2a2",
+    "old": [
+     11,
+     11
+    ],
+    "new": [
+     37,
+     37
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0213-s002",
+    "var": "s2a4",
+    "old": [
+     27,
+     27
+    ],
+    "new": [
+     30,
+     30
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0213-s002",
+    "var": "s2f",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     29,
+     29
+    ],
+    "rule": "AL4",
+    "note": "finned"
+   },
+   {
+    "sent_id": "d0213-s003",
+    "var": "s3c",
+    "old": [
+     6,
+     6
+    ],
+    "new": [
+     6,
+     9
+    ],
+    "rule": "AL6",
+    "note": "full name incl. LLC"
+   },
+   {
+    "sent_id": "d0213-s003",
+    "var": "s3n",
+    "old": [
+     6,
+     6
+    ],
+    "new": [
+     6,
+     9
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0213-s004",
+    "var": "s4t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7",
+    "note": "It"
+   },
+   {
+    "sent_id": "d0213-s005",
+    "var": "s5d",
+    "old": [
+     3,
+     5
+    ],
+    "new": [
+     3,
+     3
+    ],
+    "rule": "AL8",
+    "note": "date only"
+   },
+   {
+    "sent_id": "d0213-s007",
+    "var": "s7a",
+    "old": [
+     4,
+     4
+    ],
+    "new": [
+     24,
+     24
+    ],
+    "rule": "AL10",
+    "note": "last comma, no and"
+   },
+   {
+    "sent_id": "d0213-s007",
+    "var": "s7d",
+    "old": [
+     20,
+     20
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL15",
+    "note": "distributor goes to company's distribute-01"
+   },
+   {
+    "sent_id": "d0213-s007",
+    "var": "s7d4",
+    "old": [
+     10,
+     10
+    ],
+    "new": [
+     20,
+     20
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0213-s007",
+    "var": "s7r",
+    "old": [
+     28,
+     28
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL15",
+    "note": "release Animal Atlas on DVD"
+   },
+   {
+    "sent_id": "d0213-s007",
+    "var": "s7r2",
+    "old": [
+     14,
+     14
+    ],
+    "new": [
+     28,
+     28
+    ],
+    "rule": "AL15",
+    "note": "titles released by NCircle"
+   },
+   {
+    "sent_id": "d0213-s009",
+    "var": "s9a",
+    "old": [
+     23,
+     23
+    ],
+    "new": [
+     27,
+     27
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0213-s009",
+    "var": "s9t4",
+    "old": [
+     15,
+     16
+    ],
+    "new": [
+     15,
+     17
+    ],
+    "rule": "AL6",
+    "note": "ABC 's"
+   },
+   {
+    "sent_id": "d0213-s009",
+    "var": "s9n3",
+    "old": [
+     15,
+     16
+    ],
+    "new": [
+     15,
+     17
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0213-s009",
+    "var": "s9t5",
+    "old": [
+     21,
+     21
+    ],
+    "new": [
+     19,
+     22
+    ],
+    "rule": "AL6",
+    "note": "Animal Atlas Family Time"
+   },
+   {
+    "sent_id": "d0213-s009",
+    "var": "s9n4",
+    "old": [
+     21,
+     21
+    ],
+    "new": [
+     19,
+     22
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0213-s010",
+    "var": "s10i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL9",
+    "note": "was"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1w",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL4",
+    "note": "winners"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1a2",
+    "old": [
+     28,
+     28
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1a4",
+    "old": [
+     26,
+     26
+    ],
+    "new": [
+     0,
+     0
+    ],
+    "rule": "AL14",
+    "note": "Awards at 26 is part of event name; 16 kept by s1a3"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1d",
+    "old": [
+     22,
+     22
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL8",
+    "note": "Thursday"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1e",
+    "old": [
+     23,
+     23
+    ],
+    "new": [
+     22,
+     26
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1n3",
+    "old": [
+     23,
+     23
+    ],
+    "new": [
+     22,
+     26
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1c2",
+    "old": [
+     24,
+     24
+    ],
+    "new": [
+     37,
+     37
+    ],
+    "rule": "AL15",
+    "note": "made in Taiwan"
+   },
+   {
+    "sent_id": "d0361-s001",
+    "var": "s1n2",
+    "old": [
+     24,
+     24
+    ],
+    "new": [
+     37,
+     37
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0361-s002",
+    "var": "s2e",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL4",
+    "note": "event"
+   },
+   {
+    "sent_id": "d0361-s003",
+    "var": "s3d",
+    "old": [
+     4,
+     4
+    ],
+    "new": [
+     1,
+     2
+    ],
+    "rule": "AL8",
+    "note": "This year"
+   },
+   {
+    "sent_id": "d0361-s004",
+    "var": "s4h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL9",
+    "note": "was"
+   },
+   {
+    "sent_id": "d0361-s004",
+    "var": "s4i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     13,
+     13
+    ],
+    "rule": "AL4",
+    "note": "ICT products"
+   },
+   {
+    "sent_id": "d0361-s005",
+    "var": "s5p",
+    "old": [
+     15,
+     15
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0361-s006",
+    "var": "s6a",
+    "old": [
+     25,
+     25
+    ],
+    "new": [
+     30,
+     30
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0361-s006",
+    "var": "s6a2",
+    "old": [
+     27,
+     27
+    ],
+    "new": [
+     23,
+     23
+    ],
+    "rule": "AL10",
+    "note": "R & D"
+   },
+   {
+    "sent_id": "d0361-s006",
+    "var": "s6r",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     22,
+     22
+    ],
+    "rule": "AL4",
+    "note": "R"
+   },
+   {
+    "sent_id": "d0361-s006",
+    "var": "s6d",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     24,
+     24
+    ],
+    "rule": "AL4",
+    "note": "D"
+   },
+   {
+    "sent_id": "d0361-s007",
+    "var": "s7h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL9",
+    "note": "had"
+   },
+   {
+    "sent_id": "d0361-s007",
+    "var": "s7p",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL7",
+    "note": "people"
+   },
+   {
+    "sent_id": "d0361-s008",
+    "var": "s8a",
+    "old": [
+     7,
+     7
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL10",
+    "note": "top-level and"
+   },
+   {
+    "sent_id": "d0361-s008",
+    "var": "s8a2",
+    "old": [
+     11,
+     11
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL10",
+    "note": "Gold and Silver awards"
+   },
+   {
+    "sent_id": "d0361-s008",
+    "var": "s8a3",
+    "old": [
+     21,
+     21
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0361-s008",
+    "var": "s8a4",
+    "old": [
+     6,
+     6
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0361-s008",
+    "var": "s8i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL9",
+    "note": "was"
+   },
+   {
+    "sent_id": "d0361-s008",
+    "var": "s8w",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     15,
+     15
+    ],
+    "rule": "AL4",
+    "note": "winner"
+   },
+   {
+    "sent_id": "d0361-s009",
+    "var": "s9a",
+    "old": [
+     4,
+     4
+    ],
+    "new": [
+     22,
+     22
+    ],
+    "rule": "AL10",
+    "note": "but"
+   },
+   {
+    "sent_id": "d0361-s009",
+    "var": "s9a2",
+    "old": [
+     9,
+     9
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0361-s009",
+    "var": "s9m",
+    "old": [
+     38,
+     38
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL4",
+    "note": "mobility"
+   },
+   {
+    "sent_id": "d0361-s009",
+    "var": "s9m2",
+    "old": [
+     8,
+     8
+    ],
+    "new": [
+     38,
+     38
+    ],
+    "rule": "AL4",
+    "note": "mobile"
+   },
+   {
+    "sent_id": "d0361-s009",
+    "var": "s9a4",
+    "old": [
+     24,
+     24
+    ],
+    "new": [
+     0,
+     0
+    ],
+    "rule": "AL14",
+    "note": "also at 24 belongs to s9a7"
+   },
+   {
+    "sent_id": "d0361-s009",
+    "var": "s9a7",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     24,
+     24
+    ],
+    "rule": "AL4",
+    "note": "also voted"
+   },
+   {
+    "sent_id": "d0171-s002",
+    "var": "s2t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     14,
+     14
+    ],
+    "rule": "AL4",
+    "note": "these"
+   },
+   {
+    "sent_id": "d0171-s002",
+    "var": "s2i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL9",
+    "note": "including"
+   },
+   {
+    "sent_id": "d0171-s004",
+    "var": "s4a",
+    "old": [
+     22,
+     22
+    ],
+    "new": [
+     38,
+     38
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0171-s004",
+    "var": "s4r",
+    "old": [
+     45,
+     45
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL15",
+    "note": "relative importance"
+   },
+   {
+    "sent_id": "d0171-s004",
+    "var": "s4r2",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     45,
+     45
+    ],
+    "rule": "AL15",
+    "note": "relationship"
+   },
+   {
+    "sent_id": "d0171-s004",
+    "var": "s4n3",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     53,
+     53
+    ],
+    "rule": "AL15",
+    "note": "network connectance"
+   },
+   {
+    "sent_id": "d0171-s004",
+    "var": "s4n4",
+    "old": [
+     53,
+     53
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL15",
+    "note": "50 real networks"
+   },
+   {
+    "sent_id": "d0171-s005",
+    "var": "s5a",
+    "old": [
+     14,
+     14
+    ],
+    "new": [
+     15,
+     15
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0171-s005",
+    "var": "s5t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL8",
+    "note": "decade-long"
+   }
+  ],
+  "graph_issues": [
+   {
+    "sent_id": "d0361-s001",
+    "note": "s1a4 (silver award) has no own word: 'Gold and Silver Awards' shares one 'Awards'; set to 0-0 since s1a3 keeps 16."
+   },
+   {
+    "sent_id": "d0361-s009",
+    "note": "s9a4 'also' under win-01 duplicates s9a7 'also' under vote-01; only one 'also' in the sentence (graph probably wrong)."
+   },
+   {
+    "sent_id": "d0361-s002",
+    "note": "s2p person has no refer link to the winners of s001; fine, but 'They' refers to s001's winners."
+   },
+   {
+    "sent_id": "d0213-s002",
+    "note": "Range nodes s2r2 and s2r3 left 0-0; the 'from ... to' construction might warrant spans (8 and 15 'to'); left for decision."
+   }
+  ]
+ },
+ {
+  "corrections": [
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1p",
+    "old": [
+     1,
+     1
+    ],
+    "new": [
+     1,
+     5
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1n",
+    "old": [
+     1,
+     1
+    ],
+    "new": [
+     1,
+     5
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1n2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1c2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     13
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1n3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     13
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1d2",
+    "old": [
+     23,
+     23
+    ],
+    "new": [
+     18,
+     18
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     23,
+     23
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s001",
+    "var": "s1t2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     41,
+     42
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s002",
+    "var": "s2t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3a",
+    "old": [
+     11,
+     11
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3d2",
+    "old": [
+     7,
+     37
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3o",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     10
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3n2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     10
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3w",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     13,
+     13
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3a2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     15,
+     16
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3n3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     15,
+     16
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3a3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     27,
+     27
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3f2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     20,
+     21
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3n4",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     20,
+     21
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3d3",
+    "old": [
+     7,
+     37
+    ],
+    "new": [
+     24,
+     24
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3f3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     29,
+     34
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3n5",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     29,
+     34
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s003",
+    "var": "s3d4",
+    "old": [
+     7,
+     37
+    ],
+    "new": [
+     37,
+     37
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s004",
+    "var": "s4a3",
+    "old": [
+     11,
+     11
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0059-s005",
+    "var": "s5p",
+    "old": [
+     22,
+     22
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0059-s005",
+    "var": "s5a",
+    "old": [
+     26,
+     26
+    ],
+    "new": [
+     4,
+     4
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0059-s005",
+    "var": "s5a2",
+    "old": [
+     4,
+     4
+    ],
+    "new": [
+     26,
+     26
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0059-s005",
+    "var": "s5h2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     10,
+     10
+    ],
+    "rule": "AL9"
+   },
+   {
+    "sent_id": "d0059-s006",
+    "var": "s6c",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     14,
+     15
+    ],
+    "rule": "AL5"
+   },
+   {
+    "sent_id": "d0059-s006",
+    "var": "s6a2",
+    "old": [
+     2,
+     2
+    ],
+    "new": [
+     19,
+     19
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0059-s007",
+    "var": "s7a",
+    "old": [
+     8,
+     8
+    ],
+    "new": [
+     23,
+     25
+    ],
+    "rule": "AL10",
+    "note": "[a]nd"
+   },
+   {
+    "sent_id": "d0059-s007",
+    "var": "s7a2",
+    "old": [
+     16,
+     16
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0059-s007",
+    "var": "s7p",
+    "old": [
+     15,
+     15
+    ],
+    "new": [
+     2,
+     2
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0059-s007",
+    "var": "s7p2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0059-s007",
+    "var": "s7t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     35,
+     35
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0059-s008",
+    "var": "s8p2",
+    "old": [
+     10,
+     10
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0059-s008",
+    "var": "s8m",
+    "old": [
+     26,
+     26
+    ],
+    "new": [
+     26,
+     28
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s008",
+    "var": "s8n2",
+    "old": [
+     26,
+     26
+    ],
+    "new": [
+     26,
+     28
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0059-s009",
+    "var": "s9a",
+    "old": [
+     9,
+     9
+    ],
+    "new": [
+     24,
+     24
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0059-s009",
+    "var": "s9a3",
+    "old": [
+     23,
+     23
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0059-s009",
+    "var": "s9d2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     13,
+     13
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s009",
+    "var": "s9r",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     13,
+     13
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s009",
+    "var": "s9t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     28,
+     31
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0059-s009",
+    "var": "s9s2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     28,
+     30
+    ],
+    "rule": "AL5"
+   },
+   {
+    "sent_id": "d0059-s010",
+    "var": "s10s2",
+    "old": [
+     34,
+     34
+    ],
+    "new": [
+     25,
+     25
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0059-s010",
+    "var": "s10s3",
+    "old": [
+     25,
+     25
+    ],
+    "new": [
+     34,
+     34
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s001",
+    "var": "s1c",
+    "old": [
+     20,
+     20
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s001",
+    "var": "s1n",
+    "old": [
+     20,
+     20
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL6"
+   },
+   {
+    "sent_id": "d0306-s001",
+    "var": "s1t",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0306-s001",
+    "var": "s1y",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     5,
+     5
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0306-s001",
+    "var": "s1b",
+    "old": [
+     14,
+     14
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s002",
+    "var": "s2p",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0306-s002",
+    "var": "s2t2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0306-s003",
+    "var": "s3p",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     2,
+     2
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s003",
+    "var": "s3a",
+    "old": [
+     19,
+     19
+    ],
+    "new": [
+     28,
+     28
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0306-s003",
+    "var": "s3i",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     20,
+     20
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s003",
+    "var": "s3n4",
+    "old": [
+     32,
+     32
+    ],
+    "new": [
+     23,
+     23
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s003",
+    "var": "s3n5",
+    "old": [
+     23,
+     23
+    ],
+    "new": [
+     32,
+     32
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s004",
+    "var": "s4a2",
+    "old": [
+     18,
+     18
+    ],
+    "new": [
+     11,
+     11
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0306-s005",
+    "var": "s5p2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     3,
+     3
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s005",
+    "var": "s5h",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     4,
+     4
+    ],
+    "rule": "AL9"
+   },
+   {
+    "sent_id": "d0306-s005",
+    "var": "s5p3",
+    "old": [
+     26,
+     26
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s005",
+    "var": "s5b2",
+    "old": [
+     30,
+     30
+    ],
+    "new": [
+     12,
+     12
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s005",
+    "var": "s5b3",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     30,
+     30
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s005",
+    "var": "s5e",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     17,
+     17
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s006",
+    "var": "s6p",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     7,
+     7
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0306-s006",
+    "var": "s6d",
+    "old": [
+     16,
+     16
+    ],
+    "new": [
+     3,
+     3
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s006",
+    "var": "s6d2",
+    "old": [
+     3,
+     3
+    ],
+    "new": [
+     16,
+     16
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s006",
+    "var": "s6b",
+    "old": [
+     2,
+     2
+    ],
+    "new": [
+     8,
+     8
+    ],
+    "rule": "AL15"
+   },
+   {
+    "sent_id": "d0306-s007",
+    "var": "s7a",
+    "old": [
+     8,
+     8
+    ],
+    "new": [
+     9,
+     9
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0306-s007",
+    "var": "s7p2",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     17,
+     17
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s007",
+    "var": "s7s3",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     36,
+     36
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s007",
+    "var": "s7d",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     30,
+     30
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0306-s007",
+    "var": "s7k",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     30,
+     30
+    ],
+    "rule": "AL8"
+   },
+   {
+    "sent_id": "d0306-s009",
+    "var": "s9p",
+    "old": [
+     5,
+     5
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7"
+   },
+   {
+    "sent_id": "d0306-s010",
+    "var": "s10a",
+    "old": [
+     17,
+     17
+    ],
+    "new": [
+     18,
+     18
+    ],
+    "rule": "AL10"
+   },
+   {
+    "sent_id": "d0306-s010",
+    "var": "s10s",
+    "old": [
+     0,
+     0
+    ],
+    "new": [
+     6,
+     6
+    ],
+    "rule": "AL4"
+   },
+   {
+    "sent_id": "d0306-s011",
+    "var": "s11p",
+    "old": [
+     12,
+     12
+    ],
+    "new": [
+     1,
+     1
+    ],
+    "rule": "AL7"
+   }
+  ],
+  "graph_issues": [
+   {
+    "sent_id": "d0059-s001",
+    "note": "s1d2 date-entity has only :weekday wednesday; ok, but s1t (age) has quant 79 and unit year with no word for year; left year [0,0]."
+   },
+   {
+    "sent_id": "d0059-s004",
+    "note": "s4p (actress) has no pronoun in its introducing role (ARG2 of surround); aligner chose 'her' 4 (possessor of personality); 'her' 26 (fans) is equally possible. Left unchanged; needs a decision."
+   },
+   {
+    "sent_id": "d0306-s006",
+    "note": "s6t2 'then' duplicated under see-01 with no second word; left [0,0]. s6p person aligned to possessive 'his' (AL7) since 'driver' goes to drive-01."
+   },
+   {
+    "sent_id": "d0306-s001",
+    "note": "s1c (country) is both the nationality of Stead (:mod) and the part-of of Harare ('Zimbabwe' 20); one node, two words. Aligned to 'Zimbabwean' 6 by its role under person; the name node s1n follows."
+   }
+  ]
+ }
+]

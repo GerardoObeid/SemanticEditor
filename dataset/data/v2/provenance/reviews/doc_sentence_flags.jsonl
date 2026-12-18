@@ -1,0 +1,5 @@
+{"doc_id": "d0108", "node": "s6j", "field": "modal-strength", "current": "full-affirmative", "proposed": "full-negative", "why": "content of avoid is negated, cf. s11u", "decision": "applied"}
+{"doc_id": "d0329", "node": "s7l3", "field": "modal-strength", "current": "partial-affirmative", "proposed": "neutral-affirmative", "why": "likelihood in a conditional consequent is hedged", "decision": "kept: likely = probably, partial-affirmative (X3)"}
+{"doc_id": "d0355", "node": "s15p2", "field": "modal-strength", "current": "full-affirmative", "proposed": "full-negative", "why": "Forgot to plug in: plugging did not happen", "decision": "applied"}
+{"doc_id": "d0058", "node": "s7h", "field": "modal-strength", "current": "full-affirmative", "proposed": "neutral-affirmative", "why": "unrealized intention, want complement", "decision": "applied"}
+{"doc_id": "d0206", "node": "s9i", "field": "modal-strength", "current": "full-affirmative", "proposed": "full-negative", "why": "ruled out: involvement is denied", "decision": "applied"}

@@ -24,7 +24,9 @@ tools whose arguments are read from the prompt (change_name, set_quantity), and
 false. Variables must be unique across the document.
 """
 
-import os, sys, threading
+import hashlib, os, sys, threading
+from collections import OrderedDict
+from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Dict, List, Optional, Union
 from fastapi import FastAPI, HTTPException
@@ -35,13 +37,71 @@ os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
 sys.path.insert(0, str(ROOT))
 from graph_editing.graph.doc_graph import DocGraph  # noqa: E402
-from graph_editing.preview import build_document, preview  # noqa: E402
+from graph_editing.apply import ApplyError, apply_changes, insert_state  # noqa: E402
+from graph_editing.preview import build_document, content_hash, preview  # noqa: E402
+from graph_editing.routing.entities import prompt_entities  # noqa: E402
 from graph_editing.routing.index import GraphIndex  # noqa: E402
 from graph_editing.routing.router import route  # noqa: E402
 
-app = FastAPI(title="UMR edit locator (local)")
 LOCK = threading.Lock()
-SHARED = {"model": None}
+SHARED = {"model": None, "writer": None, "writer_tried": False}
+INDEXES = OrderedDict()  # documents seen recently -> their index (the embeddings are the slow part)
+INDEX_CACHE_SIZE = 8
+WRITER_MODEL = os.environ.get("EDITOR_WRITER", "Qwen/Qwen3-1.7B")  # "" = no model writes text
+
+
+def get_writer():
+    """The small language model that writes the new words of an event (None when switched off or when
+    it cannot be loaded: the preview then has no text for those edits)."""
+    if not SHARED["writer_tried"]:
+        SHARED["writer_tried"] = True
+        if WRITER_MODEL:
+            try:
+                from graph_editing.writer import QwenWriter
+
+                SHARED["writer"] = QwenWriter(WRITER_MODEL)
+            except Exception:
+                SHARED["writer"] = None
+    return SHARED["writer"]
+
+
+def index_for(document):
+    """The index of this document: built once (bge embeddings of every sentence), then reused while
+    the same sentences come back, which is what an editing session does."""
+    key = hashlib.sha1(
+        "\n".join(f"{s.text}\t{s.graph}" for s in document.sentences).encode()
+    ).hexdigest()
+    if key not in INDEXES:
+        ix = GraphIndex([document], cache=False)
+        ix.retrieval = "hybrid"
+        if SHARED["model"] is not None:
+            ix._model = SHARED["model"]
+        ix.dense_ready()
+        SHARED["model"] = ix._model
+        INDEXES[key] = ix
+        while len(INDEXES) > INDEX_CACHE_SIZE:
+            INDEXES.popitem(last=False)
+    INDEXES.move_to_end(key)
+    return INDEXES[key]
+
+
+def warm_up():
+    """Load every model once at start, so the first request is as fast as the others."""
+    with LOCK:
+        index_for(
+            DocGraph.from_pairs("warm", [("A test sentence.", "(a / test-01 :aspect state)")])
+        )
+        prompt_entities("Replace Anna with Maria")
+        get_writer()
+
+
+@asynccontextmanager
+async def lifespan(app):
+    warm_up()
+    yield
+
+
+app = FastAPI(title="UMR edit locator (local)", lifespan=lifespan)
 
 
 class Sent(BaseModel):
@@ -68,6 +128,35 @@ class PreviewIn(BaseModel):
     sentences: List[PreviewSent]  # variables must be unique across the document (s2c, s3p ...)
     analysis: Optional[dict] = None  # {temporal, modal, coref, same_event | sameEvent}: the links
     operations: Optional[List[dict]] = None  # [{tool, index, node, args}]: explicit graph changes
+    version: Optional[str] = (
+        None  # opaque: echoed in the answer, so the caller can tell the document moved
+    )
+    prompt_graph: Optional[str] = (
+        None  # the caller's parse of `prompt`: the prompt is then read from its graph
+    )
+
+
+class ApplyIn(BaseModel):
+    sentences: List[PreviewSent]
+    analysis: Optional[dict] = None
+    accepted: List[
+        dict
+    ]  # [{index, op: {tool, node, args}, text_patches: [{span, old, new}]}] from a preview
+    version: Optional[str] = None
+    document_hash: Optional[str] = (
+        None  # the `document_hash` of the preview: 409 if the document differs
+    )
+
+
+class InsertIn(BaseModel):
+    sentences: List[PreviewSent]
+    analysis: Optional[dict] = None
+    after: int  # the new sentence follows this one (-1: at the start)
+    text: str
+    graph: str  # the parse of `text` made by the caller's parser
+    id: Optional[str] = None
+    version: Optional[str] = None
+    document_hash: Optional[str] = None
 
 
 @app.get("/health")
@@ -161,10 +250,67 @@ def preview_edit(body: PreviewIn):
     if broken:
         raise HTTPException(422, f"the graph of sentences {broken} does not parse")
     with LOCK:
-        ix = GraphIndex([document], cache=False)
-        ix.retrieval = "hybrid"
-        if SHARED["model"] is not None:
-            ix._model = SHARED["model"]
-        ix.dense_ready()
-        SHARED["model"] = ix._model
-        return preview(document, body.prompt, ix, body.operations)
+        result = preview(
+            document,
+            body.prompt,
+            index_for(document),
+            body.operations,
+            entities=prompt_entities,
+            writer=get_writer(),
+            prompt_graph=body.prompt_graph,
+        )
+    result["version"] = body.version
+    return result
+
+
+def _document(body):
+    if not body.sentences:
+        raise HTTPException(422, "no sentences")
+    if len(body.sentences) > 400:
+        raise HTTPException(413, "too many sentences (max 400)")
+    document = build_document([s.model_dump() for s in body.sentences], body.analysis)
+    broken = [i for i, s in enumerate(document.sentences) if s.pg is None]
+    if broken:
+        raise HTTPException(422, f"the graph of sentences {broken} does not parse")
+    if body.document_hash and body.document_hash != content_hash(document):
+        raise HTTPException(
+            409, "DOCUMENT_CHANGED: the document is not the one the preview was made for"
+        )
+    return document
+
+
+def _answer(result, body):
+    """The new state, with the version echoed and the hash of the document as it is now."""
+    after = build_document(result["sentences"], result["analysis"])
+    result["version"] = body.version
+    result["document_hash"] = content_hash(after)
+    return result
+
+
+@app.post("/apply")
+def apply_edit(body: ApplyIn):
+    """Makes the previews the user accepted and returns the NEW state of the document (all sentences with
+    text, graph, words and alignment, and the analysis). It stores nothing: the caller saves the answer
+    in one transaction and keeps the old version for an undo. See graph_editing/apply.py."""
+    document = _document(body)
+    try:
+        with LOCK:
+            return _answer(apply_changes(document, body.analysis, body.accepted), body)
+    except ApplyError as error:
+        raise HTTPException(422, str(error))
+
+
+@app.post("/insert")
+def insert_edit(body: InsertIn):
+    """Adds a sentence the user wrote, given the graph the caller's parser made for it: new variables,
+    alignment and the links that can be settled. Same answer as /apply, plus `new_index`. Stores nothing.
+    """
+    document = _document(body)
+    try:
+        with LOCK:
+            return _answer(
+                insert_state(document, body.analysis, body.after, body.text, body.graph, body.id),
+                body,
+            )
+    except ApplyError as error:
+        raise HTTPException(422, str(error))

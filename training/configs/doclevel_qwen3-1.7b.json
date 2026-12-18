@@ -1,0 +1,14 @@
+{
+  "_note": "Document-level model. Same rules as sentence_qwen3-1.7b.json. bs x accum = effective batch (accum is divided by the number of GPUs).",
+  "data": "../trainsets/doclevel",
+  "out": "runs/doclevel",
+  "model": "Qwen/Qwen3-1.7B",
+  "epochs": 4,
+  "lr": 0.0002,
+  "r": 32,
+  "max-len": 4096,
+  "bs": 1,
+  "accum": 8,
+  "seed": 0,
+  "save-every": 1
+}

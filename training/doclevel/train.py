@@ -1,18 +1,24 @@
 """LoRA fine-tuning of Qwen to write the document-level links of one sentence (DL9 mode), from data
-built by dataset/code/doclevel/build_doc_training.py. The labels are Gemini SILVER annotations: the F1
-printed at the end measures agreement with Gemini on held-out DOCUMENTS, not correctness.
+built by doclevel/prepare_data.py from the v2 data (200 documents, same split by document as the
+sentence parser). The labels are the v2 document layer (written by models, checked by rules and by
+model reviewers, not by people): the F1 measures agreement with it on held-out DOCUMENTS, not correctness.
+
+From epoch --dev-from on, the dev set is decoded after every epoch and the adapter of the best dev F1
+is kept in best_adapter/ and used for the final scores (the dev loss is not used: it rises while the
+links still improve, as it did for the sentence parser).
 
     python -m doclevel.train --data <dir with train.jsonl, dev.jsonl, test.jsonl> --out <dir>
     torchrun --nproc_per_node=2 -m doclevel.train --data ... --out ...      (one process per GPU)
 
 Run it from the folder that holds umr_training/ and doclevel/. Output: metrics.json, predictions.jsonl,
-adapter/, keep_tokens.json, ckpt/state.pt (the end-of-epoch checkpoint, for --resume)."""
+adapter/ (last epoch), best_adapter/, keep_tokens.json, ckpt/state.pt (the end-of-epoch checkpoint, for --resume)."""
 
 import argparse
 import gc
 import json
 import os
 import random
+import shutil
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -20,9 +26,9 @@ from pathlib import Path
 os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 
 import torch
-from transformers import AutoTokenizer, get_cosine_schedule_with_warmup
+from transformers import get_cosine_schedule_with_warmup
 
-from umr_training import checkpoint, devices, distributed, jsonl, progress, tokens
+from umr_training import checkpoint, devices, distributed, hf, jsonl, progress, runconfig, tokens
 
 from . import data, decode, model as model_lib
 
@@ -32,7 +38,13 @@ def parse_args(argv=None):
     ap.add_argument("--data", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--model", default="Qwen/Qwen3-1.7B")
-    ap.add_argument("--epochs", type=int, default=5)
+    ap.add_argument("--epochs", type=int, default=4)
+    ap.add_argument(
+        "--dev-from",
+        type=int,
+        default=2,
+        help="decode the dev set after every epoch from this one on (0 = never) to keep the best",
+    )
     ap.add_argument("--lr", type=float, default=2e-4)
     ap.add_argument("--bs", "--batch-size", dest="bs", type=int, default=1)
     ap.add_argument("--accum", type=int, default=8)
@@ -58,8 +70,9 @@ def parse_args(argv=None):
         default=25,
         help="print one progress line every this many samples per process",
     )
-    ap.add_argument("--smoke", action="store_true", help="8 train, 2 dev, 2 test, 1 epoch")
-    return ap.parse_args(argv)
+    ap.add_argument("--smoke", action="store_true", help="8 train, 2 dev, 2 test, 2 epochs")
+    runconfig.add_common(ap)
+    return runconfig.parse(ap, argv)
 
 
 @dataclass
@@ -73,6 +86,7 @@ class Run:
     model: object
     head: model_lib.ReducedHead
     dev: list
+    best_dev: tuple = None  # (epoch, scores, predictions) of the best epoch seen in this process
 
     def autocast(self):
         return devices.autocast(self.d.device, self.amp)
@@ -81,7 +95,7 @@ class Run:
 def build_run(args, d, train, dev, test):
     """Load the tokenizer and the model and make the reduced output head."""
     amp = devices.amp_mode(d.device)
-    tokenizer = AutoTokenizer.from_pretrained(args.model)
+    tokenizer = hf.load_tokenizer(args.model)
     tokenizer.padding_side = "right"
     model = model_lib.load_model(args.model, args.r, d.device, amp)
     model_lib.sync_adapters(d, model)
@@ -213,6 +227,11 @@ def fit(run, samples, optimizer, scheduler, scaler):
     if start_epoch > 1:
         message = f"[resume] checkpoint of epoch {start_epoch - 1} loaded from {path}; "
         distributed.say(run.d, message + f"going on at epoch {start_epoch}", flush=True)
+        earlier = path.parent.parent / "best_adapter"
+        out_best = Path(args.out) / "best_adapter"
+        if run.d.main and earlier.exists() and not out_best.exists():
+            shutil.copytree(earlier, out_best)
+        distributed.barrier(run.d)
     started = time.time()
     minutes = []
     for epoch in range(start_epoch, args.epochs + 1):
@@ -227,29 +246,83 @@ def fit(run, samples, optimizer, scheduler, scaler):
         loss = train_epoch(run, samples, epoch, optimizer, scheduler, scaler)
         minutes.append((time.time() - epoch_start) / 60)
         log.append({"epoch": epoch, "train_loss": round(loss, 4), "minutes": round(minutes[-1], 1)})
-        distributed.say(run.d, "[epoch]", log[-1], flush=True)
+        monitor_dev(run, epoch, log)  # before the checkpoint, so the log in it holds dev_f1
         save_checkpoint(run, epoch, log, optimizer, scheduler, scaler)
         devices.free_memory(run.d.device)
+        distributed.say(run.d, "[epoch]", log[-1], flush=True)
         if epoch in (1, args.epochs):
             decode.show_examples(run, f"epoch {epoch}")
     return log
 
 
+def best_epoch(log):
+    """The epoch with the highest dev F1 (the first one on a tie), or 0 without any score."""
+    scored = [row for row in log if "dev_f1" in row]
+    return max(scored, key=lambda row: (row["dev_f1"], -row["epoch"]))["epoch"] if scored else 0
+
+
+def monitor_dev(run, epoch, log):
+    """Decode the dev set (all processes), add dev_f1 to the log row and keep the best adapter."""
+    args = run.args
+    if not args.dev_from or epoch < args.dev_from:
+        return
+    run.model.eval()
+    scores, predictions = decode.evaluate(run, run.dev, f"dev epoch {epoch}")
+    log[-1]["dev_f1"] = scores["ALL"]["f1"]
+    log[-1]["dev_by_type"] = {k: v["f1"] for k, v in scores.items() if k != "ALL"}
+    devices.free_memory(run.d.device)
+    if best_epoch(log) == epoch:
+        run.best_dev = (epoch, scores, predictions)
+        if run.d.main:
+            run.model.save_pretrained(Path(args.out) / "best_adapter")
+        distributed.say(run.d, f"[best] epoch {epoch} dev F1 {scores['ALL']['f1']}", flush=True)
+    distributed.barrier(run.d)
+
+
+def restore_best(run, log):
+    """Load best_adapter/ back into the model (every process reads it); True when it was loaded."""
+    from peft import set_peft_model_state_dict
+    from safetensors.torch import load_file
+
+    distributed.barrier(run.d)
+    folder = Path(run.args.out) / "best_adapter"
+    if not best_epoch(log) or not folder.exists():
+        return False
+    set_peft_model_state_dict(run.model, load_file(str(folder / "adapter_model.safetensors")))
+    distributed.say(
+        run.d, f"[best] using the weights of epoch {best_epoch(log)} for the final scores", flush=True
+    )
+    return True
+
+
 def save_checkpoint(run, epoch, log, optimizer, scheduler, scaler):
     """Main process only, into <out>/ckpt/state.pt."""
-    if run.d.main:
+    if run.d.main and runconfig.should_save(epoch, run.args.epochs, run.args.save_every):
         path = Path(run.args.out) / "ckpt" / "state.pt"
         checkpoint.save(path, epoch, log, run.model, optimizer, scheduler, scaler)
 
 
-def evaluate_all(run, dev, test):
-    """Scores per split and all predictions."""
+def evaluate_all(run, dev, test, log):
+    """Scores per split and all predictions, with the weights of the best epoch (when dev was
+    monitored). The dev scores of the best epoch are reused when this process holds them."""
+    restored = restore_best(run, log)
+    run.model.eval()
     scores = {}
     predictions = []
     for name, rows in (("dev", dev), ("test", test)):
-        if rows:
+        if not rows:
+            continue
+        if name == "dev" and run.best_dev and run.best_dev[0] == best_epoch(log):
+            _, scores[name], part = run.best_dev
+            part = [{**p, "set": "dev"} for p in part]
+        else:
             scores[name], part = decode.evaluate(run, rows, name)
-            predictions += part
+        predictions += part
+    subsets = sorted({r["subset"] for r in test if r.get("subset")})
+    for subset in subsets:
+        mine = [p for p in predictions if p["set"] == "test" and p.get("subset") == subset]
+        scores[subset] = data.link_scores(mine)
+    scores["best_epoch"] = best_epoch(log) if restored else None
     return scores, predictions
 
 
@@ -267,13 +340,16 @@ def write_results(run, log, scores, predictions):
 
 def main(argv=None):
     args = parse_args(argv)
+    runconfig.configure_model(args)
     random.seed(args.seed)
     torch.manual_seed(args.seed)
     Path(args.out).mkdir(parents=True, exist_ok=True)
     d = distributed.setup(timeout_hours=3.0)
+    if d.main:
+        runconfig.save_resolved(args, args.out)
     train, dev, test = data.load_splits(args.data, args.smoke)
     if args.smoke:
-        args.epochs = 1
+        args.epochs, args.dev_from = 2, 1  # two epochs, so the dev monitor and the best epoch run
     run = build_run(args, d, train, dev, test)
     samples = [data.encode(run.tokenizer, r, args.max_len) for r in train]
     longest = max(len(ids) for ids, _ in samples)
@@ -289,7 +365,7 @@ def main(argv=None):
     if d.main:
         run.model.save_pretrained(Path(args.out) / "adapter")  # saved before the long decoding
     run.model.eval()
-    scores, predictions = evaluate_all(run, dev, test)
+    scores, predictions = evaluate_all(run, dev, test, log)
     write_results(run, log, scores, predictions)
     distributed.teardown(d)
 

@@ -9,14 +9,18 @@ gradients are averaged at every optimizer step. The effective batch is batch-siz
 whatever the number of processes (accum is divided by it). A checkpoint is written after every
 epoch; --resume continues from the checkpoint of an earlier output folder.
 
-Output folder: metrics.json, predictions.jsonl (test), dev_evolution.jsonl, adapter/,
-keep_tokens.json, ckpt/state.pt."""
+The dev split is decoded after every epoch (dev Smatch). The weights of the best epoch are kept in
+best_adapter/ and are the ones scored on test and saved as adapter/ (the first epoch wins a tie).
+
+Output folder: metrics.json, predictions.jsonl (test), dev_evolution.jsonl, adapter/ (best epoch),
+best_adapter/, keep_tokens.json, ckpt/state.pt."""
 
 import argparse
 import dataclasses
 import json
 import logging
 import random
+import shutil
 import time
 from pathlib import Path
 
@@ -24,7 +28,7 @@ import torch
 import torch.nn.functional as F
 from transformers import get_cosine_schedule_with_warmup
 
-from umr_training import checkpoint, devices, distributed, jsonl, progress
+from umr_training import checkpoint, devices, distributed, jsonl, progress, runconfig
 from umr_training.graphs import Inventory
 
 from . import data, model as model_lib, scores
@@ -59,7 +63,9 @@ def parse_args(argv=None):
     ap.add_argument("--log-every", type=int, default=defaults.log_every)
     ap.add_argument("--smoke", action="store_true", help="8 train, 2 dev, 2 test samples, 1 epoch")
     ap.add_argument("--device", default="", help='"cpu" forces the CPU (default: GPU, mps, cpu)')
-    args = vars(ap.parse_args(argv))
+    runconfig.add_common(ap)
+    args = vars(runconfig.parse(ap, argv))
+    args.pop("config")
     args["data_dir"] = args.pop("data")
     args["out_dir"] = args.pop("out")
     return Config(**args)
@@ -74,14 +80,23 @@ def load_splits(cfg):
     return train, dev, test
 
 
+SILVER = ("silver_dev", "silver_test")  # written by prepare_data --source v3+expansion; scored at the end only
+
+
 def build_splits(cfg, tok):
-    """Examples and stats of the three splits: {"train": (examples, stats), ...}."""
+    """Examples and stats of the splits: {"train": (examples, stats), ...}. silver_dev and silver_test
+    are added when their files are in the data folder."""
     train, dev, test = load_splits(cfg)
-    return {
+    splits = {
         "train": data.build(train, tok, cfg.max_len, True),
         "dev": data.build(dev, tok, cfg.max_len, False),
         "test": data.build(test, tok, cfg.max_len, False),
     }
+    for name in SILVER:
+        if (Path(cfg.data_dir) / f"{name}.jsonl").exists():
+            rows = data.read_split(cfg.data_dir, name, 2 if cfg.smoke else 0)
+            splits[name] = data.build(rows, tok, cfg.max_len, False)
+    return splits
 
 
 def output_vocabulary(tok, inv, splits):
@@ -89,6 +104,7 @@ def output_vocabulary(tok, inv, splits):
     the training and dev splits, the PropBank concepts and roles."""
     examples = {name: ex for name, (ex, _) in splits.items()}
     every = examples["train"] + examples["dev"] + examples["test"]
+    every += [e for name in SILVER for e in examples.get(name, [])]
     answered = examples["train"] + examples["dev"]
     prompts = [e["prompt"] for e in every]
     completions = [e["completion"] for e in answered]
@@ -233,6 +249,43 @@ def time_is_up(cfg, started, minutes):
     return (time.time() - started) / 3600 + max(minutes) / 60 > cfg.max_hours
 
 
+def best_epoch(log):
+    """The epoch with the highest dev Smatch (the first one on a tie), or 0 without any score."""
+    scored = [row for row in log if "dev_smatch" in row]
+    return max(scored, key=lambda row: (row["dev_smatch"], -row["epoch"]))["epoch"] if scored else 0
+
+
+def keep_best(trainer, out, log):
+    """Save the adapter to best_adapter/ when the epoch just finished is the best so far."""
+    d = trainer.d
+    if best_epoch(log) != log[-1]["epoch"]:
+        return
+    if d.main:
+        trainer.model.save_pretrained(out / "best_adapter")
+    distributed.say(
+        d, f"[best] epoch {log[-1]['epoch']} dev Smatch {log[-1]['dev_smatch']}", flush=True
+    )
+    distributed.barrier(d)
+
+
+def restore_best(trainer, out, log):
+    """Load best_adapter/ back into the model (every process reads it)."""
+    from peft import set_peft_model_state_dict
+    from safetensors.torch import load_file
+
+    distributed.barrier(trainer.d)
+    folder = out / "best_adapter"
+    if not folder.exists() or not best_epoch(log):
+        return
+    state = load_file(str(folder / "adapter_model.safetensors"))
+    set_peft_model_state_dict(trainer.model, state)
+    distributed.say(
+        trainer.d,
+        f"[best] using the weights of epoch {best_epoch(log)} for the final scores",
+        flush=True,
+    )
+
+
 def train_loop(trainer, cfg, out):
     """Epochs with a dev check and a checkpoint after each. Returns the per-epoch log."""
     d = trainer.d
@@ -243,6 +296,10 @@ def train_loop(trainer, cfg, out):
     )
     if first > 1:
         distributed.say(d, f"[resume] epoch {first - 1} loaded from {state}", flush=True)
+        earlier = source / "best_adapter"
+        if d.main and earlier.exists() and not (out / "best_adapter").exists():
+            shutil.copytree(earlier, out / "best_adapter")
+        distributed.barrier(d)
     started, minutes = time.time(), []
     for epoch in range(first, cfg.epochs + 1):
         if time_is_up(cfg, started, minutes):
@@ -251,13 +308,13 @@ def train_loop(trainer, cfg, out):
         t0 = time.time()
         row = {"epoch": epoch, "loss": round(trainer.train_epoch(epoch), 4)}
         row["dev_loss"] = round(trainer.dev_loss(), 4)
-        if epoch < cfg.epochs:
-            monitor_dev(trainer, out, epoch, row)
+        monitor_dev(trainer, out, epoch, row)
         minutes.append((time.time() - t0) / 60)
         row["minutes"] = round(minutes[-1], 1)
         log.append(row)
         distributed.say(d, "[epoch]", row, flush=True)
-        if d.main:
+        keep_best(trainer, out, log)
+        if d.main and runconfig.should_save(epoch, cfg.epochs, cfg.save_every):
             checkpoint.save(
                 out / "ckpt" / "state.pt",
                 epoch,
@@ -267,6 +324,7 @@ def train_loop(trainer, cfg, out):
                 trainer.scheduler,
                 trainer.scaler,
             )
+    restore_best(trainer, out, log)
     return log
 
 
@@ -276,6 +334,7 @@ def write_results(out, cfg, d, log, splits, dev_res, test_res, test_parsed):
         "config": cfg.as_dict(),
         "processes": d.world,
         "epochs": log,
+        "best_epoch": best_epoch(log),
         "train_stats": splits["train"][1],
         "eval_stats": splits["test"][1],
         "metrics": test_res,
@@ -297,6 +356,19 @@ def write_results(out, cfg, d, log, splits, dev_res, test_res, test_parsed):
     jsonl.write(out / "predictions.jsonl", rows)
 
 
+def write_silver(out, splits, silver):
+    """metrics_silver.json and <name>_predictions.jsonl for each silver split that was scored."""
+    if not silver:
+        return
+    (out / "metrics_silver.json").write_text(json.dumps({n: r[0] for n, r in silver.items()}, indent=1))
+    for name, (_, constrained, raw, texts) in silver.items():
+        rows = [
+            {"uid": e["uid"], "text": e["text"], "gold": e["gold"], "raw": r, "constrained": c, "generated": t}
+            for e, r, c, t in zip(splits[name][0], raw, constrained, texts)
+        ]
+        jsonl.write(out / f"{name}_predictions.jsonl", rows)
+
+
 def final_evaluation(trainer, cfg, out, log, splits):
     """Save the adapter, score dev and test, write the result files."""
     d = trainer.d
@@ -306,14 +378,21 @@ def final_evaluation(trainer, cfg, out, log, splits):
     dev_res, _, _, _ = trainer.evaluate(trainer.dev_set, "final dev")
     test_set = splits["test"][0]
     test_res, constrained, raw, texts = trainer.evaluate(test_set, "final test")
+    silver = {}
+    for name in SILVER:  # reported only; the checkpoint was chosen on the gold dev
+        if name in splits:
+            silver[name] = trainer.evaluate(splits[name][0], f"final {name}")
     if d.main:
         write_results(out, cfg, d, log, splits, dev_res, test_res, (constrained, raw, texts))
+        write_silver(out, splits, silver)
 
 
 def run(cfg, d):
     """Everything one process does."""
     out = Path(cfg.out_dir)
     out.mkdir(parents=True, exist_ok=True)
+    if d.main:
+        runconfig.save_resolved(cfg, out)
     random.seed(cfg.seed)
     torch.manual_seed(cfg.seed)
     if cfg.smoke:
@@ -341,6 +420,7 @@ def run(cfg, d):
 def main(argv=None):
     logging.getLogger("penman").setLevel(logging.ERROR)
     cfg = parse_args(argv)
+    runconfig.configure_model(cfg)
     d = distributed.setup(device=cfg.device)
     try:
         run(cfg, d)

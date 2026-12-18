@@ -7,16 +7,17 @@ small. It is used for the loss only: while generating, the full layer is used an
 
 import torch
 from peft import LoraConfig, PeftConfig, PeftModel, get_peft_model
-from transformers import AutoModelForCausalLM, AutoTokenizer
-
-from umr_training import devices
+from umr_training import devices, hf
 
 TARGET_MODULES = ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+# Qwen3.5 has linear-attention layers (18 of 24) whose projections have other names; Qwen3 has none
+# of these modules, so the list changes nothing for it (peft ignores names a model does not have).
+TARGET_MODULES += ["in_proj_qkv", "in_proj_z", "out_proj"]
 LOW_RANK_WORD_PIECES = 50000  # token ids are roughly ordered by frequency
 
 
 def load_tokenizer(model_id):
-    tok = AutoTokenizer.from_pretrained(model_id)
+    tok = hf.load_tokenizer(model_id)
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token
     return tok
@@ -109,7 +110,7 @@ def load_base(model_id, device, amp):
     """The base model in the weights dtype of this device (half precision on CUDA with mixed
     precision, else fp32)."""
     dtype = devices.weights_dtype(device, amp)
-    return AutoModelForCausalLM.from_pretrained(model_id, dtype=dtype)
+    return hf.load_causal_lm(model_id, dtype)
 
 
 def add_lora(model, lora_r, lora_alpha, lora_dropout):
@@ -121,7 +122,7 @@ def add_lora(model, lora_r, lora_alpha, lora_dropout):
         lora_alpha=lora_alpha,
         lora_dropout=lora_dropout,
         task_type="CAUSAL_LM",
-        target_modules=TARGET_MODULES,
+        target_modules=hf.lora_targets(TARGET_MODULES),
     )
     return get_peft_model(model, config)
 

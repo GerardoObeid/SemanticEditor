@@ -3,16 +3,15 @@
 import torch
 import torch.nn.functional as F
 from peft import LoraConfig, get_peft_model
-from transformers import AutoModelForCausalLM
 
-from umr_training import devices, distributed
+from umr_training import devices, distributed, hf
 
 LORA_TARGETS = ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
 
 
 def load_model(model_id, rank_r, device, amp):
     """The base model (half precision on GPU) with LoRA adapters trained in fp32."""
-    base = AutoModelForCausalLM.from_pretrained(model_id, dtype=devices.weights_dtype(device, amp))
+    base = hf.load_causal_lm(model_id, devices.weights_dtype(device, amp))
     base = base.to(device)
     base.gradient_checkpointing_enable()
     base.enable_input_require_grads()
@@ -20,7 +19,7 @@ def load_model(model_id, rank_r, device, amp):
         r=rank_r,
         lora_alpha=2 * rank_r,
         lora_dropout=0.05,
-        target_modules=LORA_TARGETS,
+        target_modules=hf.lora_targets(LORA_TARGETS),
         task_type="CAUSAL_LM",
     )
     model = get_peft_model(base, config)

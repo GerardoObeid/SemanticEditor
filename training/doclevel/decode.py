@@ -49,6 +49,8 @@ def evaluate(run, rows, name):
                 run.d, f"[decode {name}] {i}/{len(mine)} samples per process", flush=True
             )
         item = {"set": name, "doc_id": row["doc_id"], "sent": row["sent"]}
+        if row.get("subset"):
+            item["subset"] = row["subset"]
         item["gold"] = row["completion"]
         item["prediction"] = answer_for(run, row, run.args.max_new)
         predictions.append(item)

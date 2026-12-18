@@ -1,0 +1,202 @@
+{
+ "gold": {
+  "ALL": {
+   "test": {
+    "docs": 58,
+    "sentences": 1094
+   },
+   "dev": {
+    "docs": 22,
+    "sentences": 435
+   },
+   "train": {
+    "docs": 120,
+    "sentences": 2833
+   }
+  },
+  "arxiv": {
+   "test": {
+    "docs": 2,
+    "sentences": 10
+   },
+   "dev": {
+    "docs": 1,
+    "sentences": 8
+   },
+   "train": {
+    "docs": 5,
+    "sentences": 26
+   }
+  },
+  "cosmopedia_howto": {
+   "test": {
+    "docs": 7,
+    "sentences": 253
+   },
+   "dev": {
+    "docs": 2,
+    "sentences": 84
+   },
+   "train": {
+    "docs": 19,
+    "sentences": 672
+   }
+  },
+  "cosmopedia_stories": {
+   "test": {
+    "docs": 7,
+    "sentences": 171
+   },
+   "dev": {
+    "docs": 3,
+    "sentences": 70
+   },
+   "train": {
+    "docs": 18,
+    "sentences": 414
+   }
+  },
+  "news": {
+   "test": {
+    "docs": 21,
+    "sentences": 275
+   },
+   "dev": {
+    "docs": 7,
+    "sentences": 104
+   },
+   "train": {
+    "docs": 45,
+    "sentences": 736
+   }
+  },
+  "tinystories": {
+   "test": {
+    "docs": 7,
+    "sentences": 94
+   },
+   "dev": {
+    "docs": 2,
+    "sentences": 56
+   },
+   "train": {
+    "docs": 14,
+    "sentences": 231
+   }
+  },
+  "wikipedia": {
+   "test": {
+    "docs": 14,
+    "sentences": 291
+   },
+   "dev": {
+    "docs": 7,
+    "sentences": 113
+   },
+   "train": {
+    "docs": 19,
+    "sentences": 754
+   }
+  }
+ },
+ "silver": {
+  "ALL": {
+   "test": {
+    "docs": 43,
+    "sentences": 983
+   },
+   "dev": {
+    "docs": 30,
+    "sentences": 595
+   },
+   "train": {
+    "docs": 646,
+    "sentences": 14294
+   }
+  },
+  "arxiv": {
+   "test": {
+    "docs": 9,
+    "sentences": 198
+   },
+   "dev": {
+    "docs": 7,
+    "sentences": 118
+   },
+   "train": {
+    "docs": 160,
+    "sentences": 2996
+   }
+  },
+  "cosmopedia_howto": {
+   "test": {
+    "docs": 4,
+    "sentences": 156
+   },
+   "dev": {
+    "docs": 3,
+    "sentences": 91
+   },
+   "train": {
+    "docs": 65,
+    "sentences": 2135
+   }
+  },
+  "cosmopedia_stories": {
+   "test": {
+    "docs": 7,
+    "sentences": 172
+   },
+   "dev": {
+    "docs": 5,
+    "sentences": 101
+   },
+   "train": {
+    "docs": 99,
+    "sentences": 2435
+   }
+  },
+  "news": {
+   "test": {
+    "docs": 6,
+    "sentences": 138
+   },
+   "dev": {
+    "docs": 3,
+    "sentences": 93
+   },
+   "train": {
+    "docs": 76,
+    "sentences": 2020
+   }
+  },
+  "tinystories": {
+   "test": {
+    "docs": 11,
+    "sentences": 185
+   },
+   "dev": {
+    "docs": 6,
+    "sentences": 108
+   },
+   "train": {
+    "docs": 159,
+    "sentences": 2725
+   }
+  },
+  "wikipedia": {
+   "test": {
+    "docs": 6,
+    "sentences": 134
+   },
+   "dev": {
+    "docs": 6,
+    "sentences": 84
+   },
+   "train": {
+    "docs": 87,
+    "sentences": 1983
+   }
+  }
+ }
+}

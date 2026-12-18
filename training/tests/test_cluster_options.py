@@ -1,0 +1,120 @@
+import json
+
+import pytest
+
+from doclevel import train as doc_train
+from umr_training import runconfig, splits
+
+
+def rows(sizes):
+    return [{"doc_id": f"d{i}", "set": "a" if i % 2 else "b"} for i, n in enumerate(sizes) for _ in range(n)]
+
+
+def test_split_share_is_measured_in_sentences_and_documents_do_not_mix():
+    data = rows([1, 40, 3, 7, 12, 5, 30, 2, 9, 11] * 5)
+    parts, _ = splits.make_splits(data, 0.1, 0.2, seed=0)
+    rep = splits.report(parts, data, "doc_id", 0.1, 0.2)
+    assert abs(rep["share_of_sentences"]["test"] - 0.2) < 0.02
+    assert abs(rep["share_of_sentences"]["dev"] - 0.1) < 0.02
+    names = [set(v) for v in parts.values()]
+    assert not (names[0] & names[1]) and not (names[0] & names[2]) and not (names[1] & names[2])
+    assert sum(map(len, names)) == len({r["doc_id"] for r in data})
+
+
+def test_split_is_repeatable_and_pool_limits_dev_and_test():
+    data = rows([5] * 40)
+    a, _ = splits.make_splits(data, 0.1, 0.2, seed=3)
+    assert a == splits.make_splits(data, 0.1, 0.2, seed=3)[0]
+    pool = ("set", {"a"})
+    parts, _ = splits.make_splits(data, 0.1, 0.2, seed=3, pool=pool)
+    assert all(int(d[1:]) % 2 for d in parts["test"] + parts["dev"])
+
+
+def test_split_warns_when_the_pool_is_too_small():
+    data = rows([5] * 40)
+    _, warnings = splits.make_splits(data, 0.1, 0.8 - 0.1, seed=0, pool=("set", {"a"}))
+    assert warnings
+
+
+def test_json_config_gives_required_options_and_the_command_line_wins(tmp_path):
+    cfg = tmp_path / "c.json"
+    cfg.write_text(json.dumps({"_c": "x", "data": "D", "out": "O", "batch-size": 3, "epochs": 7, "offline": True}))
+    args = doc_train.parse_args(["--config", str(cfg), "--epochs", "2"])
+    assert (args.data, args.out, args.bs, args.epochs, args.offline) == ("D", "O", 3, 2, True)
+
+
+def test_json_config_rejects_an_unknown_key(tmp_path):
+    cfg = tmp_path / "c.json"
+    cfg.write_text(json.dumps({"data": "D", "out": "O", "epochz": 1}))
+    with pytest.raises(SystemExit):
+        doc_train.parse_args(["--config", str(cfg)])
+
+
+def test_checkpoint_schedule():
+    assert [runconfig.should_save(e, 5, 2) for e in range(1, 6)] == [False, True, False, True, True]
+    assert not runconfig.should_save(5, 5, 0)
+
+
+def test_silver_rows_need_an_eval_pool(tmp_path):
+    f = tmp_path / "s.jsonl"
+    f.write_text("\n".join(json.dumps({"doc_id": f"d{i}", "tier": "v3_expansion" if i % 2 else "v3_reviewed"}) for i in range(20)))
+    with pytest.raises(SystemExit):
+        splits.main(["--input", str(f), "--out", str(tmp_path / "o.json")])
+    splits.main(["--input", str(f), "--out", str(tmp_path / "o.json"), "--eval-pool", "tier=v3_reviewed"])
+
+
+def test_project_split_keeps_every_dev_and_test_document_out_of_train():
+    from sentence_parser import prepare_data as pd
+
+    plan = json.loads((pd.ROOT / "dataset/data/v3/splits.json").read_text())
+    old = json.loads((pd.ROOT / "dataset/data/v3/reviewed/splits.json").read_text())
+    docs = [set(v) for part in ("gold", "silver") for v in plan[part].values()]
+    assert sum(map(len, docs)) == len(set().union(*docs)), "a document is in two lists"
+    assert set(plan["gold"]["test_frozen"]) == set(old["test_frozen"])
+    assert set(plan["gold"]["test_extra"]) == set(old["test_extra"])
+    assert set(old["dev"]) <= set(plan["gold"]["dev"])
+    parts = pd.v3_splits(True)
+    pd.check_no_leak(parts)
+    train = {r["doc_id"] for r in parts["train"]}
+    for part in ("gold", "silver"):
+        for name, ds in plan[part].items():
+            if name != "train":
+                assert not train & set(ds), f"{part} {name} documents are in train"
+    assert {r["tier"] for k in ("dev", "ours_test") for r in parts[k]} == {"v3_reviewed"}
+    assert {r["tier"] for k in ("silver_dev", "silver_test") for r in parts[k]} == {"v3_expansion"}
+    n = {k: len(v) for k, v in parts.items()}
+    assert n["dev"] + n["ours_test"] + sum(1 for r in parts["train"] if r["tier"] == "v3_reviewed") == 4362
+    assert n["train"] + n["dev"] + n["ours_test"] + n["silver_dev"] + n["silver_test"] == 20234
+    assert n["ours_test"] >= 0.2 * 4362 and n["silver_test"] + n["ours_test"] >= 0.1 * 20234
+    assert n["dev"] + n["silver_dev"] >= 0.05 * 20234
+
+
+def test_report_table_has_gold_subsets_and_silver(tmp_path):
+    from sentence_parser import report
+
+    g = "(a / go-01\n :ARG0 (b / boy))"
+    data, run = tmp_path / "data", tmp_path / "run"
+    data.mkdir(), run.mkdir()
+    rows = [{"uid": f"d{i}-s1", "graph": g, "subset": s} for i, s in enumerate(["test_frozen", "test_extra", "test"])]
+    (data / "ours_test.jsonl").write_text("\n".join(map(json.dumps, rows)))
+    (data / "silver_test.jsonl").write_text(json.dumps({"uid": "x-s1", "graph": g}))
+    preds = [{"uid": r["uid"], "constrained": g} for r in rows]
+    preds[2]["constrained"] = None  # invalid graph: scored as empty
+    (run / "predictions.jsonl").write_text("\n".join(map(json.dumps, preds)))
+    (run / "silver_test_predictions.jsonl").write_text(json.dumps({"uid": "x-s1", "constrained": g}))
+    (run / "metrics.json").write_text(json.dumps({"best_epoch": 2, "epochs": [{"epoch": 2, "dev_smatch": 0.8}]}))
+    res = report.table(run, data)
+    by = {r["split"].split(" (")[0]: r for r in res["rows"]}
+    assert by["gold test"]["sentences"] == 3 and by["gold test"]["invalid"] == 1 and by["gold test"]["smatch_f1"] < 1
+    assert by["test_frozen"]["smatch_f1"] == 1.0 and by["test_extra"]["sentences"] == 1
+    assert by["silver test"]["smatch_f1"] == 1.0 and res["dev_smatch"] == 0.8
+
+
+def test_example_configs_are_accepted_by_the_trainers():
+    from pathlib import Path
+
+    from sentence_parser import train as st
+
+    for name in ("sentence_qwen3-1.7b", "sentence_qwen3-4b"):
+        cfg = st.parse_args(["--config", str(Path(__file__).parents[1] / f"configs/{name}.json")])
+        assert cfg.model.startswith("Qwen/Qwen3") and cfg.seed == 0

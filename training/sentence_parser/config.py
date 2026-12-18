@@ -30,6 +30,12 @@ class Config:
     log_every: int = 25  # progress line every this many samples per process
     smoke: bool = False  # 8 train, 2 dev, 2 test samples, 1 epoch
     device: str = ""  # "" = the GPU of the process, else mps, else cpu
+    tokenizer: str = ""  # "" = the model's own (see umr_training/hf.py)
+    offline: bool = False  # never contact the hub
+    attn_impl: str = ""  # "" = library default
+    lora_targets: str = ""  # comma separated module names; "" = built-in list
+    trust_remote_code: bool = False
+    save_every: int = 1  # checkpoint every N epochs (0 = never)
 
     @property
     def lora_alpha(self):

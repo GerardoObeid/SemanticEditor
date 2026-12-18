@@ -1,0 +1,14 @@
+{
+  "_note": "Worked example of another model: same recipe as sentence_qwen3-1.7b.json with Qwen3-4B. Bigger model: smaller batch and more accumulation (effective batch stays 8). Not run by us yet.",
+  "data": "../trainsets/sentence",
+  "out": "runs/sentence_qwen3-4b",
+  "model": "Qwen/Qwen3-4B",
+  "epochs": 5,
+  "lr": 0.0001,
+  "lora-r": 32,
+  "max-len": 2048,
+  "batch-size": 2,
+  "accum": 4,
+  "seed": 0,
+  "save-every": 1
+}

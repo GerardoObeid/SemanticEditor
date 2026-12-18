@@ -1,0 +1,7 @@
+{
+  "_note": "Use a model that is already on disk (shared filesystem). Nothing is downloaded. Merge with the other configs by passing one with --config and the keys below on the command line.",
+  "model": "/shared/models/Qwen3-1.7B",
+  "tokenizer": "",
+  "offline": true,
+  "attn_impl": "sdpa"
+}

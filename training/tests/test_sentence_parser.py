@@ -165,3 +165,26 @@ def test_smoke_run_writes_the_result_files_and_resumes(tmp_path):
     second = run_train(tmp_path / "again", resume=out)
     assert second.returncode == 0, second.stderr[-2000:]
     assert "[resume] epoch 1 loaded" in second.stdout
+
+
+def test_best_epoch_is_the_highest_dev_smatch_and_the_first_on_a_tie():
+    from sentence_parser.train import best_epoch
+
+    assert best_epoch([]) == 0
+    assert best_epoch([{"epoch": 1, "loss": 1.0}]) == 0
+    log = [{"epoch": e, "dev_smatch": s} for e, s in [(1, 0.70), (2, 0.74), (3, 0.74), (4, 0.72)]]
+    assert best_epoch(log) == 2
+
+
+def test_v2_rows_use_the_original_text_for_the_prompt():
+    from sentence_parser.prepare_data import v2_row
+
+    row = {
+        "sent_id": "d0001-s001",
+        "doc_id": "d0001",
+        "text": "He didn't go.",
+        "graph": "(a / go-02)",
+    }
+    out = v2_row(row, "test_extra")
+    assert out["uid"] == "d0001-s001" and out["text_raw"] == "He didn't go."
+    assert out["subset"] == "test_extra" and "subset" not in v2_row(row)

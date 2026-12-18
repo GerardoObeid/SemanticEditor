@@ -1,0 +1,14 @@
+{
+  "_note": "Sentence parser, the settings of the 2026-12-05 run. Any option of `python -m sentence_parser.train --help` can be a key (dashes or underscores). The command line overrides this file.",
+  "data": "../trainsets/sentence",
+  "out": "runs/sentence",
+  "model": "Qwen/Qwen3-1.7B",
+  "epochs": 5,
+  "lr": 0.0002,
+  "lora-r": 32,
+  "max-len": 2048,
+  "batch-size": 4,
+  "accum": 2,
+  "seed": 0,
+  "save-every": 1
+}

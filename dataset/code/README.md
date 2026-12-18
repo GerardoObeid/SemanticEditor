@@ -22,6 +22,26 @@ Run from the repository root with `venv/bin/python -B`. Scripts that call an LLM
 Their docstrings still name the old paths; we left them as the record of where the scripts read and wrote.
 Data flow that produced `data/v1`: `frozen_40_v0` and the parsed `new_docs` -> audit -> verify -> fix / manual / agent repairs -> `v1/` -> `clean_docs.jsonl`.
 
+## v2/: the scripts that built v2 and v3 (2026-12-09 to 2026-12-18)
+Run from the repository root (`venv/bin/python -B dataset/code/v2/NAME.py`). Each script's docstring says what it reads and writes.
+
+Runnable today, reused across passes (inputs are in the repository):
+- checks: `check_v2.py` (the gate of guidelines v1.1+), `validate_doc_v2.py` (document level), `fix_loops.py` (`has_loop`), `tools.py` (frames lookup and file checks for reviewers);
+- merging and upkeep: `merge_review.py` (merge reviewed graphs into v3 IN PLACE, keeping the document level valid; always with `--backup` outside the repository), `tidy_records.py` (alignments and derived fields), `doc_fix_rules.py`, `doc_skeleton.py`, `temporal_relation.py`, `modal_rules.py`, `rename_vars.py`;
+- export and records: `export_doc_umr.py` (one document in the public UMR layout), `export_package.py` (the package for others), `make_attribution.py` (`data/ATTRIBUTION.jsonl`), `blind_sample.py` (blind samples and their scoring);
+- measurements: `release_variety.py` (variety of the release and of our data), `release_copy_baseline.py` (copy baseline and the extra splits), `detectors.py`, `flow_detectors.py`, `missing_content.py`, `sense_concordance.py` (detectors with no model);
+- text: `split_new_docs.py` and `clean_text.py` (sentence splitting and cleaning of new documents; also imported by `restore_lists.py`, `select_b100.py`, `select_balanced.py`).
+
+Historical: one pass each, already applied to the data, kept as the record of what was done; most read work folders that were moved out of the repository (`data/v3/expansion/work/`, the v2 `WORKDIR`s), so they do not re-run:
+- v2 sentence workflow: `make_packets.py`, `judge_items.py`, `apply_review.py`, `apply_fixup.py`, `fix_restored.py`, `merge.py`, `finalize.py`, `renames.py`, `clean_old_texts.py`;
+- v2 alignment review: `add_alignments.py`, `align_pilot_prep.py`, `align_pilot_apply.py`, `align_full_prep.py`, `align_review_page.py`, `merge_alignments.py`;
+- v2 document level: `doc_prepare.py`, `doc_revise_prep.py`, `doc_audit.py`, `doc_apply.py`;
+- v3 and the expansion: `make_v3.py`, `apply_polish.py`, `apply_v3_conventions.py`, `apply_check_frames.py`, `apply_lemma00.py`, `apply_lemma00_sent.py`, `apply_sense_review.py`, `apply_expansion_polish.py`, `apply_doc_rules.py`, `apply_have_recognize.py`, `fix_abstract_arg0.py`, `fix_abstract_roles.py`, `fix_modal_links.py`, `fix_temporal_links.py`, `fix_model_output.py`, `glm_fix.py`, `merge_model_output.py`, `expansion_mechanical.py`, `expansion_packets.py`, `expansion_lists.py`, `expansion_final.py`, `convention_packets.py`, `restore_lists.py`, `select_b100.py`, `select_balanced.py`.
+
+Moved to `history/` on 2026-12-18 because they cannot run any more: `quality_sample.py` (reads the removed `data/v2/new102/`) and the two agent workflows `workflow_sentences.js`, `workflow_doclevel.js` (the scripts that ran the v2 review agents; they name scratch folders of the machine that ran them).
+
+The passes of 2026-12-17/18 (AMR alerts, duplicated nodes, blind samples 3 and 4, regex patterns, entity types) were run with code kept outside the repository; their inputs, answers and backups are in the project archive, and each pass is described in the README of the data it changed (`data/v3/reviewed/README.md`, `data/v3/expansion/model_output/README.md`).
+
 ## improve/: the judge-and-repair flow
 With these scripts we took the parser's graphs for new documents through rules, the gate, an LLM judge and repair, and hand fixes, and that produced `data/v1`. Most of them need the archived work folders (`data/work`, `data/new_docs/judge`, `data/v1/{audit,fix,review}`) and cannot be re-run here; the lists above say which ones still run.
 

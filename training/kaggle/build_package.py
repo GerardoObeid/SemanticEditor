@@ -24,6 +24,8 @@ PACKAGES = ("umr_training", "sentence_parser", "doclevel")
 SENTENCE_FILES = ("train.jsonl", "dev.jsonl", "ours_test.jsonl", "inventory.jsonl")
 DOCLEVEL_FILES = ("train.jsonl", "dev.jsonl", "test.jsonl")
 ZIPS = {
+    "pipeline": "pipeline_code.zip",
+    "models": "pipeline_models.zip",
     "code": "umr_training_code.zip",
     "sentence": "data_sentence_parser.zip",
     "doclevel": "data_doclevel.zip",
@@ -76,8 +78,61 @@ def build_adapter():
     write_zip(DIST / ZIPS["adapter"], [(f, f"adapter_sentence_parser/{f.name}") for f in files])
 
 
+PIPELINE_PACKAGES = ("umr_training", "sentence_parser", "doclevel", "alignment_probe")
+PIPELINE_FOLDERS = ("pipeline", "dataset/code/gate", "dataset/code/doclevel")
+PIPELINE_FILES = (
+    "dataset/code/v2/check_v2.py",
+    "dataset/code/v2/export_doc_umr.py",
+    "dataset/code/v2/validate_doc_v2.py",
+    "dataset/code/v2/doc_skeleton.py",
+    "dataset/code/v2/doc_audit.py",
+    "dataset/guidelines/examples.jsonl",
+    "propbank/data/frames.jsonl",
+    "umr_curated/data/inventory.jsonl",
+)
+# the three models of serving/models.json; the config inside the zip points to the same paths
+PIPELINE_MODELS = (
+    "models/sentence_parser/2026-12-11_v2/adapter",
+    "models/doclevel/2026-12-11_v2/adapter",
+    "models/doclevel/2026-12-11_v2/keep_tokens.json",
+    "models/alignment_head/2026-12-11_v2",
+)
+
+
+def pipeline_entries():
+    """(file on disk, name in the zip) for the code of the whole pipeline, laid out as in the project
+    (pipeline/_paths.py finds the folders from its own place)."""
+    entries = []
+    for package in PIPELINE_PACKAGES:
+        entries += [(f, str(f.relative_to(ROOT))) for f in package_files(package)]
+    for folder in PIPELINE_FOLDERS:
+        for f in sorted((ROOT / folder).glob("*.py")):
+            entries.append((f, str(f.relative_to(ROOT))))
+    for name in PIPELINE_FILES:
+        entries.append((ROOT / name, name))
+    entries.append((ROOT / "serving/models.json", "serving/models.json"))
+    return entries
+
+
+def build_pipeline():
+    entries = pipeline_entries()
+    missing = [str(s) for s, _ in entries if not s.exists()]
+    if missing:
+        sys.exit(f"missing files for the pipeline zip: {missing}")
+    write_zip(DIST / ZIPS["pipeline"], entries)
+    models = []
+    for name in PIPELINE_MODELS:
+        path = ROOT / name
+        files = [p for p in sorted(path.rglob("*")) if p.is_file()] if path.is_dir() else [path]
+        models += [(f, str(f.relative_to(ROOT))) for f in files if f.exists()]
+    if len(models) < 8:
+        sys.exit(f"models missing for the pipeline zip (found {len(models)} files)")
+    write_zip(DIST / ZIPS["models"], models)
+
+
 def build_all():
     build_code()
+    build_pipeline()
     build_data("sentence", "data_sentence_parser", ROOT / "trainsets" / "sentence", SENTENCE_FILES)
     build_data("doclevel", "data_doclevel", ROOT / "trainsets" / "doclevel", DOCLEVEL_FILES)
     build_adapter()

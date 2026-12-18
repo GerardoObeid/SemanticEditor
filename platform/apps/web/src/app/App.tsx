@@ -1,18 +1,21 @@
-import { Navigate, Route, Routes } from "react-router-dom";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { useProfile } from "../lib/hooks";
 import { setCsrfToken } from "../lib/api";
 import { LandingPage } from "./LandingPage";
 import { NoAccessPage } from "./NoAccessPage";
 import { Shell } from "./Shell";
+import { RenderBoundary } from "./RenderBoundary";
 import { EditorPage } from "../editor/EditorPage";
 import { AdminPage } from "./AdminPage";
 import { HomePage } from "./HomePage";
 import { DatasetPage } from "../dataset/DatasetPage";
+import { ReviewPage } from "../dataset/ReviewPage";
 import { GuidelinesPage } from "../dataset/GuidelinesPage";
 
 export function App() {
   const profile = useProfile();
+  const location = useLocation();
 
   useEffect(() => {
     if (profile.data) setCsrfToken(profile.data.csrfToken);
@@ -39,20 +42,25 @@ export function App() {
   const canEditor = user.permissions.includes("editor");
   const canPeople = user.permissions.includes("users.manage");
   const canDataset = user.permissions.includes("developer");
-  if (!canEditor && !canPeople && !canDataset) return <NoAccessPage user={user} />;
+  const canReview =
+    user.permissions.includes("review") || user.permissions.includes("review.admin");
+  if (!canEditor && !canPeople && !canDataset && !canReview) return <NoAccessPage user={user} />;
 
   return (
     <Shell user={user}>
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        {canEditor && <Route path="/editor" element={<EditorPage />} />}
-        {canEditor && <Route path="/editor/:documentId" element={<EditorPage />} />}
-        {canDataset && <Route path="/dataset" element={<DatasetPage />} />}
-        {canDataset && <Route path="/dataset/guidelines" element={<GuidelinesPage />} />}
-        {canDataset && <Route path="/dataset/:documentId" element={<DatasetPage />} />}
-        {canPeople && <Route path="/people" element={<AdminPage />} />}
-        <Route path="*" element={<Navigate to="/" replace />} />
-      </Routes>
+      <RenderBoundary key={location.pathname}>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          {canEditor && <Route path="/editor" element={<EditorPage />} />}
+          {canEditor && <Route path="/editor/:documentId" element={<EditorPage />} />}
+          {canDataset && <Route path="/dataset" element={<DatasetPage />} />}
+          {canDataset && <Route path="/dataset/guidelines" element={<GuidelinesPage />} />}
+          {canDataset && <Route path="/dataset/:documentId" element={<DatasetPage />} />}
+          {canReview && <Route path="/review" element={<ReviewPage />} />}
+          {canPeople && <Route path="/people" element={<AdminPage />} />}
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </RenderBoundary>
     </Shell>
   );
 }

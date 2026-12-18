@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import type { Profile } from "@semproj/contracts";
 import { useAccessRequests, useLogout } from "../lib/hooks";
@@ -13,10 +13,40 @@ export function Shell({ user, children }: { user: Profile; children: ReactNode }
   const requests = useAccessRequests(isAdmin);
   const waiting = (requests.data ?? []).filter((r) => r.status === "pending").length;
   const navigate = useNavigate();
+  const [navOpen, setNavOpen] = useState(() => {
+    const saved = localStorage.getItem("nav-open");
+    // The menu starts folded so the page gets the room; the header button pins it open, and on a
+    // desktop it also slides out while the pointer is at the left edge.
+    return saved === "1";
+  });
+  const [peek, setPeek] = useState(false);
+  const toggleNav = () => {
+    setNavOpen((open) => {
+      localStorage.setItem("nav-open", open ? "0" : "1");
+      return !open;
+    });
+  };
   return (
     <div className="app-frame">
       <header className="app-header">
         <div className="app-header-brand">
+          <button
+            className="menu-button"
+            onClick={toggleNav}
+            aria-expanded={navOpen}
+            aria-controls="side-menu"
+            aria-label={navOpen ? "Hide the menu" : "Show the menu"}
+          >
+            <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden>
+              <path
+                d="M3 5.5h14M3 10h14M3 14.5h14"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+              />
+            </svg>
+          </button>
           <EurecomLogo className="app-header-logo" />
           <span className="app-header-divider" aria-hidden />
           <span className="app-header-title">Semantic Graph Editor</span>
@@ -35,9 +65,10 @@ export function Shell({ user, children }: { user: Profile; children: ReactNode }
         </div>
       </header>
 
-      <div className="shell">
-        <aside className="sidebar">
-          <nav>
+      <div className={navOpen ? "shell" : peek ? "shell nav-closed nav-peek" : "shell nav-closed"}>
+        {!navOpen && <div className="nav-hotzone" aria-hidden onMouseEnter={() => setPeek(true)} />}
+        <aside className="sidebar" id="side-menu" onMouseLeave={() => setPeek(false)}>
+          <nav onClick={(e) => (e.target as HTMLElement).closest("a") && setPeek(false)}>
             <NavLink
               to="/"
               end
@@ -68,6 +99,14 @@ export function Shell({ user, children }: { user: Profile; children: ReactNode }
                 className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
               >
                 Guidelines
+              </NavLink>
+            )}
+            {(user.permissions.includes("review") || user.permissions.includes("review.admin")) && (
+              <NavLink
+                to="/review"
+                className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
+              >
+                Review
               </NavLink>
             )}
             {isAdmin && (

@@ -1,5 +1,5 @@
 {
- "input": "/private/tmp/claude-501/s/107387257010/scratchpad/expansion_kept.jsonl",
+ "input": "dataset/data/v3/expansion/model_output/sentences.jsonl (kept rows, as of 2026-12-13)",
  "sentences": 15919,
  "documents": 719,
  "unreadable_graphs": 0,

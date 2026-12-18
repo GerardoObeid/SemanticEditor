@@ -28,7 +28,7 @@ import torch
 import torch.nn.functional as F
 from transformers import get_cosine_schedule_with_warmup
 
-from umr_training import checkpoint, devices, distributed, jsonl, progress, runconfig
+from umr_training import checkpoint, devices, distributed, jsonl, progress, runconfig, runstats, steplog
 from umr_training.graphs import Inventory
 
 from . import data, model as model_lib, scores
@@ -132,6 +132,10 @@ class Trainer:
             self.optimizer, int(cfg.warmup_ratio * total), total
         )
         self.scaler = devices.grad_scaler(self.device, self.amp)
+        # every process must take the same branch (progress lines hold a collective call)
+        self.mode = distributed.gather_objects(d, progress.resolve(cfg.progress))[0]
+        self.steplog = steplog.StepLog(Path(cfg.out_dir) / "train_log.jsonl", cfg.tensorboard, d.main)
+        self.global_step, self.last_norm, self.last_epoch = 0, None, {}
 
     def count_steps(self):
         """Optimizer steps per epoch (a remainder smaller than the number of processes is dropped)."""
@@ -153,34 +157,64 @@ class Trainer:
         """One optimizer step: average the gradients of the processes, clip, update."""
         distributed.average_gradients(self.d, self.params)
         self.scaler.unscale_(self.optimizer)
-        torch.nn.utils.clip_grad_norm_(self.params, 1.0)
+        self.last_norm = torch.nn.utils.clip_grad_norm_(self.params, 1.0)
         self.scaler.step(self.optimizer)
         self.scaler.update()
         self.scheduler.step()
         self.optimizer.zero_grad(set_to_none=True)
+        self.global_step += 1
 
     def train_epoch(self, epoch):
         """One pass over this process's share of the training data. Returns the mean loss per
-        sample over all processes."""
+        sample over all processes. Progress: a tqdm bar or plain lines (--progress); every --log-every
+        samples a row goes to train_log.jsonl."""
         self.model.train()
         chunks = data.epoch_batches(self.train_set, self.cfg.batch_size, self.cfg.seed, epoch)
         mine = distributed.shard(self.d, chunks)
         total = sum(len(c) for c in mine)
         every = max(1, self.cfg.log_every // self.cfg.batch_size)
-        loss_sum, done, started = 0.0, 0, time.time()
+        loss_sum, done, tokens, started = 0.0, 0, 0, time.time()
+        window, window_n = 0.0, 0
+        bar = progress.bar(self.mode, total, f"epoch {epoch}/{self.cfg.epochs}", self.d.main)
         for b, idx in enumerate(mine, 1):
             batch = [self.train_set[i] for i in idx]
             logits, targets = self.batch_logits(batch)
             loss = F.cross_entropy(logits, targets, ignore_index=-100)
             self.scaler.scale(loss / self.accum).backward()
             loss_sum += loss.item() * len(batch)
+            window += loss.item() * len(batch)
+            window_n += len(batch)
             done += len(batch)
+            tokens += sum(data.length(e) for e in batch)
             if b % self.accum == 0 or b == len(mine):
                 self.step()
+            if bar:
+                bar.update(len(batch))
+                bar.set_postfix(loss=f"{loss_sum / done:.3f}")
             if b % every == 0 or b == len(mine):
-                self.log_progress(epoch, done, total, loss_sum, started)
-        sums = distributed.gather_objects(self.d, (loss_sum, done))
-        return sum(s for s, _ in sums) / max(sum(n for _, n in sums), 1)
+                if self.mode == "lines":
+                    self.log_progress(epoch, done, total, loss_sum, started)
+                self.log_step(epoch, done, window / max(window_n, 1), started)
+                window, window_n = 0.0, 0
+        if bar:
+            bar.close()
+        sums = distributed.gather_objects(self.d, (loss_sum, done, tokens))
+        self.last_epoch = {"samples": sum(n for _, n, _ in sums), "tokens": sum(t for _, _, t in sums)}
+        return sum(s for s, _, _ in sums) / max(sum(n for _, n, _ in sums), 1)
+
+    def log_step(self, epoch, done, loss, started):
+        """One row of train_log.jsonl (main process): this process's mean loss since the last row."""
+        if not self.steplog.enabled:
+            return
+        norm = float(self.last_norm) if self.last_norm is not None else None
+        self.steplog.write(
+            epoch=epoch,
+            step=self.global_step,
+            samples=done,
+            loss=round(loss, 5),
+            lr=self.scheduler.get_last_lr()[0],
+            grad_norm=None if norm is None else round(norm, 4),
+        )
 
     def log_progress(self, epoch, done, total, loss_sum, started):
         memory = distributed.peak_memory_per_process(self.d, devices.peak_memory_gb(self.device))
@@ -300,6 +334,7 @@ def train_loop(trainer, cfg, out):
         if d.main and earlier.exists() and not (out / "best_adapter").exists():
             shutil.copytree(earlier, out / "best_adapter")
         distributed.barrier(d)
+    trainer.global_step = trainer.scheduler.last_epoch  # optimizer steps already taken (0 on a new run)
     started, minutes = time.time(), []
     for epoch in range(first, cfg.epochs + 1):
         if time_is_up(cfg, started, minutes):
@@ -307,8 +342,12 @@ def train_loop(trainer, cfg, out):
             break
         t0 = time.time()
         row = {"epoch": epoch, "loss": round(trainer.train_epoch(epoch), 4)}
+        t1 = time.time()
+        row["train_minutes"] = round((t1 - t0) / 60, 2)
+        row |= runstats.epoch_speed(trainer.last_epoch["samples"], trainer.last_epoch["tokens"], t1 - t0)
         row["dev_loss"] = round(trainer.dev_loss(), 4)
         monitor_dev(trainer, out, epoch, row)
+        row["dev_minutes"] = round((time.time() - t1) / 60, 2)
         minutes.append((time.time() - t0) / 60)
         row["minutes"] = round(minutes[-1], 1)
         log.append(row)
@@ -324,11 +363,19 @@ def train_loop(trainer, cfg, out):
                 trainer.scheduler,
                 trainer.scaler,
             )
+        if runstats.should_stop(log, "dev_smatch", cfg.patience):
+            distributed.say(
+                d,
+                f"[early stop] dev Smatch has not improved for {cfg.patience} epochs "
+                f"(best epoch {best_epoch(log)}): stopping after epoch {epoch}",
+                flush=True,
+            )
+            break
     restore_best(trainer, out, log)
     return log
 
 
-def write_results(out, cfg, d, log, splits, dev_res, test_res, test_parsed):
+def write_results(out, cfg, d, log, splits, dev_res, test_res, test_parsed, stats=None):
     """metrics.json and predictions.jsonl (test)."""
     metrics = {
         "config": cfg.as_dict(),
@@ -340,6 +387,9 @@ def write_results(out, cfg, d, log, splits, dev_res, test_res, test_parsed):
         "metrics": test_res,
         "dev_metrics": dev_res,
     }
+    if stats:
+        metrics["run_stats"] = stats.summary(log)
+        print(stats.line(log), flush=True)
     (out / "metrics.json").write_text(json.dumps(metrics, indent=1))
     constrained, raw, texts = test_parsed
     rows = [
@@ -369,7 +419,7 @@ def write_silver(out, splits, silver):
         jsonl.write(out / f"{name}_predictions.jsonl", rows)
 
 
-def final_evaluation(trainer, cfg, out, log, splits):
+def final_evaluation(trainer, cfg, out, log, splits, stats=None):
     """Save the adapter, score dev and test, write the result files."""
     d = trainer.d
     trainer.optimizer.zero_grad(set_to_none=True)
@@ -383,7 +433,7 @@ def final_evaluation(trainer, cfg, out, log, splits):
         if name in splits:
             silver[name] = trainer.evaluate(splits[name][0], f"final {name}")
     if d.main:
-        write_results(out, cfg, d, log, splits, dev_res, test_res, (constrained, raw, texts))
+        write_results(out, cfg, d, log, splits, dev_res, test_res, (constrained, raw, texts), stats)
         write_silver(out, splits, silver)
 
 
@@ -393,6 +443,7 @@ def run(cfg, d):
     out.mkdir(parents=True, exist_ok=True)
     if d.main:
         runconfig.save_resolved(cfg, out)
+    run_stats = runstats.RunStats(d.world)
     random.seed(cfg.seed)
     torch.manual_seed(cfg.seed)
     if cfg.smoke:
@@ -414,7 +465,8 @@ def run(cfg, d):
         flush=True,
     )
     log = train_loop(trainer, cfg, out)
-    final_evaluation(trainer, cfg, out, log, splits)
+    trainer.steplog.close()
+    final_evaluation(trainer, cfg, out, log, splits, run_stats)
 
 
 def main(argv=None):

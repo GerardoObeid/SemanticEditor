@@ -28,6 +28,21 @@ def add_common(ap):
         help="comma separated module names for LoRA (default: q,k,v,o,gate,up,down projections)",
     )
     g.add_argument("--trust-remote-code", action="store_true")
+    g = ap.add_argument_group("monitoring")
+    g.add_argument(
+        "--progress",
+        choices=("auto", "bar", "lines"),
+        default="auto",
+        help="auto: tqdm bar on a terminal, plain lines in a log file; or force one of them",
+    )
+    g.add_argument(
+        "--patience",
+        type=int,
+        default=0,
+        help="early stopping: stop when the dev score has not improved for N epochs (0 = off); "
+        "the best epoch is still restored and scored",
+    )
+    g.add_argument("--tensorboard", default="", help="also write TensorBoard scalars to this folder (needs tensorboard)")
     g = ap.add_argument_group("checkpoints")
     g.add_argument(
         "--save-every",

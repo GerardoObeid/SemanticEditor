@@ -28,7 +28,7 @@ os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 import torch
 from transformers import get_cosine_schedule_with_warmup
 
-from umr_training import checkpoint, devices, distributed, hf, jsonl, progress, runconfig, tokens
+from umr_training import checkpoint, devices, distributed, hf, jsonl, progress, runconfig, runstats, steplog, tokens
 
 from . import data, decode, model as model_lib
 
@@ -71,6 +71,7 @@ def parse_args(argv=None):
         help="print one progress line every this many samples per process",
     )
     ap.add_argument("--smoke", action="store_true", help="8 train, 2 dev, 2 test, 2 epochs")
+    ap.add_argument("--device", default="", help='"cpu" forces the CPU (default: GPU, mps, cpu)')
     runconfig.add_common(ap)
     return runconfig.parse(ap, argv)
 
@@ -87,6 +88,12 @@ class Run:
     head: model_lib.ReducedHead
     dev: list
     best_dev: tuple = None  # (epoch, scores, predictions) of the best epoch seen in this process
+    mode: str = "lines"  # progress: "bar" or "lines" (the same on every process)
+    steplog: object = None  # umr_training.steplog.StepLog
+    global_step: int = 0
+    last_norm: object = None
+    last_epoch: dict = None  # samples and tokens of the last epoch, all processes
+    stats: object = None  # umr_training.runstats.RunStats
 
     def autocast(self):
         return devices.autocast(self.d.device, self.amp)
@@ -113,7 +120,10 @@ def build_run(args, d, train, dev, test):
     )
     head = model_lib.ReducedHead(model, keep)
     report_vocabulary(d, tokenizer, head, dev, keep, args.out)
-    return Run(args, d, amp, tokenizer, model, head, dev)
+    run = Run(args, d, amp, tokenizer, model, head, dev)
+    run.mode = distributed.gather_objects(d, progress.resolve(args.progress))[0]
+    run.steplog = steplog.StepLog(Path(args.out) / "train_log.jsonl", args.tensorboard, d.main)
+    return run
 
 
 def report_vocabulary(d, tokenizer, head, dev, keep, out):
@@ -163,11 +173,12 @@ def optimizer_step(run, optimizer, scheduler, scaler):
     params = model_lib.trainable(run.model)
     distributed.average_gradients(run.d, params)
     scaler.unscale_(optimizer)
-    torch.nn.utils.clip_grad_norm_(params, 1.0)
+    run.last_norm = torch.nn.utils.clip_grad_norm_(params, 1.0)
     scaler.step(optimizer)
     scaler.update()
     scheduler.step()
     optimizer.zero_grad(set_to_none=True)
+    run.global_step += 1
 
 
 def log_progress(run, epoch, done, total, loss_sum, started):
@@ -178,29 +189,52 @@ def log_progress(run, epoch, done, total, loss_sum, started):
 
 
 def train_epoch(run, samples, epoch, optimizer, scheduler, scaler):
-    """One pass over this process's share of the samples. Returns the mean loss."""
+    """One pass over this process's share of the samples. Returns the mean loss. Progress: a tqdm bar or
+    plain lines (--progress); every --log-every batches a row goes to train_log.jsonl."""
     args = run.args
     run.model.train()
     started = time.time()
     order = epoch_order(samples, args.seed, epoch)
     mine = distributed.shard(run.d, order)
     accum = accumulation(run)
-    loss_sum = 0.0
+    loss_sum, window, window_n, tokens_seen = 0.0, 0.0, 0, 0
     done = 0
+    bar = progress.bar(run.mode, len(mine), f"epoch {epoch}/{args.epochs}", run.d.main)
     for start in range(0, len(mine), args.bs):
-        batch = data.collate(
-            mine[start : start + args.bs], run.tokenizer.pad_token_id, run.d.device
-        )
+        chunk = mine[start : start + args.bs]
+        batch = data.collate(chunk, run.tokenizer.pad_token_id, run.d.device)
         with run.autocast():
             loss = run.head.loss(*batch) / accum
         scaler.scale(loss).backward()
         loss_sum += loss.item() * accum
+        window += loss.item() * accum
+        window_n += 1
         done += 1
+        tokens_seen += sum(len(ids) for ids, _ in chunk)
         last = start + args.bs >= len(mine)
-        if done % args.log_every == 0 or last:
-            log_progress(run, epoch, done, len(mine), loss_sum, started)
         if done % accum == 0 or last:
             optimizer_step(run, optimizer, scheduler, scaler)
+        if bar:
+            bar.update(len(chunk))
+            bar.set_postfix(loss=f"{loss_sum / done:.3f}")
+        if done % args.log_every == 0 or last:
+            if run.mode == "lines":
+                log_progress(run, epoch, done, len(mine), loss_sum, started)
+            if run.steplog.enabled:
+                norm = float(run.last_norm) if run.last_norm is not None else None
+                run.steplog.write(
+                    epoch=epoch,
+                    step=run.global_step,
+                    batches=done,
+                    loss=round(window / max(window_n, 1), 5),
+                    lr=scheduler.get_last_lr()[0],
+                    grad_norm=None if norm is None else round(norm, 4),
+                )
+            window, window_n = 0.0, 0
+    if bar:
+        bar.close()
+    sums = distributed.gather_objects(run.d, (len(mine), tokens_seen))
+    run.last_epoch = {"samples": sum(n for n, _ in sums), "tokens": sum(t for _, t in sums)}
     return loss_sum / max(done, 1)
 
 
@@ -232,6 +266,7 @@ def fit(run, samples, optimizer, scheduler, scaler):
         if run.d.main and earlier.exists() and not out_best.exists():
             shutil.copytree(earlier, out_best)
         distributed.barrier(run.d)
+    run.global_step = scheduler.last_epoch  # optimizer steps already taken (0 on a new run)
     started = time.time()
     minutes = []
     for epoch in range(start_epoch, args.epochs + 1):
@@ -244,14 +279,23 @@ def fit(run, samples, optimizer, scheduler, scaler):
             break
         epoch_start = time.time()
         loss = train_epoch(run, samples, epoch, optimizer, scheduler, scaler)
-        minutes.append((time.time() - epoch_start) / 60)
-        log.append({"epoch": epoch, "train_loss": round(loss, 4), "minutes": round(minutes[-1], 1)})
+        trained = time.time()
+        row = {"epoch": epoch, "train_loss": round(loss, 4), "train_minutes": round((trained - epoch_start) / 60, 2)}
+        row |= runstats.epoch_speed(run.last_epoch["samples"], run.last_epoch["tokens"], trained - epoch_start)
+        log.append(row)
         monitor_dev(run, epoch, log)  # before the checkpoint, so the log in it holds dev_f1
+        log[-1]["dev_minutes"] = round((time.time() - trained) / 60, 2)
+        minutes.append((time.time() - epoch_start) / 60)
+        log[-1]["minutes"] = round(minutes[-1], 1)
         save_checkpoint(run, epoch, log, optimizer, scheduler, scaler)
         devices.free_memory(run.d.device)
         distributed.say(run.d, "[epoch]", log[-1], flush=True)
         if epoch in (1, args.epochs):
             decode.show_examples(run, f"epoch {epoch}")
+        if runstats.should_stop(log, "dev_f1", args.patience):
+            message = f"[early stop] dev F1 has not improved for {args.patience} epochs "
+            distributed.say(run.d, message + f"(best epoch {best_epoch(log)}): stopping after epoch {epoch}", flush=True)
+            break
     return log
 
 
@@ -332,6 +376,9 @@ def write_results(run, log, scores, predictions):
         return
     out = Path(run.args.out)
     metrics = {"config": vars(run.args), "epochs": log, **scores}
+    if run.stats:
+        metrics["run_stats"] = run.stats.summary(log)
+        print(run.stats.line(log), flush=True)
     with open(out / "metrics.json", "w") as f:
         json.dump(metrics, f, indent=1)
     jsonl.write(out / "predictions.jsonl", predictions)
@@ -344,13 +391,15 @@ def main(argv=None):
     random.seed(args.seed)
     torch.manual_seed(args.seed)
     Path(args.out).mkdir(parents=True, exist_ok=True)
-    d = distributed.setup(timeout_hours=3.0)
+    d = distributed.setup(timeout_hours=3.0, device=args.device)
     if d.main:
         runconfig.save_resolved(args, args.out)
     train, dev, test = data.load_splits(args.data, args.smoke)
     if args.smoke:
         args.epochs, args.dev_from = 2, 1  # two epochs, so the dev monitor and the best epoch run
+    stats = runstats.RunStats(d.world)
     run = build_run(args, d, train, dev, test)
+    run.stats = stats
     samples = [data.encode(run.tokenizer, r, args.max_len) for r in train]
     longest = max(len(ids) for ids, _ in samples)
     distributed.say(
@@ -358,6 +407,7 @@ def main(argv=None):
     )
     optimizer, scheduler, scaler = make_optimizer(run, len(samples))
     log = fit(run, samples, optimizer, scheduler, scaler)
+    run.steplog.close()
     optimizer.zero_grad(set_to_none=True)
     del optimizer, scheduler, scaler  # free the optimizer state before the long decoding
     gc.collect()

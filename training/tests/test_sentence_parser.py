@@ -158,6 +158,12 @@ def test_smoke_run_writes_the_result_files_and_resumes(tmp_path):
         metrics
     )
     assert {"raw", "constrained"} <= set(metrics["metrics"])
+    stats = metrics["run_stats"]  # times and hardware
+    assert {"started", "ended", "wall_minutes", "gpu_name", "processes", "epochs"} <= set(stats)
+    assert {"train_minutes", "dev_minutes", "samples_per_s", "tokens_per_s"} <= set(stats["epochs"][0])
+    steps = [json.loads(x) for x in (out / "train_log.jsonl").read_text().splitlines()]
+    assert steps and {"epoch", "step", "samples", "loss", "lr", "grad_norm", "elapsed_s"} <= set(steps[0])
+    assert "[stats]" in first.stdout
     assert (out / "adapter" / "adapter_model.safetensors").exists()
     assert (out / "ckpt" / "state.pt").exists() and (out / "keep_tokens.json").exists()
     rows = [json.loads(line) for line in (out / "predictions.jsonl").read_text().splitlines()]

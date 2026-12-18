@@ -36,6 +36,9 @@ class Config:
     lora_targets: str = ""  # comma separated module names; "" = built-in list
     trust_remote_code: bool = False
     save_every: int = 1  # checkpoint every N epochs (0 = never)
+    progress: str = "auto"  # auto | bar | lines
+    patience: int = 0  # early stopping on the gold dev Smatch, in epochs (0 = off)
+    tensorboard: str = ""  # folder for TensorBoard scalars ("" = none)
 
     @property
     def lora_alpha(self):

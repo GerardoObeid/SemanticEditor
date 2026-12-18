@@ -1,6 +1,7 @@
 """Document-level data builder and the best-epoch choice (CPU, no model)."""
 
 import importlib.util
+import json
 import sys
 from pathlib import Path
 
@@ -60,3 +61,29 @@ def test_best_epoch_is_the_first_on_a_tie():
     ]
     assert train.best_epoch(log) == 3
     assert train.best_epoch([{"epoch": 1}]) == 0
+
+
+# SLOW (a few minutes on a CPU): loads Qwen3-0.6B from the local cache and trains 2 epochs on 8 samples.
+def test_smoke_run_writes_metrics_run_stats_and_train_log(tmp_path):
+    import os
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    import pytest
+
+    training = Path(__file__).resolve().parents[1]
+    data = training.parent / "trainsets/doclevel"
+    if not (data / "train.jsonl").exists():
+        pytest.skip("trainsets/doclevel is missing")
+    out = tmp_path / "run"
+    cmd = [sys.executable, "-B", "-m", "doclevel.train", "--data", str(data), "--out", str(out)]
+    cmd += ["--model", "Qwen/Qwen3-0.6B", "--smoke", "--device", "cpu", "--log-every", "2", "--patience", "1"]
+    env = {**os.environ, "HF_HUB_OFFLINE": "1", "OMP_NUM_THREADS": "1"}
+    done = subprocess.run(cmd, cwd=training, env=env, capture_output=True, text=True, timeout=1500)
+    assert done.returncode == 0, done.stderr[-2000:]
+    metrics = json.loads((out / "metrics.json").read_text())
+    assert {"started", "ended", "wall_minutes", "gpu_name", "epochs"} <= set(metrics["run_stats"])
+    assert "train_minutes" in metrics["epochs"][0] and "tokens_per_s" in metrics["epochs"][0]
+    steps = [json.loads(x) for x in (out / "train_log.jsonl").read_text().splitlines()]
+    assert steps and {"epoch", "step", "loss", "lr", "grad_norm", "elapsed_s"} <= set(steps[0])

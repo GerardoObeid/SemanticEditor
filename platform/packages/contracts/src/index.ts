@@ -5,7 +5,14 @@ import { z } from "zod";
 // --- permissions ---
 
 // Deny-by-default: a user reaches a capability only through an explicit row.
-export const PERMISSIONS = ["editor", "editor.debug", "users.manage", "developer"] as const;
+export const PERMISSIONS = [
+  "editor",
+  "editor.debug",
+  "users.manage",
+  "developer",
+  "review", // write review comments on dataset sentences
+  "review.admin", // see every comment, decide on them, export them
+] as const;
 export type Permission = (typeof PERMISSIONS)[number];
 
 export const permissionSchema = z.enum(PERMISSIONS);
@@ -180,6 +187,7 @@ export const endpoints = {
   logout: "/api/auth/logout",
   me: "/api/auth/me",
   register: "/api/auth/register",
+  authOptions: "/api/auth/options",
   documents: "/api/editor/documents",
   document: "/api/editor/documents/:id",
   parseDocument: "/api/editor/documents/:id/parse",
@@ -189,9 +197,19 @@ export const endpoints = {
   user: "/api/users/:userId",
   datasetDocuments: "/api/dataset/documents",
   datasetDocument: "/api/dataset/documents/:id",
+  datasetExpansion: "/api/dataset/expansion",
+  datasetStats: "/api/dataset/stats",
+  frames: "/api/frames",
+  reviewComments: "/api/review/comments",
+  reviewComment: "/api/review/comments/:id",
+  reviewAdminComments: "/api/review/admin/comments",
+  reviewAdminDecision: "/api/review/admin/comments/:id/decision",
+  reviewAdminExport: "/api/review/admin/export",
   datasetGuidelines: "/api/dataset/guidelines",
   documentAnalysis: "/api/editor/documents/:id/analysis",
   documentPreview: "/api/editor/documents/:id/preview",
+  documentEdits: "/api/editor/documents/:id/edits",
+  documentEditUndo: "/api/editor/documents/:id/edits/:editId/undo",
   accessRequests: "/api/access-requests",
   accessRequestsMine: "/api/access-requests/mine",
   accessRequestDecision: "/api/access-requests/:id/decision",
@@ -218,6 +236,12 @@ export const datasetSentenceSchema = z.object({
   nodes: z.array(graphNodeSchema),
   edges: z.array(graphEdgeSchema),
   alignments: z.array(datasetAlignmentSchema).nullable(), // null: not computed for this set
+  // Model-output sentences only: what the checks found, and how the graph was decoded.
+  issues: z.array(z.string()).optional(), // hard issues of the v2 gate
+  flags: z.array(z.string()).optional(), // soft flags of the v2 gate
+  decoder: z.string().nullable().optional(), // vllm or hf_fallback
+  unaligned: z.number().int().optional(), // graph nodes with no word
+  graphSource: z.string().nullable().optional(), // set when rules or agents changed the model's graph
 });
 export type DatasetSentence = z.infer<typeof datasetSentenceSchema>;
 
@@ -236,10 +260,33 @@ export const datasetDocumentSummarySchema = z.object({
   source: z.string().nullable(),
   sentenceCount: z.number().int(),
   hasDocLevel: z.boolean(),
+  // reviewed: the 200 documents checked by people; model: expansion output, NOT reviewed
+  origin: z.enum(["reviewed", "model"]).default("reviewed"),
+  group: z.string().nullable().optional(),
+  licence: z.string().nullable().optional(),
+  phase: z.string().nullable().optional(),
+  problems: z.array(z.string()).optional(), // validator notes on the document-level links
+  leftOut: z.array(z.number().int()).optional(), // sentences with no valid graph, left out of the graph
+  issueSentences: z.number().int().optional(),
+  invalidSentences: z.number().int().optional(),
 });
 export type DatasetDocumentSummary = z.infer<typeof datasetDocumentSummarySchema>;
 
+// Where a document comes from and under which licence it is released here (ATTRIBUTION.jsonl).
+export const datasetAttributionSchema = z.object({
+  originalWork: z.string().nullable(),
+  credit: z.string().nullable(),
+  contentLicence: z.string().nullable(),
+  licenceUrl: z.string().nullable(),
+  url: z.string().nullable(),
+  title: z.string().nullable().optional(), // arXiv documents only
+  releaseLicence: z.string().nullable(),
+  changes: z.string().nullable().optional(),
+});
+export type DatasetAttribution = z.infer<typeof datasetAttributionSchema>;
+
 export const datasetDocumentSchema = datasetDocumentSummarySchema.extend({
+  attribution: datasetAttributionSchema.nullable().optional(),
   sentences: z.array(datasetSentenceSchema),
   docLevel: datasetDocLevelSchema.nullable(),
 });
@@ -314,7 +361,7 @@ export type Guidelines = z.infer<typeof guidelinesSchema>;
 // --- access requests: an account asks an administrator for a permission it lacks ---
 
 // users.manage is never requested: administrators grant it directly.
-export const REQUESTABLE_PERMISSIONS = ["editor", "editor.debug", "developer"] as const;
+export const REQUESTABLE_PERMISSIONS = ["editor", "editor.debug", "developer", "review"] as const;
 export const requestablePermissionSchema = z.enum(REQUESTABLE_PERMISSIONS);
 export type RequestablePermission = z.infer<typeof requestablePermissionSchema>;
 
@@ -438,7 +485,217 @@ export const editPreviewSchema = z.object({
   applied: z.literal(false),
   has_links: z.boolean(),
   notes: z.array(z.string()),
+  document_hash: z.string().optional(), // sent back with the accepted changes
+  insert_order: z.array(z.tuple([z.number().int(), z.number().int()])).optional(),
   edits: z.array(z.record(z.string(), z.unknown())),
   operation_previews: z.array(z.record(z.string(), z.unknown())),
 });
 export type EditPreview = z.infer<typeof editPreviewSchema>;
+
+// Figures of one set, counted by the bundle builder from the files.
+export const datasetSetFiguresSchema = z.object({
+  documents: z.number().int(),
+  sentences: z.number().int(),
+  validGraphs: z.number().int(),
+  nodes: z.number().int(),
+  alignedNodes: z.number().int(),
+  links: z.record(z.string(), z.number().int()),
+  groups: z.record(z.string(), z.number().int()),
+  groupSentences: z.record(z.string(), z.number().int()), // sentences per source group
+  sentencesWithIssues: z.number().int().nullable(), // null: the reviewed set has no gate record
+  issueTypes: z.record(z.string(), z.number().int()).optional(),
+  flagTypes: z.record(z.string(), z.number().int()).optional(),
+  fallbackDecoder: z.number().int().optional(),
+  documentsWithProblems: z.number().int().optional(),
+  documentsWithLeftOut: z.number().int().optional(),
+});
+export type DatasetSetFigures = z.infer<typeof datasetSetFiguresSchema>;
+
+export const datasetStatsSchema = z.object({
+  generatedAt: z.string(),
+  reviewed: datasetSetFiguresSchema,
+  model: datasetSetFiguresSchema,
+});
+export type DatasetStats = z.infer<typeof datasetStatsSchema>;
+
+// PropBank frames for checking a node's sense and roles: read-only reference data.
+export const frameSchema = z.object({
+  id: z.string(), // roleset, e.g. "check-01"
+  lemma: z.string().nullable().optional(),
+  name: z.string().nullable().optional(),
+  roles: z.record(z.string(), z.string()),
+  aliases: z.array(z.string()),
+  score: z.number().optional(), // semantic matches only
+});
+export type Frame = z.infer<typeof frameSchema>;
+export const frameLookupSchema = z.object({
+  candidates: z.array(frameSchema), // rolesets listed for the lemma
+  semantic: z.array(frameSchema), // nearest rolesets to the text
+});
+export type FrameLookup = z.infer<typeof frameLookupSchema>;
+
+// --- review comments: people comment on dataset sentences; nothing here edits the dataset ---
+// The comments live in the platform database. An administrator decides on them and exports
+// the accepted ones as a jsonl batch that the dataset side reads (see platform/docs/REVIEW.md).
+
+export const DATASET_VERSIONS = ["v3/reviewed", "v3/expansion", "v2"] as const;
+export const REVIEW_STATUSES = ["open", "accepted", "rejected", "applied"] as const;
+export type ReviewStatus = (typeof REVIEW_STATUSES)[number];
+
+// What is wrong. The first ten are the kinds of the blind judge; the last three are ours.
+export const REVIEW_ERROR_KINDS = [
+  { kind: "sense", label: "Sense or frame" },
+  { kind: "role", label: "Numbered role" },
+  { kind: "noncore", label: "Non-core relation" },
+  { kind: "missing", label: "Something is missing" },
+  { kind: "extra", label: "Something is extra" },
+  { kind: "structure", label: "Structure" },
+  { kind: "aspect_modal", label: "Aspect or modal" },
+  { kind: "neg_num_date", label: "Negation, number or date" },
+  { kind: "entity", label: "Name or entity" },
+  { kind: "other", label: "Other" },
+  { kind: "alignment", label: "Word alignment" },
+  { kind: "doc_coref", label: "Document level (temporal, modal, coreference)" },
+  { kind: "text", label: "Source sentence damaged or badly split" },
+] as const;
+export const reviewErrorKindSchema = z.enum(
+  REVIEW_ERROR_KINDS.map((k) => k.kind) as [string, ...string[]],
+);
+
+// What a mark points at. A node is identified by variable, concept and word span, not by the
+// variable alone: a later revision may rename variables.
+export const reviewTargetSchema = z.object({
+  type: z.enum(["node", "edge", "alignment", "doc"]),
+  var: z.string().max(40).optional(),
+  concept: z.string().max(120).optional(),
+  role: z.string().max(60).optional(),
+  targetVar: z.string().max(40).optional(),
+  tokens: z.tuple([z.number().int().min(0), z.number().int().min(0)]).optional(),
+});
+export type ReviewTarget = z.infer<typeof reviewTargetSchema>;
+
+export const reviewErrorSchema = z.object({
+  kind: reviewErrorKindSchema,
+  severity: z.enum(["major", "minor"]),
+  rule: z.string().trim().max(20).optional(), // a guideline id, e.g. C11
+  what: z.string().trim().max(300).optional(),
+  suggestedFrame: z.string().trim().max(60).optional(), // for kind "sense": e.g. check-08
+  target: reviewTargetSchema.optional(),
+});
+export type ReviewError = z.infer<typeof reviewErrorSchema>;
+
+export const createReviewCommentSchema = z.object({
+  datasetVersion: z.enum(DATASET_VERSIONS),
+  set: z.enum(["reviewed", "model_output"]),
+  docId: z.string().trim().min(1).max(40),
+  sentenceId: z.string().trim().min(1).max(60), // sent_id / uid, e.g. d0007-s001
+  sentenceText: z.string().max(4000), // kept: a document id may be replaced later
+  graph: z.string().max(60000).nullable(), // the PENMAN as it was shown (its md5 is stored)
+  errors: z.array(reviewErrorSchema).max(30),
+  comment: z.string().trim().max(4000),
+  proposedGraph: z.string().trim().max(60000).nullable().optional(),
+});
+export type CreateReviewComment = z.infer<typeof createReviewCommentSchema>;
+
+export const reviewCommentSchema = z.object({
+  id: z.string(),
+  user: z.object({ id: z.string(), email: z.string(), displayName: z.string() }),
+  createdAt: z.string(),
+  datasetVersion: z.string(),
+  set: z.string(),
+  docId: z.string(),
+  sentenceId: z.string(),
+  sentenceText: z.string(),
+  graphMd5: z.string().nullable(),
+  errors: z.array(reviewErrorSchema),
+  comment: z.string(),
+  proposedGraph: z.string().nullable(),
+  status: z.enum(REVIEW_STATUSES),
+  admin: z
+    .object({
+      email: z.string().nullable(),
+      decidedAt: z.string().nullable(),
+      note: z.string().nullable(),
+    })
+    .nullable(),
+  exportedBatch: z.string().nullable(),
+});
+export type ReviewComment = z.infer<typeof reviewCommentSchema>;
+
+export const reviewDecisionSchema = z.object({
+  decision: z.enum(["accept", "reject"]),
+  note: z.string().trim().max(500).optional(),
+});
+export type ReviewDecision = z.infer<typeof reviewDecisionSchema>;
+
+export const reviewExportResultSchema = z.object({
+  batch: z.string(),
+  count: z.number().int(),
+  file: z.string().nullable(), // where it was written; null when no directory is configured
+  content: z.string(), // the jsonl, so the page can offer it as a download
+});
+export type ReviewExportResult = z.infer<typeof reviewExportResultSchema>;
+
+// --- applying the changes a person accepted, and the history of those steps ---
+
+// What the preview says about one change, in plain words (`summary` of a preview item).
+export const editSummarySchema = z.object({
+  title: z.string(),
+  change: z.string(),
+  why: z.string(),
+});
+export type EditSummary = z.infer<typeof editSummarySchema>;
+
+// An accepted change of the words or the graph of one sentence, as the preview sent it.
+export const acceptedChangeSchema = z.object({
+  index: z.number().int().min(0),
+  op: z.record(z.string(), z.unknown()),
+  text_patches: z.array(z.record(z.string(), z.unknown())).optional(),
+  summary: editSummarySchema.optional(),
+});
+export type AcceptedChange = z.infer<typeof acceptedChangeSchema>;
+
+// An accepted new sentence (preview item of kind "insert").
+export const acceptedInsertionSchema = z.object({
+  op: z.object({ after: z.number().int().min(-1) }).passthrough(),
+  after: z.object({ text: z.string().min(1).max(2000) }).passthrough(),
+  summary: editSummarySchema.optional(),
+});
+export type AcceptedInsertion = z.infer<typeof acceptedInsertionSchema>;
+
+// POST /documents/:id/edits. Only what the person accepted is sent; `insertions` come in the
+// preview's insert_order so that no position moves under another. The hash is the preview's
+// `document_hash`: the call fails with 409 if the document is no longer the one that was previewed.
+export const applyEditsSchema = z.object({
+  prompt: z.string().trim().min(1).max(2000),
+  documentHash: z.string().min(1).max(64),
+  accepted: z.array(acceptedChangeSchema).max(100),
+  insertions: z.array(acceptedInsertionSchema).max(50),
+});
+export type ApplyEditsInput = z.infer<typeof applyEditsSchema>;
+
+export const editRecordSchema = z.object({
+  id: z.string().uuid(),
+  prompt: z.string(),
+  createdAt: z.string(),
+  hashBefore: z.string(),
+  hashAfter: z.string(),
+  accepted: z.array(editSummarySchema),
+  // the sentences that changed, with their graph before and after
+  changes: z.array(
+    z.object({
+      index: z.number().int(),
+      before: z.object({ text: z.string().nullable(), penman: z.string().nullable() }),
+      after: z.object({ text: z.string().nullable(), penman: z.string().nullable() }),
+    }),
+  ),
+  warnings: z.array(z.string()),
+  undone: z.boolean(),
+});
+export type EditRecord = z.infer<typeof editRecordSchema>;
+
+export const applyEditsResultSchema = z.object({
+  edit: editRecordSchema,
+  review: z.array(z.record(z.string(), z.unknown())), // sentences to read again after the change
+});
+export type ApplyEditsResult = z.infer<typeof applyEditsResultSchema>;

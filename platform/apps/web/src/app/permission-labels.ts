@@ -6,4 +6,6 @@ export const PERMISSION_LABELS: Record<Permission, string> = {
   "editor.debug": "Debug mode",
   "users.manage": "People & access",
   developer: "Dataset construction",
+  review: "Review comments",
+  "review.admin": "Review administration",
 };

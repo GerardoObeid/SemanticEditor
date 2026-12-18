@@ -17,6 +17,17 @@ export class DatasetController {
     return this.dataset.catalog();
   }
 
+  // The model-output documents: kept apart from the reviewed ones, never reviewed.
+  @Get("expansion")
+  expansion() {
+    return this.dataset.expansion();
+  }
+
+  @Get("stats")
+  stats() {
+    return this.dataset.statistics();
+  }
+
   @Get("documents/:id")
   document(@Param("id") id: string) {
     return this.dataset.document(id);

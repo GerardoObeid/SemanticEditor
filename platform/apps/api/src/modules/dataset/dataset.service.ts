@@ -1,10 +1,11 @@
 import { Injectable, HttpException } from "@nestjs/common";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type {
   DatasetCatalog,
   DatasetDocument,
   DatasetDocumentSummary,
+  DatasetStats,
   Guidelines,
 } from "@semproj/contracts";
 
@@ -18,6 +19,45 @@ interface Bundle extends DatasetCatalog {
 export class DatasetService {
   private bundle?: Bundle;
   private guidelinesBundle?: Guidelines;
+  private expansionIndex?: DatasetDocumentSummary[];
+  private stats?: DatasetStats;
+
+  // The model-output documents (not reviewed) live as one file each, beside the bundle.
+  private dataDir(): string {
+    return process.env.DATASET_DATA_DIR ?? join(process.cwd(), "data");
+  }
+
+  expansion(): { documents: DatasetDocumentSummary[] } {
+    if (!this.expansionIndex) {
+      try {
+        this.expansionIndex = JSON.parse(
+          readFileSync(join(this.dataDir(), "expansion", "index.json"), "utf8"),
+        ) as DatasetDocumentSummary[];
+      } catch {
+        throw new HttpException(
+          { code: "DATASET_UNAVAILABLE", message: "The model-output documents are not built yet" },
+          503,
+        );
+      }
+    }
+    return { documents: this.expansionIndex };
+  }
+
+  statistics(): DatasetStats {
+    if (!this.stats) {
+      try {
+        this.stats = JSON.parse(
+          readFileSync(join(this.dataDir(), "dataset-stats.json"), "utf8"),
+        ) as DatasetStats;
+      } catch {
+        throw new HttpException(
+          { code: "DATASET_UNAVAILABLE", message: "The dataset statistics are not built yet" },
+          503,
+        );
+      }
+    }
+    return this.stats;
+  }
 
   private load(): Bundle {
     if (!this.bundle) {
@@ -59,9 +99,12 @@ export class DatasetService {
 
   document(id: string): DatasetDocument {
     const doc = this.load().documents.find((d) => d.id === id);
-    if (!doc)
-      throw new HttpException({ code: "NOT_FOUND", message: "No such dataset document" }, 404);
-    return doc;
+    if (doc) return { ...doc, origin: "reviewed" };
+    // not a reviewed document: look among the model-output ones (ids are d + 4 digits)
+    const file = join(this.dataDir(), "expansion", "docs", `${id}.json`);
+    if (/^d\d{4}$/.test(id) && existsSync(file))
+      return JSON.parse(readFileSync(file, "utf8")) as DatasetDocument;
+    throw new HttpException({ code: "NOT_FOUND", message: "No such dataset document" }, 404);
   }
 }
 
@@ -74,5 +117,6 @@ function summary(d: DatasetDocument): DatasetDocumentSummary {
     source: d.source,
     sentenceCount: d.sentences.length,
     hasDocLevel: d.docLevel !== null,
+    origin: "reviewed",
   };
 }

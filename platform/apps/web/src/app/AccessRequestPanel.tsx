@@ -11,6 +11,8 @@ const DESCRIPTIONS: Record<RequestablePermission, string> = {
   editor: "Write and parse documents in the editor.",
   "editor.debug": "See the decisions the editor made for each parse.",
   developer: "Browse the dataset and the annotation guidelines.",
+  review:
+    "Comment on dataset sentences: mark what is wrong and propose a fix. Nothing is changed in the dataset.",
 };
 
 // Ask an administrator for a permission. The answer appears here once it is decided.

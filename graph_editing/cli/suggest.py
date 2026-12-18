@@ -1,7 +1,7 @@
 """Given a prompt, suggest the TYPE of edit and the AFFECTED sentences of a document. Nothing is
 edited and no LLM is called.
 
-    venv/bin/python -m graph_editing.cli.suggest --list                                             # the 99 documents of our dataset
+    venv/bin/python -m graph_editing.cli.suggest --list                                             # the 200 documents of our dataset
     venv/bin/python -m graph_editing.cli.suggest "Replace Mousepox with smallpox" --doc d0025       # --doc chooses which text runs
     venv/bin/python -m graph_editing.cli.suggest --doc d0025                                        # interactive: one prompt per line, index built once
     options: --retrieval lexical|grounded|hybrid (default hybrid)  --all (every text, document

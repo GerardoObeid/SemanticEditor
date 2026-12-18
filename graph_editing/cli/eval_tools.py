@@ -11,6 +11,7 @@ Each prompt runs on its own document (dataset: graphs, links, alignments) throug
 import argparse
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -54,9 +55,12 @@ def evaluate(retrieval="hybrid", llm=None, verbose=False, out=print, stages=("fi
                 if r["sentences"] == "all"
                 else {k - 1 for k in r["sentences"]}
             )
-            # sentence ids are d0025-s012 -> position: ids are 1-based in the file but gaps exist
-            # (missing ids), so map by id
-            by_id = {int(s.sid.split("-s")[1]): s.idx for s in doc.sentences}
+            # the labels use the ids the sentences had before the dataset was renumbered (source_id)
+            by_id = {}
+            for s in doc.sentences:
+                number = re.search(r"-s(\d+)$", s.source_id or s.sid)
+                if number:
+                    by_id[int(number.group(1))] = s.idx
             exp = (
                 set(range(len(doc.sentences)))
                 if r["sentences"] == "all"
@@ -117,13 +121,22 @@ def main():
         "--retrieval", choices=["lexical", "grounded", "hybrid", "dense", "all"], default="hybrid"
     )
     ap.add_argument("--verbose", action="store_true")
-    ap.add_argument("--llm", metavar="MODEL")
+    ap.add_argument("--llm", metavar="MODEL", help="an Ollama model")
+    ap.add_argument(
+        "--writer",
+        metavar="MODEL",
+        help="a local Qwen from the Hugging Face cache, e.g. Qwen/Qwen3-1.7B",
+    )
     ap.add_argument("--llm-stages", default="", help="filter and/or tool (required with --llm)")
     a = ap.parse_args()
     llm = None
-    if a.llm and not a.llm_stages:
-        sys.exit("--llm needs --llm-stages filter and/or tool")
-    if a.llm:
+    if (a.llm or a.writer) and not a.llm_stages:
+        sys.exit("--llm and --writer need --llm-stages filter and/or tool")
+    if a.writer:
+        from graph_editing.writer import QwenWriter, as_llm
+
+        llm = as_llm(QwenWriter(a.writer))
+    elif a.llm:
         from graph_editing.routing.tool_select import ollama_llm
 
         llm = ollama_llm(a.llm, max_tokens=60)

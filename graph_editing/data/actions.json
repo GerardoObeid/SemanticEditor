@@ -1,0 +1,286 @@
+{
+  "_about": "Action taxonomy of the editor. 'tool' is the existing graph tool the action maps to (null = no graph edit). 'needs' lists what the prompt must let us find: sentence, node, position, value. 'implicit' says how people ask for it WITHOUT naming it. Used by cli/make_action_dataset.py to generate labelled prompts.",
+  "groups": {
+    "change": "the document already says it; the meaning of something that exists changes",
+    "add": "the document does not say it yet; new meaning enters",
+    "remove": "meaning leaves the document",
+    "structure": "the order or the size of the document changes, the meaning of each sentence does not",
+    "style": "same meaning, other wording or emphasis",
+    "none": "no edit should be made"
+  },
+  "actions": [
+    {
+      "id": "rename_entity",
+      "group": "change",
+      "tool": "change_name",
+      "needs": [
+        "node",
+        "value"
+      ],
+      "meaning": "a named entity gets another name",
+      "implicit": "the user says the name is wrong, or that it was another person or place, or corrects a fact about who or where",
+      "label": "change_something"
+    },
+    {
+      "id": "change_quantity",
+      "group": "change",
+      "tool": "set_quantity",
+      "needs": [
+        "node",
+        "value"
+      ],
+      "meaning": "a number, amount, price, date count or age changes",
+      "implicit": "the user says the figure is off, that there were more or fewer, or gives the right figure",
+      "label": "change_quantity"
+    },
+    {
+      "id": "negate",
+      "group": "change",
+      "tool": "set_polarity",
+      "needs": [
+        "node"
+      ],
+      "meaning": "an event is turned into its negation, or a negated event is affirmed",
+      "implicit": "the user says it did not happen, that it is false, or that the opposite is true",
+      "label": "negate"
+    },
+    {
+      "id": "change_tense",
+      "group": "change",
+      "tool": "set_aspect",
+      "needs": [
+        "node"
+      ],
+      "meaning": "the time or aspect of an event changes (past, present, future, ongoing)",
+      "implicit": "the user says it has not happened yet, that it already happened, or that it is still going on",
+      "label": "change_tense"
+    },
+    {
+      "id": "change_certainty",
+      "group": "change",
+      "tool": "set_modality",
+      "needs": [
+        "node"
+      ],
+      "meaning": "the certainty of a claim changes (certain, probable, possible, denied)",
+      "implicit": "the user says the claim is only a rumour, that it is not sure, or that it is a fact",
+      "label": "change_certainty"
+    },
+    {
+      "id": "change_person",
+      "group": "change",
+      "tool": "set_person_number",
+      "needs": [
+        "node"
+      ],
+      "meaning": "grammatical person or number changes (I, you, they, singular, plural)",
+      "implicit": "the user says it should be told from the narrator's view, or about a group, not one",
+      "label": "change_person"
+    },
+    {
+      "id": "change_event",
+      "group": "change",
+      "tool": "change_frame",
+      "needs": [
+        "node",
+        "value"
+      ],
+      "meaning": "the verb or event is replaced by another event",
+      "implicit": "the user says what really happened was another action",
+      "label": "change_something"
+    },
+    {
+      "id": "change_thing",
+      "group": "change",
+      "tool": "change_concept",
+      "needs": [
+        "node",
+        "value"
+      ],
+      "meaning": "a non-named thing is replaced by another thing",
+      "implicit": "the user says it was something else, a different kind of thing",
+      "label": "change_something"
+    },
+    {
+      "id": "change_who_did_what",
+      "group": "change",
+      "tool": "change_role",
+      "needs": [
+        "node",
+        "value"
+      ],
+      "meaning": "who does or receives an action changes (agent, patient, place, time)",
+      "implicit": "the user says someone else did it, or that it was done to someone else",
+      "label": "change_something"
+    },
+    {
+      "id": "replace_part",
+      "group": "change",
+      "tool": "replace_subgraph",
+      "needs": [
+        "node",
+        "value"
+      ],
+      "meaning": "a whole part of a sentence is replaced by another content",
+      "implicit": "the user says that part is wrong or weak and gives what it should say instead",
+      "label": "change_something"
+    },
+    {
+      "id": "extend_sentence",
+      "group": "add",
+      "tool": "extend_sentence",
+      "needs": [
+        "sentence"
+      ],
+      "meaning": "a new detail (when, where, why, how, who) joins a sentence that already talks about that thing",
+      "implicit": "the user states the detail as a fact, or continues a thought about something already in the text; no word like add or mention",
+      "label": "extend_sentence"
+    },
+    {
+      "id": "insert_sentence",
+      "group": "add",
+      "tool": "insert_sentence",
+      "needs": [
+        "position"
+      ],
+      "meaning": "a new fact that does not belong to any existing sentence becomes a new sentence",
+      "implicit": "the user states a fact the text never touches, says how the text should end or begin, or what should come after something",
+      "label": "insert_sentence"
+    },
+    {
+      "id": "remove_detail",
+      "group": "remove",
+      "tool": "remove_subgraph",
+      "needs": [
+        "node"
+      ],
+      "meaning": "a detail (time, place, reason, manner) is dropped, the sentence stays",
+      "implicit": "the user says the detail is not needed, wrong, too much, or that the reader does not care about it",
+      "label": "remove_detail"
+    },
+    {
+      "id": "delete_sentence",
+      "group": "remove",
+      "tool": "delete_sentence",
+      "needs": [
+        "sentence"
+      ],
+      "meaning": "a whole sentence is dropped",
+      "implicit": "the user says a topic should not be in the text, or that a paragraph is off-topic or repeated",
+      "label": "delete_sentence"
+    },
+    {
+      "id": "split_sentence",
+      "group": "structure",
+      "tool": "split_sentence",
+      "needs": [
+        "sentence"
+      ],
+      "meaning": "one sentence becomes two",
+      "implicit": "the user says a sentence is too long, hard to follow, or has two ideas",
+      "label": "split_sentence"
+    },
+    {
+      "id": "merge_sentences",
+      "group": "structure",
+      "tool": "merge_sentences",
+      "needs": [
+        "sentence"
+      ],
+      "meaning": "two sentences become one",
+      "implicit": "the user says the sentences are choppy, repetitive or belong together",
+      "label": "merge_sentences"
+    },
+    {
+      "id": "reorder_sentences",
+      "group": "structure",
+      "tool": "reorder_sentences",
+      "needs": [
+        "sentence",
+        "position"
+      ],
+      "meaning": "sentences change place",
+      "implicit": "the user says the most important thing is buried, or the story should be told in another order",
+      "label": "reorder_sentences"
+    },
+    {
+      "id": "resize_document",
+      "group": "structure",
+      "tool": "resize_document",
+      "needs": [],
+      "meaning": "the whole document gets shorter or longer to a size",
+      "implicit": "the user gives a length limit, or says it is too long or too thin",
+      "label": "resize_document"
+    },
+    {
+      "id": "restyle",
+      "group": "style",
+      "tool": "restyle_text",
+      "needs": [
+        "sentence"
+      ],
+      "meaning": "the same meaning with another register or tone",
+      "implicit": "the user says who will read it (a boss, a child, a judge) or that it sounds off",
+      "label": "restyle"
+    },
+    {
+      "id": "reframe_focus",
+      "group": "style",
+      "tool": "reframe_focus",
+      "needs": [
+        "node"
+      ],
+      "meaning": "the same facts, other emphasis (what comes first, what is stressed)",
+      "implicit": "the user says what matters most or what the reader should take away",
+      "label": "reframe_focus"
+    },
+    {
+      "id": "already_said",
+      "group": "none",
+      "tool": null,
+      "needs": [
+        "sentence"
+      ],
+      "meaning": "the user states or asks for something the document already says, even in other words",
+      "implicit": "a paraphrase of an existing sentence, said as news",
+      "styles": [
+        "statement",
+        "explicit",
+        "indirect",
+        "implicit"
+      ],
+      "label": "already_said"
+    },
+    {
+      "id": "contradicts",
+      "group": "none",
+      "tool": null,
+      "needs": [
+        "sentence"
+      ],
+      "meaning": "the user states something that goes against what the document says; it is not a plain addition",
+      "implicit": "a statement with the opposite polarity, number, agent or time of an existing sentence",
+      "styles": [
+        "statement",
+        "indirect"
+      ],
+      "label": "contradicts"
+    },
+    {
+      "id": "ask_clarify",
+      "group": "none",
+      "tool": "clarify",
+      "needs": [],
+      "meaning": "the request is too vague to know what to change",
+      "implicit": "an opinion about the text with no change asked (improve it, it feels off)",
+      "label": "ask_clarify"
+    }
+  ],
+  "explicitness": {
+    "explicit": "names the action with a verb (replace, remove, add, shorten)",
+    "implicit": "describes the problem or the wanted result without naming the action",
+    "statement": "a bare fact said as news, no command at all",
+    "indirect": "a question or wish ('could it say...', 'I wonder if...', 'it would be nicer if...')"
+  },
+  "_label": "'label' is what the classifier predicts (18 labels); the five 'change_something' actions are told apart by the node the prompt points at, not by the prompt."
+}

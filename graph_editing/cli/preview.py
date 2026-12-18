@@ -16,6 +16,7 @@ os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
 from graph_editing.graph import dataset
 from graph_editing.preview import preview
+from graph_editing.routing.entities import prompt_entities
 from graph_editing.routing.index import GraphIndex
 
 
@@ -46,6 +47,9 @@ def main():
     parser.add_argument("prompt")
     parser.add_argument("--doc", required=True, help="document id, e.g. d0025")
     parser.add_argument("--json", action="store_true")
+    parser.add_argument(
+        "--no-entities", action="store_true", help="read the prompt with spaCy only (no GLiNER)"
+    )
     args = parser.parse_args()
     try:
         document = dataset.load_document(args.doc)
@@ -54,7 +58,8 @@ def main():
     index = GraphIndex([document], cache=False)
     index.retrieval = "hybrid"
     index.dense_ready()
-    result = preview(document, args.prompt, index)
+    entities = None if args.no_entities else prompt_entities
+    result = preview(document, args.prompt, index, entities=entities)
     print(json.dumps(result, ensure_ascii=False, indent=1)) if args.json else show(result)
 
 

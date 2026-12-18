@@ -24,13 +24,58 @@ class Dist:
         return self.rank == 0
 
 
+def expand_nodelist(text):
+    """Host names of a SLURM node list ("gpu[01-03,07],login1" -> gpu01 gpu02 gpu03 gpu07 login1)."""
+    hosts, depth, part = [], 0, ""
+    for ch in text + ",":
+        if ch == "," and depth == 0:
+            if part:
+                hosts += _expand_part(part)
+            part = ""
+            continue
+        depth += (ch == "[") - (ch == "]")
+        part += ch
+    return hosts
+
+
+def _expand_part(part):
+    if "[" not in part:
+        return [part]
+    prefix, rest = part.split("[", 1)
+    names = []
+    for item in rest.rstrip("]").split(","):
+        low, _, high = item.partition("-")
+        width = len(low)
+        names += [f"{prefix}{i:0{width}d}" for i in range(int(low), int(high or low) + 1)]
+    return names
+
+
+def read_env(environ=None):
+    """(rank, world, local) from RANK/WORLD_SIZE/LOCAL_RANK (torchrun, which also covers `srun torchrun`), else
+    from SLURM_PROCID/SLURM_NTASKS/SLURM_LOCALID (plain `srun`, one task per GPU), else (0, 1, 0). With SLURM
+    and more than one task, MASTER_ADDR (first node of the job) and MASTER_PORT (from the job id) are filled in
+    when they are not set."""
+    env = os.environ if environ is None else environ
+    if "RANK" in env or "WORLD_SIZE" in env:
+        keys = (("RANK", 0), ("WORLD_SIZE", 1), ("LOCAL_RANK", 0))
+    elif "SLURM_PROCID" in env and int(env.get("SLURM_NTASKS", 1)) > 1:
+        keys = (("SLURM_PROCID", 0), ("SLURM_NTASKS", 1), ("SLURM_LOCALID", 0))
+        nodes = expand_nodelist(env.get("SLURM_JOB_NODELIST", env.get("SLURM_NODELIST", "")))
+        if nodes:
+            env.setdefault("MASTER_ADDR", nodes[0])
+        env.setdefault("MASTER_PORT", str(10000 + int(env.get("SLURM_JOB_ID", 0)) % 20000))
+    else:
+        keys = (("RANK", 0), ("WORLD_SIZE", 1), ("LOCAL_RANK", 0))
+    return tuple(int(env.get(k, d)) for k, d in keys)
+
+
 def setup(timeout_hours=3.0, device=""):
-    """Read RANK, WORLD_SIZE and LOCAL_RANK (set by torchrun), pick this process's device and, with
-    more than one process, start the process group (nccl on GPU, gloo on CPU)."""
-    rank, world, local = (
-        int(os.environ.get(k, d)) for k, d in (("RANK", 0), ("WORLD_SIZE", 1), ("LOCAL_RANK", 0))
-    )
+    """Read the process ids (see read_env), pick this process's device and, with more than one process,
+    start the process group (nccl on GPU, gloo on CPU)."""
+    rank, world, local = read_env()
     dev = pick_device(device, local)
+    if dev.type == "cuda" and dev.index is not None and dev.index >= torch.cuda.device_count():
+        dev = torch.device("cuda:0")  # SLURM bound one GPU to this task: it sees it as cuda:0
     if world > 1 and dev.type == "mps":
         dev = torch.device("cpu")  # gloo cannot move MPS tensors
     if dev.type == "cuda":
@@ -38,6 +83,8 @@ def setup(timeout_hours=3.0, device=""):
     if world > 1:
         dist.init_process_group(
             "nccl" if dev.type == "cuda" else "gloo",
+            rank=rank,
+            world_size=world,
             timeout=datetime.timedelta(hours=timeout_hours),
         )
     return Dist(rank, world, local, dev)

@@ -219,3 +219,79 @@ export const parseRuns = pgTable(
   },
   (t) => [index("parse_runs_document_idx").on(t.documentId)],
 );
+
+// Review comments: a person comments on one dataset sentence (what is wrong, where, and optionally
+// a corrected graph). Nothing here edits the dataset: an administrator decides, then exports the
+// accepted ones as a jsonl batch (see platform/docs/REVIEW.md). The sentence text and the md5 of
+// the graph that was shown are kept, because a document id or a graph may change later.
+export const reviewComments = pgTable(
+  "review_comments",
+  {
+    id: uuid("id")
+      .primaryKey()
+      .default(sql`gen_random_uuid()`),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    datasetVersion: text("dataset_version").notNull(), // v3/reviewed | v3/expansion | v2
+    set: text("set").notNull(), // reviewed | model_output
+    docId: text("doc_id").notNull(),
+    sentenceId: text("sentence_id").notNull(), // d0007-s001
+    sentenceText: text("sentence_text").notNull(),
+    graphMd5: text("graph_md5"),
+    errors: jsonb("errors")
+      .notNull()
+      .default(sql`'[]'::jsonb`), // [{kind, severity, rule?, what?, suggestedFrame?, target?}]
+    comment: text("comment").notNull().default(""),
+    proposedGraph: text("proposed_graph"),
+    status: text("status").notNull().default("open"), // open | accepted | rejected | applied
+    decidedById: uuid("decided_by_id").references(() => users.id, { onDelete: "set null" }),
+    decidedAt: timestamp("decided_at", { withTimezone: true }),
+    decisionNote: text("decision_note"),
+    exportedBatch: text("exported_batch"), // name of the jsonl batch that carried it out
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    index("review_comments_user_idx").on(t.userId),
+    index("review_comments_sentence_idx").on(t.sentenceId),
+    index("review_comments_status_idx").on(t.status),
+  ],
+);
+
+// The graph edits a person applied to a document, one row per step: what they asked, which changes
+// they accepted, the hash of the document before and after, and the sentences that changed (before
+// and after). `before` is a full snapshot of the document so a step can be undone; nothing else
+// is needed to go back. A later step's undo also undoes the steps after it.
+export const documentEdits = pgTable(
+  "document_edits",
+  {
+    id: uuid("id")
+      .primaryKey()
+      .default(sql`gen_random_uuid()`),
+    documentId: uuid("document_id")
+      .notNull()
+      .references(() => documents.id, { onDelete: "cascade" }),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    prompt: text("prompt").notNull(),
+    accepted: jsonb("accepted")
+      .notNull()
+      .default(sql`'[]'::jsonb`), // [{title, change, why}]
+    hashBefore: text("hash_before").notNull(),
+    hashAfter: text("hash_after").notNull(),
+    before: jsonb("before").notNull(), // snapshot of the document before the step
+    changes: jsonb("changes")
+      .notNull()
+      .default(sql`'[]'::jsonb`), // [{index, before: {text, penman}, after: {text, penman}}]
+    warnings: jsonb("warnings")
+      .notNull()
+      .default(sql`'[]'::jsonb`),
+    // updated_at of the document right after the step: if the text was edited by hand later, the
+    // step can no longer be undone safely.
+    docUpdatedAt: timestamp("doc_updated_at", { withTimezone: true }).notNull(),
+    undoneAt: timestamp("undone_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("document_edits_document_idx").on(t.documentId)],
+);

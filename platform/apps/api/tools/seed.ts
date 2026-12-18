@@ -21,12 +21,12 @@ const SEED_USERS: Array<{
   {
     email: "admin@semproj.dev",
     name: "Platform Admin",
-    permissions: ["editor", "editor.debug", "users.manage"],
+    permissions: ["editor", "editor.debug", "users.manage", "developer", "review", "review.admin"],
   },
   {
     email: "writer@semproj.dev",
     name: "Writer",
-    permissions: ["editor"],
+    permissions: ["editor", "developer", "review"],
   },
   {
     email: "reader@semproj.dev",

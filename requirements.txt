@@ -38,5 +38,5 @@ black==26.12.0
 tabulate==0.10.0
 kaggle==2.2.5
 
-# Not installed in this environment: GLiNER (evaluation/ne_coverage.py) needs transformers < 5, so it
+# Not installed in this environment: GLiNER (evaluation/tgf/names.py) needs transformers < 5, so it
 # ran in a separate environment: pip install gliner "transformers<5" penman protobuf

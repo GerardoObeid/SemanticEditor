@@ -1,7 +1,7 @@
 """Score the document-level model against trivial baselines on the same samples, so an F1 can be
 read: is it better than a guess that needs no model?
 
-    python evaluation/eval_baselines.py --data trainsets/doclevel [--pred PREDICTIONS] [--set test]
+    venv/bin/python -m evaluation.scoring.eval_baselines --data trainsets/doclevel [--pred PREDICTIONS] [--set test]
 
 Baselines (they use only the node list of the prompt, never the gold links):
   modal-majority : every EVENT node of the sentence gets `modal author full-affirmative`

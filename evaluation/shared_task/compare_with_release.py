@@ -1,8 +1,8 @@
 """Put our parser's graph next to the release gold graph for the same sentences.
 
-    venv/bin/python evaluation/compare_with_release.py [--n 5] [--min-words 8] [--max-words 14]
+    venv/bin/python -m evaluation.shared_task.compare_with_release [--n 5] [--min-words 8] [--max-words 14]
 
-Sentences come from the English test of the 2026 UMR shared task (evaluation/ref/en_gold.umr, not
+Sentences come from the English test of the 2026 UMR shared task (evaluation/shared_task/ref/en_gold.umr, not
 uploaded: see evaluation/README.md). For each one it prints the text, the release gold graph, our
 parser's graph, and the Smatch between them.
 
@@ -16,10 +16,10 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-GOLD = ROOT / "evaluation/ref/en_gold.umr"
+GOLD = ROOT / "evaluation/shared_task/ref/en_gold.umr"
 
 
 def read_gold(path):

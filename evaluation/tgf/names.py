@@ -3,13 +3,18 @@ For every sentence: GLiNER finds named entities in the TEXT; the metric asks whe
 `name` node for each one (recall),
 and whether every name written in the graph really occurs in the text (support). No gold graph is
 used.
-usage: python3 ne_coverage.py TEXTS.umr LABEL=FILE.umr [LABEL=FILE.umr ...] [--out results.json]
+usage (from the project root):
+    venv/bin/python -m evaluation.tgf.names TEXTS.umr LABEL=FILE.umr [LABEL=FILE.umr ...] [--out results.json]
 TEXTS.umr gives the sentence texts (the gold file); every FILE is scored against those texts,
 matched by sentence position.
 """
 
-import sys, re, json, penman
+import json
+import re
+import sys
 from collections import defaultdict
+
+import penman
 
 LABELS = [
     "person",
@@ -62,7 +67,8 @@ def norm(s):
 
 def read(path):
     out = []
-    txt = open(path).read()
+    with open(path) as f:
+        txt = f.read()
     if not txt.startswith("#" * 80):
         txt = "#" * 80 + "\n" + txt  # a few release files omit the first separator line
     for blk in re.split(r"(?m)^#{80}\n", txt)[1:]:
@@ -82,9 +88,18 @@ def names(graph):
     ops = defaultdict(list)
     for s, r, t in g.triples:
         if r.startswith(":op") and r[3:].isdigit():
-            ops[s].append((int(r[3:]), t.strip('"')))
+            if t is not None:   # a role written without a value (":polite" alone) has no target
+                ops[s].append((int(r[3:]), t.strip('"')))
     isname = {s for s, r, t in g.triples if r == ":instance" and t == "name"}
     return [" ".join(v for _, v in sorted(ops[n])) for n in isname if ops[n]]
+
+
+def matches(entity, graph_names):
+    """True if the tokenised entity equals a graph name or shares at least half of its tokens"""
+    return any(
+        entity == n or (set(entity) & set(n) and len(set(entity) & set(n)) / len(set(entity) | set(n)) >= 0.5)
+        for n in graph_names
+    )
 
 
 def score(texts, graphs, ents):
@@ -98,12 +113,7 @@ def score(texts, graphs, ents):
         tt = norm(text)
         joined = " ".join(tt)
         for e in es:
-            et = norm(e)
-            if any(
-                et == n
-                or (set(et) & set(n) and len(set(et) & set(n)) / len(set(et) | set(n)) >= 0.5)
-                for n in gn
-            ):
+            if matches(norm(e), gn):
                 tp += 1
             else:
                 fn += 1
@@ -143,4 +153,5 @@ if __name__ == "__main__":
         }
     print(json.dumps(res, indent=1))
     if out:
-        json.dump(res, open(out, "w"), indent=1)
+        with open(out, "w") as f:
+            json.dump(res, f, indent=1)

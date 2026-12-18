@@ -139,9 +139,9 @@ A router decides which tool an edit request needs and where it acts, and a regis
 ### `evaluation/`: checks that do not need our own labels
 ```mermaid
 flowchart LR
-    PR["model predictions"] --> B["eval_baselines.py<br/>against a baseline with no model"]
+    PR["model predictions"] --> B["scoring/eval_baselines.py<br/>against a baseline with no model"]
     PR --> V["UFAL validator and ju:mætf<br/>shared-task tools"]
-    PR --> N["GLiNER name coverage<br/>reference-free pilot"]
+    PR --> N["Text-Graph Fidelity (tgf)<br/>reference-free metric"]
 ```
 See [`evaluation/README.md`](evaluation/README.md).
 
@@ -156,7 +156,7 @@ See [`evaluation/README.md`](evaluation/README.md).
 | document level | Qwen3-1.7B + LoRA | test 122 samples of 6 documents: F1 0.659 against 0.547 for a baseline with no model (modal 0.778 vs 0.753, temporal 0.619 vs 0.394, coref 0.410 vs 0, same_event 0.087, relation 0 on 4 links) | `models/doclevel/metrics.json`, `evaluation/` |
 
 ### The basic metrics, generation by generation
-We recompute the same metrics for every generation from saved predictions, with the same code, on the same 170 frozen test sentences (`evaluation/metrics_history.py` writes [`evaluation/METRICS.md`](evaluation/METRICS.md)):
+We recompute the same metrics for every generation from saved predictions, with the same code, on the same 170 frozen test sentences (`evaluation/scoring/metrics_history.py` writes [`evaluation/scoring/METRICS.md`](evaluation/scoring/METRICS.md)):
 
 | generation | trained on | Smatch P | R | F1 | valid graphs | concept F1 | role violations | unknown predicates |
 |---|---|---|---|---|---|---|---|---|
@@ -164,7 +164,7 @@ We recompute the same metrics for every generation from saved predictions, with 
 | 1: Qwen3-1.7B + LoRA, 2026-11-28 | 628 sentences, 30 documents | 0.715 | 0.719 | **0.717** | 99.4% | 0.757 | 2.6% | 6.6% |
 | 2: Qwen3-1.7B + LoRA, 2026-12-05 | 2,035 sentences, 89 documents | 0.743 | 0.737 | **0.740** | 100% | 0.768 | 2.4% | 6.5% |
 
-Going from 628 to 2,035 training sentences improved every metric a little, and Smatch by 2.3 points (one seed, 170 sentences: more than the 1 to 2 point noise, but we have not confirmed it on dev). The two weak spots did not move: about 2.4% of numbered roles are not allowed by PropBank, and 6.5% of predicates get a sense that is not in the inventory. For the document-level model, `evaluation/METRICS.md` has a table of the same kind (precision, recall and F1 per link type, against a baseline with no model).
+Going from 628 to 2,035 training sentences improved every metric a little, and Smatch by 2.3 points (one seed, 170 sentences: more than the 1 to 2 point noise, but we have not confirmed it on dev). The two weak spots did not move: about 2.4% of numbered roles are not allowed by PropBank, and 6.5% of predicates get a sense that is not in the inventory. For the document-level model, `evaluation/scoring/METRICS.md` has a table of the same kind (precision, recall and F1 per link type, against a baseline with no model).
 
 **Limits.** A model made the document-level labels (Gemini, partly repaired by GLM) and a validator checked them, not a person, so these numbers measure agreement with the labels, not correctness. The test is 6 documents: 1 or 2 points are noise, and the modal result is inside the noise of the baseline. The training loss reached 0.019 (likely overfitting). Our conventions depart from UMR 0.9 in documented places (`dataset/guidelines/OUR_GUIDELINES.md`), so our scores are not on the scale of the 2026 shared task.
 
@@ -177,7 +177,7 @@ We want to develop such metrics, ones that look at the graph and its text and ne
 ```mermaid
 flowchart LR
     G["a graph and its text"] --> A["structure<br/>valid, allowed roles, aspect, senses<br/>BUILT: the gate, dataset/code/gate"]
-    G --> B["coverage<br/>are the names in the text in the graph?<br/>PILOT: evaluation/ne_coverage.py"]
+    G --> B["coverage<br/>are the names in the text in the graph?<br/>PILOT: evaluation/tgf/names.py"]
     G --> C["modality behaviour<br/>does a negation or a may change the value as it should?<br/>PLANNED"]
     G --> D["consistency<br/>across sentences, and sentence graph versus document links<br/>PLANNED"]
     G --> E["a small human sample<br/>to check that the metrics track correctness<br/>PLANNED"]
@@ -207,7 +207,7 @@ What exists, with its limits:
 | `serving/` | local services; `models.json` says which model each slot uses |
 | `platform/` | the graph editor web app (TypeScript monorepo) |
 | `graph_editing/` | router and tools of graph-based editing |
-| `evaluation/` | validator, baselines, reference-free pilot, shared-task reference data |
+| `evaluation/` | `tgf/` (our reference-free metric), `scoring/` (model scores and baselines), `shared_task/` (validator, ju:mætf, release data) |
 | `propbank/`, `umr_data/`, `umr_curated/` | PropBank frames and retriever; the UMR release scripts (data not uploaded); the PropBank concept and role inventory (`inventory.jsonl`) |
 | `docs/` | `RUN_PIPELINES.md`, `PATH_MAP.md`, `BASELINE_ANALYSIS.md`, `EXAMPLE_DOC_d0185.txt` |
 
@@ -227,7 +227,7 @@ The English UMR release (`umr4nlp/umr-data`, CC BY-SA 4.0) is **not uploaded**; 
 8. Review the `-00` senses (after the repository is stable). `dataset/data/v1/clean_docs.jsonl` has 362 `X-00` nodes; for 166 of them (107 distinct, e.g. `leave-00` x11, `found-00` x8, `lie-00` x7) the lemma does have frames in `umr_curated/data/inventory.jsonl`. Some are adjectives that should take no sense (rule C13), some need a real frame, some may stay. The cause is that `dataset/code/gate/check.py` accepts any `X-00` without checking the lemma, and the parser learned to write `-00` even when a frame exists (the pipeline demo wrote `found-00` for "founded"). Our plan is to make the gate flag `X-00` whose lemma has frames, review them, and retrain. We also still have to decide on one leftover `umr-unknown-00` in d0343-s025 and two `unit-unknown` (d0252-s014, d0358-s028). Counts from 2026-12-09.
 9. Small consistency findings in the final data, which we found when `graph_editing` loaded all 99 documents (we checked them in the files and have changed nothing yet): two document-level chains name a node that the final graphs no longer have (`d0053`: same-event chain with `s12v`; `d0070`: coreference chain with `s8r`); and `:polarity` is written as a relation to a node (not as `-`) in `d0011-s010` (`:polarity (h / help-01 ...)`) and `d0343-s021` (`:polarity (m / maybe)`). A third case reported for `d0298-s029` we could not confirm in a quick check.
 10. Run the editing experiment: the same edit requests through the graph and as a plain rewrite, counting the changes nobody asked for.
-11. **On hold:** compare our graphs with the release gold (`evaluation/compare_with_release.py` already prints them side by side). The release gold is human annotation, while ours is mostly model-proposed and then repaired, so a comparison needs a person to judge the differences, and a wider run (all 195 shared-task sentences) only measures distance, not who is right. We will resume after the reference-free metrics and the human-checked sample.
+11. **On hold:** compare our graphs with the release gold (`evaluation/shared_task/compare_with_release.py` already prints them side by side). The release gold is human annotation, while ours is mostly model-proposed and then repaired, so a comparison needs a person to judge the differences, and a wider run (all 195 shared-task sentences) only measures distance, not who is right. We will resume after the reference-free metrics and the human-checked sample.
 
 ## 10. Licences
 The source texts come from open datasets on the Hugging Face hub, each under the licence its dataset card states; `dataset/corpus/downloads/sources.json` records the licence of every source. Two of them are share-alike: English Wikipedia (CC BY-SA 3.0 and GFDL) and TinyStories (CDLA-Sharing-1.0), so anything that redistributes their text, including our graphs with their sentences, has to keep compatible terms. The UMR release (CC BY-SA 4.0) and the shared task's tools (`umrtools`) are not in this repository; follow their own licences when you download them. We have not chosen a licence for our own code yet.

@@ -8,6 +8,8 @@ import { ProblemFilter } from "./http/problem.filter";
 import { AuthModule } from "./modules/auth/auth.module";
 import { EditorModule } from "./modules/editor/editor.module";
 import { DatasetModule } from "./modules/dataset/dataset.module";
+import { FramesModule } from "./modules/frames/frames.module";
+import { ReviewModule } from "./modules/review/review.module";
 import { UsersModule } from "./modules/users/users.module";
 import { AccessModule } from "./modules/access/access.module";
 
@@ -19,6 +21,8 @@ import { AccessModule } from "./modules/access/access.module";
     EditorModule,
     UsersModule,
     DatasetModule,
+    FramesModule,
+    ReviewModule,
     AccessModule,
   ],
   providers: [

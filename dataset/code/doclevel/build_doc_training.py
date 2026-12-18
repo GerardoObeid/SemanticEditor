@@ -1,8 +1,8 @@
-"""Turn the Gemini document-level annotations (data/doclevel/<doc>.json, silver) into training
+"""Turn the Gemini document-level annotations (data/v1/doclevel/<doc>.json, silver) into training
 samples for a small model, sentence by sentence (rule DL9):
 the model sees the table of the nodes of all EARLIER sentences and the nodes of the current
 sentence, and writes only the links whose NEWER end is in the current sentence.
-Documents whose annotation still has validator problems after cleaning are left out and listed. Output: trainsets/doclevel/{train,dev,test}.jsonl (split by document) + stats.json (default; --out DIR writes elsewhere). Reads data/v1/* (graphs, via doc_view) and data/doclevel/d*.json (annotations).
+Documents whose annotation still has validator problems after cleaning are left out and listed. Output: trainsets/doclevel/{train,dev,test}.jsonl (split by document) + stats.json (default; --out DIR writes elsewhere). Reads data/v1/* (graphs, via doc_view) and data/v1/doclevel/d*.json (annotations).
 Link lines (one per line, empty answer = "none"):
     temporal <event> <rel> <other>          modal <source> <strength> <event>          coref <new>
     <earlier>          same_event <new> <earlier>          relation <rel> <from> <to> | <cue>
@@ -17,7 +17,7 @@ DG = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import doc_view as V, validate_doc as VD
 
-D = DG / "data/doclevel"
+D = DG / "data/v1/doclevel"
 OUT = (
     Path(sys.argv[sys.argv.index("--out") + 1])
     if "--out" in sys.argv

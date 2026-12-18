@@ -103,7 +103,7 @@ def is_event(c):
     if c in COORD or c == "rate-entity-91":
         return False
     return bool(
-        re.search(r"-\d\d$", c)
+        re.search(r"-\d{2,3}$", c)
         # every sense id, abstract predicates -91/-92 included (A3, A5 step 3: they are states); changed
         # 2026-11-22
     )
@@ -200,7 +200,7 @@ def check(graph):
             or c.endswith("-quantity")
         ):
             pass
-        elif re.search(r"-\d\d$", c):
+        elif re.search(r"-\d{2,3}$", c):
             if c not in FRAMES and not c.endswith(("-00", "-91", "-92")):
                 out.add(
                     f"frame_unknown:{c}"

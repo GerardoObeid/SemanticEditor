@@ -2,7 +2,7 @@
 default (shows the prompt size).
     export GEMINI_API_KEY=...                       # never written to disk
     venv/bin/python -B dataset/code/doclevel/annotate_doc.py --docs d0148,d0017 [--live] [--model gemini-3.5-flash-lite]
-Writes data/doclevel/<doc>.json: the annotation, the validator's problems and the mode ("whole").
+Writes data/v1/doclevel/<doc>.json: the annotation, the validator's problems and the mode ("whole").
 Silver: never gold (DL5).
 """
 
@@ -32,7 +32,7 @@ ap.add_argument("--docs", required=True)
 ap.add_argument(
     "--out-dir",
     default="",
-    help="write here instead of data/doclevel (a repair reads the files already there)",
+    help="write here instead of data/v1/doclevel (a repair reads the files already there)",
 )
 ap.add_argument("--live", action="store_true")
 ap.add_argument("--provider", default="gemini")
@@ -45,7 +45,7 @@ ap.add_argument(
 )
 A = ap.parse_args()
 docs = A.docs.split(",")
-OUT = Path(A.out_dir) if A.out_dir else DG / "data/doclevel"
+OUT = Path(A.out_dir) if A.out_dir else DG / "data/v1/doclevel"
 OUT.mkdir(parents=True, exist_ok=True)
 views = {d: V.view(d) for d in docs}
 for d in docs:

@@ -1,6 +1,6 @@
 """Write one document in the layout of the public UMR files: per sentence the words, the sentence
 graph, the alignments and the document-level block.
-The document-level links are those of data/doclevel/<doc>.json (Gemini silver, cleaned), each placed
+The document-level links are those of data/v1/doclevel/<doc>.json (Gemini silver, cleaned), each placed
 in the sentence of its NEWER end (DL9); the alignments come from the rule-based aligner
 (pipeline/aligner.py) run on the FINAL graph. Words are text.split(): punctuation stays
 attached to its word (the public files separate it).
@@ -71,6 +71,6 @@ def render(doc, ann, probs, source="Gemini silver"):
 
 if __name__ == "__main__":
     doc = sys.argv[1]
-    d = json.load(open(DG / f"data/doclevel/{doc}.json"))
+    d = json.load(open(DG / f"data/v1/doclevel/{doc}.json"))
     ann, probs = T.clean(doc, d["annotation"])
     render(doc, ann, probs)

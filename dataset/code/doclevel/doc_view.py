@@ -19,8 +19,24 @@ import check
 SETS = {"new20": "data/v1/new20/final_phase1.jsonl", "new40": "data/v1/new40/final_phase2.jsonl"}
 
 
+V2 = DG / "data/v2/sentences.jsonl"
+V3 = DG / "data/v3/reviewed/sentences.jsonl"
+_V2_CACHE = {}
+
+
 def load_doc(doc_id):
-    """[(sent_no, text, graph)] in reading order, from the v1 copies (new20, new40) or old40."""
+    """[(sent_no, text, graph)] in reading order. With SEMPROJ_DOC_SOURCE=v2 (or v3) in the
+    environment, from dataset/data/v2 (or v3/reviewed)/sentences.jsonl; otherwise from the v1 copies (new20, new40) or old40."""
+    import os
+
+    source = os.environ.get("SEMPROJ_DOC_SOURCE")
+    if source in ("v2", "v3"):
+        if not _V2_CACHE:
+            for l in open(V3 if source == "v3" else V2):
+                r = json.loads(l)
+                _V2_CACHE.setdefault(r["doc_id"], []).append(
+                    (int(r["sent_id"].split("-s")[1]), r["text"], r["graph"]))
+        return sorted(_V2_CACHE.get(doc_id, []))
     rows = []
     for f in list(SETS.values()) + [
         f"data/v1/old40/{s}.jsonl" for s in ("train", "dev", "ours_test")

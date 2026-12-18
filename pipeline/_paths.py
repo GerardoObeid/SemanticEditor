@@ -13,3 +13,8 @@ for p in (
 ):
     if str(p) not in sys.path:
         sys.path.insert(0, str(p))
+
+# the v2 document exporter (export_doc_umr.py): appended, so its other scripts never shadow the above
+_v2 = str(ROOT / "dataset" / "code" / "v2")
+if _v2 not in sys.path:
+    sys.path.append(_v2)

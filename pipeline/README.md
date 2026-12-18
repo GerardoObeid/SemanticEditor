@@ -14,10 +14,11 @@ text -> split sentences -> sentence parser (Qwen3-1.7B + LoRA)  -> PENMAN graph 
 | `document.py` | `Pipeline().parse_document(text) -> {sentences, annotation, problems, left_out, umr_txt, seconds}`; one request at a time (lock); the document-level model loads on first use |
 | `sentence_stage.py` | stage 1; decoding is the trainer's constrained decoder (`training/sentence_parser/decoding.py`), greedy, one retry with beams for a sentence without a valid graph |
 | `doc_model.py` | stage 3; output limited to the tokens of the training answers plus the document's own (`models/doclevel/keep_tokens.json`) |
+| `align_head.py` | alignments from a small head that reads the parser's own hidden states (`models/alignment_head/`); the rule-based aligner stays as fallback (remove `parser.align_head` from `serving/models.json` to use it again) |
 | `sentences.py` | sentence splitting (nltk if available, else a rule) and the word tokeniser the parser was trained with |
 | `run.py` | command line (`--no-doclevel`: graphs and alignments only; `document.umr.txt` is still written, without document-level links) |
 
-We read models and settings from `serving/models.json` (slots `parser` and `doclevel`); we change a path there, not in code.
+The document-level model shares the parser's base model (its adapter is added as "doclevel" and switched on during that stage; one copy of the weights in memory, prompts decoded in batches). We read models and settings from `serving/models.json` (slots `parser` and `doclevel`); we change a path there, not in code.
 
 ```
 venv/bin/python -B -m pipeline.run --text article.txt --out OUT [--max-sents N] [--no-doclevel]

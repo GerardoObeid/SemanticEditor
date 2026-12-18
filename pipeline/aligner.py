@@ -13,7 +13,6 @@ import sys
 from pathlib import Path
 
 import penman
-import spacy
 
 NLP = None
 PRON = {
@@ -114,6 +113,8 @@ MONTHS = {
 def nlp():
     global NLP
     if NLP is None:
+        import spacy  # imported here: processes that never align (the vLLM venv) need not have it
+
         NLP = spacy.load("en_core_web_sm", disable=["parser", "ner"])
     return NLP
 
@@ -148,7 +149,9 @@ def align(graph, text, name_nodes=True):
     toks = text.split()
     if not toks:
         return {}
-    doc = spacy.tokens.Doc(nlp().vocab, words=toks)
+    from spacy.tokens import Doc
+
+    doc = Doc(nlp().vocab, words=toks)
     for _, proc in nlp().pipeline:
         doc = proc(doc)
     lem = [t.lemma_.lower() for t in doc]

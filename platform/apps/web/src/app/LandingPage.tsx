@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { endpoints } from "@semproj/contracts";
 import { authApi } from "../lib/editor-api";
 import { ApiError } from "../lib/api";
@@ -21,9 +21,16 @@ function useRegister() {
 }
 
 export function LandingPage() {
+  const options = useQuery({
+    queryKey: ["auth-options"],
+    queryFn: authApi.options,
+    staleTime: 600_000,
+  });
+  // Until the answer arrives (or if it fails) the account form stays hidden: sign-in always works.
+  const selfRegister = options.data?.selfRegister === true;
   return (
     <div className="landing">
-      <SiteHeader />
+      <SiteHeader showSignIn={false} />
 
       <main className="landing-main">
         <section className="hero" aria-labelledby="hero-title">
@@ -37,9 +44,11 @@ export function LandingPage() {
               <a className="btn-primary" href={endpoints.signIn}>
                 Sign in to write
               </a>
-              <a className="text-link" href="#create-account">
-                Create an account
-              </a>
+              {selfRegister && (
+                <a className="text-link" href="#create-account">
+                  Create an account
+                </a>
+              )}
             </div>
           </div>
 
@@ -245,8 +254,7 @@ export function LandingPage() {
                   Planned
                 </td>
                 <td data-label="What you see">
-                  Our documents by stage, with graphs, alignments and document links, which can be
-                  annotated
+                  Our documents, with graphs, alignments and document links, which can be annotated
                 </td>
                 <td data-label="For whom">Team members building the dataset</td>
               </tr>
@@ -333,7 +341,7 @@ export function LandingPage() {
           </p>
         </section>
 
-        <RegisterCard />
+        {selfRegister && <RegisterCard />}
       </main>
 
       <SiteFooter note="Every account can use the editor and create documents. Limits can be assigned per person later." />

@@ -34,3 +34,10 @@
 {"orig_doc_id": "d0393", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 9}
 {"orig_doc_id": "d0398", "domain": "news", "origin": "first_set", "reasons": ["markup_or_table", "list_heavy"], "n_sentences": 4}
 {"orig_doc_id": "d0407", "domain": "science", "origin": "first_set", "reasons": ["latex_or_maths"], "n_sentences": 5}
+{"doc_id": "d1410", "domain": "howto_synthetic", "origin": "b100_cosmo_wikihow", "reasons": ["formula_like"], "n_sentences": 27}
+{"doc_id": "d2330", "domain": "science_paper", "origin": "bal_arxiv_papers", "reasons": ["length_63"], "n_sentences": 63}
+{"doc_id": "d2362", "domain": "science_paper", "origin": "bal_arxiv_papers", "reasons": ["length_77"], "n_sentences": 77}
+{"doc_id": "d2382", "domain": "science_paper", "origin": "bal_arxiv_papers", "reasons": ["length_88"], "n_sentences": 88}
+{"doc_id": "d2386", "domain": "science_paper", "origin": "bal_arxiv_papers", "reasons": ["length_82"], "n_sentences": 82}
+{"doc_id": "d2390", "domain": "science_paper", "origin": "bal_arxiv_papers", "reasons": ["length_67"], "n_sentences": 67}
+{"doc_id": "d2395", "domain": "science_paper", "origin": "bal_arxiv_papers", "reasons": ["length_62"], "n_sentences": 62}

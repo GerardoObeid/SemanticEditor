@@ -125,5 +125,206 @@
     }
    }
   }
+ },
+ "b100_wikipedia": {
+  "seed": 100,
+  "total_docs": 53,
+  "sources": {
+   "wikimedia/wikipedia:20231101.en": {
+    "domain": "encyclopedia",
+    "licence_card": [
+     "cc-by-sa-3.0",
+     "gfdl"
+    ],
+    "requested": 53,
+    "kept": 53,
+    "error": null,
+    "rows_total": 6407814,
+    "rejected": {
+     "list_heavy": 12,
+     "number_heavy": 16,
+     "formula_like": 3,
+     "too_long": 6,
+     "non_latin_script": 1,
+     "latex_or_maths": 3,
+     "too_short": 25,
+     "markup_or_table": 1
+    }
+   }
+  }
+ },
+ "b100_cosmo_wikihow": {
+  "seed": 100,
+  "total_docs": 60,
+  "sources": {
+   "HuggingFaceTB/cosmopedia:wikihow": {
+    "domain": "howto_synthetic",
+    "licence_card": "apache-2.0",
+    "requested": 60,
+    "kept": 60,
+    "error": null,
+    "rows_total": 179191,
+    "rejected": {
+     "formula_like": 82,
+     "list_heavy": 62,
+     "too_long": 4,
+     "markup_or_table": 9,
+     "urls": 6,
+     "latex_or_maths": 4,
+     "too_short": 1
+    }
+   }
+  }
+ },
+ "b100_tinystories": {
+  "seed": 100,
+  "total_docs": 49,
+  "sources": {
+   "roneneldan/TinyStories:default": {
+    "domain": "stories_synthetic",
+    "licence_card": "cdla-sharing-1.0",
+    "requested": 49,
+    "kept": 49,
+    "error": null,
+    "rows_total": 2119719,
+    "rejected": {
+     "non_latin_script": 2
+    }
+   }
+  }
+ },
+ "b100_arxiv": {
+  "seed": 100,
+  "total_docs": 86,
+  "sources": {
+   "UniverseTBD/arxiv-abstracts-large:default": {
+    "domain": "science",
+    "licence_card": "afl-3.0",
+    "requested": 86,
+    "kept": 86,
+    "error": null,
+    "rows_total": 2292057,
+    "rejected": {
+     "latex_or_maths": 50,
+     "formula_like": 26,
+     "too_short": 40,
+     "number_heavy": 4,
+     "list_heavy": 3,
+     "markup_or_table": 3
+    }
+   }
+  }
+ },
+ "b100_cosmo_stories": {
+  "seed": 100,
+  "total_docs": 48,
+  "sources": {
+   "HuggingFaceTB/cosmopedia:stories": {
+    "domain": "stories_synthetic",
+    "licence_card": "apache-2.0",
+    "requested": 48,
+    "kept": 48,
+    "error": null,
+    "mode": "local file stories-00007.parquet",
+    "rows_total": 116116,
+    "rejected": {
+     "latex_or_maths": 2,
+     "markup_or_table": 2,
+     "non_latin_script": 2,
+     "list_heavy": 1
+    }
+   }
+  }
+ },
+ "bal_cosmo_stories": {
+  "seed": 101,
+  "total_docs": 45,
+  "sources": {
+   "HuggingFaceTB/cosmopedia:stories": {
+    "domain": "stories_synthetic",
+    "licence_card": "apache-2.0",
+    "requested": 45,
+    "kept": 45,
+    "error": null,
+    "mode": "local file stories-00007.parquet",
+    "rows_total": 116116,
+    "rejected": {}
+   }
+  }
+ },
+ "bal_tinystories": {
+  "seed": 101,
+  "total_docs": 130,
+  "sources": {
+   "roneneldan/TinyStories:default": {
+    "domain": "stories_synthetic",
+    "licence_card": "cdla-sharing-1.0",
+    "requested": 130,
+    "kept": 130,
+    "error": null,
+    "rows_total": 2119719,
+    "rejected": {
+     "too_long": 3,
+     "non_latin_script": 3
+    }
+   }
+  }
+ },
+ "bal_arxiv_papers": {
+  "seed": 102,
+  "total_docs": 112,
+  "per_set": {
+   "cs": {
+    "kept": 16,
+    "open_candidates": 513
+   },
+   "stat": {
+    "kept": 16,
+    "open_candidates": 118
+   },
+   "eess": {
+    "kept": 16,
+    "open_candidates": 108
+   },
+   "q-bio": {
+    "kept": 16,
+    "open_candidates": 67
+   },
+   "econ": {
+    "kept": 16,
+    "open_candidates": 36
+   },
+   "q-fin": {
+    "kept": 16,
+    "open_candidates": 33
+   },
+   "physics": {
+    "kept": 16,
+    "open_candidates": 226
+   }
+  },
+  "licences_seen": {
+   "http://arxiv.org/licenses/nonexclusive-distrib/1.0/": 1106,
+   "http://creativecommons.org/licenses/by/4.0/": 1025,
+   "http://creativecommons.org/licenses/by-nc-nd/4.0/": 196,
+   "http://creativecommons.org/licenses/by-nc-sa/4.0/": 117,
+   "http://creativecommons.org/licenses/by-sa/4.0/": 61,
+   "http://creativecommons.org/publicdomain/zero/1.0/": 27,
+   "none": 2
+  },
+  "cleaning": {
+   "math_complex": 641,
+   "citation_parenthetical": 1293,
+   "drop_sentence_with_maths": 322,
+   "drop_sentence_unbalanced_brackets": 131,
+   "drop_sentence_fragment": 163,
+   "drop_sentence_url_or_markup": 26,
+   "math_simple_kept": 20,
+   "paper_no_html": 29,
+   "citation_narrative": 203,
+   "drop_sentence_starts_with_citation": 64,
+   "paper_no_abstract_or_introduction": 12,
+   "paper_too_short_after_cleaning": 9
+  }
  }
 }

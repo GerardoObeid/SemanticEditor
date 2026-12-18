@@ -4,9 +4,9 @@ Where our texts come from and how we fetched them. The texts are public, open-li
 
 | file or folder | what |
 |---|---|
-| `raw.jsonl` | the corpus after cleaning: 490 documents (20,843 sentences), the pool we drew our 99 documents from |
+| `raw.jsonl` | the corpus after cleaning: 1,066 documents (33,683 sentences), the pool the 919 documents of v1, v2 and v3 were drawn from |
 | `removed.jsonl`, `summary.json`, `id_map.json` | what our cleaning removed and why; counts by origin, domain and length; the renumbering of the ids |
-| `downloads/raw.jsonl` | EVERY downloaded document, once, before cleaning: 526 rows with a `batch` field: `first_set` (355), `first_set_refetched_whole` (65 that the first fetcher had cut, fetched again whole) and `long_set` (106 long prose documents for document-level work) |
+| `downloads/raw.jsonl` | EVERY downloaded document, once, before cleaning: 1,109 rows with a `batch` field (`first_set` 355, `bal_tinystories` 130, `bal_arxiv_papers` 112, `long_set` 106, `b100_arxiv` 86, `first_set_refetched_whole` 65, `b100_cosmo_wikihow` 60, `b100_wikipedia` 53, `b100_tinystories` 49, `b100_cosmo_stories` 48, `bal_cosmo_stories` 45); `_cache/` holds per-batch fetch caches and is not versioned |
 | `downloads/sources.json` | per batch and per source: licence read from the dataset card, requested and kept counts, failures |
 | `fetch_texts.py` | THE download script: `python3 dataset/corpus/fetch_texts.py [--batch NAME]` (standard library and the public Hugging Face datasets-server API; no token). `--help` and the header of the file list the options |
 | `build_corpus.py` | merges the downloads, cleans them (drops maths, markup, tables) and writes `raw.jsonl` |

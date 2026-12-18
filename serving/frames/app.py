@@ -21,7 +21,7 @@ state = {}
 
 @asynccontextmanager
 async def lifespan(_app):
-    import faiss  # noqa: F401  (import before torch: see CLAUDE.md)
+    import faiss  # noqa: F401  (faiss must be imported before torch)
     from propbank.retriever import PropBankRetriever
 
     state["retriever"] = PropBankRetriever()

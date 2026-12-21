@@ -4,10 +4,25 @@ For people who already have this repo. You build the data yourself from it, trai
 table that is the same for every model. Read `TRAINING_GUIDE.md` for install, SLURM and the meaning of
 each option; this page is the short path. Run everything from `training/`. Use seed 0 (one seed only).
 
+## The data in numbers
+
+| | sentences | documents | train | validation | test |
+|---|---|---|---|---|---|
+| **Gold** (`dataset/data/v3/reviewed`, every graph reviewed) | 4,362 | 200 | 2,833 (120 docs, 65%) | 435 (22 docs, 10%) | 1,094 (58 docs, 25%) |
+| **Silver** (the expansion, `dataset/data/v3/expansion`) | 15,872 | 719 | 14,294 (646 docs) | 595 (30 docs) | 983 (43 docs) |
+
+- All of the gold is used: nothing is left out. SHORT trains on the gold train only; FULL adds the silver train.
+- The silver graphs were written by our own parser and were not reviewed one by one; the dataset team's blind samples
+  estimate about 17% of its sentences with a major error (not re-measured here). That is why the silver validation and test are only a
+  secondary check and the gold test is the main number.
+- **Why the gold test is large (25%).** With one seed and a test of a few hundred sentences, differences of 1-2
+  Smatch points were noise. A test of 1,094 sentences makes comparing models meaningful. The cost: fewer gold
+  training sentences than the earlier v2 split had (3,876 train, 311 test).
+
 ## 1. Build the data
 
-The split is committed: `dataset/data/v3/splits.json` (by document, shares in sentences, stratified by source,
-seed 0). If you need to regenerate it: `python -m umr_training.project_split` (same file back).
+The split is committed: `dataset/data/v3/splits.json`. If you need to regenerate it:
+`python -m umr_training.project_split` (the same file comes back).
 
 **SHORT: v3 gold only**
 
@@ -31,6 +46,25 @@ a secondary check, never the main number. Rows of the expansion marked `excluded
 stops if any dev or test document is also in train.
 
 The gate runs on the reviewed graphs; `--skip-gate` turns it off.
+
+### How the split is made, and how to make another one
+
+- By document: no document is in two parts. Shares are counted in sentences, not documents, and are
+  stratified by source group (news, wikipedia, cosmopedia_stories, cosmopedia_howto, tinystories, arxiv),
+  with seed 0. Gold: test 25%, validation 10%. Silver: test 6%, validation 3.6%.
+- The earlier `test_frozen` (8 docs) and `test_extra` (10 docs) are forced into the gold test and the earlier
+  dev documents into the gold validation, so they stay comparable with old results.
+- Another seed (checked end to end with a non-default file; it gives 2,807 / 437 / 1,118 gold sentences, so
+  the sizes move a little):
+
+```
+python -m umr_training.project_split --seed 1 --out runs/splits_seed1.json
+python -m sentence_parser.prepare_data --source v3 --splits runs/splits_seed1.json --out runs/data_short_s1
+```
+
+  (`--source v3+expansion` takes the same `--splits`.) The shares are constants in `project_split.py`;
+  changing them means editing the script and saying so in the report. **Never report a number from a custom
+  split as the main number, and never compare it with the committed split.**
 
 ## 2. Try another model
 
@@ -123,16 +157,36 @@ Expected: `train 2833 samples (120 docs), dev 435 (22), test 1094 (58)`, one sam
 document validator (none for v3). The document-level trainer reports its own metrics (`metrics.json`); it is
 not part of the table above, and `sentence_parser.report` does not read it. Check `doclevel/README.md` for what is scored.
 
-## 5. What NOT to compare
+## 5. Earlier results, and what NOT to compare
 
-- The older 0.802 (2026-12-11 adapter) and the 0.839 of the 2026-12-16 run (919 documents) were measured
-  on other splits. In the 919 run, 12 of the 18 `test_frozen`/`test_extra` documents were in its training
-  data, so its number is inflated; the old v2 split had a test of 311 sentences. Only `test_frozen` and
-  `test_extra` are the same documents as before, and the old models trained on documents that are now in the
-  new gold test, so even these are comparable only with care.
-- Never compare a gold number with a silver one.
-- Never compare runs with different data setups (SHORT vs FULL) as if only the model changed: change one
-  thing at a time.
+### Earlier results trained on gold only
+
+All Qwen3-1.7B + LoRA r32, lr 2e-4, 5 epochs, seed 0, constrained greedy decoding, scored on the OLD test of
+311 sentences (180 `test_frozen` + 131 `test_extra`); values from `models/sentence_parser/*/metrics.json`:
+
+| run | gold train data | best epoch | test Smatch (311) | valid graphs | dev Smatch |
+|---|---|---|---|---|---|
+| 2026-12-11_v2 (served today) | 3,876 sentences of v2 | 5 | 0.8016 (raw 0.8055) | 0.990 | 0.8075 |
+| 2026-12-14_our_v2_2712 | 2,712 sentences of v2 | 4 | 0.7973 | 1.000 | 0.7980 |
+| 2026-12-14_our_v3_2712 | the same 2,712 ids, v3 labels | 3 | 0.7793 (raw 0.7835) | 0.994 | 0.7888 |
+
+**No run has been trained on the new split yet, so your SHORT number has no reference.** These are the closest
+earlier gold-only results, on a smaller and different test. Differences of 1-2 points are noise at this size.
+(The `release_clean` and `release_big` runs, 0.54-0.56, were trained on the official UMR release, not on our
+gold, and are not comparable.)
+
+### What NOT to compare
+
+- Your SHORT and FULL numbers are on the new gold test (1,094 sentences). The earlier numbers (the table above
+  and 0.839) are on the old 311-sentence test: a different test, so do not put them in the same column.
+- **0.839** (2026-12-16 run, 919 documents, gold + silver): do not use it at all. Its split was drawn again
+  from all documents, so 12 of the 18 old test documents (218 sentences) were in its training data; its test
+  had 868 sentences.
+- The only shared ground is `test_frozen` and `test_extra` (the same documents in the old and the new test).
+  Even there the old models trained on documents that are now in the new test, so it is a rough reference, not
+  a fair comparison.
+- Gold numbers and silver numbers: never compare them. SHORT and FULL: compare only with the same model, to
+  measure what the silver adds; change one thing at a time.
 
 ## 6. Alignment head (optional; the sentence parser is the main thing)
 
@@ -178,7 +232,7 @@ sentences where a node or word cannot be located are skipped and counted in `ski
 
 ## What was and was not verified
 
-Verified (2026-12-18): the data counts above; `report` on synthetic predictions; the trainers parse both
+Verified (2026-12-18/19): the data counts above, the silver totals and the table of earlier results against `splits.json` and the `metrics.json` files, a build with `--seed 1` and `--splits` (data only, no training); `report` on synthetic predictions; the trainers parse both
 example configs; the splits and the no-leak guard are tested (`python -m pytest tests`). NOT verified: no
 training was run with this wiring, so the silver decoding at the end of a run and `sentence_parser.report` on a real
 run are untested end to end; Qwen3-4B and any other model family are untested; the document-level run on the

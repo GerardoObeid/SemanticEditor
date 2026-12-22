@@ -3,17 +3,17 @@
  "documents_used": 200,
  "documents_skipped": [],
  "samples": {
-  "train": 2833,
-  "dev": 435,
-  "test": 1094
+  "train": 3056,
+  "dev": 436,
+  "test": 870
  },
  "documents": {
-  "train": 120,
-  "dev": 22,
-  "test": 58
+  "train": 131,
+  "dev": 24,
+  "test": 45
  },
  "test_subsets": {
-  "test": 783,
+  "test": 559,
   "test_extra": 131,
   "test_frozen": 180
  },

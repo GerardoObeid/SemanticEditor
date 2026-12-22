@@ -8,19 +8,19 @@ everyone else. `TRAINING_GUIDE.md` has the details (install, every option, SLURM
 
 | | sentences | documents | train | validation | test |
 |---|---|---|---|---|---|
-| Gold (`dataset/data/v3/reviewed`, every graph reviewed) | 4,362 | 200 | 2,833 (120 docs) | 435 (22 docs) | 1,094 (58 docs) |
-| Silver (the expansion, `dataset/data/v3/expansion`) | 15,872 | 719 | 14,294 (646 docs) | 595 (30 docs) | 983 (43 docs) |
+| Gold (`dataset/data/v3/reviewed`, every graph reviewed) | 4,362 | 200 | 3,056 (131 docs, 70%) | 436 (24 docs, 10%) | 870 (45 docs, 20%) |
+| Silver (the expansion, `dataset/data/v3/expansion`) | 15,872 | 719 | 11,853 (540 docs, 75%) | 1,606 (67 docs, 10%) | 2,413 (112 docs, 15%) |
 
 All the gold is used. The silver graphs were written by our own parser and not reviewed one by one (blind
 samples suggest about 17% of its sentences have a major error), so the gold test is the main number and the
-silver test is a secondary check. The gold test is large (25%) on purpose: with a few hundred sentences,
+silver test is a secondary check. The gold test is large (20%) on purpose: with a few hundred sentences,
 differences of one or two points were noise.
 
 Two setups:
 
-- **SHORT**: gold only. Train 2,833, validation 435, test 1,094.
-- **FULL**: gold plus the silver train part. Train 17,127; the gold validation and test stay the same, and the
-  silver validation (595) and test (983) are scored separately.
+- **SHORT**: gold only. Train 3,056, validation 436, test 870.
+- **FULL**: gold plus the silver train part. Train 14,909; the gold validation and test stay the same, and the
+  silver validation (1,606) and test (2,413) are scored separately.
 
 ```
 python -m sentence_parser.prepare_data --source v3 --out runs/data_short             # SHORT
@@ -33,6 +33,11 @@ tinystories, arxiv); the gold test includes the older `test_frozen` (180 sentenc
 documents, which `ours_test.jsonl` marks in its `subset` field. The build stops if a validation or test
 document is also in train.
 
+The shares are gold 70 / 10 / 20 and silver 75 / 10 / 15 (train / validation / test). They are respected: the
+split tool stops if a real share is more than one point away from the one asked for, or if gold is missing
+from train, validation or test. Overall, the test is 16.2% and the validation 10.1% of the 20,234 kept
+sentences.
+
 ### Another split
 
 `project_split` makes the splits file; `prepare_data` builds the data folders from it. The split is stratified by
@@ -44,13 +49,15 @@ python -m sentence_parser.prepare_data --source v3 --splits runs/splits_s1.json 
 python -m sentence_parser.prepare_data --source v3+expansion --splits runs/splits_s1.json --out runs/data_full_s1
 ```
 
-Options of `project_split`: `--gold-test` (0.25), `--gold-dev` (0.10), `--silver-test` (0.06), `--silver-dev`
-(0.036) and `--seed`. By default the earlier `test_frozen`, `test_extra` and dev documents stay where they were, so
-the shares you ask for are only approximate. With `--free` nothing is pinned and every document is drawn at
-random (still within its source group), so any share can be reached, for example a 20% gold test:
+Options of `project_split`: `--gold-test` (0.20), `--gold-dev` (0.10), `--silver-test` (0.15), `--silver-dev`
+(0.10), `--tolerance` (0.01, one point) and `--seed`. The shares are respected: if the real share of a part is
+further than the tolerance from the one asked for, or gold is missing from a part, the command stops and says why.
+By default the earlier `test_frozen`, `test_extra` and dev documents stay where they were (about 7% of the gold
+in the test), so a gold test smaller than about 10% cannot be reached. With `--free` nothing is pinned and every
+document is drawn at random (still within its source group), for example a 15% gold test with another seed:
 
 ```
-python -m umr_training.project_split --free --seed 1 --gold-test 0.20 --gold-dev 0.10 --out runs/splits_20.json
+python -m umr_training.project_split --free --seed 1 --gold-test 0.15 --gold-dev 0.10 --out runs/splits_15.json
 ```
 
 The command prints the real numbers and writes `<out>_report.json` with the table per source. A custom split
@@ -146,10 +153,10 @@ table below; send that file with your results, together with the config you used
 
 | split | Smatch F1 | sentences | invalid graphs |
 |---|---|---|---|
-| gold test (main number) | | 1,094 | |
+| gold test (main number) | | 870 | |
 | test_frozen | | 180 | |
 | test_extra | | 131 | |
-| silver test (FULL only) | | 983 | |
+| silver test (FULL only) | | 2,413 | |
 
 A run folder also holds `metrics.json` (with timings and hardware in `run_stats`), `predictions.jsonl`,
 `train_log.jsonl` (loss, learning rate and gradient norm every `log-every` samples), `run_config.json` (the exact
@@ -166,7 +173,7 @@ python -m doclevel.prepare_data --out runs/data_doc
 python -m doclevel.train --config configs/doclevel_qwen3-1.7b.json --data runs/data_doc --out runs/doc_my_run
 ```
 
-You get 2,833 / 435 / 1,094 samples, one per sentence. Its own `metrics.json` is not part of the table above.
+You get 3,056 / 436 / 870 samples, one per sentence. Its own `metrics.json` is not part of the table above.
 
 ## Alignment head (optional)
 

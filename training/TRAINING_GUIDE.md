@@ -108,25 +108,25 @@ document in two splits).
 
 ```
 python -m umr_training.project_split                              # writes dataset/data/v3/splits.json (+ _report.json)
-python -m sentence_parser.prepare_data --source v3                # gold only: 2,833 / 435 / 1,094 sentences
-python -m sentence_parser.prepare_data --source v3+expansion      # + silver: train 17,127, silver_dev 595, silver_test 983
+python -m sentence_parser.prepare_data --source v3                # gold only: 3,056 / 436 / 870 sentences
+python -m sentence_parser.prepare_data --source v3+expansion      # + silver: train 14,909, silver_dev 1,606, silver_test 2,413
 ```
 
 `splits.json` is the committed split: by document, shares in sentences, stratified by source group
-(news, wikipedia, cosmopedia stories / how-to, tinystories, arxiv), seed 0. Gold (v3 reviewed): test 25%,
-validation 10%; the earlier `test_frozen` and `test_extra` documents are inside the gold test and the earlier
+(news, wikipedia, cosmopedia stories / how-to, tinystories, arxiv), seed 0. Gold (v3 reviewed): train 70%,
+validation 10%, test 20%; the earlier `test_frozen` and `test_extra` documents are inside the gold test and the earlier
 dev documents inside the gold validation, so old numbers stay comparable on those subsets (`subset` field of
-`ours_test.jsonl`). Silver (expansion, rows with `excluded` skipped): test 6%, validation 3.6%. Overall: test
-10.3%, validation 5.1% of the 20,234 kept sentences. Score the gold test and the silver test **separately**
+`ours_test.jsonl`). Silver (expansion, rows with `excluded` skipped): train 75%, validation 10%, test 15%. Overall: test
+16.2%, validation 10.1% of the 20,234 kept sentences. The shares are enforced (one point of tolerance). Score the gold test and the silver test **separately**
 (gold is the main number); choose checkpoints on the gold validation (`dev.jsonl`), report the silver one
 (`silver_dev.jsonl`, `silver_test.jsonl`) only. The build stops if any dev or test document is in train.
 The structure gate (`dataset/code/v2/check_v2.py`) runs on the reviewed graphs; `--skip-gate` turns it off.
 
 To make another stratified split of this data, pass the shares and a seed to `project_split`:
-`--gold-test`, `--gold-dev`, `--silver-test`, `--silver-dev`, `--seed`. The earlier test and dev documents stay
+`--gold-test`, `--gold-dev`, `--silver-test`, `--silver-dev`, `--tolerance`, `--seed`. The earlier test and dev documents stay
 pinned unless you add `--free` (then any share is reachable, but old scores stop being comparable). Example:
-`python -m umr_training.project_split --free --seed 1 --gold-test 0.20 --out runs/splits_20.json`, then
-`prepare_data --source v3+expansion --splits runs/splits_20.json --out runs/data_full_20`.
+`python -m umr_training.project_split --free --seed 1 --gold-test 0.15 --out runs/splits_15.json`, then
+`prepare_data --source v3+expansion --splits runs/splits_15.json --out runs/data_full_15`.
 
 ### 5b. Your own data, or a percentage split
 

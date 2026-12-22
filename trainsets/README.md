@@ -2,11 +2,13 @@
 
 | folder | what | made by |
 |---|---|---|
-| `sentence/` | `train.jsonl` 2,833 sentences (120 documents), `dev.jsonl` 435 (22), `ours_test.jsonl` 1,094 (58; `subset` = test_frozen 180, test_extra 131, test 783), `inventory.jsonl` (PropBank concepts and roles), `align_val.jsonl` (empty placeholder) | `cd training && ../venv/bin/python -B -m sentence_parser.prepare_data --source v3 --out ../trainsets/sentence` |
-| `doclevel/` | `train.jsonl` 2,833 samples (120 documents), `dev.jsonl` 435 (22), `test.jsonl` 1,094 (58), `stats.json`; one sample per sentence, window 6 and 8 entity-only sentences | `cd training && ../venv/bin/python -B -m doclevel.prepare_data --out ../trainsets/doclevel` |
+| `sentence/` | `train.jsonl` 3,056 sentences (131 documents), `dev.jsonl` 436 (24), `ours_test.jsonl` 870 (45; `subset` = test_frozen 180, test_extra 131, test 559), `inventory.jsonl` (PropBank concepts and roles), `align_val.jsonl` (empty placeholder) | `cd training && ../venv/bin/python -B -m sentence_parser.prepare_data --source v3 --out ../trainsets/sentence` |
+| `doclevel/` | `train.jsonl` 3,056 samples (131 documents), `dev.jsonl` 436 (24), `test.jsonl` 870 (45), `stats.json`; one sample per sentence, window 6 and 8 entity-only sentences | `cd training && ../venv/bin/python -B -m doclevel.prepare_data --out ../trainsets/doclevel` |
 
 Both come from `dataset/data/v3/` with the split of `dataset/data/v3/splits.json` (gold only: the SHORT setup of
-`training/EXPERIMENTS.md`). The FULL setup (with the silver expansion, 17,127 training sentences and the
+`training/EXPERIMENTS.md`). The FULL setup (with the silver expansion, 14,909 training sentences and the
 `silver_*` files) is not kept here: build it into `training/runs/` with `--source v3+expansion`. Do not edit
 these files by hand. On 2026-12-18 they replaced the v2 files (3,876 / 175 / 311) that the 2026-12-11 models
 were trained on; that copy is in `~/Desktop/SEMPROJ_archive/2026-12-18_trainsets_v2/` and in git history.
+On 2026-12-22 they were rebuilt with the split 70 / 10 / 20 (gold) instead of 65 / 10 / 25 (2,833 / 435 / 1,094), so scores
+of runs made on the earlier files (the 919-document run, for example) are not comparable with a new run.

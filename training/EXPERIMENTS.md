@@ -1,194 +1,174 @@
-# Running experiments with other models
+# Running experiments
 
-For people who already have this repo. You build the data yourself from it, train, and report one
-table that is the same for every model. Read `TRAINING_GUIDE.md` for install, SLURM and the meaning of
-each option; this page is the short path. Run everything from `training/`. Use seed 0 (one seed only).
+How to build the data, train a sentence parser with any model, and report the result in the same table as
+everyone else. `TRAINING_GUIDE.md` has the details (install, every option, SLURM). Run all commands from
+`training/`. We use one seed (0).
 
-## The data in numbers
+## The data
 
 | | sentences | documents | train | validation | test |
 |---|---|---|---|---|---|
-| **Gold** (`dataset/data/v3/reviewed`, every graph reviewed) | 4,362 | 200 | 2,833 (120 docs, 65%) | 435 (22 docs, 10%) | 1,094 (58 docs, 25%) |
-| **Silver** (the expansion, `dataset/data/v3/expansion`) | 15,872 | 719 | 14,294 (646 docs) | 595 (30 docs) | 983 (43 docs) |
+| Gold (`dataset/data/v3/reviewed`, every graph reviewed) | 4,362 | 200 | 2,833 (120 docs) | 435 (22 docs) | 1,094 (58 docs) |
+| Silver (the expansion, `dataset/data/v3/expansion`) | 15,872 | 719 | 14,294 (646 docs) | 595 (30 docs) | 983 (43 docs) |
 
-- All of the gold is used: nothing is left out. SHORT trains on the gold train only; FULL adds the silver train.
-- The silver graphs were written by our own parser and were not reviewed one by one; the dataset team's blind samples
-  estimate about 17% of its sentences with a major error (not re-measured here). That is why the silver validation and test are only a
-  secondary check and the gold test is the main number.
-- **Why the gold test is large (25%).** With one seed and a test of a few hundred sentences, differences of 1-2
-  Smatch points were noise. A test of 1,094 sentences makes comparing models meaningful. The cost: fewer gold
-  training sentences than the earlier v2 split had (3,876 train, 311 test).
+All the gold is used. The silver graphs were written by our own parser and not reviewed one by one (blind
+samples suggest about 17% of its sentences have a major error), so the gold test is the main number and the
+silver test is a secondary check. The gold test is large (25%) on purpose: with a few hundred sentences,
+differences of one or two points were noise.
 
-## 1. Build the data
+Two setups:
 
-The split is committed: `dataset/data/v3/splits.json`. If you need to regenerate it:
-`python -m umr_training.project_split` (the same file comes back).
-
-**SHORT: v3 gold only**
+- **SHORT**: gold only. Train 2,833, validation 435, test 1,094.
+- **FULL**: gold plus the silver train part. Train 17,127; the gold validation and test stay the same, and the
+  silver validation (595) and test (983) are scored separately.
 
 ```
-python -m sentence_parser.prepare_data --source v3 --out runs/data_short
+python -m sentence_parser.prepare_data --source v3 --out runs/data_short             # SHORT
+python -m sentence_parser.prepare_data --source v3+expansion --out runs/data_full    # FULL
 ```
 
-Expected: `train 2833 sentences / 120 docs, dev 435 / 22, test 1094 / 58`. `ours_test.jsonl` holds the
-gold test with a `subset` field: `test_frozen` 180, `test_extra` 131, `test` 783.
+The split is in `dataset/data/v3/splits.json`. It is made by document (no document is in two parts), with the
+shares counted in sentences and stratified by source (news, wikipedia, cosmopedia stories and how-to,
+tinystories, arxiv); the gold test includes the older `test_frozen` (180 sentences) and `test_extra` (131)
+documents, which `ours_test.jsonl` marks in its `subset` field. The build stops if a validation or test
+document is also in train.
 
-**FULL: v3 gold + expansion (silver)**
+### Another split
 
-```
-python -m sentence_parser.prepare_data --source v3+expansion --out runs/data_full
-```
-
-Expected: `train 17127 sentences / 766 docs` (gold 2,833 + silver 14,294), `dev 435 / 22`, `test 1094 / 58`
-(gold, as above) and two more files: `silver_dev.jsonl` 595 and `silver_test.jsonl` 983 sentences. The silver
-graphs were written by our own parser and have, according to the dataset team's review, about 17% of major errors: the silver files are only
-a secondary check, never the main number. Rows of the expansion marked `excluded` are skipped. The build
-stops if any dev or test document is also in train.
-
-The gate runs on the reviewed graphs; `--skip-gate` turns it off.
-
-### How the split is made, and how to make another one
-
-- By document: no document is in two parts. Shares are counted in sentences, not documents, and are
-  stratified by source group (news, wikipedia, cosmopedia_stories, cosmopedia_howto, tinystories, arxiv),
-  with seed 0. Gold: test 25%, validation 10%. Silver: test 6%, validation 3.6%.
-- The earlier `test_frozen` (8 docs) and `test_extra` (10 docs) are forced into the gold test and the earlier
-  dev documents into the gold validation, so they stay comparable with old results.
-- Another seed (checked end to end with a non-default file; it gives 2,807 / 437 / 1,118 gold sentences, so
-  the sizes move a little):
+`project_split` makes the splits file; `prepare_data` builds the data folders from it. The split is stratified by
+source group, by document, with the shares counted in sentences:
 
 ```
-python -m umr_training.project_split --seed 1 --out runs/splits_seed1.json
-python -m sentence_parser.prepare_data --source v3 --splits runs/splits_seed1.json --out runs/data_short_s1
+python -m umr_training.project_split --seed 1 --out runs/splits_s1.json
+python -m sentence_parser.prepare_data --source v3 --splits runs/splits_s1.json --out runs/data_short_s1
+python -m sentence_parser.prepare_data --source v3+expansion --splits runs/splits_s1.json --out runs/data_full_s1
 ```
 
-  (`--source v3+expansion` takes the same `--splits`.) The shares are constants in `project_split.py`;
-  changing them means editing the script and saying so in the report. **Never report a number from a custom
-  split as the main number, and never compare it with the committed split.**
-
-## 2. Try another model
-
-Copy a config and change keys (any `--option` of `python -m sentence_parser.train --help` can be a key; the
-command line wins over the file; an unknown key is an error):
-
-| key | what | note |
-|---|---|---|
-| `model` | Hugging Face id or a folder on disk | |
-| `lora-r` | LoRA rank (alpha is 2 x r) | 32 in our runs |
-| `lr` | learning rate | 2e-4 for 1.7B; for bigger models try lower (1e-4 in the 4B example is a guess, not tuned) |
-| `epochs` | epochs | 5 on SHORT; 8 was used on the 19k-sentence data |
-| `max-len` | longest example (prompt + graph) in tokens; longer training examples are dropped and counted | 2048 |
-| `batch-size`, `accum` | per-process batch and gradient accumulation; effective batch = batch x accum (accum is divided by the number of GPUs) | |
-| `patience` | early stopping on the gold-validation score: stop after N epochs without improvement (0 = off); the best epoch is still restored and scored | e.g. `epochs 10`, `patience 2` |
-| `progress`, `tensorboard` | `auto` (bar on a terminal, lines in a log file), `bar`, `lines`; TensorBoard folder (optional) | |
-| `save-every` | checkpoint every N epochs (resumes automatically from `OUT/ckpt`) | 1 |
-
-**A model already on disk (no download):** `configs/offline_local_model.json` has `model` (a folder),
-`offline: true`, `tokenizer` (a different folder or empty) and `attn-impl`. Pass it as the config, or put
-the same keys in your own file. Offline is also on when the environment variable `HF_HUB_OFFLINE=1` is set.
-
-**Worked example, Qwen3-4B** (`configs/sentence_qwen3-4b.json` is ready; same family, so nothing else changes):
+Options of `project_split`: `--gold-test` (0.25), `--gold-dev` (0.10), `--silver-test` (0.06), `--silver-dev`
+(0.036) and `--seed`. By default the earlier `test_frozen`, `test_extra` and dev documents stay where they were, so
+the shares you ask for are only approximate. With `--free` nothing is pinned and every document is drawn at
+random (still within its source group), so any share can be reached, for example a 20% gold test:
 
 ```
-python -m sentence_parser.train --config configs/sentence_qwen3-4b.json --data runs/data_short --out runs/short_qwen3-4b
+python -m umr_training.project_split --free --seed 1 --gold-test 0.20 --gold-dev 0.10 --out runs/splits_20.json
 ```
 
-**What depends on the model family.** Only Qwen3 (1.7B) has been trained by us; for any other family check
-these points first, and run `--smoke` (8 train, 2 dev, 2 test examples, 1 epoch):
+The command prints the real numbers and writes `<out>_report.json` with the table per source. A custom split
+gives its own numbers: they cannot be compared with the shipped split. Only the shipped `splits.json` is the
+reference for the shared table.
 
-- *Tokenizer*: the prompt is plain text (`Sentence: ...\nGraph:\n`) and there is NO chat template; an instruct
-  or a base model both work. The end token is the tokenizer's `eos_token`; the pad token falls back to the end
-  token when missing. A model whose `eos_token` is a chat marker will stop on it. Use `tokenizer` in the config if the
-  tokenizer is in another folder.
-- *Reduced output vocabulary*: the loss is computed over about 11,000 tokens (the tokens of the data, the
-  PropBank concepts and roles, single ASCII characters, byte pieces and the 50,000 lowest token ids that look
-  like English words). The "lowest ids = most frequent" rule is true for Qwen and similar BPE vocabularies;
-  it is only a heuristic for others. The model must expose `model.lm_head` and `config.vocab_size`.
-- *LoRA targets*: `q,k,v,o,gate,up,down` projections (and the Qwen3.5 linear-attention names). Models that
-  name them differently (fused QKV, for example) need `lora-targets` in the config.
-- *Attention*: `attn-impl` = `sdpa` (default), `eager` or `flash_attention_2` if installed.
-- *Precision*: bf16 on Ampere or newer, fp16 + GradScaler on T4/P100, fp32 on CPU/MPS (automatic).
-- *Memory*: gradient checkpointing is on. Lower `batch-size` and raise `accum` to keep the same effective
-  batch; lower `max-len` only if you accept that more long training examples are dropped.
-- `trust-remote-code` is off by default; turn it on only for models that need it.
+## Train
 
-## 3. Train, evaluate and report (the same for every model)
+A run is a config file plus a data folder. Configs can be JSON or YAML (`configs/example.yml` is a commented
+example); any option of `python -m sentence_parser.train --help` is a key, and the command line wins over the
+file.
 
 ```
-python -m sentence_parser.train --config CONFIG.json --data runs/data_full --out runs/NAME
-python -m sentence_parser.report runs/NAME
+python -m sentence_parser.train --config configs/example.yml --data runs/data_short --out runs/my_run
 ```
 
-The trainer keeps the epoch with the best Smatch on the **gold validation** (`dev.jsonl`), scores the gold
-test once with that checkpoint, and (FULL data only) also decodes `silver_dev` and `silver_test`. It writes in
-`OUT`: `metrics.json`, `predictions.jsonl` (gold test), `silver_dev_predictions.jsonl`,
-`silver_test_predictions.jsonl`, `metrics_silver.json`, `run_config.json` (the exact options), `adapter/` and
-`best_adapter/`, `train_log.jsonl` (loss, learning rate and grad norm every `log-every` samples) and, in `metrics.json`, `run_stats` (start/end time, wall minutes, GPU, minutes per epoch, samples/s, tokens/s). `report` then writes `OUT/report.md` and `OUT/report.json`: the table you send back.
+The keys you will change most:
+
+| key | meaning |
+|---|---|
+| `model` | Hugging Face id, or a folder on disk (add `offline: true`; see `configs/offline_local_model.json`) |
+| `lr`, `lora-r` | learning rate (2e-4 for the 1.7B model) and LoRA rank (32) |
+| `epochs`, `patience` | number of epochs; stop early after N epochs without improvement on the gold validation (0 = off). For example 10 and 2 |
+| `max-len` | longest training example in tokens; longer ones are dropped and counted |
+| `batch-size`, `accum` | the effective batch is their product (`accum` is divided by the number of GPUs) |
+| `save-every` | checkpoint every N epochs; running the same command again resumes from `OUT/ckpt` |
+
+### Another model
+
+`configs/sentence_qwen3-4b.json` is a ready example (Qwen3-4B, smaller batch and more accumulation). For a model
+of another family, first run it with `--smoke` (8 training examples, one epoch) and check these points:
+
+- The prompt is plain text (`Sentence: ...` then `Graph:`), with no chat template, so base and instruct models
+  both work. The end token is the tokenizer's `eos_token`; if the pad token is missing it falls back to it.
+- The loss is computed over a reduced vocabulary of about 11,000 tokens (the data, the PropBank concepts and
+  roles, ASCII characters and byte pieces, and the 50,000 lowest token ids that look like English words). The
+  last part assumes low ids are frequent tokens, which holds for Qwen-style BPE vocabularies. The model needs
+  `model.lm_head` and `config.vocab_size`.
+- LoRA goes on the `q,k,v,o,gate,up,down` projections. If your model names them differently, set `lora-targets`.
+- `attn-impl` can be `sdpa` (default), `eager` or `flash_attention_2`. Precision is automatic: bf16 on Ampere or
+  newer, fp16 on T4/P100, fp32 on CPU. Gradient checkpointing is always on.
+
+### Examples
+
+A different model, more epochs and early stopping, as command-line options:
+
+```
+python -m sentence_parser.train --config configs/example.yml --data runs/data_short --out runs/qwen3-4b \
+    --model Qwen/Qwen3-4B --epochs 12 --patience 3 --batch-size 2 --accum 4 --lr 1e-4
+```
+
+or as a copy of `configs/example.yml` with these lines changed (the command line still wins over the file):
+
+```
+model: Qwen/Qwen3-4B        # or a folder on disk, with `offline: true`
+epochs: 12
+patience: 3
+batch-size: 2
+accum: 4
+lr: 0.0001
+```
+
+### Choosing the batch size
+
+Memory per GPU is about `fixed + batch-size x per-sample`. Fixed is the weights in half precision (2 bytes per
+parameter), the LoRA training state (about 16 bytes per trainable parameter, 0.3 to 1 GB) and about 1.5 GB for
+CUDA itself. Per sample, with gradient checkpointing, it is about `tokens x (layers x hidden x 2 + (8 x hidden + 3
+x ffn) x 2 + 11,000 x 12)` bytes. The training examples have a median of 262 tokens, 90% are under 453, 99% under
+705 and the longest has 1,145 (Qwen3 tokenizer); batches are grouped by length, so we plan for about 700 tokens.
+With a 20% margin:
+
+| model | fixed | per sample (700 tokens) | batch 4 | batch 8 | batch 16 |
+|---|---|---|---|---|---|
+| Qwen3-0.6B | 3.0 GB | 0.16 GB | 4 GB | 5 GB | 7 GB |
+| Qwen3-1.7B | 5.5 GB | 0.22 GB | 8 GB | 9 GB | 11 GB |
+| Qwen3-4B | 10.5 GB | 0.29 GB | 14 GB | 15 GB | 18 GB |
+
+These numbers come from the formula; we have not measured them on a GPU (we ran only on a Mac). The training
+log prints `peak GPU GB per process`, which is the real figure: use it after the first few hundred samples. If a
+run runs out of memory, halve `batch-size` and double `accum`: the effective batch (their product) stays the same,
+so the recipe does not change, only the speed. With several GPUs, memory depends on `batch-size` alone. Lowering
+`max-len` to 1024 caps the longest batches and drops only the few longer examples (they are counted in the log).
+
+## Evaluate and report
+
+```
+python -m sentence_parser.report runs/my_run
+```
+
+The trainer keeps the epoch with the best Smatch on the gold validation, scores the gold test with it, and, on
+FULL data, also decodes the silver validation and test. `report` writes `report.md` in the run folder with the
+table below; send that file with your results, together with the config you used.
 
 | split | Smatch F1 | sentences | invalid graphs |
 |---|---|---|---|
-| gold test (MAIN number) | | 1,094 | |
+| gold test (main number) | | 1,094 | |
 | test_frozen | | 180 | |
 | test_extra | | 131 | |
-| silver test (apart) | | 983 | |
+| silver test (FULL only) | | 983 | |
 
-Always report: the model and its config file, the data setup (SHORT or FULL), seed 0, the best epoch and its
-gold-validation Smatch. The silver validation is only printed in `metrics_silver.json`; it is never used to
-choose a checkpoint. Smatch is micro F1 over sentences and a missing or unreadable graph counts as the empty
-graph; the numbers are one seed, so on `test_frozen` and `test_extra` (a few hundred sentences) differences of
-1-2 points are noise. Do not average the gold and silver rows.
+A run folder also holds `metrics.json` (with timings and hardware in `run_stats`), `predictions.jsonl`,
+`train_log.jsonl` (loss, learning rate and gradient norm every `log-every` samples), `run_config.json` (the exact
+options), `adapter/` and `best_adapter/`. Smatch is micro F1 over the sentences; a missing or unreadable graph
+counts as the empty graph.
 
-On SHORT data there is no silver file: the silver row is absent and the other rows are the same.
+## Document-level model (optional)
 
-## 4. Document-level model
-
-It is optional. Our sentence parser and document-level model are separate models; the document-level one
-is trained only on the gold documents (the silver expansion has document-level labels that are not
-supported here). Its split is the `gold` part of the same `splits.json`, so the same documents are in test
-and validation as for the sentence parser:
+It is a separate model, trained on the gold documents only, with the same documents in validation and test as the
+sentence parser:
 
 ```
-python -m doclevel.prepare_data --out runs/data_doc          # same for SHORT and FULL
-python -m doclevel.train --config configs/doclevel_qwen3-1.7b.json --data runs/data_doc --out runs/doc_NAME
+python -m doclevel.prepare_data --out runs/data_doc
+python -m doclevel.train --config configs/doclevel_qwen3-1.7b.json --data runs/data_doc --out runs/doc_my_run
 ```
 
-Expected: `train 2833 samples (120 docs), dev 435 (22), test 1094 (58)`, one sample per sentence; the test
-`subset` counts are 180 / 131 / 783. `stats.json` in the output lists any document that failed the
-document validator (none for v3). The document-level trainer reports its own metrics (`metrics.json`); it is
-not part of the table above, and `sentence_parser.report` does not read it. Check `doclevel/README.md` for what is scored.
+You get 2,833 / 435 / 1,094 samples, one per sentence. Its own `metrics.json` is not part of the table above.
 
-## 5. Earlier results, and what NOT to compare
-
-### Earlier results trained on gold only
-
-All Qwen3-1.7B + LoRA r32, lr 2e-4, 5 epochs, seed 0, constrained greedy decoding, scored on the OLD test of
-311 sentences (180 `test_frozen` + 131 `test_extra`); values from `models/sentence_parser/*/metrics.json`:
-
-| run | gold train data | best epoch | test Smatch (311) | valid graphs | dev Smatch |
-|---|---|---|---|---|---|
-| 2026-12-11_v2 (served today) | 3,876 sentences of v2 | 5 | 0.8016 (raw 0.8055) | 0.990 | 0.8075 |
-| 2026-12-14_our_v2_2712 | 2,712 sentences of v2 | 4 | 0.7973 | 1.000 | 0.7980 |
-| 2026-12-14_our_v3_2712 | the same 2,712 ids, v3 labels | 3 | 0.7793 (raw 0.7835) | 0.994 | 0.7888 |
-
-**No run has been trained on the new split yet, so your SHORT number has no reference.** These are the closest
-earlier gold-only results, on a smaller and different test. Differences of 1-2 points are noise at this size.
-(The `release_clean` and `release_big` runs, 0.54-0.56, were trained on the official UMR release, not on our
-gold, and are not comparable.)
-
-### What NOT to compare
-
-- Your SHORT and FULL numbers are on the new gold test (1,094 sentences). The earlier numbers (the table above
-  and 0.839) are on the old 311-sentence test: a different test, so do not put them in the same column.
-- **0.839** (2026-12-16 run, 919 documents, gold + silver): do not use it at all. Its split was drawn again
-  from all documents, so 12 of the 18 old test documents (218 sentences) were in its training data; its test
-  had 868 sentences.
-- The only shared ground is `test_frozen` and `test_extra` (the same documents in the old and the new test).
-  Even there the old models trained on documents that are now in the new test, so it is a rough reference, not
-  a fair comparison.
-- Gold numbers and silver numbers: never compare them. SHORT and FULL: compare only with the same model, to
-  measure what the silver adds; change one thing at a time.
-
-## 6. Alignment head (optional; the sentence parser is the main thing)
+## Alignment head (optional)
 
 The pipeline gives every graph node a span of words with a small head that reads the parser's OWN hidden
 states (`pipeline/align_head.py`, code in `alignment_probe/`). It is separate from the parser's training, and
@@ -230,10 +210,9 @@ gold test of `splits.json`; the shipped 2026-12-11 head was trained and scored o
 numbers do not transfer. Alignments of sentences whose graph changed after the alignment was made can be stale;
 sentences where a node or word cannot be located are skipped and counted in `skipped` of the saved shards.
 
-## What was and was not verified
 
-Verified (2026-12-18/19): the data counts above, the silver totals and the table of earlier results against `splits.json` and the `metrics.json` files, a build with `--seed 1` and `--splits` (data only, no training); `report` on synthetic predictions; the trainers parse both
-example configs; the splits and the no-leak guard are tested (`python -m pytest tests`). NOT verified: no
-training was run with this wiring, so the silver decoding at the end of a run and `sentence_parser.report` on a real
-run are untested end to end; Qwen3-4B and any other model family are untested; the document-level run on the
-new data is untested; the head-training commands of section 6 were read from the code, not run.
+## Status
+
+The data counts above were checked. The training wiring (silver decoding at the end of a run, `report` on a real
+run, early stopping, SLURM, models other than Qwen3-1.7B, the document-level run on the new data and the
+alignment-head commands) was tested on CPU or read from the code, but not run end to end.

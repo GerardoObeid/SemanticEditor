@@ -122,6 +122,12 @@ dev documents inside the gold validation, so old numbers stay comparable on thos
 (`silver_dev.jsonl`, `silver_test.jsonl`) only. The build stops if any dev or test document is in train.
 The structure gate (`dataset/code/v2/check_v2.py`) runs on the reviewed graphs; `--skip-gate` turns it off.
 
+To make another stratified split of this data, pass the shares and a seed to `project_split`:
+`--gold-test`, `--gold-dev`, `--silver-test`, `--silver-dev`, `--seed`. The earlier test and dev documents stay
+pinned unless you add `--free` (then any share is reachable, but old scores stop being comparable). Example:
+`python -m umr_training.project_split --free --seed 1 --gold-test 0.20 --out runs/splits_20.json`, then
+`prepare_data --source v3+expansion --splits runs/splits_20.json --out runs/data_full_20`.
+
 ### 5b. Your own data, or a percentage split
 
 The share you ask for is measured in **sentences**, because documents range from 1 to 100 sentences and

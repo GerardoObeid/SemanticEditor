@@ -1,6 +1,7 @@
 """The project's split of dataset v3 (reviewed, "gold") + expansion ("silver").
 
     python -m umr_training.project_split [--out ../dataset/data/v3/splits.json] [--seed 0]
+        [--gold-test 0.25 --gold-dev 0.10 --silver-test 0.06 --silver-dev 0.036] [--free]
 
 Split by document, shares measured in sentences, stratified by source group (ATTRIBUTION.jsonl:
 news, wikipedia, cosmopedia_stories, cosmopedia_howto, tinystories, arxiv), fixed seed.
@@ -9,6 +10,9 @@ news, wikipedia, cosmopedia_stories, cosmopedia_howto, tinystories, arxiv), fixe
                        documents stay in the gold test and the earlier dev documents in the gold
                        validation (reviewed/splits.json), so old numbers stay comparable on them.
   silver (expansion):  test 6%, validation 3.6%, train the rest. Rows with `excluded` are skipped.
+
+With --free the earlier documents are not pinned, so a different seed or share gives a completely new split.
+Without it those documents always stay where they were, so the shares you ask for are only approximate.
 
 Score the gold test and the silver test SEPARATELY (gold is the main number); choose checkpoints on the
 gold validation. Writes the splits file and a report next to it."""
@@ -67,7 +71,7 @@ def assign(sizes, groups, fixed, test_frac, dev_frac, seed=0):
     return out
 
 
-def build(seed=0):
+def build(seed=0, gold_test=0.25, gold_dev=0.10, silver_test=0.06, silver_dev=0.036, keep_old=True):
     attr = {r["doc_id"]: r for r in jsonl.read(ATTRIBUTION)}
     old = json.loads((V3 / "reviewed/splits.json").read_text())
     gold_n, silver_n = defaultdict(int), defaultdict(int)
@@ -78,21 +82,23 @@ def build(seed=0):
             silver_n[s["doc_id"]] += 1
     assert not set(gold_n) & set(silver_n), "a document is in both parts"
     groups = {d: group_of(attr[d]) for d in list(gold_n) + list(silver_n)}
-    fixed = {d: "test_frozen" for d in old["test_frozen"]}
-    fixed |= {d: "test_extra" for d in old["test_extra"]}
-    fixed |= {d: "dev" for d in old["dev"]}
+    fixed = {}
+    if keep_old:
+        fixed = {d: "test_frozen" for d in old["test_frozen"]}
+        fixed |= {d: "test_extra" for d in old["test_extra"]}
+        fixed |= {d: "dev" for d in old["dev"]}
     # the earlier dev documents already overshoot some groups, so lower the per-group dev share until
     # the whole gold validation is as close as possible to 10% of the sentences
-    want = 0.10 * sum(gold_n.values())
+    want = gold_dev * sum(gold_n.values())
     best = None
     for k in range(0, 101):
-        frac = 0.10 - 0.001 * k
-        cand = assign(gold_n, groups, fixed, 0.25, frac, seed)
+        frac = max(gold_dev - gold_dev * 0.01 * k, 0.0)
+        cand = assign(gold_n, groups, fixed, gold_test, frac, seed)
         got = sum(gold_n[d] for d, p in cand.items() if p == "dev")
         if best is None or abs(got - want) < best[0]:
             best = (abs(got - want), cand)
     gold = best[1]
-    silver = assign(silver_n, groups, {}, 0.06, 0.036, seed)
+    silver = assign(silver_n, groups, {}, silver_test, silver_dev, seed)
     plan = {"gold": defaultdict(list), "silver": defaultdict(list)}
     for part, a in (("gold", gold), ("silver", silver)):
         for d, p in sorted(a.items()):
@@ -107,7 +113,12 @@ def build(seed=0):
                 table[key][kind][0] += 1
                 table[key][kind][1] += n[d]
         rep[part] = {g: {k: {"docs": v[0], "sentences": v[1]} for k, v in t.items()} for g, t in sorted(table.items())}
-    plan["_meta"] = {"seed": seed, "gold": "test 25%, dev 10% of v3 reviewed", "silver": "test 6%, dev 3.6% of the kept expansion"}
+    plan["_meta"] = {
+        "seed": seed,
+        "keep_old_test_and_dev": keep_old,
+        "gold": f"test {gold_test:.1%}, dev {gold_dev:.1%} of v3 reviewed",
+        "silver": f"test {silver_test:.1%}, dev {silver_dev:.1%} of the kept expansion",
+    }
     return plan, rep
 
 
@@ -115,8 +126,18 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--out", default=str(V3 / "splits.json"))
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--gold-test", type=float, default=0.25, help="share of the gold SENTENCES (0.25 = 25%%)")
+    ap.add_argument("--gold-dev", type=float, default=0.10)
+    ap.add_argument("--silver-test", type=float, default=0.06, help="share of the kept silver sentences")
+    ap.add_argument("--silver-dev", type=float, default=0.036)
+    ap.add_argument(
+        "--free",
+        action="store_true",
+        help="do not keep the earlier test_frozen / test_extra / dev documents in place: every document is "
+        "drawn at random (still by source group), so any share can be reached and old scores stop being comparable",
+    )
     args = ap.parse_args(argv)
-    plan, rep = build(args.seed)
+    plan, rep = build(args.seed, args.gold_test, args.gold_dev, args.silver_test, args.silver_dev, not args.free)
     out = Path(args.out)
     out.write_text(json.dumps(plan, indent=1) + "\n")
     out.with_name(out.stem + "_report.json").write_text(json.dumps(rep, indent=1) + "\n")

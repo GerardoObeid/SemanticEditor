@@ -1,4 +1,4 @@
-"""Options of a run from a JSON file and the command line.
+"""Options of a run from a JSON or YAML file and the command line.
 
     python -m sentence_parser.train --config configs/qwen3-1.7b.json --epochs 3
 
@@ -17,7 +17,7 @@ from . import hf
 
 
 def add_common(ap):
-    ap.add_argument("--config", default="", help="JSON file with options (the command line wins)")
+    ap.add_argument("--config", default="", help="JSON or YAML file with options (the command line wins)")
     g = ap.add_argument_group("model loading")
     g.add_argument("--tokenizer", default="", help="tokenizer id or folder (default: the model's)")
     g.add_argument("--offline", action="store_true", help="never contact the Hugging Face hub")
@@ -62,8 +62,20 @@ def parse(ap, argv=None):
     return ap.parse_args(argv)
 
 
+def read_file(path):
+    """The options of a .json, .yml or .yaml file (YAML needs PyYAML)."""
+    text = Path(path).read_text()
+    if Path(path).suffix.lower() in (".yml", ".yaml"):
+        try:
+            import yaml
+        except ImportError:
+            raise SystemExit(f"{path}: reading YAML needs PyYAML (pip install pyyaml), or use a .json file")
+        return yaml.safe_load(text) or {}
+    return json.loads(text)
+
+
 def apply_file(ap, path):
-    values = json.loads(Path(path).read_text())
+    values = read_file(path)
     by_name = {}
     for action in ap._actions:
         for flag in action.option_strings:

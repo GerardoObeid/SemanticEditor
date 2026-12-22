@@ -35,13 +35,16 @@ def table(run, data):
     out = []
     for name, g in rows:
         f1, n, invalid = score(preds, g)
+        if not n:  # no predicted sentence in this subset (a --smoke run)
+            continue
         out.append({"split": name, "smatch_f1": round(f1, 4), "sentences": n, "invalid": invalid})
     silver_file = run / "silver_test_predictions.jsonl"
     if silver_file.exists() and (data / "silver_test.jsonl").exists():
         sp = read_graphs(silver_file, "constrained")
         sg = {r["uid"]: r["graph"] for r in jsonl.read(data / "silver_test.jsonl")}
         f1, n, invalid = score(sp, sg)
-        out.append({"split": "silver test (apart, graphs written by our parser)", "smatch_f1": round(f1, 4), "sentences": n, "invalid": invalid})
+        if n:
+            out.append({"split": "silver test (apart, graphs written by our parser)", "smatch_f1": round(f1, 4), "sentences": n, "invalid": invalid})
     log = json.loads((run / "metrics.json").read_text())
     best = log.get("best_epoch")
     dev = next((e.get("dev_smatch") for e in log["epochs"] if e.get("epoch") == best), None)

@@ -118,3 +118,33 @@ def test_example_configs_are_accepted_by_the_trainers():
     for name in ("sentence_qwen3-1.7b", "sentence_qwen3-4b"):
         cfg = st.parse_args(["--config", str(Path(__file__).parents[1] / f"configs/{name}.json")])
         assert cfg.model.startswith("Qwen/Qwen3") and cfg.seed == 0
+
+
+def test_yaml_config_is_read_like_json(tmp_path):
+    import argparse
+
+    pytest.importorskip("yaml")
+    cfg = tmp_path / "c.yml"
+    cfg.write_text("data: d\nout: o\nbatch-size: 3\npatience: 2\n_note: ignored\n")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--batch-size", type=int, default=4)
+    runconfig.add_common(ap)
+    args = runconfig.parse(ap, ["--config", str(cfg), "--patience", "5"])
+    assert (args.data, args.out, args.batch_size, args.patience) == ("d", "o", 3, 5)
+
+
+def test_report_skips_subsets_without_predictions(tmp_path):
+    from sentence_parser import report
+
+    g = "(a / go-01\n :ARG0 (b / boy))"
+    data, run = tmp_path / "data", tmp_path / "run"
+    data.mkdir(), run.mkdir()
+    rows = [{"uid": "d0-s1", "graph": g, "subset": "test"}, {"uid": "d1-s1", "graph": g, "subset": "test_frozen"}]
+    (data / "ours_test.jsonl").write_text("\n".join(map(json.dumps, rows)))
+    (run / "predictions.jsonl").write_text(json.dumps({"uid": "d0-s1", "constrained": g}))
+    (run / "metrics.json").write_text(json.dumps({"best_epoch": 1, "epochs": [{"epoch": 1, "dev_smatch": 0.5}]}))
+    res = report.table(run, data)
+    assert [r["split"] for r in res["rows"]] == ["gold test (main)"]
+

@@ -1,0 +1,17 @@
+# Example run configuration (YAML). Any option of `python -m sentence_parser.train --help` can be a key,
+# with dashes or underscores. The command line overrides this file. Use it with:
+#   python -m sentence_parser.train --config configs/example.yml --data data/short --out runs/my_run
+data: data/short            # folder made by prepare_data (train.jsonl, dev.jsonl, ours_test.jsonl, inventory.jsonl)
+out: runs/my_run
+model: Qwen/Qwen3-1.7B      # a Hugging Face id, or a folder on disk (then add offline: true)
+offline: false
+epochs: 10
+patience: 2                 # stop after 2 epochs without improvement on the gold validation (0 = off)
+lr: 0.0002
+lora-r: 32
+max-len: 2048
+batch-size: 4               # effective batch = batch-size x accum (accum is divided by the number of GPUs)
+accum: 2
+seed: 0
+save-every: 1               # checkpoint every epoch; the same command resumes from out/ckpt
+progress: auto              # bar on a terminal, plain lines in a log file

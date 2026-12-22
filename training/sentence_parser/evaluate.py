@@ -46,6 +46,8 @@ def readable(pred, gold):
 def score(preds, gold):
     """(Smatch F1, number of sentences, number of invalid graphs) of {uid: graph} against {uid: gold}."""
     uids = [u for u in gold if u in preds]
+    if not uids:
+        return 0.0, 0, 0
     pairs = [(canonical_or_empty(preds[u]), canonicalize(gold[u])) for u in uids]
     invalid = sum(1 for u in uids if not preds[u])
     if metrics.smatch_corpus(*zip(*pairs))["unscored"]:

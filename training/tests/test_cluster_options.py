@@ -85,8 +85,13 @@ def test_project_split_keeps_every_dev_and_test_document_out_of_train():
     n = {k: len(v) for k, v in parts.items()}
     assert n["dev"] + n["ours_test"] + sum(1 for r in parts["train"] if r["tier"] == "v3_reviewed") == 4362
     assert n["train"] + n["dev"] + n["ours_test"] + n["silver_dev"] + n["silver_test"] == 20234
-    assert n["ours_test"] >= 0.2 * 4362 and n["silver_test"] + n["ours_test"] >= 0.1 * 20234
-    assert n["dev"] + n["silver_dev"] >= 0.05 * 20234
+    gold_train = sum(1 for r in parts["train"] if r["tier"] == "v3_reviewed")
+    silver_train = n["train"] - gold_train
+    for got, share in (
+        (gold_train / 4362, 0.70), (n["dev"] / 4362, 0.10), (n["ours_test"] / 4362, 0.20),
+        (silver_train / 15872, 0.75), (n["silver_dev"] / 15872, 0.10), (n["silver_test"] / 15872, 0.15),
+    ):
+        assert abs(got - share) <= 0.01, (got, share)
 
 
 def test_report_table_has_gold_subsets_and_silver(tmp_path):
@@ -148,3 +153,29 @@ def test_report_skips_subsets_without_predictions(tmp_path):
     res = report.table(run, data)
     assert [r["split"] for r in res["rows"]] == ["gold test (main)"]
 
+
+
+def test_split_check_refuses_shares_that_are_not_respected():
+    import pytest
+
+    from umr_training import project_split
+
+    def part(docs, sentences):
+        return {"docs": docs, "sentences": sentences}
+
+    ok = {
+        "gold": {
+            "ALL": {"train": part(7, 70), "dev": part(1, 10), "test": part(2, 20)},
+            "news": {"train": part(7, 70), "dev": part(1, 10), "test": part(2, 20)},
+        },
+        "silver": {"ALL": {"train": part(7, 75), "dev": part(1, 10), "test": part(2, 15)}},
+    }
+    asked = {"gold": (0.20, 0.10), "silver": (0.15, 0.10)}
+    project_split.check_shares(ok, asked, 0.01)
+    bad = {k: dict(v) for k, v in ok.items()}
+    bad["silver"] = {"ALL": {"train": part(9, 94), "dev": part(1, 0), "test": part(1, 6)}}
+    with pytest.raises(SystemExit, match="silver test: asked 15.0%, got 6.0%"):
+        project_split.check_shares(bad, asked, 0.01)
+    no_test = {"gold": {"ALL": dict(ok["gold"]["ALL"]), "news": {"train": part(9, 90), "dev": part(1, 10)}}, "silver": ok["silver"]}
+    with pytest.raises(SystemExit, match="gold news has no document in test"):
+        project_split.check_shares(no_test, asked, 0.01)

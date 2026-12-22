@@ -5,11 +5,11 @@
 Writes train.jsonl, dev.jsonl, ours_test.jsonl, inventory.jsonl and an empty align_val.jsonl to --out.
 
 v3: the reviewed (gold) documents of dataset/data/v3/reviewed by the project split
-    (dataset/data/v3/splits.json, made by `python -m umr_training.project_split`: gold test 25%, dev 10%,
+    (dataset/data/v3/splits.json, made by `python -m umr_training.project_split`: gold train 70%, dev 10%, test 20%,
     stratified by source; the old test_frozen / test_extra / dev documents are inside). Test goes to
     ours_test.jsonl with `subset` = test_frozen | test_extra | test. Gate: dataset/code/v2/check_v2.py on every reviewed graph.
 v3+expansion: the same, plus the kept sentences of dataset/data/v3/expansion/model_output (silver, not
-    reviewed by a person): its train part joins train; its test (6%) and dev (3.6%) parts are written
+    reviewed by a person): its train part joins train; its test (15%) and dev (10%) parts are written
     to silver_test.jsonl and silver_dev.jsonl (score apart; choose checkpoints on the gold dev).
     Rows with `excluded` are skipped. A document in two splits stops the build.
 v2: the documents of dataset/data/v2/splits.json (split by document). ours_test.jsonl holds the

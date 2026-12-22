@@ -6,13 +6,17 @@
 Split by document, shares measured in sentences, stratified by source group (ATTRIBUTION.jsonl:
 news, wikipedia, cosmopedia_stories, cosmopedia_howto, tinystories, arxiv), fixed seed.
 
-  gold (v3 reviewed):  test 25%, validation 10%, train the rest. The earlier test_frozen and test_extra
+  gold (v3 reviewed):  train 70%, validation 10%, test 20%. The earlier test_frozen and test_extra
                        documents stay in the gold test and the earlier dev documents in the gold
                        validation (reviewed/splits.json), so old numbers stay comparable on them.
-  silver (expansion):  test 6%, validation 3.6%, train the rest. Rows with `excluded` are skipped.
+  silver (expansion):  train 75%, validation 10%, test 15%. Rows with `excluded` are skipped.
 
+The shares are respected: the build stops if the real share of any part is more than --tolerance (1 point)
+away from the one asked for, or if gold is missing from train, validation or test, or a source group of
+the gold has no document in train or test.
 With --free the earlier documents are not pinned, so a different seed or share gives a completely new split.
-Without it those documents always stay where they were, so the shares you ask for are only approximate.
+Without it those documents stay where they were (they are about 7% of the gold, so a gold test of
+at least about 10% can be reached).
 
 Score the gold test and the silver test SEPARATELY (gold is the main number); choose checkpoints on the
 gold validation. Writes the splits file and a report next to it."""
@@ -71,7 +75,7 @@ def assign(sizes, groups, fixed, test_frac, dev_frac, seed=0):
     return out
 
 
-def build(seed=0, gold_test=0.25, gold_dev=0.10, silver_test=0.06, silver_dev=0.036, keep_old=True):
+def build(seed=0, gold_test=0.20, gold_dev=0.10, silver_test=0.15, silver_dev=0.10, keep_old=True, tolerance=0.01):
     attr = {r["doc_id"]: r for r in jsonl.read(ATTRIBUTION)}
     old = json.loads((V3 / "reviewed/splits.json").read_text())
     gold_n, silver_n = defaultdict(int), defaultdict(int)
@@ -87,16 +91,24 @@ def build(seed=0, gold_test=0.25, gold_dev=0.10, silver_test=0.06, silver_dev=0.
         fixed = {d: "test_frozen" for d in old["test_frozen"]}
         fixed |= {d: "test_extra" for d in old["test_extra"]}
         fixed |= {d: "dev" for d in old["dev"]}
-    # the earlier dev documents already overshoot some groups, so lower the per-group dev share until
-    # the whole gold validation is as close as possible to 10% of the sentences
-    want = gold_dev * sum(gold_n.values())
+    # the earlier test and dev documents already overshoot some groups, so lower the per-group shares until
+    # the whole gold test and validation are as close as possible to what was asked
+    total = sum(gold_n.values())
     best = None
-    for k in range(0, 101):
-        frac = max(gold_dev - gold_dev * 0.01 * k, 0.0)
-        cand = assign(gold_n, groups, fixed, gold_test, frac, seed)
-        got = sum(gold_n[d] for d, p in cand.items() if p == "dev")
-        if best is None or abs(got - want) < best[0]:
-            best = (abs(got - want), cand)
+    for kt in range(0, 61):
+        for kd in range(0, 101):
+            ft = max(gold_test - 0.001 * kt, 0.0)
+            fd = max(gold_dev - gold_dev * 0.01 * kd, 0.0)
+            cand = assign(gold_n, groups, fixed, ft, fd, seed)
+            got_t = sum(gold_n[d] for d, p in cand.items() if p.startswith("test"))
+            got_d = sum(gold_n[d] for d, p in cand.items() if p == "dev")
+            miss = abs(got_t - gold_test * total) + abs(got_d - gold_dev * total)
+            if best is None or miss < best[0]:
+                best = (miss, cand)
+            if miss <= 2:
+                break
+        if best[0] <= 2:
+            break
     gold = best[1]
     silver = assign(silver_n, groups, {}, silver_test, silver_dev, seed)
     plan = {"gold": defaultdict(list), "silver": defaultdict(list)}
@@ -113,6 +125,7 @@ def build(seed=0, gold_test=0.25, gold_dev=0.10, silver_test=0.06, silver_dev=0.
                 table[key][kind][0] += 1
                 table[key][kind][1] += n[d]
         rep[part] = {g: {k: {"docs": v[0], "sentences": v[1]} for k, v in t.items()} for g, t in sorted(table.items())}
+    check_shares(rep, {"gold": (gold_test, gold_dev), "silver": (silver_test, silver_dev)}, tolerance)
     plan["_meta"] = {
         "seed": seed,
         "keep_old_test_and_dev": keep_old,
@@ -122,22 +135,53 @@ def build(seed=0, gold_test=0.25, gold_dev=0.10, silver_test=0.06, silver_dev=0.
     return plan, rep
 
 
+def check_shares(rep, asked, tolerance):
+    """Stop when a real share is further than `tolerance` from the one asked for, or when gold is missing
+    from a part (or a source group of the gold from train or test)."""
+    problems = []
+    for pool, (test, dev) in asked.items():
+        total = sum(v["sentences"] for v in rep[pool]["ALL"].values())
+        want = {"test": test, "dev": dev, "train": 1 - test - dev}
+        for part, share in want.items():
+            got = rep[pool]["ALL"].get(part, {"sentences": 0})["sentences"] / total
+            if abs(got - share) > tolerance:
+                problems.append(f"{pool} {part}: asked {share:.1%}, got {got:.1%}")
+    for group, parts in rep["gold"].items():
+        for part in ("train", "test") if group != "ALL" else ("train", "dev", "test"):
+            if parts.get(part, {"docs": 0})["docs"] == 0:
+                problems.append(f"gold {group} has no document in {part}")
+    if problems:
+        raise SystemExit(
+            "The split does not respect the shares (tolerance %.1f points):\n  " % (tolerance * 100)
+            + "\n  ".join(problems)
+            + "\nTry another --seed, --free, or other shares."
+        )
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--out", default=str(V3 / "splits.json"))
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--gold-test", type=float, default=0.25, help="share of the gold SENTENCES (0.25 = 25%%)")
+    ap.add_argument("--gold-test", type=float, default=0.20, help="share of the gold SENTENCES (0.20 = 20%%)")
     ap.add_argument("--gold-dev", type=float, default=0.10)
-    ap.add_argument("--silver-test", type=float, default=0.06, help="share of the kept silver sentences")
-    ap.add_argument("--silver-dev", type=float, default=0.036)
+    ap.add_argument("--silver-test", type=float, default=0.15, help="share of the kept silver sentences")
+    ap.add_argument("--silver-dev", type=float, default=0.10)
     ap.add_argument(
         "--free",
         action="store_true",
         help="do not keep the earlier test_frozen / test_extra / dev documents in place: every document is "
         "drawn at random (still by source group), so any share can be reached and old scores stop being comparable",
     )
+    ap.add_argument(
+        "--tolerance",
+        type=float,
+        default=0.01,
+        help="largest allowed distance between a requested share and the real one (0.01 = 1 point)",
+    )
     args = ap.parse_args(argv)
-    plan, rep = build(args.seed, args.gold_test, args.gold_dev, args.silver_test, args.silver_dev, not args.free)
+    plan, rep = build(
+        args.seed, args.gold_test, args.gold_dev, args.silver_test, args.silver_dev, not args.free, args.tolerance
+    )
     out = Path(args.out)
     out.write_text(json.dumps(plan, indent=1) + "\n")
     out.with_name(out.stem + "_report.json").write_text(json.dumps(rep, indent=1) + "\n")

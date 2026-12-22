@@ -12,7 +12,11 @@ built); v3 starts from it.
 The six sources reach about 3,400 sentences each when both parts are counted (20,235 sentences).
 
 ## Where things are
-- `reviewed/sentences.jsonl`, `reviewed/documents.jsonl`, `reviewed/splits.json`: the 200 documents (splits are v2's).
+- `splits.json`: the split to use for training and evaluation, by document, for both parts (sentences: reviewed
+  3,056 train / 436 validation / 870 test; expansion 11,853 / 1,606 / 2,413). `splits_report.json` has the counts
+  by source; `training/EXPERIMENTS.md` explains how to use it or make another one.
+- `reviewed/sentences.jsonl`, `reviewed/documents.jsonl`: the 200 documents. `reviewed/splits.json` is the older
+  split of v2, kept as a record and to pin its test and validation documents in the new one; do not train with it.
 - `expansion/model_output/{sentences,documents}.jsonl`: the 719 documents; `expansion/doc_ids.json`: source,
   licence and selection of each document; `expansion/excluded_source_damaged.json`: the 138 excluded sentences.
 - `blind_sample/`: the measurement (page, keys, judges, adjudication, results).

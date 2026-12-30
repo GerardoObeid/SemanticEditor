@@ -18,9 +18,9 @@
   "test_frozen": 180
  },
  "links_by_type": {
-  "modal": 16265,
-  "temporal": 15250,
-  "coref": 5624,
+  "modal": 16546,
+  "temporal": 15534,
+  "coref": 5582,
   "same_event": 431,
   "relation": 174
  },
@@ -33,7 +33,7 @@
  },
  "window": 6,
  "entity_window": 14,
- "prompt_chars_max": 10980,
- "prompt_chars_mean": 3030,
- "answer_chars_mean": 243
+ "prompt_chars_max": 10967,
+ "prompt_chars_mean": 3069,
+ "answer_chars_mean": 247
 }

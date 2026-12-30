@@ -10,6 +10,7 @@ import { EditorPage } from "../editor/EditorPage";
 import { AdminPage } from "./AdminPage";
 import { HomePage } from "./HomePage";
 import { DatasetPage } from "../dataset/DatasetPage";
+import { CheckPage } from "../dataset/CheckPage";
 import { ReviewPage } from "../dataset/ReviewPage";
 import { GuidelinesPage } from "../dataset/GuidelinesPage";
 
@@ -57,6 +58,7 @@ export function App() {
           {canDataset && <Route path="/dataset/guidelines" element={<GuidelinesPage />} />}
           {canDataset && <Route path="/dataset/:documentId" element={<DatasetPage />} />}
           {canReview && <Route path="/review" element={<ReviewPage />} />}
+          {canReview && <Route path="/check" element={<CheckPage />} />}
           {canPeople && <Route path="/people" element={<AdminPage />} />}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

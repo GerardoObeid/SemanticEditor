@@ -103,6 +103,14 @@ export function Shell({ user, children }: { user: Profile; children: ReactNode }
             )}
             {(user.permissions.includes("review") || user.permissions.includes("review.admin")) && (
               <NavLink
+                to="/check"
+                className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
+              >
+                To check
+              </NavLink>
+            )}
+            {(user.permissions.includes("review") || user.permissions.includes("review.admin")) && (
+              <NavLink
                 to="/review"
                 className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
               >

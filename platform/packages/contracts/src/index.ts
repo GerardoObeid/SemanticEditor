@@ -205,6 +205,9 @@ export const endpoints = {
   reviewAdminComments: "/api/review/admin/comments",
   reviewAdminDecision: "/api/review/admin/comments/:id/decision",
   reviewAdminExport: "/api/review/admin/export",
+  reviewSuspects: "/api/review/suspects",
+  reviewSuspectDecision: "/api/review/suspects/:id/decision",
+  reviewGate: "/api/review/gate",
   datasetGuidelines: "/api/dataset/guidelines",
   documentAnalysis: "/api/editor/documents/:id/analysis",
   documentPreview: "/api/editor/documents/:id/preview",
@@ -227,6 +230,7 @@ export type DatasetAlignment = z.infer<typeof datasetAlignmentSchema>;
 
 export const datasetSentenceSchema = z.object({
   rawText: z.string().optional(), // the original text, when tokenization changed `text`
+  tokens: z.array(z.string()).nullable().optional(), // the words the alignment positions count (1-based)
   index: z.number().int(),
   uid: z.string(),
   text: z.string(),
@@ -594,6 +598,7 @@ export const createReviewCommentSchema = z.object({
   errors: z.array(reviewErrorSchema).max(30),
   comment: z.string().trim().max(4000),
   proposedGraph: z.string().trim().max(60000).nullable().optional(),
+  suspectId: z.string().max(80).optional(), // the "To check" suspect this comment answers
 });
 export type CreateReviewComment = z.infer<typeof createReviewCommentSchema>;
 
@@ -610,6 +615,7 @@ export const reviewCommentSchema = z.object({
   errors: z.array(reviewErrorSchema),
   comment: z.string(),
   proposedGraph: z.string().nullable(),
+  suspectId: z.string().nullable().optional(),
   status: z.enum(REVIEW_STATUSES),
   admin: z
     .object({
@@ -699,3 +705,68 @@ export const applyEditsResultSchema = z.object({
   review: z.array(z.record(z.string(), z.unknown())), // sentences to read again after the change
 });
 export type ApplyEditsResult = z.infer<typeof applyEditsResultSchema>;
+
+// --- the "To check" list: suspects found in the data, to confirm, correct or dismiss ---
+// They are opinions of models and rules, not confirmed errors: "it is fine as it is" is as valid an
+// answer as a fix. Nothing is written to the dataset; a fix is a normal review comment.
+
+export const suspectSchema = z.object({
+  id: z.string(),
+  sentenceId: z.string(),
+  docId: z.string(),
+  datasetVersion: z.string(),
+  text: z.string(),
+  source: z.string(), // role_doubt | no_sense | blind_judge | missing_number | gold_review ...
+  kind: z.string(),
+  severity: z.string().nullable(),
+  what: z.string(), // the question, in words
+  targets: z.array(z.record(z.string(), z.unknown())),
+  suggestions: z.array(z.record(z.string(), z.unknown())), // {action: set_frame|set_role, ...}
+  opinions: z.array(z.record(z.string(), z.unknown())), // {by, decision: fix|ok|unsure, why}
+  proposals: z.array(z.object({ by: z.string(), graph: z.string() })), // whole graphs that passed the gate
+  evidence: z.string().nullable(),
+  heldBecause: z.string().nullable(),
+  priority: z.number().int(),
+  // open: nobody of yours decided; decided: you answered; outdated: the graph changed since
+  state: z.enum(["open", "decided", "outdated"]),
+  myAnswer: z.enum(["ok", "fixed"]).nullable(),
+  currentGraph: z.string().nullable(),
+  tokens: z.array(z.string()).nullable(), // the words target token positions count (1-based)
+});
+export type Suspect = z.infer<typeof suspectSchema>;
+
+export const suspectListSchema = z.object({
+  items: z.array(suspectSchema),
+  counts: z.object({
+    total: z.number().int(),
+    open: z.number().int(),
+    decided: z.number().int(),
+    outdated: z.number().int(),
+    bySource: z.record(z.string(), z.number().int()),
+  }),
+});
+export type SuspectList = z.infer<typeof suspectListSchema>;
+
+export const suspectDecisionSchema = z.object({ decision: z.literal("ok") });
+export type SuspectDecision = z.infer<typeof suspectDecisionSchema>;
+
+// The project gate on a graph that would replace another one (dataset/code/v2 check_v2).
+export const gateInputSchema = z.object({
+  oldGraph: z.string().max(60000),
+  newGraph: z.string().max(60000),
+  text: z.string().max(4000).optional(),
+  // with the document and the sentence, the answer also lists the document-level links that name a
+  // node the new graph no longer has
+  docId: z.string().max(40).optional(),
+});
+export type GateInput = z.infer<typeof gateInputSchema>;
+export const gateResultSchema = z.object({
+  ok: z.boolean(),
+  reason: z.string().nullable(), // why it cannot replace the old graph, in the gate's words
+  issues: z.array(z.string()), // gate codes of the new graph
+  already: z.array(z.string()), // codes the old graph already had
+  warnings: z.array(z.string()),
+  removedVariables: z.array(z.string()), // nodes of the old graph that the new one lacks
+  lostLinks: z.array(z.object({ variable: z.string(), links: z.array(z.string()) })),
+});
+export type GateResult = z.infer<typeof gateResultSchema>;

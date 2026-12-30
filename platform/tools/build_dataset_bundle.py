@@ -219,7 +219,7 @@ def build_expansion(out_dir):
                 fig["flagTypes"][kind] = fig["flagTypes"].get(kind, 0) + 1
             sentences.append(
                 {
-                    "index": i, "uid": rec["uid"], "text": rec["text"], "tier": None,
+                    "index": i, "uid": rec["uid"], "text": rec["text"], "tokens": rec.get("words"), "tier": None,
                     "valid": valid, "penman": graph if valid else None, "nodes": nodes,
                     "edges": edges, "alignments": alignments, "issues": issues, "flags": flags,
                     "decoder": rec.get("decoder"), "unaligned": rec.get("n_unaligned_nodes", 0),
@@ -324,6 +324,7 @@ def main(argv=None):
                     "index": i,
                     "uid": rec["sent_id"],
                     "text": rec["text"],
+                    "tokens": rec.get("tokens"),
                     "tier": tier,
                     "valid": valid,
                     "penman": graph if valid else None,

@@ -119,6 +119,19 @@ Expansion by length: up to 14 words 6/32, 15-24 8/38, 25+ 4/30. No measurable ch
 3% of the graphs. Third and fourth together: expansion 34/200 = 17% [12, 23], v3 10/100 = 10% [6, 17]. Items, answers and key outside the repository:
 `~/Desktop/SEMPROJ_archive/2026-12-17_blind_sample4/`. The 22 sentences with a major error were corrected afterwards (21 graphs by hand, 1 excluded: damaged source), so the rates describe the data before that.
 
+## Fifth sample, gold only (2026-12-25, before and after the full gold review)
+150 gold sentences in none of the earlier samples, same instructions, six new Sonnet judges (about 740k tokens). The 49 sentences the review changed
+were judged in both versions, by different judges, mixed with the rest; the other 101 were judged once and count in both rows.
+
+| | correct | minor | major (95% CI) |
+|---|---|---|---|
+| before | 39% | 36% | 25% [19, 33] |
+| after | 47% | 39% | 13% [9, 20] |
+
+Of the 49 changed sentences, 21 lost their major error, 6 kept one and 3 got one according to the judge (minor before). These judges found more than those of
+samples 3 and 4 (10% major in gold), so compare the two rows with each other, not with the earlier samples. The reviewers of the data were another
+model (Opus) than these judges. No person took part. Files outside the repository: `~/Desktop/SEMPROJ_archive/2026-12-25_gold_review/sample5/` (key in `sample5_key/`).
+
 ## Files of samples 3 and 4
 `judge3/` and `judge4/`: the instructions, the items as the judges saw them (`items_NN.jsonl`) and their answers (`out_NN.jsonl`, labels in English);
 `key/judge3_key.json` and `key/judge4_key.json`: item -> source (v3 or expansion), sentence id and length. Judged by six Sonnet agents each, no person.

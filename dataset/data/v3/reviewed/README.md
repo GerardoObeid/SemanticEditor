@@ -189,3 +189,19 @@ Backup: `~/Desktop/SEMPROJ_archive/2026-12-18_refer/`.
 155 graphs of v3 (149 train, 1 dev, 5 test_extra, 0 test_frozen). A named node lost `:refer-number`/`:refer-person` (A10; 229 in both parts), and a type that is a synonym of a type of the C21 list
 took the list type (531 nodes; map in `~/Desktop/SEMPROJ_archive/2026-12-18_types/mapping.json`). Types that say more than any list type
 (horse, court, algorithm...) were kept on purpose. Gate 0, loops 0, document validator 0. Backup in the same folder.
+
+## Open suspects, two annotators and a blind judge (2026-12-25, by models, not reviewed by a person)
+38 graphs of v3. 254 open suspects in 229 sentences of both parts (doubtful roles, missing senses, earlier judge notes, missing numbers) went to
+two model annotators working independently; a fix was merged only when both saw the error and a judge that did not know which graph was the
+original chose the fix. In both parts: 122 sentences fixed, 46 left as they were because both annotators found them right, 61 left for a person.
+Merged with `dataset/code/v2/merge_review.py` (34 documents; 17 temporal and 6 modal links added or moved). Gate 0, loops 0, document validator 0.
+Backup: `~/Desktop/SEMPROJ_archive/2026-12-25_before_suspect_fixes/`.
+
+## Full gold review (2026-12-25, by models, not reviewed by a person)
+Every one of the 4,362 sentences was read by one model reviewer (packets of 40 to 80 sentences in document order, with the rolesets); each of the
+1,699 proposed changes went to a judge that did not know which graph was the original. 1,635 were merged (train 1,179, dev 141, test 239,
+test_extra 49, test_frozen 27) and 64 held for a person. The judge called the original error major in 934. Merged with
+`dataset/code/v2/merge_review.py`: gate 0, loops 0, document validator 0. 383 temporal and 384 modal links were added and 307 temporal links
+moved by program; their relations have not been read by anyone. Scores computed on the test sentences before this date are not comparable.
+On the changed sentences TGF (rules 4.1) goes from 0.928 to 0.936. Blind sample: `../blind_sample/README.md`, fifth sample.
+Packets, verdicts and tools: `~/Desktop/SEMPROJ_archive/2026-12-25_gold_review/`; backup: `~/Desktop/SEMPROJ_archive/2026-12-25_before_gold_review/`.

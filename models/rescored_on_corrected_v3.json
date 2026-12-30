@@ -1,0 +1,868 @@
+{
+ "note": "Smatch of stored predictions on the 311 sentences of test_frozen (180) + test_extra (131); scored 2026-12-30 with sentence_parser.evaluate.score (constrained graph, invalid = empty). Gold versions: stored_gold = the graphs stored with the predictions when the run was scored; gold_2026-12-22 = trainsets built 2026-12-22 (commit f2bd266); gold_corrected = dataset/data/v3 after the full review (38f0557). The corrections were made by models and were not reviewed by a person.",
+ "sentence_level": [
+  {
+   "system": "2026-11-28",
+   "file": "models/sentence_parser/2026-11-28/predictions_on_T-ours.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.7242,
+    "n": 311,
+    "invalid": 5
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.7169,
+    "n": 180,
+    "invalid": 2
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.7327,
+    "n": 131,
+    "invalid": 3
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.7233,
+    "n": 311,
+    "invalid": 5
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.7163,
+    "n": 180,
+    "invalid": 2
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.7321,
+    "n": 131,
+    "invalid": 3
+   },
+   "gold_corrected/all": {
+    "f1": 0.7229,
+    "n": 311,
+    "invalid": 5
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.7198,
+    "n": 180,
+    "invalid": 2
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.7272,
+    "n": 131,
+    "invalid": 3
+   }
+  },
+  {
+   "system": "2026-12-05",
+   "file": "models/sentence_parser/2026-12-05/predictions_on_T-ours.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.7678,
+    "n": 311,
+    "invalid": 2
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.7333,
+    "n": 180,
+    "invalid": 0
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.813,
+    "n": 131,
+    "invalid": 2
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.7671,
+    "n": 311,
+    "invalid": 2
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.7336,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.8111,
+    "n": 131,
+    "invalid": 2
+   },
+   "gold_corrected/all": {
+    "f1": 0.7632,
+    "n": 311,
+    "invalid": 2
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.737,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.7984,
+    "n": 131,
+    "invalid": 2
+   }
+  },
+  {
+   "system": "2026-12-11_v2",
+   "file": "models/sentence_parser/2026-12-11_v2/predictions.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.8016,
+    "n": 311,
+    "invalid": 3
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.8014,
+    "n": 180,
+    "invalid": 1
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.8028,
+    "n": 131,
+    "invalid": 2
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.8018,
+    "n": 311,
+    "invalid": 3
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.8018,
+    "n": 180,
+    "invalid": 1
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.8028,
+    "n": 131,
+    "invalid": 2
+   },
+   "gold_corrected/all": {
+    "f1": 0.8008,
+    "n": 311,
+    "invalid": 3
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.8038,
+    "n": 180,
+    "invalid": 1
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.7986,
+    "n": 131,
+    "invalid": 2
+   }
+  },
+  {
+   "system": "2026-12-13_release_big",
+   "file": "models/sentence_parser/2026-12-13_release_big/predictions_on_T-ours.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.5631,
+    "n": 311,
+    "invalid": 1
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.5598,
+    "n": 180,
+    "invalid": 0
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.5674,
+    "n": 131,
+    "invalid": 1
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.5634,
+    "n": 311,
+    "invalid": 1
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.5602,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.5677,
+    "n": 131,
+    "invalid": 1
+   },
+   "gold_corrected/all": {
+    "f1": 0.5665,
+    "n": 311,
+    "invalid": 1
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.563,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.5716,
+    "n": 131,
+    "invalid": 1
+   }
+  },
+  {
+   "system": "2026-12-14_our_v2_2712",
+   "file": "models/sentence_parser/2026-12-14_our_v2_2712/predictions_on_T-ours.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.7973,
+    "n": 311,
+    "invalid": 0
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.7887,
+    "n": 180,
+    "invalid": 0
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.8097,
+    "n": 131,
+    "invalid": 0
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.7976,
+    "n": 311,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.7888,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.8102,
+    "n": 131,
+    "invalid": 0
+   },
+   "gold_corrected/all": {
+    "f1": 0.7976,
+    "n": 311,
+    "invalid": 0
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.7903,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.8084,
+    "n": 131,
+    "invalid": 0
+   }
+  },
+  {
+   "system": "2026-12-14_our_v3_2712",
+   "file": "models/sentence_parser/2026-12-14_our_v3_2712/predictions_on_T-ours.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.7794,
+    "n": 311,
+    "invalid": 2
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.7691,
+    "n": 180,
+    "invalid": 0
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.7929,
+    "n": 131,
+    "invalid": 2
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.7797,
+    "n": 311,
+    "invalid": 2
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.7692,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.7935,
+    "n": 131,
+    "invalid": 2
+   },
+   "gold_corrected/all": {
+    "f1": 0.7786,
+    "n": 311,
+    "invalid": 2
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.7707,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.7897,
+    "n": 131,
+    "invalid": 2
+   }
+  },
+  {
+   "system": "2026-12-14_release_clean",
+   "file": "models/sentence_parser/2026-12-14_release_clean/predictions_on_T-ours.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.5398,
+    "n": 311,
+    "invalid": 5
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.539,
+    "n": 180,
+    "invalid": 0
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.5405,
+    "n": 131,
+    "invalid": 5
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.54,
+    "n": 311,
+    "invalid": 5
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.5391,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.5409,
+    "n": 131,
+    "invalid": 5
+   },
+   "gold_corrected/all": {
+    "f1": 0.5423,
+    "n": 311,
+    "invalid": 5
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.5405,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.5445,
+    "n": 131,
+    "invalid": 5
+   }
+  },
+  {
+   "system": "2026-12-14_release_clean (v3 file)",
+   "file": "models/sentence_parser/2026-12-14_release_clean/predictions_on_T-ours-v3.jsonl",
+   "rows": 311,
+   "n": 311,
+   "stored_gold/all": {
+    "f1": 0.5496,
+    "n": 311,
+    "invalid": 3
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.5425,
+    "n": 180,
+    "invalid": 0
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.5589,
+    "n": 131,
+    "invalid": 3
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.5497,
+    "n": 311,
+    "invalid": 3
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.5425,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.5591,
+    "n": 131,
+    "invalid": 3
+   },
+   "gold_corrected/all": {
+    "f1": 0.5519,
+    "n": 311,
+    "invalid": 3
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.544,
+    "n": 180,
+    "invalid": 0
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.5624,
+    "n": 131,
+    "invalid": 3
+   }
+  },
+  {
+   "system": "2026-12-05 (170-sentence file)",
+   "file": "models/sentence_parser/2026-12-05/predictions.jsonl",
+   "rows": 170,
+   "n": 164,
+   "stored_gold/all": {
+    "f1": 0.7317,
+    "n": 164,
+    "invalid": 0
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.7317,
+    "n": 164,
+    "invalid": 0
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.0,
+    "n": 0,
+    "invalid": 0
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.6249,
+    "n": 164,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.6249,
+    "n": 164,
+    "invalid": 0
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.0,
+    "n": 0,
+    "invalid": 0
+   },
+   "gold_corrected/all": {
+    "f1": 0.6276,
+    "n": 164,
+    "invalid": 0
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.6276,
+    "n": 164,
+    "invalid": 0
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.0,
+    "n": 0,
+    "invalid": 0
+   }
+  },
+  {
+   "system": "2026-11-28 1.7B_modal (170-sentence file)",
+   "file": "models/sentence_parser/2026-11-28/1.7B_modal/predictions.jsonl",
+   "rows": 170,
+   "n": 164,
+   "stored_gold/all": {
+    "f1": 0.7182,
+    "n": 164,
+    "invalid": 1
+   },
+   "stored_gold/test_frozen": {
+    "f1": 0.7182,
+    "n": 164,
+    "invalid": 1
+   },
+   "stored_gold/test_extra": {
+    "f1": 0.0,
+    "n": 0,
+    "invalid": 0
+   },
+   "gold_2026-12-22/all": {
+    "f1": 0.6105,
+    "n": 164,
+    "invalid": 1
+   },
+   "gold_2026-12-22/test_frozen": {
+    "f1": 0.6105,
+    "n": 164,
+    "invalid": 1
+   },
+   "gold_2026-12-22/test_extra": {
+    "f1": 0.0,
+    "n": 0,
+    "invalid": 0
+   },
+   "gold_corrected/all": {
+    "f1": 0.6127,
+    "n": 164,
+    "invalid": 1
+   },
+   "gold_corrected/test_frozen": {
+    "f1": 0.6127,
+    "n": 164,
+    "invalid": 1
+   },
+   "gold_corrected/test_extra": {
+    "f1": 0.0,
+    "n": 0,
+    "invalid": 0
+   }
+  }
+ ],
+ "document_level": [
+  {
+   "model": "2026-12-11_v2",
+   "set": "test",
+   "rows": 311,
+   "found": 311,
+   "parts": {
+    "test": 311
+   },
+   "stored_gold": {
+    "n": 311,
+    "ALL": 0.833,
+    "by_type": {
+     "coref": [
+      0.705,
+      430
+     ],
+     "modal": [
+      0.932,
+      1164
+     ],
+     "relation": [
+      0.444,
+      10
+     ],
+     "same_event": [
+      0.48,
+      43
+     ],
+     "temporal": [
+      0.791,
+      1085
+     ]
+    }
+   },
+   "gold_2026-12-22": {
+    "n": 311,
+    "ALL": 0.831,
+    "by_type": {
+     "coref": [
+      0.705,
+      430
+     ],
+     "modal": [
+      0.929,
+      1165
+     ],
+     "relation": [
+      0.444,
+      10
+     ],
+     "same_event": [
+      0.48,
+      43
+     ],
+     "temporal": [
+      0.79,
+      1086
+     ]
+    }
+   },
+   "gold_corrected": {
+    "n": 311,
+    "ALL": 0.822,
+    "by_type": {
+     "coref": [
+      0.706,
+      429
+     ],
+     "modal": [
+      0.915,
+      1171
+     ],
+     "relation": [
+      0.444,
+      10
+     ],
+     "same_event": [
+      0.48,
+      43
+     ],
+     "temporal": [
+      0.783,
+      1092
+     ]
+    }
+   }
+  },
+  {
+   "model": "2026-12-11_v2",
+   "set": "dev",
+   "rows": 175,
+   "found": 175,
+   "parts": {
+    "dev": 175
+   },
+   "stored_gold": {
+    "n": 175,
+    "ALL": 0.823,
+    "by_type": {
+     "coref": [
+      0.72,
+      229
+     ],
+     "modal": [
+      0.884,
+      635
+     ],
+     "relation": [
+      0.333,
+      9
+     ],
+     "same_event": [
+      0.138,
+      19
+     ],
+     "temporal": [
+      0.821,
+      589
+     ]
+    }
+   },
+   "gold_2026-12-22": {
+    "n": 175,
+    "ALL": 0.819,
+    "by_type": {
+     "coref": [
+      0.72,
+      229
+     ],
+     "modal": [
+      0.877,
+      636
+     ],
+     "relation": [
+      0.333,
+      9
+     ],
+     "same_event": [
+      0.138,
+      19
+     ],
+     "temporal": [
+      0.818,
+      590
+     ]
+    }
+   },
+   "gold_corrected": {
+    "n": 175,
+    "ALL": 0.804,
+    "by_type": {
+     "coref": [
+      0.718,
+      227
+     ],
+     "modal": [
+      0.869,
+      641
+     ],
+     "relation": [
+      0.333,
+      9
+     ],
+     "same_event": [
+      0.138,
+      19
+     ],
+     "temporal": [
+      0.791,
+      595
+     ]
+    }
+   }
+  },
+  {
+   "model": "2026-12-08",
+   "set": "test",
+   "rows": 122,
+   "found": 122,
+   "parts": {
+    "train": 102,
+    "test": 20
+   },
+   "stored_gold": {
+    "n": 122,
+    "ALL": 0.659,
+    "by_type": {
+     "coref": [
+      0.41,
+      98
+     ],
+     "modal": [
+      0.778,
+      430
+     ],
+     "relation": [
+      0.0,
+      4
+     ],
+     "same_event": [
+      0.087,
+      21
+     ],
+     "temporal": [
+      0.619,
+      408
+     ]
+    }
+   },
+   "gold_2026-12-22": {
+    "n": 122,
+    "ALL": 0.461,
+    "by_type": {
+     "coref": [
+      0.273,
+      174
+     ],
+     "modal": [
+      0.508,
+      501
+     ],
+     "relation": [
+      0.0,
+      3
+     ],
+     "same_event": [
+      0.0,
+      14
+     ],
+     "temporal": [
+      0.484,
+      452
+     ]
+    }
+   },
+   "gold_corrected": {
+    "n": 122,
+    "ALL": 0.458,
+    "by_type": {
+     "coref": [
+      0.273,
+      174
+     ],
+     "modal": [
+      0.506,
+      503
+     ],
+     "relation": [
+      0.0,
+      3
+     ],
+     "same_event": [
+      0.0,
+      14
+     ],
+     "temporal": [
+      0.478,
+      454
+     ]
+    }
+   }
+  },
+  {
+   "model": "2026-12-08",
+   "set": "dev",
+   "rows": 94,
+   "found": 94,
+   "parts": {
+    "train": 29,
+    "dev": 39,
+    "test": 26
+   },
+   "stored_gold": {
+    "n": 94,
+    "ALL": 0.709,
+    "by_type": {
+     "coref": [
+      0.696,
+      119
+     ],
+     "modal": [
+      0.82,
+      283
+     ],
+     "relation": [
+      0.0,
+      1
+     ],
+     "same_event": [
+      0.0,
+      7
+     ],
+     "temporal": [
+      0.611,
+      259
+     ]
+    }
+   },
+   "gold_2026-12-22": {
+    "n": 94,
+    "ALL": 0.66,
+    "by_type": {
+     "coref": [
+      0.632,
+      104
+     ],
+     "modal": [
+      0.749,
+      289
+     ],
+     "relation": [
+      0.0,
+      3
+     ],
+     "same_event": [
+      0.0,
+      5
+     ],
+     "temporal": [
+      0.591,
+      284
+     ]
+    }
+   },
+   "gold_corrected": {
+    "n": 94,
+    "ALL": 0.655,
+    "by_type": {
+     "coref": [
+      0.632,
+      104
+     ],
+     "modal": [
+      0.742,
+      292
+     ],
+     "relation": [
+      0.0,
+      3
+     ],
+     "same_event": [
+      0.0,
+      5
+     ],
+     "temporal": [
+      0.588,
+      287
+     ]
+    }
+   }
+  }
+ ]
+}

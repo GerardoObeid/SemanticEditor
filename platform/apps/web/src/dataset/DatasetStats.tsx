@@ -249,7 +249,7 @@ export function DatasetStatistics({ stats }: { stats: DatasetStats }) {
   const r = stats.reviewed;
   const m = stats.model;
   return (
-    <details className="dataset-stats fold" open>
+    <details className="dataset-stats fold">
       <summary id="stats-title">
         <h2>Statistics</h2>
       </summary>

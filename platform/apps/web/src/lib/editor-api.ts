@@ -11,6 +11,9 @@ import {
   type ApplyEditsResult,
   type EditRecord,
   type FrameLookup,
+  type GateInput,
+  type GateResult,
+  type SuspectList,
   type CreateReviewComment,
   type ReviewComment,
   type ReviewDecision,
@@ -44,6 +47,7 @@ export const queryKeys = {
   datasetExpansion: ["dataset", "expansion"] as const,
   datasetStats: ["dataset", "stats"] as const,
   review: ["review"] as const,
+  suspects: ["review", "suspects"] as const,
   editHistory: (documentId: string) => ["edit-history", documentId] as const,
   frames: (lemma: string, text: string) => ["frames", lemma, text] as const,
   guidelines: ["guidelines"] as const,
@@ -141,6 +145,16 @@ export const reviewApi = {
   decide: (id: string, input: ReviewDecision) =>
     api.post<ReviewComment>(endpoints.reviewAdminDecision.replace(":id", id), input),
   exportAccepted: () => api.post<ReviewExportResult>(endpoints.reviewAdminExport),
+  // The "To check" list, "it is fine" answers, and the project gate on a graph.
+  suspects: (priority = 1) =>
+    api.get<SuspectList>(`${endpoints.reviewSuspects}?priority=${priority}`),
+  suspectOk: (id: string) =>
+    api.post<void>(endpoints.reviewSuspectDecision.replace(":id", encodeURIComponent(id)), {
+      decision: "ok",
+    }),
+  undoSuspectOk: (id: string) =>
+    api.delete<void>(endpoints.reviewSuspectDecision.replace(":id", encodeURIComponent(id))),
+  gate: (input: GateInput) => api.post<GateResult>(endpoints.reviewGate, input),
 };
 
 export const framesApi = {

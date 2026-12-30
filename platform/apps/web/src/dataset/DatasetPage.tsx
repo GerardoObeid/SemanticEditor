@@ -16,7 +16,10 @@ import {
   useDatasetStats,
   useProfile,
 } from "../lib/hooks";
-import { ReviewForm, niceLicence } from "./ReviewForm";
+import { setConcept, setRole } from "../graph/penman-edit";
+import { HighlightedText } from "./HighlightedText";
+import { NodeInspector } from "./NodeInspector";
+import { ReviewTray, newMark, niceLicence, type Mark } from "./ReviewForm";
 import { DatasetStatistics, SET_LABEL } from "./DatasetStats";
 import { DEFAULT_ZOOM, GraphView, ZoomControls } from "../graph/GraphView";
 import { UmrText } from "../graph/UmrText";
@@ -123,9 +126,6 @@ export function DatasetPage() {
           <nav className="dataset-list" aria-label="Documents">
             <div className="dataset-list-bar">
               <span className={`set-badge set-badge-${set}`}>{SET_LABEL[set]}</span>
-              <button type="button" className="button small" onClick={() => setListOpen(false)}>
-                Hide
-              </button>
             </div>
             <ul>
               {documents.map((d) => (
@@ -211,16 +211,20 @@ function DocumentView({ doc, canReview }: { doc: DatasetDocument; canReview: boo
   const fullText = useMemo(() => doc.sentences.map((s) => s.text).join(" "), [doc]);
   const [selected, setSelected] = useState(0);
   const [modal, setModal] = useState<"document" | null>(null);
-  // Sentence view: three columns (sentence level, alignments, document level) or stacked.
-  const [layout, setLayoutState] = useState<"split" | "stacked">(() =>
-    localStorage.getItem("dataset-layout") === "stacked" ? "stacked" : "split",
-  );
-  const setLayout = (next: "split" | "stacked") => {
-    localStorage.setItem("dataset-layout", next);
-    setLayoutState(next);
-  };
   const current = doc.sentences[selected] ?? doc.sentences[0];
   const go = (index: number) => setSelected(Math.max(0, Math.min(doc.sentences.length - 1, index)));
+  // ← and → move between sentences unless a field has the focus.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.metaKey || e.ctrlKey)
+        return;
+      if (e.key === "ArrowLeft") setSelected((i) => Math.max(0, i - 1));
+      if (e.key === "ArrowRight") setSelected((i) => Math.min(doc.sentences.length - 1, i + 1));
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [doc.sentences.length]);
 
   return (
     <article>
@@ -286,11 +290,11 @@ function DocumentView({ doc, canReview }: { doc: DatasetDocument; canReview: boo
         <p className="full-text">{fullText}</p>
         <button
           type="button"
-          className="button small"
+          className="text-button"
           onClick={() => setModal("document")}
           disabled={doc.sentences.length === 0}
         >
-          Document graph
+          See the graph of the whole document
         </button>
       </section>
 
@@ -299,52 +303,36 @@ function DocumentView({ doc, canReview }: { doc: DatasetDocument; canReview: boo
         <nav className="sentence-nav" aria-label="Choose a sentence">
           <button
             type="button"
-            className="button small"
+            className="icon-button"
+            aria-label="Previous sentence"
+            title="Previous sentence (←)"
             onClick={() => go(selected - 1)}
             disabled={selected === 0}
           >
-            ← Previous
+            ‹
           </button>
           <span className="note">
             Sentence {current ? current.index + 1 : 0} of {doc.sentences.length}
           </span>
           <button
             type="button"
-            className="button small"
+            className="icon-button"
+            aria-label="Next sentence"
+            title="Next sentence (→)"
             onClick={() => go(selected + 1)}
             disabled={selected >= doc.sentences.length - 1}
           >
-            Next →
+            ›
           </button>
-          <div className="view-toggle layout-toggle" role="group" aria-label="Sentence layout">
-            <button
-              type="button"
-              aria-pressed={layout === "split"}
-              className={layout === "split" ? "view-tab active" : "view-tab"}
-              onClick={() => setLayout("split")}
-            >
-              Three columns
-            </button>
-            <button
-              type="button"
-              aria-pressed={layout === "stacked"}
-              className={layout === "stacked" ? "view-tab active" : "view-tab"}
-              onClick={() => setLayout("stacked")}
-            >
-              Stacked
-            </button>
-          </div>
         </nav>
         {current && (
           <SentenceWorkspace
             key={current.uid}
             doc={doc}
             sentence={current}
-            links={links}
             hasDocLevel={doc.docLevel !== null}
             docLevelText={docLevelBlocks[current.index] ?? ""}
             canReview={canReview}
-            layout={layout}
           />
         )}
       </section>
@@ -401,73 +389,134 @@ function SourceLine({ a }: { a: DatasetAttribution }) {
   );
 }
 
-// One sentence with its review box. A reviewer can flag alignments that are wrong; the flags go
-// into the comment as "alignment" marks.
+// One sentence. The reviewer reads it in three columns (sentence level, alignments, and either the
+// document level or the node picked), and what they note is collected in one comment below.
 function SentenceWorkspace({
   doc,
   sentence,
-  links,
   hasDocLevel,
   docLevelText,
   canReview,
-  layout,
 }: {
   doc: DatasetDocument;
   sentence: DatasetSentence;
-  links: DocLink[];
   hasDocLevel: boolean;
   docLevelText: string;
   canReview: boolean;
-  layout: "split" | "stacked";
 }) {
-  const [flagged, setFlagged] = useState<string[]>([]);
-  const toggleFlag = (node: string) =>
-    setFlagged((prev) => (prev.includes(node) ? prev.filter((n) => n !== node) : [...prev, node]));
+  const [node, setNode] = useState<string | null>(null);
+  const [marks, setMarks] = useState<Mark[]>([]);
+  const [proposed, setProposed] = useState("");
+  const known = useMemo(() => new Set(sentence.nodes.map((n) => n.id)), [sentence]);
   return (
     <>
-      <SentenceView
-        sentence={sentence}
-        links={links}
-        hasDocLevel={hasDocLevel}
-        docLevelText={docLevelText}
-        layout={layout}
-        flagged={canReview ? flagged : undefined}
-        onFlag={toggleFlag}
-      />
+      <SentenceText sentence={sentence} node={node} />
+      <div className="sentence-split">
+        <section className="split-col" aria-labelledby="col-sentence">
+          <h4 id="col-sentence">Sentence level</h4>
+          <SentenceLevel sentence={sentence} node={node} known={known} onPick={setNode} />
+        </section>
+        <section className="split-col" aria-labelledby="col-align">
+          <h4 id="col-align">Alignments</h4>
+          <AlignmentTable sentence={sentence} selected={node} onPick={setNode} />
+        </section>
+        <section className="split-col" aria-labelledby="col-detail">
+          <div className="col-tabs" role="tablist" aria-label="Detail">
+            <button
+              role="tab"
+              id="col-detail"
+              aria-selected={node !== null}
+              className={node !== null ? "view-tab active" : "view-tab"}
+              disabled={node === null}
+              onClick={() => undefined}
+            >
+              Node{node ? ` ${node}` : ""}
+            </button>
+            <button
+              role="tab"
+              aria-selected={node === null}
+              className={node === null ? "view-tab active" : "view-tab"}
+              onClick={() => setNode(null)}
+            >
+              Document level
+            </button>
+          </div>
+          {node !== null ? (
+            <NodeInspector
+              sentence={sentence}
+              nodeId={node}
+              canReview={canReview}
+              onReport={(kind, frame) => {
+                setMarks((prev) => [...prev, newMark(kind, node, frame)]);
+                // a suggested frame is a real edit of the graph: the node takes that concept
+                if (kind === "sense" && frame) {
+                  const next = setConcept(proposed || sentence.penman || "", node, frame);
+                  if (next) setProposed(next);
+                }
+              }}
+              onRelabel={(child, from, to) => {
+                const next = setRole(proposed || sentence.penman || "", node, child, from, to);
+                if (!next) return false;
+                setProposed(next);
+                setMarks((prev) => [
+                  ...prev.filter((m) => !(m.kind === "role" && m.node === node)),
+                  newMark("role", node),
+                ]);
+                return true;
+              }}
+            />
+          ) : !hasDocLevel ? (
+            <p className="note">No document-level annotation exists for this document.</p>
+          ) : docLevelText ? (
+            <pre className="penman-block">
+              <UmrText text={docLevelText} />
+            </pre>
+          ) : (
+            <p className="note">No document-level link involves this sentence.</p>
+          )}
+        </section>
+      </div>
       {canReview && (
-        <ReviewForm
+        <ReviewTray
           doc={doc}
           sentence={sentence}
-          flaggedAlignments={flagged}
-          onSaved={() => setFlagged([])}
+          marks={marks}
+          onMarks={setMarks}
+          proposed={proposed}
+          onProposed={setProposed}
+          onSaved={() => setMarks([])}
         />
       )}
     </>
   );
 }
 
-// One sentence: its text, its PENMAN, its alignments and its document-level links in PENMAN, in
-// three columns or stacked. The graph opens in a window of its own.
-function SentenceView({
+// The sentence, with the words of the picked node marked (its alignment).
+function SentenceText({ sentence, node }: { sentence: DatasetSentence; node: string | null }) {
+  const alignment = node ? sentence.alignments?.find((a) => a.node === node) : undefined;
+  return (
+    <HighlightedText
+      text={sentence.text}
+      tokens={sentence.tokens}
+      start={alignment?.start}
+      end={alignment?.end}
+    />
+  );
+}
+
+// The sentence-level graph in PENMAN: its notes, and the nodes can be picked from the text.
+function SentenceLevel({
   sentence,
-  links,
-  hasDocLevel,
-  docLevelText,
-  layout,
-  flagged,
-  onFlag,
+  node,
+  known,
+  onPick,
 }: {
   sentence: DatasetSentence;
-  links: DocLink[];
-  hasDocLevel: boolean;
-  docLevelText: string;
-  layout: "split" | "stacked";
-  flagged?: string[];
-  onFlag: (node: string) => void;
+  node: string | null;
+  known: Set<string>;
+  onPick: (variable: string) => void;
 }) {
-  const n = sentence.index + 1;
-  const own = links.filter((l) => l.sentences.includes(n));
-  const sentenceLevel = (
+  return (
     <>
       <p className="note">
         {sentence.valid === false
@@ -492,81 +541,16 @@ function SentenceView({
       )}
       {sentence.penman ? (
         <PenmanView
-          code={
-            layout === "split"
-              ? compactPenman(formatPenman(sentence.penman))
-              : formatPenman(sentence.penman)
-          }
+          code={compactPenman(formatPenman(sentence.penman))}
+          onPick={onPick}
+          selected={node}
+          known={known}
         />
       ) : (
         <p className="note">No graph to show.</p>
       )}
     </>
   );
-  const alignments = <AlignmentTable sentence={sentence} flagged={flagged} onFlag={onFlag} />;
-  const docLevel = !hasDocLevel ? (
-    <p className="note">No document-level annotation exists for this document.</p>
-  ) : own.length === 0 ? (
-    <p className="note">No document-level link involves this sentence.</p>
-  ) : (
-    <pre className="penman-block">
-      <UmrText text={docLevelText} />
-    </pre>
-  );
-  return (
-    <div className={layout === "split" ? "sentence-view sentence-split-view" : "sentence-view"}>
-      <p className="sentence-line">{sentence.text}</p>
-      {layout === "split" ? (
-        <div className="sentence-split">
-          <section className="split-col" aria-labelledby="col-sentence">
-            <h4 id="col-sentence">Sentence level</h4>
-            {sentenceLevel}
-          </section>
-          <section className="split-col" aria-labelledby="col-align">
-            <h4 id="col-align">Alignments</h4>
-            {alignments}
-          </section>
-          <section className="split-col" aria-labelledby="col-doc">
-            <h4 id="col-doc">Document level</h4>
-            {docLevel}
-          </section>
-        </div>
-      ) : (
-        <>
-          {sentenceLevel}
-          <Fold title="Alignments">{alignments}</Fold>
-          <Fold title="Document-level annotations (PENMAN)">{docLevel}</Fold>
-        </>
-      )}
-    </div>
-  );
-}
-
-// A part of the page that can be folded away: a native disclosure, open by default.
-function Fold({
-  title,
-  open = true,
-  children,
-}: {
-  title: string;
-  open?: boolean;
-  children: React.ReactNode;
-}) {
-  return (
-    <details className="fold" open={open}>
-      <summary>{title}</summary>
-      {children}
-    </details>
-  );
-}
-
-// A document-level link as PENMAN: "a rel b" becomes (a :rel b); anything else stays a comment.
-function toPenman(text: string): string {
-  const parts = text.split(" ");
-  if (parts.length === 3 && !text.includes(":") && !text.includes("(")) {
-    return `(${parts[0]} :${parts[1]} ${parts[2]})`;
-  }
-  return text;
 }
 
 // The whole document's graph in a window of its own. A sentence can be picked: its nodes stay
@@ -697,12 +681,12 @@ function Figure({ value, label }: { value: number | string; label: string }) {
 
 function AlignmentTable({
   sentence,
-  flagged,
-  onFlag,
+  selected,
+  onPick,
 }: {
   sentence: DatasetSentence;
-  flagged?: string[];
-  onFlag?: (node: string) => void;
+  selected: string | null;
+  onPick: (node: string) => void;
 }) {
   if (sentence.alignments === null) {
     return <p className="note">Alignment was not computed for this set.</p>;
@@ -711,13 +695,12 @@ function AlignmentTable({
     return <p className="note">This sentence has no graph, so there is nothing to align.</p>;
   }
   return (
-    <table className="align-table">
+    <table className="align-table pick-table">
       <thead>
         <tr>
           <th scope="col">Node</th>
           <th scope="col">Position</th>
           <th scope="col">Words</th>
-          {flagged && <th scope="col">Wrong</th>}
         </tr>
       </thead>
       <tbody>
@@ -728,7 +711,19 @@ function AlignmentTable({
               : x.start - y.start || x.end - y.end,
           )
           .map((a) => (
-            <tr key={a.node}>
+            <tr
+              key={a.node}
+              className={a.node === selected ? "picked" : undefined}
+              tabIndex={0}
+              aria-selected={a.node === selected}
+              onClick={() => onPick(a.node)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  onPick(a.node);
+                }
+              }}
+            >
               <td>
                 <code>{a.node}</code>
               </td>
@@ -736,16 +731,6 @@ function AlignmentTable({
                 <code>{a.start === 0 ? "0" : `${a.start}-${a.end}`}</code>
               </td>
               <td>{a.words || "no word"}</td>
-              {flagged && (
-                <td>
-                  <input
-                    type="checkbox"
-                    checked={flagged.includes(a.node)}
-                    onChange={() => onFlag?.(a.node)}
-                    aria-label={`Alignment of ${a.node} is wrong`}
-                  />
-                </td>
-              )}
             </tr>
           ))}
       </tbody>

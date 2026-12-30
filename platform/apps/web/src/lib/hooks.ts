@@ -1,6 +1,7 @@
 import type {
   ApplyEditsInput,
   CreateReviewComment,
+  GateInput,
   PreviewEditInput,
   ReviewDecision,
 } from "@semproj/contracts";
@@ -367,5 +368,37 @@ export function useUndoEdit(documentId: string | null) {
       void queryClient.invalidateQueries({ queryKey: queryKeys.document(documentId!) });
       void queryClient.invalidateQueries({ queryKey: queryKeys.documents });
     },
+  });
+}
+
+// The "To check" list, "it is fine" answers, and the gate that every graph passes before it is sent.
+export function useSuspects() {
+  return useQuery({
+    queryKey: queryKeys.suspects,
+    queryFn: () => reviewApi.suspects(1),
+    staleTime: 60_000,
+  });
+}
+
+export function useSuspectOk() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => reviewApi.suspectOk(id),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.suspects }),
+  });
+}
+
+export function useUndoSuspectOk() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (id: string) => reviewApi.undoSuspectOk(id),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.suspects }),
+  });
+}
+
+export function useGate() {
+  return useMutation({
+    mutationFn: (input: GateInput) => reviewApi.gate(input),
+    retry: false,
   });
 }

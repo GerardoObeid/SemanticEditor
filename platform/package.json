@@ -20,6 +20,7 @@
     "check": "pnpm -r typecheck && pnpm -r build",
     "db:generate": "pnpm --filter @semproj/api db:generate",
     "db:migrate": "pnpm --filter @semproj/api exec node --env-file=../../.env ../../tools/local-migrate.mjs",
+    "test:penman": "pnpm --filter @semproj/api exec tsx ../web/src/graph/penman-edit.test.ts",
     "db:seed": "pnpm --filter @semproj/api db:seed"
   },
   "devDependencies": {

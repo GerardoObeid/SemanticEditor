@@ -124,10 +124,24 @@ export function LandingDemoGraph() {
 }
 
 // PENMAN source with syntax colours: roles, variables, concepts and values.
-// Whitespace is preserved verbatim.
-export function PenmanView({ code }: { code: string }) {
+// Whitespace is preserved verbatim. With `onPick`, the variables and concepts of the nodes in
+// `known` can be clicked (or reached with the keyboard) to pick the node.
+export function PenmanView({
+  code,
+  onPick,
+  selected,
+  known,
+  highlight,
+}: {
+  code: string;
+  onPick?: (variable: string) => void;
+  selected?: string | null;
+  known?: Set<string>;
+  highlight?: string | null; // a node to mark, without making the nodes clickable
+}) {
   const tokens = code.split(/(\s+)/);
   let prevMeaningful = "";
+  let lastVar = "";
   const out: ReactNode[] = [];
   tokens.forEach((token, i) => {
     if (/^\s+$/.test(token) || token === "") {
@@ -135,18 +149,62 @@ export function PenmanView({ code }: { code: string }) {
       return;
     }
     let className = "pen-term";
+    let target = "";
+    const parts = /^(\(*)([^()\s]+)(\)*)$/.exec(token);
     if (token === "(" || token === ")") className = "pen-punct";
     else if (token.startsWith(":")) className = "pen-role";
     else if (/^"/i.test(token) || /"$/.test(token)) className = "pen-string";
-    else if (prevMeaningful === "/") className = "pen-concept";
-    else if (/^s\d/i.test(token)) className = "pen-var";
-    else if (
+    else if (prevMeaningful === "/") {
+      className = "pen-concept";
+      target = lastVar;
+    } else if (/^s\d/i.test(parts ? parts[2]! : token)) {
+      className = "pen-var";
+      if (parts) {
+        lastVar = parts[2]!;
+        target = lastVar;
+      }
+    } else if (
       /^(2nd|3rd|singular|plural|performance|imperative|habitual|state|full-affirmative|-)$/.test(
         token,
       )
     )
       className = "pen-value";
     prevMeaningful = token;
+    if (onPick && target && known?.has(target) && parts) {
+      const [, open, word, close] = parts;
+      out.push(
+        <span key={i}>
+          {open}
+          <span
+            className={`${className} pen-pick${selected === target ? " pen-selected" : ""}`}
+            role="button"
+            tabIndex={0}
+            onClick={() => onPick(target)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                onPick(target);
+              }
+            }}
+          >
+            {word}
+          </span>
+          {close}
+        </span>,
+      );
+      return;
+    }
+    if (highlight && target === highlight && parts) {
+      const [, open, word, close] = parts;
+      out.push(
+        <span key={i}>
+          {open}
+          <span className={`${className} pen-selected`}>{word}</span>
+          {close}
+        </span>,
+      );
+      return;
+    }
     out.push(
       <span key={i} className={className}>
         {token}

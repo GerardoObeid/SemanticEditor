@@ -2,6 +2,8 @@
 
 We computed the basic metrics of every generation the same way; they are in `../evaluation/scoring/METRICS.md` (`evaluation/scoring/metrics_history.py`). The predictions of the current sentence adapter on the 170 frozen test sentences are `sentence_parser/predictions_frozen_test.jsonl`.
 
+**Scores measured on older test labels.** Every Smatch and F1 in this file was measured on the test graphs of the day it was computed, before the full review of dataset v3 (2026-12-30) corrected 1,655 gold graphs (by models, not reviewed by a person). They cannot be compared with scores on the corrected test. The stored predictions of the 311-sentence test (`test_frozen` + `test_extra`) were scored again on the corrected graphs: the changes are below 0.005 and the order of the systems stays the same (`models/RESCORED_ON_CORRECTED_V3.md`). The 170-sentence results of 2026-11-28 and 2026-12-05 were written in the conventions of that time and are not comparable with the current labels.
+
 Both are LoRA adapters on `Qwen/Qwen3-1.7B` (base weights come from the Hugging Face cache). The adapter weights (`adapter/`) are git-ignored: GitHub refuses files over 100 MB (133 MB and 145 MB). Which model the pipeline uses is set in `serving/models.json`.
 
 ## sentence_parser/ (text -> sentence UMR graph)
@@ -32,7 +34,7 @@ Both were trained on Kaggle T4 x2 with the same split by document (train 173, de
 |---|---|---|
 | Data | 3,876 training sentences of dataset v2 (guidelines v1.2) | 3,876 samples (one per sentence) from the v2 document-level labels, window 6 + 14 entity-only |
 | Recipe | LoRA r32, lr 2e-4, 5 epochs (best epoch 5), reduced output vocabulary, constrained greedy decoding | LoRA r32, lr 2e-4, 4 epochs of about 92 min (best epoch 4 by dev F1, decoded from epoch 2), 7.3 h in total |
-| Test | Smatch 0.8016 on 311 sentences (180 frozen + 131 extra), valid 0.990, concept F1 0.828, role violations 1.4%, unknown predicates 4.4%; dev 0.8075 | all links F1 0.833 (P 0.838, R 0.827) on 2,732 gold links; frozen 0.840, extra 0.824; dev 0.823 |
+| Test | Smatch 0.8016 on 311 sentences (180 frozen + 131 extra; labels of 2026-12-11: 0.8008 on the corrected gold of 2026-12-30), valid 0.990, concept F1 0.828, role violations 1.4%, unknown predicates 4.4%; dev 0.8075 | all links F1 0.833 (P 0.838, R 0.827) on 2,732 gold links; frozen 0.840, extra 0.824; dev 0.823 (labels of 2026-12-11; scored against the corrected completions: test 0.822, dev 0.804, with the caveat in `RESCORED_ON_CORRECTED_V3.md`) |
 | By type | | modal 0.932, temporal 0.791, coref 0.705, same_event 0.480 (43 gold), relation 0.444 (10 gold) |
 | Files | `metrics.json`, `predictions.jsonl`, `keep_tokens.json`, `dev_evolution.jsonl` | `metrics.json`, `predictions.jsonl`, `keep_tokens.json`, `kaggle_log.json` |
 

@@ -46,6 +46,8 @@ We ran the loop three times:
 | 1 | Qwen3-1.7B + LoRA trained on those 40 documents (628 training sentences) | 59 new documents (`new20`, `new40`) | repaired with steps 3 to 7 | Smatch **0.717** (dev 0.691) |
 | 2 | Qwen3-1.7B + LoRA retrained on 89 documents (2,035 training sentences) | the same documents again, to measure | `v1`: 99 documents, all passing the gate | Smatch **0.740**, 170 of 170 graphs valid |
 
+> **Scores on older test labels.** The scores in this table, in section 4 and in the table below were measured on the labels of the day (the 170 frozen test sentences of dataset v1, before the full review of v3 on 2026-12-30). They are not comparable with scores on the corrected v3 test, and the corrected graphs were made by models, not reviewed by a person. The runs on the UMR release test are not affected. The stored 311-sentence predictions of later runs were scored again: `models/RESCORED_ON_CORRECTED_V3.md`.
+
 [`dataset/data/README.md`](dataset/data/README.md) describes each step in detail, with the tool and the counts from the files (12 steps). In short, 274 of the 2,271 sentences carry a tagged correction from steps 6 and 7, and the 40 old documents changed 58 graphs after we froze them. We reviewed the 20 `new20` documents and part of the old 40 by hand, but nobody checked every sentence of the 99 documents. The gate checks structure, not meaning.
 
 ```mermaid
@@ -146,6 +148,8 @@ flowchart LR
 See [`evaluation/README.md`](evaluation/README.md).
 
 ## 4. Results (read the limits)
+
+> **Scores on older test labels.** The scores in this table, in section 4 and in the table below were measured on the labels of the day (the 170 frozen test sentences of dataset v1, before the full review of v3 on 2026-12-30). They are not comparable with scores on the corrected v3 test, and the corrected graphs were made by models, not reviewed by a person. The runs on the UMR release test are not affected. The stored 311-sentence predictions of later runs were scored again: `models/RESCORED_ON_CORRECTED_V3.md`.
 
 | layer | model / method | result | where |
 |---|---|---|---|

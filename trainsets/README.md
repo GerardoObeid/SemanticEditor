@@ -12,3 +12,4 @@ these files by hand. On 2026-12-18 they replaced the v2 files (3,876 / 175 / 311
 were trained on; that copy is in `~/Desktop/SEMPROJ_archive/2026-12-18_trainsets_v2/` and in git history.
 On 2026-12-22 they were rebuilt with the split 70 / 10 / 20 (gold) instead of 65 / 10 / 25 (2,833 / 435 / 1,094), so scores
 of runs made on the earlier files (the 919-document run, for example) are not comparable with a new run.
+On 2026-12-30 they were rebuilt from the corrected v3 (full review of the gold graphs, 38f0557, and corrected expansion graphs, 986ce23): same ids, order and counts, only the graphs and the document-level links changed (1,193 train, 143 dev and 319 test graphs differ from the 2026-12-22 build). Scores measured on the older test graphs are not comparable with scores on these (see `models/RESCORED_ON_CORRECTED_V3.md`).

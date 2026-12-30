@@ -347,3 +347,10 @@ Backup: `~/Desktop/SEMPROJ_archive/2026-12-18_refer/`.
 413 graphs of the expansion. A named node lost `:refer-number`/`:refer-person` (A10; 229 in both parts), and a type that is a synonym of a type of the C21 list
 took the list type (531 nodes; map in `~/Desktop/SEMPROJ_archive/2026-12-18_types/mapping.json`). Types that say more than any list type
 (horse, court, algorithm...) were kept on purpose. Gate 0, loops 0, document validator 0. Backup in the same folder.
+
+## Open suspects, two annotators and a blind judge (2026-12-25, by models, not reviewed by a person)
+84 graphs of the expansion. 254 open suspects in 229 sentences of both parts (doubtful roles, missing senses, earlier judge notes, missing numbers) went to
+two model annotators working independently; a fix was merged only when both saw the error and a judge that did not know which graph was the
+original chose the fix. In both parts: 122 sentences fixed, 46 left as they were because both annotators found them right, 61 left for a person.
+Merged with `dataset/code/v2/merge_review.py` (80 documents; 20 temporal and 9 modal links added or moved). Gate 0, loops 0, document validator 0.
+Backup: `~/Desktop/SEMPROJ_archive/2026-12-25_before_suspect_fixes/`.

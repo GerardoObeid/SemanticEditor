@@ -12,9 +12,12 @@ from pathlib import Path
 from typing import Optional
 
 from fastapi import FastAPI, HTTPException, Query
+from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
+# the dataset's structure gate (imported, never modified): dataset/code/v2
+sys.path.insert(0, str(ROOT / "dataset" / "code" / "v2"))
 
 state = {}
 
@@ -72,3 +75,38 @@ def frame(frame_id: str):
     if f is None:
         raise HTTPException(404, "unknown frame")
     return shape(f)
+
+
+class GateIn(BaseModel):
+    old_graph: str
+    new_graph: str
+    text: Optional[str] = None
+
+
+@app.post("/gate")
+def gate(body: GateIn):
+    """Would the project gate accept `new_graph` as a replacement of `old_graph`? `ok` is the answer of
+    the merge test (dataset/code/v2 apply_lemma00_sent.why_bad); `issues` are the gate codes of the new
+    graph and `already` those the old graph had, so a problem that was there before is shown without
+    blocking. `warnings` are soft flags, never blocking. Nothing is stored."""
+    import check_v2 as G
+    from apply_lemma00_sent import why_bad
+
+    if len(body.new_graph) > 60000 or len(body.old_graph) > 60000:
+        raise HTTPException(413, "graph too long")
+    reason = why_bad(body.old_graph, body.new_graph)
+    issues = G.check(body.new_graph)
+    already = G.check(body.old_graph)
+    warnings = []
+    if body.text and "decode_error" not in issues:
+        try:
+            warnings = list(G.flags(body.new_graph, body.text))
+        except Exception:  # soft warnings must never break the answer
+            warnings = []
+    return {
+        "ok": reason is None,
+        "reason": (reason.strip() if reason else None),
+        "issues": issues,
+        "already": already,
+        "warnings": warnings,
+    }

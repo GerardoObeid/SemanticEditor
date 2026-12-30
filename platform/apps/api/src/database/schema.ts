@@ -244,6 +244,8 @@ export const reviewComments = pgTable(
       .default(sql`'[]'::jsonb`), // [{kind, severity, rule?, what?, suggestedFrame?, target?}]
     comment: text("comment").notNull().default(""),
     proposedGraph: text("proposed_graph"),
+    // the suspect this comment answers (review_suspects.id), when it came from the "To check" list
+    suspectId: text("suspect_id"),
     status: text("status").notNull().default("open"), // open | accepted | rejected | applied
     decidedById: uuid("decided_by_id").references(() => users.id, { onDelete: "set null" }),
     decidedAt: timestamp("decided_at", { withTimezone: true }),
@@ -255,6 +257,7 @@ export const reviewComments = pgTable(
     index("review_comments_user_idx").on(t.userId),
     index("review_comments_sentence_idx").on(t.sentenceId),
     index("review_comments_status_idx").on(t.status),
+    index("review_comments_suspect_idx").on(t.suspectId),
   ],
 );
 
@@ -294,4 +297,67 @@ export const documentEdits = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [index("document_edits_document_idx").on(t.documentId)],
+);
+
+// The "To check" list: places where the data was found to be doubtful (a role two judges disagreed
+// on, a sense still unset, a model judge's note, a number the graph misses), loaded from a file the
+// dataset team produces (pnpm --filter @semproj/api queue:import <file>). They are suspects, not
+// confirmed errors. `graph_md5` is the md5 of the sentence graph the suspect was raised on: if the
+// graph has changed since, the suspect is outdated.
+export const reviewSuspects = pgTable(
+  "review_suspects",
+  {
+    id: text("id").primaryKey(),
+    sentenceId: text("sentence_id").notNull(),
+    docId: text("doc_id").notNull(),
+    datasetVersion: text("dataset_version").notNull(),
+    text: text("text").notNull(),
+    graphMd5: text("graph_md5").notNull(),
+    source: text("source").notNull(), // role_doubt | no_sense | blind_judge | missing_number | gold_review ...
+    kind: text("kind").notNull(), // one of the review kinds
+    severity: text("severity"),
+    what: text("what").notNull(),
+    targets: jsonb("targets")
+      .notNull()
+      .default(sql`'[]'::jsonb`),
+    suggestions: jsonb("suggestions")
+      .notNull()
+      .default(sql`'[]'::jsonb`),
+    opinions: jsonb("opinions")
+      .notNull()
+      .default(sql`'[]'::jsonb`),
+    proposals: jsonb("proposals")
+      .notNull()
+      .default(sql`'[]'::jsonb`), // [{by, graph}]
+    evidence: text("evidence"),
+    heldBecause: text("held_because"),
+    priority: integer("priority").notNull().default(1),
+    importedAt: timestamp("imported_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    index("review_suspects_sentence_idx").on(t.sentenceId),
+    index("review_suspects_priority_idx").on(t.priority),
+  ],
+);
+
+// "It is fine as it is": one decision per person and suspect, tied to the graph it was made on.
+export const suspectDecisions = pgTable(
+  "suspect_decisions",
+  {
+    id: uuid("id")
+      .primaryKey()
+      .default(sql`gen_random_uuid()`),
+    suspectId: text("suspect_id").notNull(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    graphMd5: text("graph_md5").notNull(),
+    decision: text("decision").notNull(), // ok
+    exportedBatch: text("exported_batch"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    uniqueIndex("suspect_decisions_one_uq").on(t.suspectId, t.userId, t.graphMd5),
+    index("suspect_decisions_suspect_idx").on(t.suspectId),
+  ],
 );

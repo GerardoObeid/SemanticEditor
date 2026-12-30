@@ -57,6 +57,13 @@
       "when": 1797293693311,
       "tag": "0007_sticky_black_crow",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1798637355758,
+      "tag": "0008_flashy_mauler",
+      "breakpoints": true
     }
   ]
 }

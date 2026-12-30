@@ -10,7 +10,8 @@
     "test": "echo no tests yet",
     "db:generate": "drizzle-kit generate",
     "db:seed": "tsx tools/seed.ts",
-    "user:grant": "tsx tools/grant.ts"
+    "user:grant": "tsx tools/grant.ts",
+    "queue:import": "tsx tools/import-queue.ts"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.0",

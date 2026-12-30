@@ -8,5 +8,6 @@ import { DatasetService } from "./dataset.service";
   imports: [InfrastructureModule, AuthModule], // AuthModule: SessionService for the AuthGuard
   controllers: [DatasetController],
   providers: [DatasetService],
+  exports: [DatasetService],
 })
 export class DatasetModule {}

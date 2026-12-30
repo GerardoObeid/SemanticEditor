@@ -74,6 +74,48 @@ export class DatasetService {
     return this.bundle;
   }
 
+  // One sentence as it is in the data now (reviewed or model-output): its graph and the tokens its
+  // alignment counts. The "To check" list compares the graph's md5 with the one a suspect was raised on.
+  private sentenceCache = new Map<
+    string,
+    Map<string, { penman: string | null; tokens: string[] | null }>
+  >();
+  sentenceInfo(
+    docId: string,
+    sentenceId: string,
+  ): { penman: string | null; tokens: string[] | null } | null {
+    let doc = this.sentenceCache.get(docId);
+    if (!doc) {
+      doc = new Map();
+      try {
+        const found = this.document(docId);
+        for (const sentence of found.sentences) {
+          doc.set(sentence.uid, {
+            penman: sentence.penman ?? null,
+            tokens: sentence.tokens ?? null,
+          });
+        }
+      } catch {
+        // an unknown document: no sentence
+      }
+      this.sentenceCache.set(docId, doc);
+    }
+    return doc.get(sentenceId) ?? null;
+  }
+
+  sentenceGraph(docId: string, sentenceId: string): string | null {
+    return this.sentenceInfo(docId, sentenceId)?.penman ?? null;
+  }
+
+  // The document-level annotation of a document, or null.
+  documentAnnotation(docId: string): Record<string, unknown> | null {
+    try {
+      return (this.document(docId).docLevel?.annotation as Record<string, unknown>) ?? null;
+    } catch {
+      return null;
+    }
+  }
+
   catalog(): DatasetCatalog {
     const b = this.load();
     const summaries: DatasetDocumentSummary[] = b.documents.map(summary);

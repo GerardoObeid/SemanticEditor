@@ -14,6 +14,8 @@ import type {
 import { REVIEW_STATUSES } from "@semproj/contracts";
 import type { Config } from "../../config";
 import * as schema from "../../database/schema";
+import { DatasetService } from "../dataset/dataset.service";
+import { SuspectsService } from "./suspects.service";
 
 type Db = ReturnType<typeof drizzle>;
 type Row = typeof schema.reviewComments.$inferSelect;
@@ -43,6 +45,8 @@ export class ReviewService {
   constructor(
     @Inject("DB") private readonly db: Db,
     @Inject("CONFIG") private readonly config: Config,
+    private readonly suspects: SuspectsService,
+    private readonly dataset: DatasetService,
   ) {}
 
   async create(userId: string, input: CreateReviewComment): Promise<ReviewComment> {
@@ -64,6 +68,36 @@ export class ReviewService {
         400,
       );
     }
+    // A proposed graph must pass the project gate here too, not only in the browser: it is checked as a
+    // replacement of the graph the sentence has now.
+    if (input.proposedGraph) {
+      const current = this.dataset.sentenceGraph(input.docId, input.sentenceId);
+      if (!current) {
+        throw new HttpException(
+          {
+            code: "UNKNOWN_SENTENCE",
+            message: "That sentence is not in the data, so the graph cannot be checked",
+          },
+          422,
+        );
+      }
+      const result = await this.suspects.gate({
+        oldGraph: current,
+        newGraph: input.proposedGraph,
+        text: input.sentenceText,
+        docId: input.docId,
+      });
+      if (!result.ok) {
+        throw new HttpException(
+          {
+            code: "GATE_FAILED",
+            message: "The corrected graph does not pass the project gate",
+            detail: { reason: result.reason, issues: result.issues },
+          },
+          422,
+        );
+      }
+    }
     const inserted = await this.db
       .insert(schema.reviewComments)
       .values({
@@ -77,6 +111,7 @@ export class ReviewService {
         errors: input.errors,
         comment: input.comment,
         proposedGraph: input.proposedGraph || null,
+        suspectId: input.suspectId ?? null,
       })
       .returning({ id: schema.reviewComments.id });
     return this.one(inserted[0]!.id);
@@ -156,24 +191,58 @@ export class ReviewService {
       .replace(/[-:]/g, "")
       .replace(/\..*/, "")
       .replace("T", "_");
-    const content =
-      pending.map((c) => JSON.stringify(toRecord(c))).join("\n") + (pending.length ? "\n" : "");
+    // "It is fine" answers to the "To check" list go out in the same batch, one line each.
+    const answers = await this.db
+      .select({
+        d: schema.suspectDecisions,
+        email: schema.users.email,
+        s: schema.reviewSuspects,
+      })
+      .from(schema.suspectDecisions)
+      .innerJoin(schema.users, eq(schema.users.id, schema.suspectDecisions.userId))
+      .innerJoin(
+        schema.reviewSuspects,
+        eq(schema.reviewSuspects.id, schema.suspectDecisions.suspectId),
+      )
+      .where(isNull(schema.suspectDecisions.exportedBatch));
+    const lines = [
+      ...pending.map((c) => JSON.stringify(toRecord(c))),
+      ...answers.map((a) =>
+        JSON.stringify({
+          type: "decision",
+          suspect_id: a.d.suspectId,
+          user: a.email,
+          created_at: a.d.createdAt.toISOString(),
+          decision: a.d.decision,
+          graph_md5: a.d.graphMd5,
+          sentence_id: a.s.sentenceId,
+          doc_id: a.s.docId,
+          dataset_version: a.s.datasetVersion,
+        }),
+      ),
+    ];
+    const total = lines.length;
+    const content = lines.join("\n") + (total ? "\n" : "");
     let file: string | null = null;
-    if (pending.length > 0 && this.config.REVIEW_EXPORT_DIR) {
+    if (total > 0 && this.config.REVIEW_EXPORT_DIR) {
       await mkdir(this.config.REVIEW_EXPORT_DIR, { recursive: true });
       file = join(this.config.REVIEW_EXPORT_DIR, `${batch}.jsonl`);
       // "wx": never overwrite an earlier batch
       await writeFile(file, content, { flag: "wx" });
     }
-    if (pending.length > 0) {
-      for (const c of pending) {
-        await this.db
-          .update(schema.reviewComments)
-          .set({ exportedBatch: batch })
-          .where(eq(schema.reviewComments.id, c.id));
-      }
+    for (const c of pending) {
+      await this.db
+        .update(schema.reviewComments)
+        .set({ exportedBatch: batch })
+        .where(eq(schema.reviewComments.id, c.id));
     }
-    return { batch, count: pending.length, file, content };
+    for (const a of answers) {
+      await this.db
+        .update(schema.suspectDecisions)
+        .set({ exportedBatch: batch })
+        .where(eq(schema.suspectDecisions.id, a.d.id));
+    }
+    return { batch, count: total, file, content };
   }
 
   private async one(id: string): Promise<ReviewComment> {
@@ -223,6 +292,7 @@ function view(row: Row, user: Who, admins: Map<string, string>): ReviewComment {
     errors: row.errors as ReviewError[],
     comment: row.comment,
     proposedGraph: row.proposedGraph,
+    suspectId: row.suspectId,
     status: row.status as ReviewComment["status"],
     admin: row.decidedAt
       ? {
@@ -276,6 +346,7 @@ function toRecord(c: ReviewComment) {
     })),
     comment: c.comment,
     proposed_graph: c.proposedGraph,
+    suspect_id: c.suspectId ?? undefined,
     status: c.status,
     admin: c.admin
       ? { user: c.admin.email, decided_at: c.admin.decidedAt, note: c.admin.note }

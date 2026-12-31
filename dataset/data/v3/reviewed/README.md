@@ -205,3 +205,21 @@ test_extra 49, test_frozen 27) and 64 held for a person. The judge called the or
 moved by program; their relations have not been read by anyone. Scores computed on the test sentences before this date are not comparable.
 On the changed sentences TGF (rules 4.1) goes from 0.928 to 0.936. Blind sample: `../blind_sample/README.md`, fifth sample.
 Packets, verdicts and tools: `~/Desktop/SEMPROJ_archive/2026-12-25_gold_review/`; backup: `~/Desktop/SEMPROJ_archive/2026-12-25_before_gold_review/`.
+
+## Document-level review (2026-12-30, by models, not reviewed by a person)
+Two model readers read the links of the 200 documents independently; 1,569 changes were proposed by both and 1,311 went to a judge that did not know which
+option was in the data. Changed in 199 documents: 1,022 temporal relations, 28 temporal anchors, 258 modal sources; coreference chains 1,501 -> 1,831
+(mentions 7,282 -> 8,375), same-event chains 334 -> 650 (mentions 892 -> 1,691), cross-sentence relations 175 -> 181. Sentence graphs, strengths and
+sentences did not change; document validator 0. Each changed document has a `doclevel_reviews` note; `temporal_added` says "review" where a link
+set by program got a new relation here. A pronoun or "these words" is chained with its antecedent also when that is a kind; a repeated generic noun is not.
+Judge controls: 129 of 130 right; on links nobody had questioned it kept 91 of 100 temporal and 61 of 66 modal ones against a false option.
+Measured on 20 other documents (328 sentences), old and new version read by different agents that did not know the version; errors named by both judges:
+
+| | temporal relation | temporal anchor | modal | coreference | same event | all |
+|---|---|---|---|---|---|---|
+| before | 34 | 1 | 8 | 18 | 9 | 70 |
+| after | 0 | 1 | 0 | 1 | 2 | 4 |
+
+Errors named by at least one judge: 144 -> 47. The judges are the same two models as the readers, so errors that these models do not see are not counted.
+Document-level scores computed before this date are not comparable, and `trainsets/doclevel` has to be rebuilt.
+Tools and answers: `~/Desktop/SEMPROJ_archive/2026-12-30_doclevel_review/`; backup: `~/Desktop/SEMPROJ_archive/2026-12-30_before_doclevel_review/`.

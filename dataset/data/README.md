@@ -1,6 +1,6 @@
 # data: what is here and how it became consistent
 
-**The current data is `v3/`** (`v3/README.md`): `v3/reviewed/` is the 200 revised documents (v2 with every later correction) and `v3/expansion/` the 719 new documents parsed by the models and cleaned (silver, not reviewed by a person); `v3/blind_sample/` measures both. **`v2/` is frozen**: the 200 documents as v2 was built (how it was made and every decision: `v2/DECISIONS.md`). `v1/` and `frozen_40_v0/` are the earlier versions, kept for comparison.
+**The current data is `v3/`** (`v3/README.md`): `v3/reviewed/` is the 200 revised documents (v2 with every later correction) and `v3/expansion/` the 719 new documents parsed by the models and cleaned (silver, not reviewed by a person; 200 of them reviewed by models); `v3/blind_sample/` measures both. **`v2/` is frozen**: the 200 documents as v2 was built (how it was made and every decision: `v2/DECISIONS.md`). `v1/` and `frozen_40_v0/` are the earlier versions, kept for comparison.
 
 | folder | what |
 |---|---|

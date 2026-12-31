@@ -41,4 +41,5 @@ after cleaning finds none of these left in `sentences.jsonl`.
 | `cleaning.json` | how many times each cleaning step applied |
 
 The graphs, alignments and document links that the pipeline produces for these documents are MODEL
-OUTPUT, not reviewed, and must be marked as such wherever they are used or published.
+OUTPUT, not reviewed by a person, and must be marked as such wherever they are used or published.
+200 of the documents were reviewed by models on 2026-12-30/31; `status` in `model_output/documents.jsonl` says which.

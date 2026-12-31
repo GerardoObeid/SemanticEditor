@@ -1,4 +1,6 @@
-# Model output for the 719 expansion documents: NOT REVIEWED
+# Model output for the 719 expansion documents: NOT REVIEWED BY A PERSON
+
+> **2026-12-31:** 200 documents were reviewed by models at both levels (last section). `status` in `documents.jsonl` says which; the other 519 are as described below.
 
 > **2026-12-14:** the backups (`history/`, `*.before_*.jsonl`) and the work folders named below were moved out of the repository to `~/Desktop/SEMPROJ_archive/2026-12-14_v3/` (see its `MANIFEST.md`); this README keeps their names as the record of each step.
 
@@ -10,7 +12,7 @@ Hugging Face decoder as fallback for sentences vLLM could not parse. A check on 
 the run gave Smatch 0.9997 between the vLLM and the Hugging Face paths, identical alignments and
 document-link agreement of 0.997 or more.
 
-**Every graph, alignment and link here is model output, not reviewed.** Use and publish it only
+**Every graph, alignment and link here is model output, not reviewed by a person.** Use and publish it only
 marked as such; it is kept apart from the reviewed data in `dataset/data/v2`.
 
 | | |
@@ -354,3 +356,25 @@ two model annotators working independently; a fix was merged only when both saw 
 original chose the fix. In both parts: 122 sentences fixed, 46 left as they were because both annotators found them right, 61 left for a person.
 Merged with `dataset/code/v2/merge_review.py` (80 documents; 20 temporal and 9 modal links added or moved). Gate 0, loops 0, document validator 0.
 Backup: `~/Desktop/SEMPROJ_archive/2026-12-25_before_suspect_fixes/`.
+
+## Full review of 200 documents, both levels (2026-12-30 and 31, by models, not reviewed by a person)
+200 of the 630 complete documents with 5 to 60 sentences (4,346 sentences), drawn at random in proportion to the kind of text and the split (train 150, dev 19,
+test 31). They stay in the expansion and in their split. The documents have a note in `reviews`; so do the sentences that changed.
+
+Sentence graphs: one model reviewer per packet and a blind judge of every change. 2,371 graphs changed (55%), 95 proposals held; the judge called the original
+error major in 1,654. Merged with `dataset/code/v2/merge_review.py`: gate 0, loops 0, document validator 0.
+Document level, after that: two model readers and a blind judge for what they saw differently. 1,577 temporal relations, 16 temporal anchors, 1,229 modal
+sources; coreference chains 1,488 -> 1,587 (mentions 6,338 -> 7,475), same-event chains 153 -> 556 (mentions 336 -> 1,369), relations 182 -> 206.
+Document validator 0. Judge controls: 83 of 90 right.
+
+Blind measurement, old and new version read by different agents that did not know the version:
+
+| 150 sentences | correct | minor | major (95% CI) |
+|---|---|---|---|
+| before | 39% | 21% | 40% [33, 48] |
+| after | 67% | 25% | 8% [5, 13] |
+
+Document level, 20 documents: errors named by both judges 657 -> 32, by at least one 996 -> 127. "Before" is the state after the sentence review, with the
+links that the program had set. The judges are the same kinds of models as the reviewers, so errors that these models do not see are not counted.
+Tools, answers and samples: `~/Desktop/SEMPROJ_archive/2026-12-30_silver200/` (list of documents: `docs.json`);
+backups: `~/Desktop/SEMPROJ_archive/2026-12-30_before_silver200/` and `2026-12-31_before_silver200_doclevel/`.

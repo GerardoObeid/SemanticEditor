@@ -42,4 +42,5 @@ after cleaning finds none of these left in `sentences.jsonl`.
 
 The graphs, alignments and document links that the pipeline produces for these documents are MODEL
 OUTPUT, not reviewed by a person, and must be marked as such wherever they are used or published.
-200 of the documents were reviewed by models on 2026-12-30/31; `status` in `model_output/documents.jsonl` says which.
+200 of the documents were reviewed by models on 2026-12-30/31. The 150 of them in train moved to `../reviewed/` on 2026-12-31;
+the other 50 are in `model_output/`, where `status` says which. `doc_ids.json` still lists all 719.

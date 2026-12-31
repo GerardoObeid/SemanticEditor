@@ -10,8 +10,8 @@
     "sentences": 436
    },
    "train": {
-    "docs": 131,
-    "sentences": 3056
+    "docs": 281,
+    "sentences": 6293
    }
   },
   "arxiv": {
@@ -24,8 +24,8 @@
     "sentences": 8
    },
    "train": {
-    "docs": 5,
-    "sentences": 26
+    "docs": 38,
+    "sentences": 658
    }
   },
   "cosmopedia_howto": {
@@ -38,8 +38,8 @@
     "sentences": 110
    },
    "train": {
-    "docs": 20,
-    "sentences": 717
+    "docs": 37,
+    "sentences": 1265
    }
   },
   "cosmopedia_stories": {
@@ -52,8 +52,8 @@
     "sentences": 68
    },
    "train": {
-    "docs": 20,
-    "sentences": 465
+    "docs": 46,
+    "sentences": 1113
    }
   },
   "news": {
@@ -66,8 +66,8 @@
     "sentences": 111
    },
    "train": {
-    "docs": 47,
-    "sentences": 777
+    "docs": 62,
+    "sentences": 1181
    }
   },
   "tinystories": {
@@ -80,8 +80,8 @@
     "sentences": 31
    },
    "train": {
-    "docs": 15,
-    "sentences": 270
+    "docs": 56,
+    "sentences": 921
    }
   },
   "wikipedia": {
@@ -94,8 +94,8 @@
     "sentences": 108
    },
    "train": {
-    "docs": 24,
-    "sentences": 801
+    "docs": 42,
+    "sentences": 1155
    }
   }
  },
@@ -110,8 +110,8 @@
     "sentences": 1606
    },
    "train": {
-    "docs": 540,
-    "sentences": 11853
+    "docs": 390,
+    "sentences": 8616
    }
   },
   "arxiv": {
@@ -124,8 +124,8 @@
     "sentences": 332
    },
    "train": {
-    "docs": 133,
-    "sentences": 2478
+    "docs": 100,
+    "sentences": 1846
    }
   },
   "cosmopedia_howto": {
@@ -138,8 +138,8 @@
     "sentences": 239
    },
    "train": {
-    "docs": 54,
-    "sentences": 1766
+    "docs": 37,
+    "sentences": 1218
    }
   },
   "cosmopedia_stories": {
@@ -152,8 +152,8 @@
     "sentences": 275
    },
    "train": {
-    "docs": 83,
-    "sentences": 2025
+    "docs": 57,
+    "sentences": 1377
    }
   },
   "news": {
@@ -166,8 +166,8 @@
     "sentences": 227
    },
    "train": {
-    "docs": 63,
-    "sentences": 1687
+    "docs": 48,
+    "sentences": 1283
    }
   },
   "tinystories": {
@@ -180,8 +180,8 @@
     "sentences": 305
    },
    "train": {
-    "docs": 130,
-    "sentences": 2256
+    "docs": 89,
+    "sentences": 1605
    }
   },
   "wikipedia": {
@@ -194,8 +194,8 @@
     "sentences": 228
    },
    "train": {
-    "docs": 77,
-    "sentences": 1641
+    "docs": 59,
+    "sentences": 1287
    }
   }
  }

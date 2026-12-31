@@ -1,5 +1,7 @@
 # v3: the 200 reviewed documents with mechanical fixes (2026-12-13)
 
+> **2026-12-31:** the folder has 350 documents: these 200 and 150 of the expansion (last section). The counts below are those of the 200.
+
 > **2026-12-14:** the backups (`history/`, `*.before_*.jsonl`) and the work folders named below were moved out of the repository to `~/Desktop/SEMPROJ_archive/2026-12-14_v3/` (see its `MANIFEST.md`); this README keeps their names as the record of each step.
 
 v3 = `../../v2` plus the fixes that need no judgement, found by the evaluation session with the
@@ -223,3 +225,12 @@ Measured on 20 other documents (328 sentences), old and new version read by diff
 Errors named by at least one judge: 144 -> 47. The judges are the same two models as the readers, so errors that these models do not see are not counted.
 Document-level scores computed before this date are not comparable, and `trainsets/doclevel` has to be rebuilt.
 Tools and answers: `~/Desktop/SEMPROJ_archive/2026-12-30_doclevel_review/`; backup: `~/Desktop/SEMPROJ_archive/2026-12-30_before_doclevel_review/`.
+
+## 150 documents from the expansion (2026-12-31, reviewed by models, not by a person)
+150 documents (3,237 sentences) moved here from `../expansion/model_output`: those of the silver train part among the 200 that were reviewed at both
+levels (method and measurement: `../expansion/model_output/README.md`, last section; 8% of 150 sentences with a major error, 95% CI 5-13, judged by models).
+They have `set` = `expansion_reviewed_2026_12`; `status` in `documents.jsonl` and `graph_source` in `sentences.jsonl` say how they were made.
+Graphs, words, alignments and links are the same as before the move. Their alignments come from the alignment head and the review (`alignment_source`).
+All 150 are in the gold train part of `../splits.json` (3,056 -> 6,293 sentences); validation (436) and test (870) did not change, so scores on them
+stay comparable. `splits.json` in this folder is the older record of v2 and does not list them.
+To train or measure only with the first 200 documents, leave out the rows with that `set`.

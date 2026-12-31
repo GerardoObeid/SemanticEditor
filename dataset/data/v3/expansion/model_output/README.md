@@ -1,6 +1,6 @@
 # Model output for the 719 expansion documents: NOT REVIEWED BY A PERSON
 
-> **2026-12-31:** 200 documents were reviewed by models at both levels (last section). `status` in `documents.jsonl` says which; the other 519 are as described below.
+> **2026-12-31:** 200 documents were reviewed by models at both levels (last section). The 150 of them in train moved to `../../reviewed/`; the 50 in validation and test are here (`status` in `documents.jsonl`). The other 519 are as described below, and the counts below are those of the 719.
 
 > **2026-12-14:** the backups (`history/`, `*.before_*.jsonl`) and the work folders named below were moved out of the repository to `~/Desktop/SEMPROJ_archive/2026-12-14_v3/` (see its `MANIFEST.md`); this README keeps their names as the record of each step.
 
@@ -359,7 +359,7 @@ Backup: `~/Desktop/SEMPROJ_archive/2026-12-25_before_suspect_fixes/`.
 
 ## Full review of 200 documents, both levels (2026-12-30 and 31, by models, not reviewed by a person)
 200 of the 630 complete documents with 5 to 60 sentences (4,346 sentences), drawn at random in proportion to the kind of text and the split (train 150, dev 19,
-test 31). They stay in the expansion and in their split. The documents have a note in `reviews`; so do the sentences that changed.
+test 31). On 2026-12-31 the 150 in train moved to `../../reviewed/`; the other 50 stay here, in their split. The documents have a note in `reviews`; so do the sentences that changed.
 
 Sentence graphs: one model reviewer per packet and a blind judge of every change. 2,371 graphs changed (55%), 95 proposals held; the judge called the original
 error major in 1,654. Merged with `dataset/code/v2/merge_review.py`: gate 0, loops 0, document validator 0.

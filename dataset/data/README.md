@@ -1,10 +1,10 @@
 # data: what is here and how it became consistent
 
-**The current data is `v3/`** (`v3/README.md`): `v3/reviewed/` is the 200 revised documents (v2 with every later correction) and `v3/expansion/` the 719 new documents parsed by the models and cleaned (silver, not reviewed by a person; 200 of them reviewed by models); `v3/blind_sample/` measures both. **`v2/` is frozen**: the 200 documents as v2 was built (how it was made and every decision: `v2/DECISIONS.md`). `v1/` and `frozen_40_v0/` are the earlier versions, kept for comparison.
+**The current data is `v3/`** (`v3/README.md`): `v3/reviewed/` is the 200 revised documents (v2 with every later correction) and 150 documents of the expansion reviewed by models and `v3/expansion/` the other 569 new documents parsed by the models and cleaned (silver, not reviewed by a person; 50 of them reviewed by models); `v3/blind_sample/` measures both. **`v2/` is frozen**: the 200 documents as v2 was built (how it was made and every decision: `v2/DECISIONS.md`). `v1/` and `frozen_40_v0/` are the earlier versions, kept for comparison.
 
 | folder | what |
 |---|---|
-| `v3/` | current: `reviewed/` (200 documents, 4,362 sentences), `expansion/` (719 documents, 15,872 sentences), `blind_sample/` |
+| `v3/` | current: `reviewed/` (350 documents, 7,599 sentences), `expansion/` (569 documents, 12,635 sentences), `blind_sample/` |
 | `v2/` | frozen v2 (200 documents) |
 | `v1/` | v1 (99 documents) and its document level |
 | `frozen_40_v0/` | the first 40 documents as first accepted, read-only |

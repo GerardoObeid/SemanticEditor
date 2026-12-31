@@ -1,14 +1,14 @@
 {
  "source": "dataset/data/v3 (documents.jsonl, sentences.jsonl, splits.json)",
- "documents_used": 200,
+ "documents_used": 350,
  "documents_skipped": [],
  "samples": {
-  "train": 3056,
+  "train": 6293,
   "dev": 436,
   "test": 870
  },
  "documents": {
-  "train": 131,
+  "train": 281,
   "dev": 24,
   "test": 45
  },
@@ -18,22 +18,22 @@
   "test_frozen": 180
  },
  "links_by_type": {
-  "modal": 16546,
-  "temporal": 15534,
-  "coref": 5582,
-  "same_event": 431,
-  "relation": 174
+  "modal": 28906,
+  "temporal": 27270,
+  "coref": 10413,
+  "same_event": 1351,
+  "relation": 328
  },
  "links_left_out_of_window": {
-  "modal": 13,
-  "coref": 199,
-  "same_event": 127,
-  "temporal": 12,
+  "modal": 135,
+  "coref": 424,
+  "same_event": 305,
+  "temporal": 19,
   "relation": 1
  },
  "window": 6,
  "entity_window": 14,
  "prompt_chars_max": 10967,
- "prompt_chars_mean": 3069,
- "answer_chars_mean": 247
+ "prompt_chars_mean": 3041,
+ "answer_chars_mean": 252
 }

@@ -11,6 +11,11 @@ news, wikipedia, cosmopedia_stories, cosmopedia_howto, tinystories, arxiv), fixe
                        validation (reviewed/splits.json), so old numbers stay comparable on them.
   silver (expansion):  train 75%, validation 10%, test 15%. Rows with `excluded` are skipped.
 
+The 150 documents reviewed after the first split (`set` = "expansion_reviewed_2026_12" in v3 reviewed) are drawn
+with the silver, where they were, and then join the gold in the part they were drawn for. With the default options
+that is train for all of them, so the gold validation and test are the ones of the first split. The shares above
+are those of the draw; the report has the real ones after the move (gold train 83%, validation 6%, test 11%).
+
 The shares are respected: the build stops if the real share of any part is more than --tolerance (1 point)
 away from the one asked for, or if gold is missing from train, validation or test, or a source group of
 the gold has no document in train or test.
@@ -32,6 +37,7 @@ from umr_training import jsonl
 ROOT = Path(__file__).resolve().parents[2]
 V3 = ROOT / "dataset/data/v3"
 ATTRIBUTION = ROOT / "dataset/data/ATTRIBUTION.jsonl"
+MOVED_SET = "expansion_reviewed_2026_12"  # silver documents that joined the gold after the first split
 
 
 def group_of(row):
@@ -78,13 +84,17 @@ def assign(sizes, groups, fixed, test_frac, dev_frac, seed=0):
 def build(seed=0, gold_test=0.20, gold_dev=0.10, silver_test=0.15, silver_dev=0.10, keep_old=True, tolerance=0.01):
     attr = {r["doc_id"]: r for r in jsonl.read(ATTRIBUTION)}
     old = json.loads((V3 / "reviewed/splits.json").read_text())
-    gold_n, silver_n = defaultdict(int), defaultdict(int)
+    gold_n, silver_n, moved = defaultdict(int), defaultdict(int), set()
     for s in jsonl.read(V3 / "reviewed/sentences.jsonl"):
-        gold_n[s["doc_id"]] += 1
+        if s.get("set") == MOVED_SET:
+            silver_n[s["doc_id"]] += 1
+            moved.add(s["doc_id"])
+        else:
+            gold_n[s["doc_id"]] += 1
     for s in jsonl.read(V3 / "expansion/model_output/sentences.jsonl"):
+        assert s["doc_id"] not in gold_n and s["doc_id"] not in moved, "a document is in both parts"
         if not s.get("excluded"):
             silver_n[s["doc_id"]] += 1
-    assert not set(gold_n) & set(silver_n), "a document is in both parts"
     groups = {d: group_of(attr[d]) for d in list(gold_n) + list(silver_n)}
     fixed = {}
     if keep_old:
@@ -111,28 +121,38 @@ def build(seed=0, gold_test=0.20, gold_dev=0.10, silver_test=0.15, silver_dev=0.
             break
     gold = best[1]
     silver = assign(silver_n, groups, {}, silver_test, silver_dev, seed)
+    asked = {"gold": (gold_test, gold_dev), "silver": (silver_test, silver_dev)}
+    check_shares(report({"gold": gold, "silver": silver}, gold_n | silver_n, groups), asked, tolerance)
+    for d in moved:
+        gold[d] = silver.pop(d)
     plan = {"gold": defaultdict(list), "silver": defaultdict(list)}
     for part, a in (("gold", gold), ("silver", silver)):
         for d, p in sorted(a.items()):
             plan[part][p].append(d)
     plan = {k: dict(v) for k, v in plan.items()}
-    rep = {}
-    for part, a, n in (("gold", gold, gold_n), ("silver", silver, silver_n)):
-        table = defaultdict(lambda: defaultdict(lambda: [0, 0]))
-        for d, p in a.items():
-            kind = "test" if p.startswith("test") else p
-            for key in (groups[d], "ALL"):
-                table[key][kind][0] += 1
-                table[key][kind][1] += n[d]
-        rep[part] = {g: {k: {"docs": v[0], "sentences": v[1]} for k, v in t.items()} for g, t in sorted(table.items())}
-    check_shares(rep, {"gold": (gold_test, gold_dev), "silver": (silver_test, silver_dev)}, tolerance)
+    rep = report({"gold": gold, "silver": silver}, gold_n | silver_n, groups)
     plan["_meta"] = {
         "seed": seed,
         "keep_old_test_and_dev": keep_old,
         "gold": f"test {gold_test:.1%}, dev {gold_dev:.1%} of v3 reviewed",
         "silver": f"test {silver_test:.1%}, dev {silver_dev:.1%} of the kept expansion",
+        "moved": f"{len(moved)} reviewed documents joined the gold after this draw; the shares above are those before the move",
     }
     return plan, rep
+
+
+def report(pools, sizes, groups):
+    """{pool: {source group or "ALL": {part: {"docs", "sentences"}}}}; every kind of test counts as test."""
+    rep = {}
+    for pool, a in pools.items():
+        table = defaultdict(lambda: defaultdict(lambda: [0, 0]))
+        for d, p in a.items():
+            kind = "test" if p.startswith("test") else p
+            for key in (groups[d], "ALL"):
+                table[key][kind][0] += 1
+                table[key][kind][1] += sizes[d]
+        rep[pool] = {g: {k: {"docs": v[0], "sentences": v[1]} for k, v in t.items()} for g, t in sorted(table.items())}
+    return rep
 
 
 def check_shares(rep, asked, tolerance):

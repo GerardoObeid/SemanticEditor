@@ -83,15 +83,23 @@ def test_project_split_keeps_every_dev_and_test_document_out_of_train():
     assert {r["tier"] for k in ("dev", "ours_test") for r in parts[k]} == {"v3_reviewed"}
     assert {r["tier"] for k in ("silver_dev", "silver_test") for r in parts[k]} == {"v3_expansion"}
     n = {k: len(v) for k, v in parts.items()}
-    assert n["dev"] + n["ours_test"] + sum(1 for r in parts["train"] if r["tier"] == "v3_reviewed") == 4362
+    assert n["dev"] + n["ours_test"] + sum(1 for r in parts["train"] if r["tier"] == "v3_reviewed") == 7599
     assert n["train"] + n["dev"] + n["ours_test"] + n["silver_dev"] + n["silver_test"] == 20234
     gold_train = sum(1 for r in parts["train"] if r["tier"] == "v3_reviewed")
     silver_train = n["train"] - gold_train
     for got, share in (
-        (gold_train / 4362, 0.70), (n["dev"] / 4362, 0.10), (n["ours_test"] / 4362, 0.20),
-        (silver_train / 15872, 0.75), (n["silver_dev"] / 15872, 0.10), (n["silver_test"] / 15872, 0.15),
+        (gold_train / 7599, 0.828), (n["dev"] / 7599, 0.057), (n["ours_test"] / 7599, 0.115),
+        (silver_train / 12635, 0.682), (n["silver_dev"] / 12635, 0.127), (n["silver_test"] / 12635, 0.191),
     ):
         assert abs(got - share) <= 0.01, (got, share)
+
+
+def test_project_split_gives_the_committed_split_again():
+    from umr_training import project_split
+
+    plan, rep = project_split.build()
+    assert plan == json.loads((project_split.V3 / "splits.json").read_text())
+    assert rep == json.loads((project_split.V3 / "splits_report.json").read_text())
 
 
 def test_report_table_has_gold_subsets_and_silver(tmp_path):

@@ -8,17 +8,21 @@ everyone else. `TRAINING_GUIDE.md` has the details (install, every option, SLURM
 
 | | sentences | documents | train | validation | test |
 |---|---|---|---|---|---|
-| Gold (`dataset/data/v3/reviewed`, every graph reviewed) | 4,362 | 200 | 3,056 (131 docs, 70%) | 436 (24 docs, 10%) | 870 (45 docs, 20%) |
-| Silver (the expansion, `dataset/data/v3/expansion`) | 15,872 | 719 | 11,853 (540 docs, 75%) | 1,606 (67 docs, 10%) | 2,413 (112 docs, 15%) |
+| Gold (`dataset/data/v3/reviewed`, every graph reviewed) | 7,599 | 350 | 6,293 (281 docs, 83%) | 436 (24 docs, 6%) | 870 (45 docs, 11%) |
+| Silver (the expansion, `dataset/data/v3/expansion`) | 12,635 | 569 | 8,616 (390 docs, 68%) | 1,606 (67 docs, 13%) | 2,413 (112 docs, 19%) |
 
 All the gold is used. The silver graphs were written by our own parser and not reviewed one by one (blind
 samples suggest about 17% of its sentences have a major error), so the gold test is the main number and the
-silver test is a secondary check. The gold test is large (20%) on purpose: with a few hundred sentences,
+silver test is a secondary check. The gold test is large (870 sentences) on purpose: with a few hundred sentences,
 differences of one or two points were noise.
+
+On 2026-12-31, 150 silver train documents (3,237 sentences) that models had reviewed at both levels, not a person, joined the
+gold train part (`set` = `expansion_reviewed_2026_12`). The gold validation and test have the same documents and sentence
+graphs as before. A SHORT run made before that date had 3,056 training sentences: say which one you used.
 
 Two setups:
 
-- **SHORT**: gold only. Train 3,056, validation 436, test 870.
+- **SHORT**: gold only. Train 6,293, validation 436, test 870.
 - **FULL**: gold plus the silver train part. Train 14,909; the gold validation and test stay the same, and the
   silver validation (1,606) and test (2,413) are scored separately.
 
@@ -33,7 +37,8 @@ tinystories, arxiv); the gold test includes the older `test_frozen` (180 sentenc
 documents, which `ours_test.jsonl` marks in its `subset` field. The build stops if a validation or test
 document is also in train.
 
-The shares are gold 70 / 10 / 20 and silver 75 / 10 / 15 (train / validation / test). They are respected: the
+The shares of the draw are gold 70 / 10 / 20 and silver 75 / 10 / 15 (train / validation / test); the 150 documents joined
+the gold after it, which gives the shares of the table above. They are respected: the
 split tool stops if a real share is more than one point away from the one asked for, or if gold is missing
 from train, validation or test. Overall, the test is 16.2% and the validation 10.1% of the 20,234 kept
 sentences.
@@ -173,7 +178,7 @@ python -m doclevel.prepare_data --out runs/data_doc
 python -m doclevel.train --config configs/doclevel_qwen3-1.7b.json --data runs/data_doc --out runs/doc_my_run
 ```
 
-You get 3,056 / 436 / 870 samples, one per sentence. Its own `metrics.json` is not part of the table above.
+You get 6,293 / 436 / 870 samples, one per sentence. Its own `metrics.json` is not part of the table above.
 
 ## Alignment head (optional)
 

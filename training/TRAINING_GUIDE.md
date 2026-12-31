@@ -108,15 +108,15 @@ document in two splits).
 
 ```
 python -m umr_training.project_split                              # writes dataset/data/v3/splits.json (+ _report.json)
-python -m sentence_parser.prepare_data --source v3                # gold only: 3,056 / 436 / 870 sentences
+python -m sentence_parser.prepare_data --source v3                # gold only: 6,293 / 436 / 870 sentences
 python -m sentence_parser.prepare_data --source v3+expansion      # + silver: train 14,909, silver_dev 1,606, silver_test 2,413
 ```
 
 `splits.json` is the committed split: by document, shares in sentences, stratified by source group
-(news, wikipedia, cosmopedia stories / how-to, tinystories, arxiv), seed 0. Gold (v3 reviewed): train 70%,
-validation 10%, test 20%; the earlier `test_frozen` and `test_extra` documents are inside the gold test and the earlier
+(news, wikipedia, cosmopedia stories / how-to, tinystories, arxiv), seed 0. Gold (v3 reviewed): drawn as train 70%,
+validation 10%, test 20%, and now 83 / 6 / 11 because 150 reviewed silver train documents joined its train part afterwards; the earlier `test_frozen` and `test_extra` documents are inside the gold test and the earlier
 dev documents inside the gold validation, so old numbers stay comparable on those subsets (`subset` field of
-`ours_test.jsonl`). Silver (expansion, rows with `excluded` skipped): train 75%, validation 10%, test 15%. Overall: test
+`ours_test.jsonl`). Silver (expansion, rows with `excluded` skipped): drawn as train 75%, validation 10%, test 15%, now 68 / 13 / 19. Overall: test
 16.2%, validation 10.1% of the 20,234 kept sentences. The shares are enforced (one point of tolerance). Score the gold test and the silver test **separately**
 (gold is the main number); choose checkpoints on the gold validation (`dev.jsonl`), report the silver one
 (`silver_dev.jsonl`, `silver_test.jsonl`) only. The build stops if any dev or test document is in train.
@@ -139,7 +139,7 @@ python -m umr_training.splits \
     --dev-frac 0.1 --test-frac 0.2 --seed 0
 ```
 
-Real output on our 4,362 reviewed sentences / 200 documents: test 20.04%, dev 10.09%, train 69.88% (it
+Real output on the first 4,362 reviewed sentences / 200 documents: test 20.04%, dev 10.09%, train 69.88% (it
 prints the real shares and writes `runs/splits_report.json`). It is repeatable for the same `--seed`.
 
 | option | meaning |

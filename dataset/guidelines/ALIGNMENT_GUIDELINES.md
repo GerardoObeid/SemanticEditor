@@ -1,4 +1,4 @@
-# Alignment guidelines (v1.0, 2026-12-11)
+# Alignment guidelines (v1.1, 2027-01-01)
 
 How every node of a v2 sentence graph is linked to the words of its sentence. The UMR 0.9 guidelines do
 not define alignments; the rules below follow what the release's human alignments do (226 gold
@@ -57,6 +57,16 @@ find its node.
   of AL8. If two nodes compete for the same word, the node whose concept matches it keeps it.
 - **AL15. Repeated words.** If a word occurs several times, align the occurrence that plays the
   node's role in the sentence, not the first one by default.
+
+## Clarifications (v1.1): how the reviewed data applies the rules
+- **AL6** holds also when a common noun of the same type stands apart: in `the bus Takaz`, the entity and `name` both take `Takaz`.
+- **Demonyms** (`Germans`, `American`): the word goes to the node that it denotes. If that is the `person`, the country and its name are `[0, 0]`; if it
+  is the country (`American actor`), country and name share it.
+- **Comparison:** `have-degree-91` is `[0, 0]` when `more` / `most` / `as` has its own node or the word is an inflected adjective. A `more` / `most` node
+  takes the word, and is `[0, 0]` when only `-er` / `-est` expresses it.
+- **Nouns with an event inside** (`protesters` = `person :ARG0-of protest-01`): the word goes to the event and `person` is `[0, 0]`.
+- **Phrasal verbs:** the span has the verb and the particle when they are adjacent (AL5), only the verb when they are not (AL2).
+- **One word for several nodes** (`cornfield`, `anything`): the head or the event takes it; a part with no word of its own is `[0, 0]`.
 
 ## For a reviewer (model or person)
 Check only the spans; never change the graph or the tokens. Report each correction as

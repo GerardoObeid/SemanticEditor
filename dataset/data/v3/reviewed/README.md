@@ -234,3 +234,18 @@ Graphs, words, alignments and links are the same as before the move. Their align
 All 150 are in the gold train part of `../splits.json` (3,056 -> 6,293 sentences); validation (436) and test (870) did not change, so scores on them
 stay comparable. `splits.json` in this folder is the older record of v2 and does not list them.
 To train or measure only with the first 200 documents, leave out the rows with that `set`.
+
+## Review of the alignments of the 350 documents (2027-01-01, by models, not by a person)
+Read: all 3,237 sentences of the 150 new documents (their alignments came from the alignment head), the 1,965 sentences of the first 200 whose graph or
+alignment had changed since the review of 2026-12-11, and 263 more where a program found a possible broken rule. One model reader, then a blind judge of every
+change (2,226 of 2,315 questions accepted; 110 of 110 controls right). AL6 was then applied by program to all. 2,717 spans changed in 1,545 sentences;
+`alignment_source` is `rule+review` (the first 200) or `head+review` (the 150). Graphs, tokens and texts did not change.
+
+| 80 + 80 sentences, blind, before and after | nodes with a wrong span | sentences with an error |
+|---|---|---|
+| first 200 documents | 26 -> 3 of 967 | 13 -> 3 |
+| the 150 documents | 48 -> 3 of 1,005 | 27 -> 3 |
+
+The judges are models like the reviewers, so errors that they do not see are not counted. Document level: 32 corrections that both blind judges of the two
+earlier samples (2026-12-30 and 31) had named were applied, in 10 documents here and 2 of the expansion; validator 0.
+Tools, answers and samples: `~/Desktop/SEMPROJ_archive/2027-01-01_alignment_review/`; backup: `~/Desktop/SEMPROJ_archive/2027-01-01_before_alignment_review/`.

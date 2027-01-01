@@ -20,13 +20,13 @@
  "links_by_type": {
   "modal": 28906,
   "temporal": 27270,
-  "coref": 10413,
-  "same_event": 1351,
+  "coref": 10414,
+  "same_event": 1354,
   "relation": 328
  },
  "links_left_out_of_window": {
   "modal": 135,
-  "coref": 424,
+  "coref": 425,
   "same_event": 305,
   "temporal": 19,
   "relation": 1
